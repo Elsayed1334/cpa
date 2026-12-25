@@ -1,0 +1,567 @@
+{
+ "topic": "a-02",
+ "questions": [
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "ما الغرض من تقييم المخاطر قبل قبول مهمة تدقيق جديدة؟",
+    "en": "Why assess risk before accepting a new audit engagement?"
+   },
+   "o": [
+    {
+     "ar": "تحديد الأتعاب فقط",
+     "en": "Setting the fee only"
+    },
+    {
+     "ar": "التأكد من القدرة على أداء العمل بجودة وباستقلالية وقبول مستوى المخاطر",
+     "en": "Confirming the ability to perform with quality and independence and to accept the risk level"
+    },
+    {
+     "ar": "إرضاء العميل",
+     "en": "Satisfying the client"
+    },
+    {
+     "ar": "تسريع التوقيع",
+     "en": "Speeding signature"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القبول قرار جودة: هل لدينا الكفاءة والوقت والاستقلالية، وهل المخاطر مقبولة؟ القبول الخاطئ يفسد العمل من بدايته.",
+    "en": "Acceptance is a quality decision: do we have competence, time and independence, and is the risk acceptable? A wrong acceptance ruins the work from the start."
+   },
+   "x": [
+    {
+     "ar": "الأتعاب نتيجة لا غرض.",
+     "en": "Fees are an outcome."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "رضا العميل ليس معيارًا.",
+     "en": "Client satisfaction is not the test."
+    },
+    {
+     "ar": "السرعة تخالف الجودة.",
+     "en": "Speed contradicts quality."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "ما دور «مراجعة الجودة للمهمة» (engagement quality review)؟",
+    "en": "What is the role of an engagement quality review?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذ الاختبارات بدلًا عن الفريق",
+     "en": "Performing tests instead of the team"
+    },
+    {
+     "ar": "تقييم موضوعي للأحكام المهمة والأدلة قبل إصدار التقرير",
+     "en": "Objectively evaluating significant judgments and evidence before the report is issued"
+    },
+    {
+     "ar": "تحديد الأتعاب",
+     "en": "Setting the fee"
+    },
+    {
+     "ar": "إدارة العلاقة مع العميل",
+     "en": "Managing the client relationship"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المراجعة ضابط جودة مستقل يختبر الأحكام الحرجة قبل الإصدار، ولا تحل محل عمل الفريق ولا تُنفذ اختباراته.",
+    "en": "It is an independent quality control testing critical judgments before issuance; it neither replaces the team’s work nor performs its tests."
+   },
+   "x": [
+    {
+     "ar": "لا تنفذ الاختبارات.",
+     "en": "It does not perform tests."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأتعاب خارج نطاقها.",
+     "en": "Fees are outside its scope."
+    },
+    {
+     "ar": "إدارة العلاقة دور آخر.",
+     "en": "Relationship management is another role."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "ما المطلوب عند الاعتماد على عمل خبير خارجي في مهمة تدقيق؟",
+    "en": "What is required when relying on an external expert’s work in an audit?"
+   },
+   "o": [
+    {
+     "ar": "القبول بلا فحص",
+     "en": "Acceptance without review"
+    },
+    {
+     "ar": "تقييم كفاءة الخبير وموضوعيته وكفاية عمله وملاءمته للغرض",
+     "en": "Assessing the expert’s competence, objectivity, sufficiency of work and suitability for purpose"
+    },
+    {
+     "ar": "تحويل المسؤولية إليه",
+     "en": "Transferring responsibility to the expert"
+    },
+    {
+     "ar": "الاعتماد على سمعته فقط",
+     "en": "Relying on reputation alone"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد لا ينقل المسؤولية، فيجب تقييم الكفاءة والموضوعية وكفاية العمل قبل استخدام النتيجة.",
+    "en": "Reliance does not transfer responsibility, so competence, objectivity and sufficiency are assessed before using the result."
+   },
+   "x": [
+    {
+     "ar": "الفحص مطلوب.",
+     "en": "Review is required."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المسؤولية تبقى للمدقق.",
+     "en": "Responsibility stays with the auditor."
+    },
+    {
+     "ar": "السمعة ليست دليلًا.",
+     "en": "Reputation is not evidence."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه ملف المهمة (engagement file)؟",
+    "en": "What should an engagement file include?"
+   },
+   "o": [
+    {
+     "ar": "التقرير النهائي فقط",
+     "en": "The final report only"
+    },
+    {
+     "ar": "الخطة وتقييم المخاطر والإجراءات والنتائج والأحكام المهمة والأدلة",
+     "en": "Planning, risk assessment, procedures, results, significant judgments and evidence"
+    },
+    {
+     "ar": "مراسلات العميل فقط",
+     "en": "Client correspondence only"
+    },
+    {
+     "ar": "بيانات الأتعاب",
+     "en": "Fee data"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملف يثبت أن العمل نُفذ بما يكفي وأن الأحكام مُدعمة، وهو ما يُراجع لاحقًا في ضبط الجودة أو الفحص الخارجي.",
+    "en": "The file evidences that sufficient work was done and judgments supported, as reviewed later in quality control or inspection."
+   },
+   "x": [
+    {
+     "ar": "التقرير وحده لا يثبت العمل.",
+     "en": "The report alone does not evidence work."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المراسلات جزء.",
+     "en": "Correspondence is one part."
+    },
+    {
+     "ar": "الأتعاب ليست محتوى الملف.",
+     "en": "Fees are not file content."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "ما المقصود بـ«الحكم المهني» في تطبيق المعايير؟",
+    "en": "What does professional judgment mean in applying standards?"
+   },
+   "o": [
+    {
+     "ar": "الاختيار الحر بلا سند",
+     "en": "Free choice without basis"
+    },
+    {
+     "ar": "تطبيق المعرفة والخبرة على الوقائع لتكوين قرار مدعوم ومُوثق",
+     "en": "Applying knowledge and experience to facts to reach a supported, documented decision"
+    },
+    {
+     "ar": "رأي الإدارة",
+     "en": "Management opinion"
+    },
+    {
+     "ar": "الاختيار الأسهل تنفيذًا",
+     "en": "The easiest option"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحكم المهني ليس حرية بلا سند، بل قرار يستند إلى وقائع ومعرفة ويُوثق ليصبح قابلًا للمراجعة والدفاع.",
+    "en": "Professional judgment is not ungrounded freedom but a decision based on facts and knowledge, documented to be reviewable and defensible."
+   },
+   "x": [
+    {
+     "ar": "الحرية بلا سند عشوائية.",
+     "en": "Ungrounded freedom is arbitrary."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "رأي الإدارة ليس حكمًا مهنيًا.",
+     "en": "Management opinion is not professional judgment."
+    },
+    {
+     "ar": "السهولة ليست معيارًا.",
+     "en": "Ease is not the test."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "ما الذي يحدد كفاية أدلة التدقيق؟",
+    "en": "What determines the sufficiency of audit evidence?"
+   },
+   "o": [
+    {
+     "ar": "حجم الملف",
+     "en": "File size"
+    },
+    {
+     "ar": "كمية الأدلة وملاءمتها للمخاطر ودرجة التأكيد المطلوبة",
+     "en": "Quantity and relevance of evidence to the risk and the assurance required"
+    },
+    {
+     "ar": "عدد المستندات الممسوحة",
+     "en": "Scanned documents count"
+    },
+    {
+     "ar": "عدد ساعات العمل",
+     "en": "Hours worked"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاية مزيج كمية ونوعية: مخاطر أعلى أو تأكيد أعلى يتطلبان أدلة أقوى وأكثر، لا مجرد أوراق أكثر.",
+    "en": "Sufficiency combines quantity and quality: higher risk or assurance demands stronger and more evidence, not merely more paper."
+   },
+   "x": [
+    {
+     "ar": "الحجم مؤشر ضعيف.",
+     "en": "File size is a weak indicator."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد المستندات لا يكفي.",
+     "en": "Document count is insufficient."
+    },
+    {
+     "ar": "الساعات ليست معيارًا.",
+     "en": "Hours are not the test."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "ما الإجراء الصحيح عند اكتشاف نقص في كفاءة أحد أعضاء الفريق بعد بدء المهمة؟",
+    "en": "What is the right step on discovering a team member lacks competence after work has begun?"
+   },
+   "o": [
+    {
+     "ar": "الاستمرار لضيق الوقت",
+     "en": "Continue due to time pressure"
+    },
+    {
+     "ar": "إعادة تقييم التكليف والتدريب أو الاستبدال وإعادة العمل المتأثر",
+     "en": "Reassess the assignment, provide training or replace the member and redo affected work"
+    },
+    {
+     "ar": "تجاهل الأمر",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "إخفاء النقص عن الشريك",
+     "en": "Hide it from the partner"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاءة شرط جودة، والعمل الذي نُفذ بلا كفاءة يجب إعادة النظر فيه، وإلا انتقل الخلل إلى التقرير.",
+    "en": "Competence is a quality condition and work done without it must be revisited, otherwise the defect reaches the report."
+   },
+   "x": [
+    {
+     "ar": "الوقت لا يبرر.",
+     "en": "Time does not justify it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التجاهل يضاعف الخلل.",
+     "en": "Ignoring compounds the defect."
+    },
+    {
+     "ar": "الإخفاء يخالف الحوكمة.",
+     "en": "Concealment breaches governance."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "ما الهدف من مراجعة التزام الفريق بالاستقلالية سنويًا؟",
+    "en": "Why obtain annual independence confirmations from the team?"
+   },
+   "o": [
+    {
+     "ar": "إجراء شكلي",
+     "en": "A formality"
+    },
+    {
+     "ar": "كشف المصالح والعلاقات التي قد تهدد الاستقلالية قبل أن تؤثر في العمل",
+     "en": "Detecting interests and relationships that could threaten independence before they affect the work"
+    },
+    {
+     "ar": "تحديد الأتعاب",
+     "en": "Setting fees"
+    },
+    {
+     "ar": "تقييم الأداء",
+     "en": "Performance appraisal"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإقرار يجعل التهديد معروفًا في وقت مبكر، ويمنح المنشأة فرصة المعالجة بدل اكتشافه بعد الإصدار.",
+    "en": "Confirmation surfaces threats early and lets the firm address them rather than discovering them after issuance."
+   },
+   "x": [
+    {
+     "ar": "الشكليات لا تحمي.",
+     "en": "Formalities protect nothing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأتعاب غير ذات صلة.",
+     "en": "Fees are unrelated."
+    },
+    {
+     "ar": "الأداء ليس الغرض.",
+     "en": "Appraisal is not the aim."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "ex": true,
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "شركة تدقيق لديها ٤٠٠ ساعة متاحة قبل الموعد النهائي، ومهمة جديدة تتطلب تقديرًا ٣٦٠ ساعة، ولديها مهمة قائمة تتطلب ٨٠ ساعة إضافية غير مخططة بسبب اكتشاف تحريف، وفريقها المؤهل لا يمكن زيادته. ما القرار المهني السليم؟",
+    "en": "A firm has 400 hours available before the deadline. A new engagement is estimated at 360 hours, an existing engagement needs 80 unplanned hours after a misstatement was found, and the qualified team cannot be expanded. What is the sound professional decision?"
+   },
+   "o": [
+    {
+     "ar": "قبول المهمة الجديدة والاعتماد على ساعات إضافية غير مؤكدة",
+     "en": "Accept the new engagement relying on unconfirmed extra hours"
+    },
+    {
+     "ar": "عدم قبول المهمة أو تأجيلها، لأن الطاقة لا تكفي لعمل بجودة على المهمتين",
+     "en": "Decline or defer the new engagement, since capacity cannot support quality on both"
+    },
+    {
+     "ar": "قبول المهمة وتقصير الإجراءات",
+     "en": "Accept and shorten procedures"
+    },
+    {
+     "ar": "قبول المهمة ونقل المهمة القائمة إلى فريق أقل خبرة",
+     "en": "Accept and move the existing engagement to a less experienced team"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "٤٠٠ − ٨٠ = ٣٢٠ ساعة متاحة، وهي أقل من ٣٦٠ المطلوبة للمهمة الجديدة. القبول يعني نقص موارد أو تقصير إجراءات، وكلاهما يخالف إدارة الجودة، فالقرار الصحيح الرفض أو التأجيل.",
+    "en": "400 − 80 = 320 hours available, below the 360 needed. Accepting would mean resource shortage or shortened procedures, both breaching quality management, so declining or deferring is correct."
+   },
+   "x": [
+    {
+     "ar": "الاعتماد على ساعات غير مؤكدة مخاطرة.",
+     "en": "Relying on unconfirmed hours is risky."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقصير الإجراءات يخالف المعايير.",
+     "en": "Shortening procedures breaches standards."
+    },
+    {
+     "ar": "نقل المهمة يخفض الجودة.",
+     "en": "Reassignment lowers quality."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "ex": true,
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "مهمة تدقيق: الأهمية النسبية المخططة ٥٠٠,٠٠٠، وقد اكتُشف تحريف ٤٨٠,٠٠٠ في بند واحد، وتحريفات أخرى ٦٠,٠٠٠ في بنود متفرقة. الإدارة رفضت التعديل. ما التقييم السليم؟",
+    "en": "On an audit, planning materiality is 500,000. One item is misstated by 480,000 and other scattered items total 60,000. Management refuses to adjust. What is the sound assessment?"
+   },
+   "o": [
+    {
+     "ar": "لا مشكلة لأن كل بند أقل من الأهمية",
+     "en": "No issue since each item is below materiality"
+    },
+    {
+     "ar": "التحريفات مجتمعة ٥٤٠,٠٠٠ تتجاوز الأهمية النسبية، فالأثر جوهري ويجب تعديل الاستنتاج",
+     "en": "Combined misstatements of 540,000 exceed materiality, so the effect is material and the conclusion must be modified"
+    },
+    {
+     "ar": "يُقبل التحريف لأن الإدارة رفضت التعديل",
+     "en": "Accept it because management refused"
+    },
+    {
+     "ar": "تُرفع الأهمية النسبية إلى ٦٠٠,٠٠٠",
+     "en": "Raise materiality to 600,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأهمية تُقاس بالأثر المجمع لا بند بند: ٤٨٠,٠٠٠ + ٦٠,٠٠٠ = ٥٤٠,٠٠٠ > ٥٠٠,٠٠٠، والتحريفات غير المصححة جوهريًا تُنتج استنتاجًا معدّلًا.",
+    "en": "Materiality considers aggregate effect, not item by item: 480,000 + 60,000 = 540,000 > 500,000, and uncorrected material misstatement yields a modified conclusion."
+   },
+   "x": [
+    {
+     "ar": "التقييم بندًا بندًا خطأ.",
+     "en": "Item-by-item assessment is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "رفض الإدارة لا يغيّر الحكم.",
+     "en": "Refusal does not change the judgment."
+    },
+    {
+     "ar": "رفع الأهمية لتبرير القبول تحايل.",
+     "en": "Raising materiality to justify acceptance is manipulation."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}

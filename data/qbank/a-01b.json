@@ -1,0 +1,567 @@
+{
+ "topic": "a-01",
+ "questions": [
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "ما الفرق بين «الاستقلالية في الواقع» و«الاستقلالية في المظهر»؟",
+    "en": "What is the difference between independence in fact and in appearance?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق بينهما",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الواقع حالة ذهنية فعلية، والمظهر ما يراه طرف ثالث معقول",
+     "en": "Fact is an actual state of mind; appearance is what a reasonable third party perceives"
+    },
+    {
+     "ar": "المظهر يخص المدقق الداخلي فقط",
+     "en": "Appearance concerns internal audit only"
+    },
+    {
+     "ar": "الواقع يقاس بالشهادات",
+     "en": "Fact is measured by certificates"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستقلالية شرطان معًا: نزاهة ذهنية حقيقية وانعدام أسباب الشك المعقول لدى الغير، وأي إخلال بالمظهر يضعف الثقة حتى لو لم يوجد تضارب فعلي.",
+    "en": "Independence requires both an actual state of mind and the absence of reasonable third-party doubt; a threat to appearance erodes trust even without an actual conflict."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المظهر يخص كل ممارس.",
+     "en": "Appearance concerns every practitioner."
+    },
+    {
+     "ar": "الشهادة لا تثبت الحالة الذهنية.",
+     "en": "A certificate does not prove a state of mind."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد تهديدًا «للدفاع الذاتي» (self-review) للاستقلالية؟",
+    "en": "Which is a self-review threat to independence?"
+   },
+   "o": [
+    {
+     "ar": "تقديم هدية رمزية",
+     "en": "Giving a token gift"
+    },
+    {
+     "ar": "تدقيق عملية صممها أو نفذها المدقق نفسه",
+     "en": "Auditing a process the auditor designed or operated"
+    },
+    {
+     "ar": "طول العلاقة مع العميل",
+     "en": "A long relationship with the client"
+    },
+    {
+     "ar": "المنافسة على الأتعاب",
+     "en": "Fee competition"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدفاع الذاتي يظهر عندما يقيّم المدقق عملًا هو مسؤول عنه، فيفقد الموضوعية لأن إعادة التقييم تعني الحكم على نفسه.",
+    "en": "Self-review arises where the auditor evaluates work they are responsible for, losing objectivity because reassessment means judging oneself."
+   },
+   "x": [
+    {
+     "ar": "الهدية تهديد مصلحة ذاتية.",
+     "en": "A gift is a self-interest threat."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "طول العلاقة تهديد ألفة.",
+     "en": "Long association is a familiarity threat."
+    },
+    {
+     "ar": "المنافسة تهديد مصلحة ذاتية.",
+     "en": "Competition is a self-interest threat."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "ما الإجراء الصحيح عند وجود تهديد للاستقلالية لا يمكن تخفيضه إلى مستوى مقبول؟",
+    "en": "What is the right response where an independence threat cannot be reduced to an acceptable level?"
+   },
+   "o": [
+    {
+     "ar": "الاستمرار مع الإفصاح",
+     "en": "Proceed with disclosure"
+    },
+    {
+     "ar": "رفض المهمة أو الانسحاب منها",
+     "en": "Decline or withdraw from the engagement"
+    },
+    {
+     "ar": "تخفيض الأتعاب",
+     "en": "Reduce the fee"
+    },
+    {
+     "ar": "تأجيل العمل سنة",
+     "en": "Delay the work a year"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحمايات تخفض التهديد ولا تُلغيه. إذا بقي فوق المستوى المقبول فالخيار الوحيد هو عدم القيام بالمهمة أو الانسحاب.",
+    "en": "Safeguards reduce but do not eliminate threats; if the threat remains above an acceptable level the only option is to decline or withdraw."
+   },
+   "x": [
+    {
+     "ar": "الإفصاح لا يحل التهديد.",
+     "en": "Disclosure does not cure the threat."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأتعاب ليست حماية.",
+     "en": "Fees are not a safeguard."
+    },
+    {
+     "ar": "التأجيل لا يزيل السبب.",
+     "en": "Delay does not remove the cause."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "ما معنى «العناية المهنية الواجبة» في عمل المدقق؟",
+    "en": "What does due professional care mean in audit work?"
+   },
+   "o": [
+    {
+     "ar": "ضمان عدم وجود تحريف",
+     "en": "Guaranteeing no misstatement"
+    },
+    {
+     "ar": "بذل العناية والمهارة المتوقعة من ممارس مختص في الظروف نفسها",
+     "en": "Exercising the care and skill expected of a competent practitioner in the same circumstances"
+    },
+    {
+     "ar": "تدقيق كل معاملة بلا استثناء",
+     "en": "Auditing every transaction without exception"
+    },
+    {
+     "ar": "اتباع تعليمات الإدارة",
+     "en": "Following management instructions"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العناية معيار سلوك مهني لا ضمان نتيجة، ولا تعني فحص 100% من البنود بل تصميم عمل كافٍ وملائم للظروف.",
+    "en": "Due care is a standard of professional conduct rather than a guarantee of outcome; it does not mean testing 100% of items but designing sufficient appropriate work."
+   },
+   "x": [
+    {
+     "ar": "الضمان المطلق غير ممكن.",
+     "en": "Absolute assurance is impossible."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الفحص الكامل ليس مطلوبًا.",
+     "en": "Full testing is not required."
+    },
+    {
+     "ar": "التعليمات لا تحل محل الحكم المهني.",
+     "en": "Instructions do not replace professional judgment."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "ما موقف المدقق من ضغط الإدارة لتغيير ملاحظة جوهرية؟",
+    "en": "How should the auditor respond to management pressure to change a material finding?"
+   },
+   "o": [
+    {
+     "ar": "القبول إذا كان المبلغ صغيرًا نسبيًا",
+     "en": "Accept if the amount is relatively small"
+    },
+    {
+     "ar": "تقييم الأدلة والتمسك بالموقف المدعوم وإبلاغ الحوكمة عند استمرار الضغط",
+     "en": "Evaluate the evidence, maintain the supported position and escalate to governance if pressure persists"
+    },
+    {
+     "ar": "حذف الملاحظة لتجنب النزاع",
+     "en": "Remove the finding to avoid conflict"
+    },
+    {
+     "ar": "إبلاغ جهة خارجية",
+     "en": "Notify an outside party"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملاحظة تُبنى على الأدلة لا على رضا الإدارة، والضغط نفسه معلومة حوكمة يجب أن تصل إلى من يملك القرار.",
+    "en": "Findings rest on evidence rather than management comfort, and pressure itself is governance-relevant information that must reach decision-makers."
+   },
+   "x": [
+    {
+     "ar": "الحجم لا يبرر إخفاء ملاحظة جوهرية.",
+     "en": "Size does not justify hiding a material finding."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحذف يخالف النزاهة.",
+     "en": "Removal breaches integrity."
+    },
+    {
+     "ar": "الإبلاغ الخارجي يخالف القنوات.",
+     "en": "External disclosure breaches channels."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد تهديد «الألفة» (familiarity)؟",
+    "en": "Which is a familiarity threat?"
+   },
+   "o": [
+    {
+     "ar": "امتلاك أسهم في العميل",
+     "en": "Holding client shares"
+    },
+    {
+     "ar": "علاقة شخصية قريبة أو عمل متكرر مع الفريق نفسه لسنوات طويلة",
+     "en": "A close personal relationship or the same team on the engagement for many years"
+    },
+    {
+     "ar": "تقديم خدمة ضريبية بسيطة",
+     "en": "Providing a simple tax service"
+    },
+    {
+     "ar": "انخفاض الأتعاب",
+     "en": "Low fees"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الألفة تُضعف الشك المهني لأن المدقق يصبح متسامحًا مع من يعرفه، فتُدار بتدوير الفريق والمراجعة المستقلة.",
+    "en": "Familiarity dulls professional skepticism as the auditor becomes tolerant of those they know, managed by rotation and independent review."
+   },
+   "x": [
+    {
+     "ar": "الأسهم مصلحة ذاتية.",
+     "en": "Shares are self-interest."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخدمة الضريبية تهديد دفاع ذاتي أو مصلحة.",
+     "en": "Tax service is self-review or self-interest."
+    },
+    {
+     "ar": "الأتعاب المنخفضة مصلحة ذاتية.",
+     "en": "Low fees are self-interest."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "ما المطلوب عند قبول هدية من عميل بقيمة كبيرة؟",
+    "en": "What is required on accepting a valuable gift from a client?"
+   },
+   "o": [
+    {
+     "ar": "الإفصاح عنها فقط",
+     "en": "Disclose it only"
+    },
+    {
+     "ar": "رفضها لأنها تنشئ تهديد مصلحة ذاتية لا يمكن تخفيضه",
+     "en": "Refuse it because it creates a self-interest threat that cannot be reduced"
+    },
+    {
+     "ar": "قبولها إن كانت عينية",
+     "en": "Accept if it is in kind"
+    },
+    {
+     "ar": "توزيعها على الفريق",
+     "en": "Share it with the team"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الهدية ذات القيمة تنشئ منفعة متوقعة تؤثر في الحكم، ولا يكفي الإفصاح لأن الأثر يبقى قائمًا.",
+    "en": "A valuable gift creates an expected benefit influencing judgment, and disclosure is insufficient because the effect remains."
+   },
+   "x": [
+    {
+     "ar": "الإفصاح لا يزيل المنفعة.",
+     "en": "Disclosure does not remove the benefit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشكل العيني لا يغيّر الأثر.",
+     "en": "In-kind form does not change the effect."
+    },
+    {
+     "ar": "التوزيع يوسع التهديد.",
+     "en": "Sharing widens the threat."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "ما الذي يجعل «الشك المهني» موقفًا مطلوبًا لا اختياريًا؟",
+    "en": "Why is professional skepticism required rather than optional?"
+   },
+   "o": [
+    {
+     "ar": "لأنه يسرّع العمل",
+     "en": "It speeds the work"
+    },
+    {
+     "ar": "لأن الأدلة قد تكون ناقصة أو متحيزة، فيلزم تقييمها بعقل متسائل لا بقبول سطحي",
+     "en": "Because evidence may be incomplete or biased, requiring questioning evaluation rather than surface acceptance"
+    },
+    {
+     "ar": "لأنه يخفض الأتعاب",
+     "en": "It lowers fees"
+    },
+    {
+     "ar": "لأن الإدارة تطلبه",
+     "en": "Management requests it"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشك المهني يحمي من التحريف والتضليل ويجعل الأدلة تُختبر لا تُقبل، وهو أساس جودة أي عمل تأكيد.",
+    "en": "Skepticism guards against misstatement and deception and ensures evidence is tested rather than accepted, underpinning assurance quality."
+   },
+   "x": [
+    {
+     "ar": "السرعة ليست الغرض.",
+     "en": "Speed is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأتعاب ليست الغرض.",
+     "en": "Fees are not the aim."
+    },
+    {
+     "ar": "طلب الإدارة ليس سندًا.",
+     "en": "A management request is not a basis."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "ex": true,
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "في مهمة تدقيق، مدير المهمة يملك ٢٪ من أسهم العميل، ومسؤول المراجعة قبل سنتين صمم نظام الرقابة الداخلية للعميل، وشريك المهمة يعمل معه منذ ٧ سنوات. أي هذه الأوضاع يستدعي الانسحاب من المهمة بدل تطبيق حماية؟",
+    "en": "On an audit, the engagement manager owns 2% of the client’s shares, the reviewer designed the client’s internal control system two years earlier, and the partner has served seven years. Which situation requires withdrawal rather than safeguards?"
+   },
+   "o": [
+    {
+     "ar": "طول خدمة الشريك",
+     "en": "The partner’s tenure"
+    },
+    {
+     "ar": "ملكية المدير أسهمًا في العميل",
+     "en": "The manager’s share ownership"
+    },
+    {
+     "ar": "تصميم المراجع للرقابة سابقًا",
+     "en": "The reviewer’s prior control design"
+    },
+    {
+     "ar": "لا شيء يستدعي الانسحاب",
+     "en": "None requires withdrawal"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملكية المالية المباشرة في العميل تهديد مصلحة ذاتية لا يُخفف بحماية عندما تكون جوهريًا لشخص في فريق المهمة، فالانسحاب أو التخلص من الملكية شرط. طول الخدمة وتصميم الرقابة يُداران بتدوير الفريق ومراجعة مستقلة، لكن الملكية تُلغي الاستقلالية من أساسها.",
+    "en": "A direct financial interest in the client is a self-interest threat that safeguards cannot reduce when held by an engagement team member; withdrawal or divestment is required. Tenure and prior control design are managed by rotation and independent review, but ownership undermines independence at its root."
+   },
+   "x": [
+    {
+     "ar": "طول الخدمة يُدار بتدوير الشريك.",
+     "en": "Tenure is managed by partner rotation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تصميم الرقابة يُدار بمراجعة مستقلة.",
+     "en": "Prior design is managed by independent review."
+    },
+    {
+     "ar": "أحد الأوضاع يستدعي ذلك.",
+     "en": "One situation does."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "ex": true,
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "شركة تدقيق تقدم للعميل: (١) إعداد القوائم المالية، (٢) تصميم وتشغيل ضوابط الرقابة الداخلية، (٣) تدقيق القوائم نفسها. ما الترتيب الصحيح لمعالجة تضارب الأدوار؟",
+    "en": "An audit firm provides (1) preparation of the financial statements, (2) design and operation of internal controls and (3) the audit of those statements. What is the correct treatment of the conflicting roles?"
+   },
+   "o": [
+    {
+     "ar": "يجوز تقديم الثلاثة مع الإفصاح",
+     "en": "All three may be provided with disclosure"
+    },
+    {
+     "ar": "لا يجوز الجمع بين التدقيق وإعداد القوائم أو تشغيل الرقابة، ويجب الانسحاب من الخدمات المتعارضة",
+     "en": "Audit cannot be combined with preparing the statements or operating controls; the conflicting services must be withdrawn"
+    },
+    {
+     "ar": "يجوز الجمع إذا كانت الأتعاب منفصلة",
+     "en": "Permitted if fees are separate"
+    },
+    {
+     "ar": "يجوز الجمع إذا وافق مجلس الإدارة",
+     "en": "Permitted with board approval"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "إعداد القوائم وتشغيل الرقابة يجعل المدقق يراجع عمل نفسه (دفاع ذاتي) ويفقد الاستقلالية، فالحل هو الفصل: تقديم خدمة واحدة مع ضمانات استقلالية للتدقيق.",
+    "en": "Preparing statements and operating controls makes the auditor review their own work (self-review) and destroys independence; the answer is separation, with independence safeguards around the audit."
+   },
+   "x": [
+    {
+     "ar": "الإفصاح لا يزيل الدفاع الذاتي.",
+     "en": "Disclosure does not remove self-review."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "فصل الأتعاب شكلي.",
+     "en": "Separate fees are form only."
+    },
+    {
+     "ar": "الموافقة لا تعالج التهديد.",
+     "en": "Approval does not address the threat."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
