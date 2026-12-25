@@ -1176,6 +1176,62 @@
    "lv": 2,
    "df": "medium",
    "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-01",
+   "d": {
+    "ar": "حوكمة تقنية المعلومات وإدارة البيانات",
+    "en": "IT governance and data management"
+   },
+   "q": {
+    "ar": "ما الذي يحدد فعالية ضوابط تقنية المعلومات؟",
+    "en": "What determines the effectiveness of IT controls?"
+   },
+   "o": [
+    {
+     "ar": "وجود وثائق فقط",
+     "en": "Documents alone"
+    },
+    {
+     "ar": "تصميم سليم مع تطبيق فعلي ومراقبة ومتابعة للاستثناءات",
+     "en": "Sound design with actual operation, monitoring and follow-up of exceptions"
+    },
+    {
+     "ar": "عدد الأدوات",
+     "en": "The number of tools"
+    },
+    {
+     "ar": "حجم الفريق",
+     "en": "Team size"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفعالية تقاس بالتشغيل لا بالتوثيق: ضابط مصمم جيدًا لا يعمل أو لا يُراقب لا يمنع خطأً ولا يكتشفه.",
+    "en": "Effectiveness is about operation, not documentation: a well-designed control that is not operated or monitored prevents and detects nothing."
+   },
+   "x": [
+    {
+     "ar": "الوثائق وحدها لا تكفي.",
+     "en": "Documents alone are insufficient."
+    },
+    {
+     "ar": "الأدوات ليست معيارًا.",
+     "en": "Tools are not the test."
+    },
+    {
+     "ar": "حجم الفريق ليس معيارًا.",
+     "en": "Team size is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
   }
  ]
 }

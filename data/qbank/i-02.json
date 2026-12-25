@@ -1,0 +1,1237 @@
+{
+ "topic": "i-02",
+ "questions": [
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما معنى «مبدأ أقل صلاحية» (least privilege)؟",
+    "en": "What does least privilege mean?"
+   },
+   "o": [
+    {
+     "ar": "منح الجميع صلاحية القراءة",
+     "en": "Giving everyone read access"
+    },
+    {
+     "ar": "منح المستخدم الحد الأدنى من الصلاحيات اللازمة لعمله فقط",
+     "en": "Giving each user only the minimum access needed for their work"
+    },
+    {
+     "ar": "منع كل صلاحيات الوصول",
+     "en": "Denying all access"
+    },
+    {
+     "ar": "منح الصلاحيات للمدراء فقط",
+     "en": "Giving access to managers only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تقييد الصلاحيات يقلل مساحة الضرر عند اختراق حساب أو خطأ مستخدم، ويجعل المراجعة الدورية ذات معنى.",
+    "en": "Restricting access limits damage from a compromised account or user error and makes periodic review meaningful."
+   },
+   "x": [
+    {
+     "ar": "القراءة العامة توسع التعرض.",
+     "en": "Broad read access widens exposure."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المنع الكامل يعطل العمل.",
+     "en": "Denying all access blocks work."
+    },
+    {
+     "ar": "الصلاحيات للأدوار لا للمناصب.",
+     "en": "Access follows roles, not titles."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما فائدة المصادقة متعددة العوامل (MFA)؟",
+    "en": "What does multi-factor authentication add?"
+   },
+   "o": [
+    {
+     "ar": "تسهيل الدخول",
+     "en": "Easier login"
+    },
+    {
+     "ar": "طبقة تحقق إضافية تجعل سرقة كلمة المرور وحدها غير كافية للدخول",
+     "en": "An extra verification layer so a stolen password alone cannot grant access"
+    },
+    {
+     "ar": "إلغاء الحاجة لكلمات المرور",
+     "en": "Removing the need for passwords"
+    },
+    {
+     "ar": "زيادة سرعة الشبكة",
+     "en": "Faster network"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "كثير من الاختراقات يبدأ ببيانات دخول مسروقة، والعامل الثاني يقطع الطريق على استخدامها مباشرة.",
+    "en": "Many breaches start with stolen credentials; a second factor blocks their direct use."
+   },
+   "x": [
+    {
+     "ar": "الغرض أمني لا تسهيلي.",
+     "en": "The aim is security, not convenience."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "كلمة المرور تبقى عنصرًا.",
+     "en": "The password remains an element."
+    },
+    {
+     "ar": "سرعة الشبكة غير ذات صلة.",
+     "en": "Network speed is unrelated."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الذي يجعل التصيد الاحتيالي (phishing) خطرًا مستمرًا؟",
+    "en": "Why is phishing a persistent risk?"
+   },
+   "o": [
+    {
+     "ar": "لأنه يحتاج اختراقًا تقنيًا معقدًا",
+     "en": "It needs complex technical intrusion"
+    },
+    {
+     "ar": "لأنه يستهدف الإنسان برسائل مقنعة فتُسرّب بيانات الدخول أو يُنفذ ملف ضار",
+     "en": "It targets people with convincing messages that leak credentials or run malicious files"
+    },
+    {
+     "ar": "لأنه يخص الأجهزة القديمة فقط",
+     "en": "It only affects old devices"
+    },
+    {
+     "ar": "لأنه لا يُكتشف",
+     "en": "It is undetectable"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الهندسة الاجتماعية تتجاوز كثيرًا من الضوابط التقنية، فيبقى التدريب والتحقق والحد من الصلاحيات ضروريًا.",
+    "en": "Social engineering bypasses many technical controls, so training, verification and access limits remain essential."
+   },
+   "x": [
+    {
+     "ar": "البساطة هي سلاحه.",
+     "en": "Simplicity is its weapon."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يخص الأجهزة القديمة.",
+     "en": "It is not limited to old devices."
+    },
+    {
+     "ar": "قد يُكتشف بالتقارير.",
+     "en": "It can be detected by reporting."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الغرض من تشفير البيانات أثناء التخزين والنقل؟",
+    "en": "What is the purpose of encryption at rest and in transit?"
+   },
+   "o": [
+    {
+     "ar": "تسريع المعالجة",
+     "en": "Speeding processing"
+    },
+    {
+     "ar": "جعل البيانات غير مقروءة لمن يعترضها أو يصل إليها بلا مفتاح",
+     "en": "Making data unreadable to anyone intercepting or reaching it without the key"
+    },
+    {
+     "ar": "تقليل حجم البيانات",
+     "en": "Reducing data volume"
+    },
+    {
+     "ar": "إلغاء الحاجة للنسخ الاحتياطي",
+     "en": "Removing the need for backups"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التشفير يحد من أثر الاختراق أو الاعتراض، لكنه لا يمنع الوصول المسروق بمفتاح صالح ولا يعفي من ضوابط أخرى.",
+    "en": "Encryption limits the impact of interception or breach but does not stop access with a valid key nor replace other controls."
+   },
+   "x": [
+    {
+     "ar": "الأداء قد يتأثر سلبًا.",
+     "en": "Performance may suffer."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحجم لا يقل جوهريًا.",
+     "en": "Volume does not meaningfully shrink."
+    },
+    {
+     "ar": "النسخ الاحتياطي يبقى لازمًا.",
+     "en": "Backups remain necessary."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الفرق بين السرية والخصوصية؟",
+    "en": "How do confidentiality and privacy differ?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "السرية حماية المعلومات من الإفصاح غير المصرح، والخصوصية حق الأفراد في التحكم ببياناتهم الشخصية",
+     "en": "Confidentiality protects information from unauthorized disclosure; privacy is individuals’ right to control their personal data"
+    },
+    {
+     "ar": "الخصوصية تخص الشركات",
+     "en": "Privacy concerns companies"
+    },
+    {
+     "ar": "السرية تخص الأفراد فقط",
+     "en": "Confidentiality concerns individuals only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السرية خاصية أمنية للمعلومة، والخصوصية حق للشخص يشمل جمع بياناته واستخدامها والاحتفاظ بها والإفصاح عنها.",
+    "en": "Confidentiality is a security property of information; privacy is a person’s right covering collection, use, retention and disclosure."
+   },
+   "x": [
+    {
+     "ar": "الفرق في الطبيعة.",
+     "en": "The difference is in nature."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصوصية للأفراد.",
+     "en": "Privacy belongs to individuals."
+    },
+    {
+     "ar": "السرية لكل معلومات حساسة.",
+     "en": "Confidentiality covers any sensitive information."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما مبدأ «تقليل البيانات» (data minimization) في الخصوصية؟",
+    "en": "What is data minimization in privacy?"
+   },
+   "o": [
+    {
+     "ar": "جمع أكبر قدر من البيانات",
+     "en": "Collecting as much data as possible"
+    },
+    {
+     "ar": "جمع ما يلزم للغرض المحدد فقط والاحتفاظ به للمدة اللازمة",
+     "en": "Collecting only what the stated purpose needs and keeping it only as long as necessary"
+    },
+    {
+     "ar": "حذف كل البيانات",
+     "en": "Deleting all data"
+    },
+    {
+     "ar": "تشفير البيانات فقط",
+     "en": "Encrypting data only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "ما لا يُجمع لا يُفقد ولا يُساء استخدامه، فالتقليل يخفض المخاطر والالتزامات معًا.",
+    "en": "Data not collected cannot be lost or misused, so minimization reduces both risk and obligations."
+   },
+   "x": [
+    {
+     "ar": "الجمع الزائد يزيد التعرض.",
+     "en": "Excess collection increases exposure."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحذف الكامل يعطل الغرض.",
+     "en": "Deleting everything defeats the purpose."
+    },
+    {
+     "ar": "التشفير ضابط لا بديل عن التقليل.",
+     "en": "Encryption is a control, not a substitute."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الذي يجب فعله عند اكتشاف حادث أمني؟",
+    "en": "What should happen when a security incident is detected?"
+   },
+   "o": [
+    {
+     "ar": "إخفاؤه حتى يُحل",
+     "en": "Conceal it until resolved"
+    },
+    {
+     "ar": "احتواء الحادث وتقييمه وإبلاغ الجهات المختصة داخليًا وفق الخطة وتوثيق الأدلة",
+     "en": "Contain and assess it, notify internal owners per plan and preserve evidence"
+    },
+    {
+     "ar": "إعادة تشغيل كل الأنظمة فورًا",
+     "en": "Restart all systems immediately"
+    },
+    {
+     "ar": "حذف السجلات",
+     "en": "Delete logs"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستجابة المنظمة تحد من الأثر وتحفظ الأدلة وتفي بمتطلبات الإبلاغ، والإخفاء يضاعف الضرر والمسؤولية.",
+    "en": "Structured response limits impact, preserves evidence and meets reporting duties; concealment multiplies harm and liability."
+   },
+   "x": [
+    {
+     "ar": "الإخفاء يخالف الحوكمة.",
+     "en": "Concealment breaches governance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إعادة التشغيل قد تطمس الأدلة.",
+     "en": "Restarting may destroy evidence."
+    },
+    {
+     "ar": "حذف السجلات انتهاك.",
+     "en": "Deleting logs is a breach."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الهدف من اختبار الاختراق (penetration testing)؟",
+    "en": "What is the purpose of penetration testing?"
+   },
+   "o": [
+    {
+     "ar": "إثبات أن النظام آمن تمامًا",
+     "en": "Proving the system is fully secure"
+    },
+    {
+     "ar": "محاولة استغلال ثغرات فعلية لاكتشاف نقاط ضعف قبل استغلالها فعليًا",
+     "en": "Attempting real exploitation to find weaknesses before they are exploited"
+    },
+    {
+     "ar": "تدريب الموظفين على البرمجة",
+     "en": "Training staff to code"
+    },
+    {
+     "ar": "تقليل تكلفة الترخيص",
+     "en": "Reducing license cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاختبار يقدم دليلًا على ثغرات محددة، لكنه لقطة زمنية لا تضمن أمانًا دائمًا ولا تغني عن المراقبة والتصحيح.",
+    "en": "Testing evidences specific weaknesses but is a point-in-time snapshot that neither guarantees security nor replaces monitoring and patching."
+   },
+   "x": [
+    {
+     "ar": "لا يوجد ضمان كامل.",
+     "en": "No full guarantee exists."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التدريب البرمجي غير ذي صلة.",
+     "en": "Coding training is unrelated."
+    },
+    {
+     "ar": "التكلفة غير ذات صلة.",
+     "en": "Cost is unrelated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «التصحيح المُدار للثغرات» (vulnerability management)؟",
+    "en": "What does vulnerability management mean?"
+   },
+   "o": [
+    {
+     "ar": "تثبيت التحديثات مرة واحدة",
+     "en": "Installing updates once"
+    },
+    {
+     "ar": "تحديد الثغرات وتصنيفها بحسب الخطورة ومعالجتها ضمن مدد محددة ومتابعة الإغلاق",
+     "en": "Identifying vulnerabilities, ranking by severity, remediating within defined timelines and tracking closure"
+    },
+    {
+     "ar": "إيقاف كل الخدمات",
+     "en": "Stopping all services"
+    },
+    {
+     "ar": "الاعتماد على جدار الحماية وحده",
+     "en": "Relying on a firewall alone"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الثغرات تتجدد، فالإدارة عملية مستمرة بأولويات ومدد، لا إجراء لمرة واحدة ولا ضابط واحد.",
+    "en": "Vulnerabilities recur, so management is continuous with priorities and deadlines, not a one-off act or a single control."
+   },
+   "x": [
+    {
+     "ar": "التحديث مرة واحدة لا يكفي.",
+     "en": "A one-time update is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإيقاف الكامل يعطل.",
+     "en": "Stopping everything disrupts."
+    },
+    {
+     "ar": "جدار الحماية ضابط واحد.",
+     "en": "A firewall is one control."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما دور إدارة الهويات والوصول (IAM) في الأمن؟",
+    "en": "What role does identity and access management play?"
+   },
+   "o": [
+    {
+     "ar": "إدارة الأجهزة فقط",
+     "en": "Managing devices only"
+    },
+    {
+     "ar": "ضمان أن الوصول ممنوح للشخص المناسب بالدور المناسب وللمدة المناسبة ثم يُسحب",
+     "en": "Ensuring access is granted to the right person for the right role and duration, then revoked"
+    },
+    {
+     "ar": "زيادة عدد الحسابات",
+     "en": "Increasing accounts"
+    },
+    {
+     "ar": "إلغاء كلمات المرور",
+     "en": "Removing passwords"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحسابات هي نقطة الدخول الأولى، فضبط إنشائها وتعديلها وسحبها يحمي من وصول غير مصرح بعد تغير الدور أو انتهاء العمل.",
+    "en": "Accounts are the first entry point; controlling creation, change and revocation prevents unauthorized access after role change or exit."
+   },
+   "x": [
+    {
+     "ar": "الأجهزة جزء من النطاق.",
+     "en": "Devices are one part."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "زيادة الحسابات تزيد المخاطر.",
+     "en": "More accounts raise risk."
+    },
+    {
+     "ar": "كلمات المرور تبقى.",
+     "en": "Passwords remain."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الخطر الأكبر في الحسابات الخاملة أو حسابات الموظفين السابقين؟",
+    "en": "What is the main risk of dormant or former-employee accounts?"
+   },
+   "o": [
+    {
+     "ar": "زيادة تكلفة الترخيص فقط",
+     "en": "License cost only"
+    },
+    {
+     "ar": "وصول غير مراقب يمكن استغلاله دون اكتشاف لفترة طويلة",
+     "en": "Unmonitored access that can be exploited undetected for a long time"
+    },
+    {
+     "ar": "بطء الشبكة",
+     "en": "Network slowness"
+    },
+    {
+     "ar": "زيادة النسخ الاحتياطي",
+     "en": "More backups"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحساب غير المستخدم لا يلفت الانتباه، فيصبح بابًا خلفيًا إذا استُغل، ولذا تُراجع الحسابات وتُسحب الصلاحيات عند الانتهاء.",
+    "en": "An unused account draws no attention and becomes a back door if exploited, so accounts are reviewed and access revoked on exit."
+   },
+   "x": [
+    {
+     "ar": "التكلفة نتيجة ثانوية.",
+     "en": "Cost is secondary."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "البطء غير ذي صلة.",
+     "en": "Slowness is irrelevant."
+    },
+    {
+     "ar": "النسخ الاحتياطي غير ذي صلة.",
+     "en": "Backups are irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما مبدأ «الدفاع في العمق» (defense in depth)؟",
+    "en": "What is defense in depth?"
+   },
+   "o": [
+    {
+     "ar": "ضابط واحد قوي",
+     "en": "One strong control"
+    },
+    {
+     "ar": "طبقات متعددة من الضوابط بحيث لا يعتمد الأمن على طبقة واحدة",
+     "en": "Multiple control layers so security does not depend on one layer"
+    },
+    {
+     "ar": "الاعتماد على المستخدمين",
+     "en": "Relying on users"
+    },
+    {
+     "ar": "إخفاء الأنظمة",
+     "en": "Hiding systems"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "أي ضابط قد يفشل، وتعدد الطبقات يضمن ألا يكون الفشل الواحد كارثة، وهو ما يجعل الحماية مرنة.",
+    "en": "Any control may fail; layered defenses keep one failure from becoming a disaster, making protection resilient."
+   },
+   "x": [
+    {
+     "ar": "الضابط الواحد هش.",
+     "en": "A single control is fragile."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المستخدمون جزء لا أساس.",
+     "en": "Users are a layer, not the basis."
+    },
+    {
+     "ar": "الإخفاء ليس أمنًا.",
+     "en": "Obscurity is not security."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الذي يجعل النسخ الاحتياطي فعّالًا فعليًا؟",
+    "en": "What makes a backup actually effective?"
+   },
+   "o": [
+    {
+     "ar": "وجوده على نفس الخادم",
+     "en": "Being on the same server"
+    },
+    {
+     "ar": "فصله عن بيئة الإنتاج واختبار الاستعادة دوريًا وحمايته من التعديل",
+     "en": "Separation from production, periodic restore testing and protection from alteration"
+    },
+    {
+     "ar": "نسخه مرة واحدة سنويًا",
+     "en": "Annual copying"
+    },
+    {
+     "ar": "تشفيره فقط بلا اختبار",
+     "en": "Encryption without testing"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نسخة غير مختبرة أو معرضة لنفس الاختراق لا تُغني. الفعالية تُثبت بالاستعادة الناجحة وبعدم إمكانية العبث.",
+    "en": "An untested backup exposed to the same attack is worthless; effectiveness is proven by successful restore and tamper resistance."
+   },
+   "x": [
+    {
+     "ar": "النسخة على نفس الخادم تُفقد معه.",
+     "en": "A same-server copy is lost with it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النسخ السنوي يترك فجوة كبيرة.",
+     "en": "Annual copying leaves large gaps."
+    },
+    {
+     "ar": "التشفير بلا اختبار غير كافٍ.",
+     "en": "Encryption without testing is insufficient."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يغطيه برنامج التوعية الأمنية؟",
+    "en": "What should a security awareness program cover?"
+   },
+   "o": [
+    {
+     "ar": "البرمجة المتقدمة",
+     "en": "Advanced coding"
+    },
+    {
+     "ar": "التصيد وكلمات المرور والتعامل مع البيانات الحساسة والإبلاغ عن الحوادث",
+     "en": "Phishing, passwords, handling sensitive data and incident reporting"
+    },
+    {
+     "ar": "إدارة الميزانية",
+     "en": "Budget management"
+    },
+    {
+     "ar": "قواعد الضيافة",
+     "en": "Hospitality rules"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوعية تستهدف السلوك اليومي الذي يفتح الثغرات أو يغلقها، وتكرارها ضروري لأن الأساليب تتطور.",
+    "en": "Awareness targets daily behavior that opens or closes gaps, and repetition is needed as tactics evolve."
+   },
+   "x": [
+    {
+     "ar": "البرمجة تخصص ضيق.",
+     "en": "Coding is a narrow specialty."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الميزانية غير ذات صلة.",
+     "en": "Budget is unrelated."
+    },
+    {
+     "ar": "الضيافة غير ذات صلة.",
+     "en": "Hospitality is unrelated."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما مسؤولية المنشأة عند معالجة بيانات شخصية لجهة أخرى (معالج البيانات)؟",
+    "en": "What is a data processor’s responsibility?"
+   },
+   "o": [
+    {
+     "ar": "تحديد الأغراض بحرية",
+     "en": "Setting purposes freely"
+    },
+    {
+     "ar": "المعالجة وفق تعليمات المتحكم وضمان الأمن والإبلاغ عن الحوادث وعدم استخدام البيانات لغرض آخر",
+     "en": "Processing on the controller’s instructions with security, incident reporting and no other use"
+    },
+    {
+     "ar": "بيع البيانات",
+     "en": "Selling the data"
+    },
+    {
+     "ar": "لا مسؤولية",
+     "en": "No responsibility"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعالج ينفذ لغرض المتحكم لا لغرضه، وتجاوز التعليمات أو استخدام البيانات لغرض آخر مخالفة جوهرية.",
+    "en": "The processor acts for the controller’s purpose, not its own; exceeding instructions or repurposing data is a core breach."
+   },
+   "x": [
+    {
+     "ar": "الأغراض للمتحكم.",
+     "en": "Purposes belong to the controller."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "البيع مخالفة.",
+     "en": "Sale is a breach."
+    },
+    {
+     "ar": "المسؤولية قائمة.",
+     "en": "Responsibility exists."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الذي يجعل السجلات (logs) مفيدة في التحقيق الأمني؟",
+    "en": "What makes logs useful in a security investigation?"
+   },
+   "o": [
+    {
+     "ar": "عددها الكبير",
+     "en": "Their volume"
+    },
+    {
+     "ar": "اكتمالها ودقتها وحمايتها من التعديل ومزامنة وقتها وتغطيتها للأنشطة المهمة",
+     "en": "Completeness, accuracy, tamper protection, time synchronization and coverage of key activities"
+    },
+    {
+     "ar": "أن تكون سرية تمامًا",
+     "en": "Being entirely secret"
+    },
+    {
+     "ar": "أن تُحذف دوريًا بسرعة",
+     "en": "Being deleted quickly"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السجل غير الموثوق لا يصلح دليلًا، فالحماية والاكتمال والوقت المتزامن هي ما يعطي السجل قيمته.",
+    "en": "Unreliable logs are not evidence; protection, completeness and synchronized time give them value."
+   },
+   "x": [
+    {
+     "ar": "الحجم بلا جودة لا يفيد.",
+     "en": "Volume without quality is useless."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السرية المطلقة تعيق التحقيق.",
+     "en": "Total secrecy impedes investigation."
+    },
+    {
+     "ar": "الحذف السريع يمحو الأدلة.",
+     "en": "Quick deletion erases evidence."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الذي يحدده تقييم أثر الخصوصية (privacy impact assessment)؟",
+    "en": "What does a privacy impact assessment determine?"
+   },
+   "o": [
+    {
+     "ar": "سعر النظام",
+     "en": "System price"
+    },
+    {
+     "ar": "المخاطر على الأفراد من معالجة البيانات وضرورة المعالجة والضوابط اللازمة",
+     "en": "Risks to individuals from processing, whether processing is necessary and which controls are required"
+    },
+    {
+     "ar": "عدد المطورين",
+     "en": "Developer count"
+    },
+    {
+     "ar": "خطة التسويق",
+     "en": "Marketing plan"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم يسبق المعالجة الجديدة ليقيس الضرر المحتمل على الأفراد ويحدد الضوابط قبل التنفيذ لا بعده.",
+    "en": "The assessment precedes new processing to gauge potential harm to individuals and set controls before implementation."
+   },
+   "x": [
+    {
+     "ar": "السعر غير ذي صلة.",
+     "en": "Price is unrelated."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المطورون غير ذي صلة.",
+     "en": "Developers are unrelated."
+    },
+    {
+     "ar": "التسويق غير ذي صلة.",
+     "en": "Marketing is unrelated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الذي يزيد خطر تسريب البيانات عبر الأجهزة المحمولة؟",
+    "en": "What increases data leak risk through mobile devices?"
+   },
+   "o": [
+    {
+     "ar": "استخدام التشفير",
+     "en": "Using encryption"
+    },
+    {
+     "ar": "فقدان الجهاز أو عدم وجود إدارة للأجهزة وضوابط للمسح عن بعد",
+     "en": "Device loss or absence of device management and remote wipe controls"
+    },
+    {
+     "ar": "تحديث النظام",
+     "en": "Updating the OS"
+    },
+    {
+     "ar": "استخدام كلمة مرور",
+     "en": "Using a password"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الجهاز المحمول يخرج من نطاق الحماية الثابتة، فإدارته وقفل الشاشة والتشفير والمسح عن بعد تحد من أثر الفقدان.",
+    "en": "A mobile device leaves fixed protection, so management, screen lock, encryption and remote wipe limit the impact of loss."
+   },
+   "x": [
+    {
+     "ar": "التشفير يقلل الخطر.",
+     "en": "Encryption reduces risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التحديث يقلل الخطر.",
+     "en": "Updating reduces risk."
+    },
+    {
+     "ar": "كلمة المرور ضابط أساسي.",
+     "en": "A password is a basic control."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "كيف يُدار خطر الموظف الداخلي الخبيث؟",
+    "en": "How is the risk of a malicious insider managed?"
+   },
+   "o": [
+    {
+     "ar": "بالثقة الكاملة في الموظفين",
+     "en": "By fully trusting employees"
+    },
+    {
+     "ar": "بفصل الواجبات والمراقبة والحد من الصلاحيات والتحليل السلوكي والمراجعة المستقلة",
+     "en": "Through segregation of duties, monitoring, least privilege, behavioral analytics and independent review"
+    },
+    {
+     "ar": "بمنع كل وصول",
+     "en": "By blocking all access"
+    },
+    {
+     "ar": "بزيادة عدد الحسابات",
+     "en": "By adding accounts"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطر الداخلي لا يُمنع بالثقة بل بتقييد القدرة وكشف السلوك غير المعتاد، وهو ما تفعله الضوابط المتقاطعة.",
+    "en": "Insider risk is not answered by trust but by limiting capability and detecting unusual behavior through overlapping controls."
+   },
+   "x": [
+    {
+     "ar": "الثقة ليست ضابطًا.",
+     "en": "Trust is not a control."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "منع الوصول يعطل العمل.",
+     "en": "Blocking access stops work."
+    },
+    {
+     "ar": "زيادة الحسابات توسع التعرض.",
+     "en": "More accounts widen exposure."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه تقرير الإدارة عن الأمن السيبراني؟",
+    "en": "What should management reporting on cybersecurity include?"
+   },
+   "o": [
+    {
+     "ar": "قائمة بالأدوات فقط",
+     "en": "A tool list only"
+    },
+    {
+     "ar": "المخاطر الجوهرية والحوادث وأثرها وحالة الضوابط والفجوات والخطط",
+     "en": "Material risks, incidents and impact, control status, gaps and plans"
+    },
+    {
+     "ar": "أسماء المهاجمين",
+     "en": "Attacker names"
+    },
+    {
+     "ar": "تفاصيل الأكواد",
+     "en": "Code detail"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإدارة تحتاج قرارًا لا تفاصيل تقنية: ما المخاطر وما أثرها وما الفجوات وما الخطة، لتمويل المعالجة ومتابعتها.",
+    "en": "Management needs decisions rather than technical detail: risks, impact, gaps and plans to fund and track treatment."
+   },
+   "x": [
+    {
+     "ar": "الأدوات ليست تقريرًا.",
+     "en": "Tools are not a report."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "أسماء المهاجمين غير معروفة عادة.",
+     "en": "Attacker names are usually unknown."
+    },
+    {
+     "ar": "الأكواد ليست مستوى الإدارة.",
+     "en": "Code is not management level."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما أثر الاحتفاظ بالبيانات الشخصية بعد انتهاء الغرض؟",
+    "en": "What is the effect of retaining personal data beyond its purpose?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "زيادة المخاطر والمسؤولية ومخالفة مبادئ الخصوصية التي تقيد الاحتفاظ",
+     "en": "Increased risk and liability and breach of privacy principles limiting retention"
+    },
+    {
+     "ar": "تحسين الجودة",
+     "en": "Improved quality"
+    },
+    {
+     "ar": "تخفيض التكلفة",
+     "en": "Lower cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاحتفاظ بلا غرض يحتفظ بالمخاطر بلا منفعة، ويعرض المنشأة للمساءلة عند أي تسريب لاحق.",
+    "en": "Purposeless retention keeps risk without benefit and exposes the entity to liability on any later breach."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الجودة لا تتحسن.",
+     "en": "Quality does not improve."
+    },
+    {
+     "ar": "التكلفة ترتفع.",
+     "en": "Cost rises."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الذي يجعل ضوابط الأمن غير فعالة حتى مع وجود سياسات مكتوبة؟",
+    "en": "What makes security controls ineffective despite written policies?"
+   },
+   "o": [
+    {
+     "ar": "قلة عدد الصفحات",
+     "en": "Few pages"
+    },
+    {
+     "ar": "عدم تطبيق السياسة فعليًا وغياب المراقبة والمساءلة والتدريب",
+     "en": "Policies not actually enforced with no monitoring, accountability or training"
+    },
+    {
+     "ar": "استخدام مصطلحات تقنية",
+     "en": "Technical terminology"
+    },
+    {
+     "ar": "ترجمة السياسة",
+     "en": "Translating the policy"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السياسة بلا تنفيذ ومراقبة ومساءلة وثيقة نوايا لا ضابط، والفعالية تُثبت بالاختبار والالتزام المقاس.",
+    "en": "A policy without enforcement, monitoring and accountability is intent, not control; effectiveness is proven by testing and measured compliance."
+   },
+   "x": [
+    {
+     "ar": "الطول ليس معيارًا.",
+     "en": "Length is not a measure."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المصطلحات ليست سببًا.",
+     "en": "Terminology is not the cause."
+    },
+    {
+     "ar": "الترجمة تفيد الوضوح.",
+     "en": "Translation aids clarity."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
