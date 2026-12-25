@@ -1,0 +1,567 @@
+{
+ "topic": "a-03",
+ "questions": [
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "ما الغرض من فهم المنشأة وبيئتها قبل تصميم الإجراءات؟",
+    "en": "Why understand the entity and its environment before designing procedures?"
+   },
+   "o": [
+    {
+     "ar": "كتابة تقرير وصفي",
+     "en": "Writing a descriptive report"
+    },
+    {
+     "ar": "تحديد مواضع الأخطاء المحتملة وتوجيه الجهد إلى المخاطر الأعلى",
+     "en": "Identifying where misstatement may arise and directing effort to higher risks"
+    },
+    {
+     "ar": "تحديد الأتعاب",
+     "en": "Setting fees"
+    },
+    {
+     "ar": "إرضاء الإدارة",
+     "en": "Satisfying management"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفهم هو مدخل تقييم المخاطر: بلا فهم للنشاط والقطاع والضوابط لا يمكن توقع مواضع الخطأ ولا توجيه الاختبار.",
+    "en": "Understanding is the gateway to risk assessment: without it, misstatement locations cannot be anticipated nor testing directed."
+   },
+   "x": [
+    {
+     "ar": "الوصف ليس غرضًا.",
+     "en": "Description is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأتعاب غير ذات صلة.",
+     "en": "Fees are unrelated."
+    },
+    {
+     "ar": "رضا الإدارة ليس معيارًا.",
+     "en": "Client satisfaction is not the test."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "ما معنى «خطر جوهري» (significant risk)؟",
+    "en": "What is a significant risk?"
+   },
+   "o": [
+    {
+     "ar": "أي خطر منخفض",
+     "en": "Any low risk"
+    },
+    {
+     "ar": "خطر يتطلب اهتمامًا خاصًا في التدقيق بحكم طبيعته أو حجمه أو احتماله",
+     "en": "A risk requiring special audit attention because of its nature, magnitude or likelihood"
+    },
+    {
+     "ar": "خطر يخص النقد فقط",
+     "en": "A cash-only risk"
+    },
+    {
+     "ar": "خطر لا يمكن معالجته",
+     "en": "A risk that cannot be addressed"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطر الجوهري يستدعي إجراءات أعمق ومراجعة أعلى، لأنه قد يؤدي إلى تحريف جوهري بسهولة أكبر أو بآثار واسعة.",
+    "en": "A significant risk demands deeper procedures and greater review because it can more easily cause material misstatement or have wide effects."
+   },
+   "x": [
+    {
+     "ar": "المنخفض ليس جوهريًا.",
+     "en": "Low risk is not significant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس مقصورًا على النقد.",
+     "en": "It is not cash-specific."
+    },
+    {
+     "ar": "كل خطر يُعالج بإجراء.",
+     "en": "Every risk is addressed."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يرفع خطر التحريف الجوهري؟",
+    "en": "Which increases the risk of material misstatement?"
+   },
+   "o": [
+    {
+     "ar": "ضوابط رقابية قوية ومختبرة",
+     "en": "Strong, tested controls"
+    },
+    {
+     "ar": "معاملات معقدة وتقديرات ذات عدم يقين عالٍ وحوافز إدارية مرتبطة بالنتائج",
+     "en": "Complex transactions, high-uncertainty estimates and management incentives tied to results"
+    },
+    {
+     "ar": "استقرار النشاط",
+     "en": "Stable operations"
+    },
+    {
+     "ar": "تدقيق سابق بلا ملاحظات",
+     "en": "A clean prior audit"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعقيد وعدم اليقين والحوافز تضاعف احتمالية الخطأ أو التحيّز، فترفع الخطر على مستوى القوائم والتأكيدات.",
+    "en": "Complexity, uncertainty and incentives raise the likelihood of error or bias, elevating risk at the statement and assertion level."
+   },
+   "x": [
+    {
+     "ar": "الضوابط القوية تخفض الخطر.",
+     "en": "Strong controls lower risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستقرار يخفض الخطر.",
+     "en": "Stability lowers risk."
+    },
+    {
+     "ar": "التدقيق السابق ليس ضمانًا.",
+     "en": "A prior audit is no guarantee."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "ما الفرق بين الخطر «الكامن» و«خطر الرقابة»؟",
+    "en": "What distinguishes inherent risk from control risk?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الكامن يخص طبيعة البند قبل الضوابط، وخطر الرقابة يخص فشل الضوابط في منع الخطأ أو اكتشافه",
+     "en": "Inherent concerns the item’s nature before controls; control risk concerns controls failing to prevent or detect error"
+    },
+    {
+     "ar": "الكامن يخص النقد فقط",
+     "en": "Inherent is cash-only"
+    },
+    {
+     "ar": "خطر الرقابة يحدده المدقق وحده دائمًا",
+     "en": "Control risk is always auditor-determined"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقسيم يساعد على توجيه الاختبار: خطر كامن عالٍ مع ضوابط ضعيفة يعني جهدًا أكبر في الجوهر.",
+    "en": "The split directs testing: high inherent risk with weak controls means more substantive effort."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس مقصورًا على النقد.",
+     "en": "It is not cash-specific."
+    },
+    {
+     "ar": "خطر الرقابة يُقيَّم من فهم الضوابط.",
+     "en": "Control risk is assessed from understanding controls."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "ما الذي يكشفه تحليل مؤشرات الأداء في مرحلة تقييم المخاطر؟",
+    "en": "What do performance indicators reveal during risk assessment?"
+   },
+   "o": [
+    {
+     "ar": "الأتعاب المناسبة",
+     "en": "Appropriate fees"
+    },
+    {
+     "ar": "علاقات غير متوقعة قد تشير إلى تحريف أو تغير في النشاط",
+     "en": "Unexpected relationships that may indicate misstatement or a change in activity"
+    },
+    {
+     "ar": "عدد الموظفين",
+     "en": "Employee count"
+    },
+    {
+     "ar": "تاريخ التأسيس",
+     "en": "Incorporation date"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليل يستخدم العلاقات المتوقعة بين الأرقام لكشف الشذوذ، وهو ما يوجه الانتباه إلى مناطق تحتاج فحصًا.",
+    "en": "Analysis uses expected relationships among figures to surface anomalies, directing attention to areas needing examination."
+   },
+   "x": [
+    {
+     "ar": "الأتعاب ليست موضوعه.",
+     "en": "Fees are not its subject."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد الموظفين مؤشر تشغيلي.",
+     "en": "Headcount is operational."
+    },
+    {
+     "ar": "تاريخ التأسيس غير ذي صلة.",
+     "en": "Incorporation date is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "كيف يُستخدم «مبدأ الشك» عند تقييم تقديرات الإدارة؟",
+    "en": "How is skepticism applied to management estimates?"
+   },
+   "o": [
+    {
+     "ar": "بقبول التقدير كما هو",
+     "en": "Accept the estimate as given"
+    },
+    {
+     "ar": "بفحص الافتراضات والبيانات والطريقة ومقارنتها بنتائج فعلية سابقة",
+     "en": "By challenging assumptions, data and method and comparing with subsequent actual outcomes"
+    },
+    {
+     "ar": "بمقارنة التقدير بالميزانية",
+     "en": "By comparing with budget"
+    },
+    {
+     "ar": "بسؤال المدير فقط",
+     "en": "By asking the manager only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقدير موضع تحيّز محتمل، فالشك يقتضي اختبار مدخلاته ومقارنة النتائج اللاحقة بالافتراضات السابقة.",
+    "en": "Estimates carry potential bias, so skepticism means testing inputs and comparing later outcomes with prior assumptions."
+   },
+   "x": [
+    {
+     "ar": "القبول يخالف الشك.",
+     "en": "Acceptance contradicts skepticism."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الميزانية ليست مرجعًا.",
+     "en": "The budget is not a benchmark."
+    },
+    {
+     "ar": "السؤال وحده لا يكفي.",
+     "en": "Asking alone is insufficient."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "ما الذي يجعل مخاطر الغش أعلى في تقييم المخاطر؟",
+    "en": "What raises fraud risk in the risk assessment?"
+   },
+   "o": [
+    {
+     "ar": "وجود مدير مالي جديد",
+     "en": "A new finance manager"
+    },
+    {
+     "ar": "ضغط لتحقيق نتائج وحوافز مرتبطة بالأرباح وضعف في فصل الواجبات",
+     "en": "Pressure to meet targets, profit-linked incentives and weak segregation of duties"
+    },
+    {
+     "ar": "زيادة رأس المال",
+     "en": "A capital increase"
+    },
+    {
+     "ar": "تغيير مكتب التدقيق",
+     "en": "A change of audit firm"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الغش ينشأ من تلاقي الضغط والفرصة والتبرير، وضعف الفصل يوفر الفرصة والحوافز توفر الضغط.",
+    "en": "Fraud arises where pressure, opportunity and rationalization meet; weak segregation supplies opportunity and incentives supply pressure."
+   },
+   "x": [
+    {
+     "ar": "التعيين الجديد ليس مؤشرًا بذاته.",
+     "en": "A new hire is not an indicator by itself."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "زيادة رأس المال ليست مؤشرًا.",
+     "en": "A capital increase is not an indicator."
+    },
+    {
+     "ar": "تغيير المكتب ليس مؤشر غش.",
+     "en": "Changing firms is not a fraud indicator."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "ما الهدف من فهم الأنظمة المحاسبية والضوابط ذات الصلة؟",
+    "en": "Why understand the accounting systems and relevant controls?"
+   },
+   "o": [
+    {
+     "ar": "تقييم جودة الإدارة",
+     "en": "Assess management quality"
+    },
+    {
+     "ar": "تحديد كيف تُنشأ المعاملات وتُسجل وتُبلغ، وأين يمكن أن تحدث أخطاء",
+     "en": "Determining how transactions are initiated, recorded and reported and where errors can occur"
+    },
+    {
+     "ar": "تحديد الأتعاب",
+     "en": "Setting fees"
+    },
+    {
+     "ar": "تقييم الموظفين",
+     "en": "Appraise staff"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "فهم التدفق يحدد نقاط الخطر ويسمح بتصميم اختبارات على الضوابط أو إجراءات جوهرية بديلة.",
+    "en": "Understanding the flow locates risk points and allows tests of controls or alternative substantive procedures."
+   },
+   "x": [
+    {
+     "ar": "جودة الإدارة ليست الغرض.",
+     "en": "Management quality is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأتعاب غير ذات صلة.",
+     "en": "Fees are unrelated."
+    },
+    {
+     "ar": "تقييم الموظفين دور آخر.",
+     "en": "Appraisal is another role."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "ex": true,
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "شركة تجزئة: الإيراد ارتفع ٢٥٪، المدينون ارتفعوا ٧٠٪، المخزون ارتفع ١٠٪، والتدفق النقدي التشغيلي انخفض ٤٠٪. ما الاستنتاج السليم لتقييم المخاطر؟",
+    "en": "A retailer’s revenue rose 25%, receivables 70%, inventory 10%, while operating cash flow fell 40%. What is the sound risk conclusion?"
+   },
+   "o": [
+    {
+     "ar": "لا مؤشرات خطر",
+     "en": "No risk indicators"
+    },
+    {
+     "ar": "مؤشرات على إيراد معترف به قبل استحقاقه أو مبيعات وهمية، فخطر التحريف في الإيراد والمدينين مرتفع",
+     "en": "Indicators of revenue recognized before it is earned or fictitious sales, raising misstatement risk in revenue and receivables"
+    },
+    {
+     "ar": "المشكلة في المخزون فقط",
+     "en": "The problem is inventory only"
+    },
+    {
+     "ar": "المشكلة في الأتعاب",
+     "en": "The problem is fees"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإيراد ينمو أسرع من التحصيل بكثير، والمدينون يتضخمون بينما النقد يتراجع: نمط يوجّه إلى اختبار الاكتمال والقطع والاستحقاق في الإيراد والمدينين.",
+    "en": "Revenue grows far faster than collections and receivables balloon while cash falls, a pattern pointing to testing completeness, cut-off and occurrence of revenue and receivables."
+   },
+   "x": [
+    {
+     "ar": "المؤشرات واضحة.",
+     "en": "Indicators are clear."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المخزون أهدأ من الإيراد.",
+     "en": "Inventory is calmer than revenue."
+    },
+    {
+     "ar": "الأتعاب ليست موضوع التحليل.",
+     "en": "Fees are not the analysis subject."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "ex": true,
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "خطر كامن مرتفع، وضوابط الرقابة مختبرة وفعالة، وخطر الاكتشاف المستهدف ١٠٪. أي مزيج إجراءات هو الأنسب؟",
+    "en": "Inherent risk is high, controls are tested and effective, and targeted detection risk is 10%. Which procedure mix fits best?"
+   },
+   "o": [
+    {
+     "ar": "الاعتماد الكامل على الضوابط بلا إجراءات جوهرية",
+     "en": "Full reliance on controls with no substantive work"
+    },
+    {
+     "ar": "الاعتماد على الضوابط مع إجراءات جوهرية محدودة تشمل اختبارات تفصيلية على البنود عالية الخطر",
+     "en": "Reliance on controls with limited substantive work including detail tests on high-risk items"
+    },
+    {
+     "ar": "إجراءات جوهرية فقط على عينة صغيرة عشوائية",
+     "en": "Substantive work on a small random sample only"
+    },
+    {
+     "ar": "إلغاء تقييم المخاطر",
+     "en": "Cancel the risk assessment"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "خطر الاكتشاف المستهدف المنخفض (١٠٪) يعني حاجة إلى أدلة قوية، والضوابط الفعالة تسمح بالاعتماد عليها مع إجراءات جوهرية مركّزة على البنود عالية الخطر بدل جهد موزع بلا تركيز.",
+    "en": "Low targeted detection risk (10%) requires strong evidence, and effective controls allow reliance combined with substantive work focused on high-risk items rather than unfocused effort."
+   },
+   "x": [
+    {
+     "ar": "الاعتماد الكامل لا يقدم أدلة كافية.",
+     "en": "Full reliance provides insufficient evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عينة صغيرة عشوائية لا تعالج الخطر العالي.",
+     "en": "A small random sample ignores high risk."
+    },
+    {
+     "ar": "تقييم المخاطر لا يُلغى.",
+     "en": "Risk assessment cannot be cancelled."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "topic": "a-04",
+ "questions": [
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية وتقييم مخاطر الرقابة",
+    "en": "Internal control and assessing control risk"
+   },
+   "q": {
+    "ar": "ما الغرض من فهم الضوابط الرقابية في التدقيق؟",
+    "en": "Why understand controls in an audit?"
+   },
+   "o": [
+    {
+     "ar": "إصلاح الضوابط",
+     "en": "Fixing the controls"
+    },
+    {
+     "ar": "تحديد ما إذا كان الاعتماد عليها ممكنًا وتخطيط إجراءات مناسبة",
+     "en": "Determining whether they can be relied upon and planning appropriate procedures"
+    },
+    {
+     "ar": "تقييم الموظفين",
+     "en": "Appraising staff"
+    },
+    {
+     "ar": "تقليل الأتعاب",
+     "en": "Lowering fees"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفهم يخدم قرار الاعتماد: إن كانت الضوابط مصممة وتعمل بفعالية يمكن تخفيض الإجراءات الجوهرية، وإلا تُعتمد الإجراءات الجوهرية.",
+    "en": "Understanding supports the reliance decision: effective designed controls allow reduced substantive work, otherwise substantive procedures dominate."
+   },
+   "x": [
+    {
+     "ar": "الإصلاح مسؤولية الإدارة.",
+     "en": "Remediation is management’s job."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقييم الموظفين ليس الغرض.",
+     "en": "Staff appraisal is not the aim."
+    },
+    {
+     "ar": "الأتعاب غير ذات صلة.",
+     "en": "Fees are unrelated."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية وتقييم مخاطر الرقابة",
+    "en": "Internal control and assessing control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد ضابطًا وقائيًا (preventive)؟",
+    "en": "Which is a preventive control?"
+   },
+   "o": [
+    {
+     "ar": "مراجعة تقرير الاستثناءات شهريًا",
+     "en": "Monthly review of an exception report"
+    },
+    {
+     "ar": "الفصل بين من يعتمد الدفع ومن ينفذه قبل حدوثه",
+     "en": "Separating payment approval from execution before it occurs"
+    },
+    {
+     "ar": "جرد سنوي",
+     "en": "An annual count"
+    },
+    {
+     "ar": "مطابقة بعد الإقفال",
+     "en": "Post-closing reconciliation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضابط الوقائي يمنع الخطأ قبل وقوعه، والاكتشافي يكشفه بعد الوقوع. الفصل بين الاعتماد والتنفيذ يمنع الدفع غير المصرح مسبقًا.",
+    "en": "Preventive controls stop error before it occurs while detective controls find it after; segregation of approval from execution prevents unauthorized payment up front."
+   },
+   "x": [
+    {
+     "ar": "المراجعة اكتشافية.",
+     "en": "Review is detective."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الجرد اكتشافي.",
+     "en": "Counting is detective."
+    },
+    {
+     "ar": "المطابقة اكتشافية.",
+     "en": "Reconciliation is detective."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية وتقييم مخاطر الرقابة",
+    "en": "Internal control and assessing control risk"
+   },
+   "q": {
+    "ar": "ما الذي يضعف الفصل بين الواجبات في دورة المشتريات؟",
+    "en": "What weakens segregation of duties in the purchasing cycle?"
+   },
+   "o": [
+    {
+     "ar": "اعتماد مستقل للطلب",
+     "en": "Independent approval of the order"
+    },
+    {
+     "ar": "قيام شخص واحد بالشراء والاستلام والصرف والترحيل في السجلات",
+     "en": "One person buying, receiving, paying and posting to the records"
+    },
+    {
+     "ar": "مطابقة كشف المورد شهريًا",
+     "en": "Monthly supplier statement reconciliation"
+    },
+    {
+     "ar": "جرد دوري",
+     "en": "Periodic counts"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الجمع بين التنفيذ والتسجيل والحيازة يتيح إنشاء معاملة وهمية وإخفاءها، وهو أخطر خلل الفصل.",
+    "en": "Combining execution, recording and custody allows creating and concealing a fictitious transaction, the most serious segregation flaw."
+   },
+   "x": [
+    {
+     "ar": "الاعتماد المستقل يقوّي الفصل.",
+     "en": "Independent approval strengthens it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المطابقة تقوّي الفصل.",
+     "en": "Reconciliation strengthens it."
+    },
+    {
+     "ar": "الجرد يقوّي الفصل.",
+     "en": "Counting strengthens it."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية وتقييم مخاطر الرقابة",
+    "en": "Internal control and assessing control risk"
+   },
+   "q": {
+    "ar": "كيف تُختبر فعالية تشغيل ضابط رقابي؟",
+    "en": "How is a control’s operating effectiveness tested?"
+   },
+   "o": [
+    {
+     "ar": "بالاطلاع على دليل الإجراءات",
+     "en": "By reading the procedure manual"
+    },
+    {
+     "ar": "بفحص عينة من الحالات للتحقق من تنفيذ الضابط فعليًا في الفترة",
+     "en": "By examining a sample of instances to verify the control operated during the period"
+    },
+    {
+     "ar": "بسؤال الإدارة",
+     "en": "By asking management"
+    },
+    {
+     "ar": "بمراجعة الميزانية",
+     "en": "By reviewing the budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصميم يوثق النية، والتشغيل يُثبت بالدليل على حالات فعلية. السؤال وحده ليس دليلًا كافيًا.",
+    "en": "Design documents intent while operation is proven by evidence on actual instances; inquiry alone is insufficient evidence."
+   },
+   "x": [
+    {
+     "ar": "الدليل يثبت التصميم لا التشغيل.",
+     "en": "A manual proves design, not operation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السؤال ليس دليلًا كافيًا.",
+     "en": "Inquiry is insufficient."
+    },
+    {
+     "ar": "الميزانية غير ذات صلة.",
+     "en": "The budget is unrelated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية وتقييم مخاطر الرقابة",
+    "en": "Internal control and assessing control risk"
+   },
+   "q": {
+    "ar": "ما الذي يحدد حجم العينة في اختبار الضوابط؟",
+    "en": "What determines sample size in tests of controls?"
+   },
+   "o": [
+    {
+     "ar": "رغبة العميل",
+     "en": "Client preference"
+    },
+    {
+     "ar": "معدل الانحراف المتوقع والمقبول ودرجة الاعتماد المطلوبة",
+     "en": "Expected and tolerable deviation rates and the desired reliance"
+    },
+    {
+     "ar": "عدد الموظفين",
+     "en": "Employee count"
+    },
+    {
+     "ar": "حجم الشركة",
+     "en": "Company size"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العينة تُصمم بحسب الانحراف المتوقع والمقبول ومستوى الاعتماد، وإلا كانت نتيجتها بلا معنى للقرار.",
+    "en": "Sampling is designed around expected and tolerable deviation and reliance level; otherwise results mean nothing for the decision."
+   },
+   "x": [
+    {
+     "ar": "رغبة العميل ليست معيارًا.",
+     "en": "Client preference is not a basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد الموظفين ليس المعيار.",
+     "en": "Headcount is not the basis."
+    },
+    {
+     "ar": "الحجم ليس المعيار المباشر.",
+     "en": "Size is not the direct basis."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية وتقييم مخاطر الرقابة",
+    "en": "Internal control and assessing control risk"
+   },
+   "q": {
+    "ar": "ما الأثر عند اكتشاف انحرافات في اختبار ضابط كان يُعتمد عليه؟",
+    "en": "What is the effect of deviations found in testing a control that was relied upon?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "تقييم سبب الانحراف وأثره، وزيادة الإجراءات الجوهرية أو تعديل الاعتماد",
+     "en": "Evaluate cause and effect and increase substantive work or reduce reliance"
+    },
+    {
+     "ar": "إلغاء المهمة",
+     "en": "Cancel the engagement"
+    },
+    {
+     "ar": "توسيع العينة فقط بلا تحليل",
+     "en": "Expand the sample without analysis"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الانحراف يعني أن الاعتماد غير مبرر بالقدر المطلوب، فيُعاد تقييم مخاطر الرقابة ويُزاد الجهد الجوهري أو يُعدل الرأي.",
+    "en": "A deviation means reliance is unsupported, requiring reassessment of control risk and more substantive work or a modified approach."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء غير مبرر.",
+     "en": "Cancellation is unjustified."
+    },
+    {
+     "ar": "التوسيع بلا تحليل لا يفيد.",
+     "en": "Expansion without analysis is useless."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية وتقييم مخاطر الرقابة",
+    "en": "Internal control and assessing control risk"
+   },
+   "q": {
+    "ar": "ما الذي يحدد ما إذا كانت الضوابط الرقابية «ذات صلة» بالتدقيق؟",
+    "en": "What makes controls relevant to the audit?"
+   },
+   "o": [
+    {
+     "ar": "أن تكون موثقة",
+     "en": "Being documented"
+    },
+    {
+     "ar": "أن تتعلق بإعداد قوائم مالية موثوقة، أي بمنع أو اكتشاف تحريف جوهري",
+     "en": "Relating to reliable financial reporting, that is preventing or detecting material misstatement"
+    },
+    {
+     "ar": "أن تكون مؤتمتة",
+     "en": "Being automated"
+    },
+    {
+     "ar": "أن تكون حديثة",
+     "en": "Being recent"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الصلة تُقاس بأثر الضابط على خطر التحريف الجوهري في القوائم، لا بشكل التوثيق أو حداثة الأداة.",
+    "en": "Relevance is measured by the control’s effect on material misstatement risk, not documentation form or recency."
+   },
+   "x": [
+    {
+     "ar": "التوثيق ليس معيار الصلة.",
+     "en": "Documentation is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأتمتة ليست معيارًا.",
+     "en": "Automation is not the test."
+    },
+    {
+     "ar": "الحداثة ليست معيارًا.",
+     "en": "Recency is not the test."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية وتقييم مخاطر الرقابة",
+    "en": "Internal control and assessing control risk"
+   },
+   "q": {
+    "ar": "ما الذي يحد من الاعتماد على ضوابط عامة لتقنية المعلومات؟",
+    "en": "What limits reliance on general IT controls?"
+   },
+   "o": [
+    {
+     "ar": "عدد المستخدمين",
+     "en": "User count"
+    },
+    {
+     "ar": "أن ضعفها يؤثر في كل التطبيقات المعتمدة عليها، فقد تسقط فعالية ضوابط متعددة في وقت واحد",
+     "en": "Their weakness affects every dependent application, so several controls may fail at once"
+    },
+    {
+     "ar": "تكلفتها",
+     "en": "Their cost"
+    },
+    {
+     "ar": "عمرها",
+     "en": "Their age"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضوابط العامة تشمل الصلاحيات والتغيير والتشغيل، وضعفها ينتشر عبر الأنظمة، فتُختبر أولًا عند الاعتماد على ضوابط آلية.",
+    "en": "General controls span access, change and operations; their weakness propagates across systems, so they are tested first when relying on automated controls."
+   },
+   "x": [
+    {
+     "ar": "عدد المستخدمين ليس المعيار.",
+     "en": "User count is not the basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التكلفة ليست المعيار.",
+     "en": "Cost is not the basis."
+    },
+    {
+     "ar": "العمر ليس المعيار.",
+     "en": "Age is not the basis."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "ex": true,
+   "d": {
+    "ar": "الرقابة الداخلية وتقييم مخاطر الرقابة",
+    "en": "Internal control and assessing control risk"
+   },
+   "q": {
+    "ar": "في اختبار ضابط اعتماد أوامر الشراء: عينة ٦٠ أمرًا، منها ٣ بلا اعتماد موثق، ومعدل الانحراف المقبول ٥٪. ما التقييم السليم والأثر على الخطة؟",
+    "en": "Testing purchase-order approval: a sample of 60 orders includes 3 without documented approval, with a 5% tolerable deviation rate. What is the sound assessment and plan effect?"
+   },
+   "o": [
+    {
+     "ar": "لا مشكلة لأن الانحرافات قليلة",
+     "en": "No issue since deviations are few"
+    },
+    {
+     "ar": "معدل الانحراف ٥٪ يساوي الحد المقبول ويقترب من حد الرفض، فيُقيَّم السبب وتُوسَّع الاختبارات الجوهرية على المشتريات",
+     "en": "The 5% rate equals the tolerable limit and nears rejection, so the cause is evaluated and substantive purchasing tests expanded"
+    },
+    {
+     "ar": "يُلغى الاعتماد على الضابط نهائيًا بلا تحليل",
+     "en": "Abandon reliance entirely without analysis"
+    },
+    {
+     "ar": "تُخفَّض الأهمية النسبية",
+     "en": "Lower materiality"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "٣ ÷ ٦٠ = ٥٪، أي عند الحد المقبول، ومع حد الرفض القريب يصبح الدليل غير كافٍ للاعتماد الكامل، فتُقيَّم الأسباب وتُزاد الإجراءات الجوهرية على المشتريات والالتزامات.",
+    "en": "3 ÷ 60 = 5%, at the tolerable limit; with the upper limit near rejection the evidence cannot support full reliance, so causes are evaluated and substantive work on purchases and liabilities expanded."
+   },
+   "x": [
+    {
+     "ar": "التساوي مع الحد ليس قبولًا.",
+     "en": "Equaling the limit is not acceptance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء بلا تحليل قرار متسرع.",
+     "en": "Abandoning without analysis is hasty."
+    },
+    {
+     "ar": "الأهمية لا تُخفَّض لتبرير النتيجة.",
+     "en": "Materiality is not lowered to fit results."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "ex": true,
+   "d": {
+    "ar": "الرقابة الداخلية وتقييم مخاطر الرقابة",
+    "en": "Internal control and assessing control risk"
+   },
+   "q": {
+    "ar": "شركة تعتمد على تقرير آلي شهري لتحديد العملاء المتأخرين، لكن التقرير يُعدّه محلل يمكنه تعديل معاييره بلا اعتماد، ويُراجع من مدير المبيعات نفسه الذي يُقاس أداؤه بالتحصيل. ما أضعف عنصر في هذا التصميم؟",
+    "en": "A company relies on a monthly automated aging report, but an analyst can change its parameters without approval, and it is reviewed by the sales manager whose performance is measured on collections. What is the weakest design element?"
+   },
+   "o": [
+    {
+     "ar": "دورية التقرير",
+     "en": "The report frequency"
+    },
+    {
+     "ar": "غياب اعتماد التغيير على معايير التقرير ومراجعة مستقلة عن المسؤول عن النتيجة",
+     "en": "No change approval over report parameters and no reviewer independent of the accountable manager"
+    },
+    {
+     "ar": "استخدام تقرير آلي",
+     "en": "Using an automated report"
+    },
+    {
+     "ar": "عدد العملاء في التقرير",
+     "en": "Customer count in the report"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير نفسه قد يكون سليمًا، لكن قابلية تعديل معاييره بلا اعتماد تسمح بإخفاء التأخر، ومراجعة من يُقاس أداؤه بالنتيجة تُفقد الضابط استقلاليته. الضعف في التصميم لا في الدورية.",
+    "en": "The report may be sound, but unapproved parameter changes can hide delinquency, and review by the manager measured on the outcome removes independence. The flaw is design, not frequency."
+   },
+   "x": [
+    {
+     "ar": "الدورية الشهرية مقبولة عادة.",
+     "en": "Monthly frequency is usually acceptable."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأتمتة نفسها ليست ضعفًا.",
+     "en": "Automation is not the flaw."
+    },
+    {
+     "ar": "عدد العملاء غير ذي صلة.",
+     "en": "Customer count is irrelevant."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
