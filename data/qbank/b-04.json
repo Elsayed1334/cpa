@@ -1,0 +1,1181 @@
+{
+ "topic": "b-04",
+ "questions": [
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الغرض من كشف التسوية بين قوائم الصناديق والقوائم الشاملة؟",
+    "en": "What is the purpose of the reconciliation between fund statements and government-wide statements?"
+   },
+   "o": [
+    {
+     "ar": "تكرار الأرقام",
+     "en": "Repeating figures"
+    },
+    {
+     "ar": "شرح أسباب اختلاف الأساس والقياس بين العرضين",
+     "en": "Explaining the basis and measurement differences between the two views"
+    },
+    {
+     "ar": "إخفاء الفروق",
+     "en": "Concealing differences"
+    },
+    {
+     "ar": "إلغاء قوائم الصناديق",
+     "en": "Cancelling fund statements"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العرضان يستخدمان أساسين مختلفين، والتسوية تشرح كيف انتقل الرقم من أساس الموارد الحالية إلى الاستحقاق الكامل.",
+    "en": "The two views use different bases; the reconciliation explains how figures move from current resources to full accrual."
+   },
+   "x": [
+    {
+     "ar": "التكرار ليس الغرض.",
+     "en": "Repetition is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإخفاء يخالف الشفافية.",
+     "en": "Concealment breaches transparency."
+    },
+    {
+     "ar": "الإلغاء غير صحيح.",
+     "en": "Cancellation is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد من بنود التسوية الشائعة من قائمة الصناديق إلى القوائم الشاملة؟",
+    "en": "Which is a common reconciling item from fund to government-wide statements?"
+   },
+   "o": [
+    {
+     "ar": "الضرائب المحصلة نقدًا",
+     "en": "Taxes collected in cash"
+    },
+    {
+     "ar": "إضافة الأصول الرأسمالية والإهلاك وإثبات الدين طويل الأجل",
+     "en": "Adding capital assets and depreciation and recognizing long-term debt"
+    },
+    {
+     "ar": "عدد الصناديق",
+     "en": "The number of funds"
+    },
+    {
+     "ar": "أسماء الإدارات",
+     "en": "Department names"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الصناديق الحكومية لا تعرض أصولًا رأسمالية ولا دينًا طويل الأجل، فالتسوية تضيفها وتضيف الإهلاك لتصل إلى العرض الاقتصادي.",
+    "en": "Governmental funds exclude capital assets and long-term debt, so reconciliation adds them and depreciation to reach the economic view."
+   },
+   "x": [
+    {
+     "ar": "التحصيل النقدي بند تشغيلي.",
+     "en": "Cash collection is operational."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد الصناديق ليس بندًا.",
+     "en": "Fund count is not an item."
+    },
+    {
+     "ar": "الأسماء غير ذات صلة.",
+     "en": "Names are irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الغرض من بيان المقارنة الموازنية (budgetary comparison)?",
+    "en": "What is the purpose of a budgetary comparison statement?"
+   },
+   "o": [
+    {
+     "ar": "عرض التوقعات",
+     "en": "Presenting forecasts"
+    },
+    {
+     "ar": "مقارنة المبالغ الفعلية بالموازنة المعتمدة والمعدلة لبيان الالتزام",
+     "en": "Comparing actual amounts with the original and final budget to show compliance"
+    },
+    {
+     "ar": "حساب الضريبة",
+     "en": "Computing tax"
+    },
+    {
+     "ar": "تقييم الأصول",
+     "en": "Valuing assets"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البيان يخدم المساءلة: هل أنفقت الحكومة في حدود ما أُقر لها؟ ولذلك يُعرض الفعلي مقابل الموازنة الأصلية والنهائية.",
+    "en": "The statement serves accountability: did the government spend within what was authorized? Hence actual against original and final budget."
+   },
+   "x": [
+    {
+     "ar": "التوقعات ليست مقارنة.",
+     "en": "Forecasts are not a comparison."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضريبة ليست الغرض.",
+     "en": "Tax is not the aim."
+    },
+    {
+     "ar": "التقييم ليس الغرض.",
+     "en": "Valuation is not the aim."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "كيف تُعرض الضرائب العقارية في الصندوق الحكومي عند توفر معيار التوافر؟",
+    "en": "How is property tax revenue recognized in a governmental fund under the availability criterion?"
+   },
+   "o": [
+    {
+     "ar": "عند إصدار الفاتورة",
+     "en": "When the bill is issued"
+    },
+    {
+     "ar": "عندما تصبح قابلة للقياس ومتاحة للإنفاق خلال الفترة المحددة",
+     "en": "When measurable and available to finance spending within the defined period"
+    },
+    {
+     "ar": "عند التحصيل النقدي فقط",
+     "en": "Only when collected"
+    },
+    {
+     "ar": "عند إقفال السنة",
+     "en": "At year end"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "معيار التوافر يسمح بالاعتراف قبل التحصيل الفعلي إذا كان التحصيل متوقعًا خلال الفترة المحددة، وهو ما يميز الأساس المعدل.",
+    "en": "Availability permits recognition before collection where receipt is expected within the defined period, the hallmark of modified accrual."
+   },
+   "x": [
+    {
+     "ar": "الفاتورة وحدها لا تكفي.",
+     "en": "Billing alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأساس ليس نقديًا صرفًا.",
+     "en": "The basis is not pure cash."
+    },
+    {
+     "ar": "الإقفال ليس معيارًا.",
+     "en": "Year end is not the test."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما معالجة الالتزامات المتعلقة بمزايا ما بعد التوظيف غير المعاشات (OPEB)؟",
+    "en": "How are other post-employment benefits (OPEB) obligations reported?"
+   },
+   "o": [
+    {
+     "ar": "تُعترف عند الدفع",
+     "en": "Recognized when paid"
+    },
+    {
+     "ar": "تُقاس كالتزام بموجب المعايير، وتُعرض حصة الجهة في القوائم الشاملة مع إفصاحات اكتوارية",
+     "en": "Measured as a liability under standards, shown in government-wide statements with actuarial disclosures"
+    },
+    {
+     "ar": "لا تُعترف",
+     "en": "Not recognized"
+    },
+    {
+     "ar": "تُعرض أصلًا",
+     "en": "Shown as an asset"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المزايا المكتسبة حق للموظف، فتُقاس التزامًا وتُعرض في القوائم على أساس الاستحقاق مع إفصاح عن الافتراضات والاتجاهات.",
+    "en": "Earned benefits are employee entitlements, so they are measured as liabilities in accrual statements with disclosure of assumptions and trends."
+   },
+   "x": [
+    {
+     "ar": "الدفع الفعلي أساس نقدي.",
+     "en": "Pay-as-you-go is a cash basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاعتراف مطلوب.",
+     "en": "Recognition is required."
+    },
+    {
+     "ar": "ليس أصلًا.",
+     "en": "It is not an asset."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الذي يميز «الوحدة المكوّنة» (component unit)؟",
+    "en": "What identifies a component unit?"
+   },
+   "o": [
+    {
+     "ar": "أي جهة تعمل في نفس المدينة",
+     "en": "Any body operating in the same city"
+    },
+    {
+     "ar": "كيان منفصل قانونيًا لكن صلته بالحكومة تجعل إغفاله مضللًا، فيُعرض ضمن تقريرها",
+     "en": "A legally separate entity whose link to the government makes omission misleading, so it is reported with it"
+    },
+    {
+     "ar": "إدارة داخلية",
+     "en": "An internal department"
+    },
+    {
+     "ar": "مقاول خارجي",
+     "en": "An outside contractor"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعيار هو الجوهر والمساءلة: إن كانت الحكومة مسؤولة عن تعيين مجلسه أو تمويله أو يخدم أغراضها، فإغفاله يضلل المستخدم.",
+    "en": "The test is substance and accountability: if the government appoints its board, funds it or it serves its purposes, omission misleads users."
+   },
+   "x": [
+    {
+     "ar": "الموقع الجغرافي ليس معيارًا.",
+     "en": "Location is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإدارة الداخلية ليست كيانًا منفصلًا.",
+     "en": "A department is not separate."
+    },
+    {
+     "ar": "المقاول ليس وحدة مكوّنة.",
+     "en": "A contractor is not a component unit."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "كيف تُقاس الاستثمارات في تقارير الحكومة؟",
+    "en": "How are investments measured in government reports?"
+   },
+   "o": [
+    {
+     "ar": "بالتكلفة دائمًا",
+     "en": "Always at cost"
+    },
+    {
+     "ar": "بالقيمة العادلة عادة، مع استثناءات محددة لأنواع معينة من الاستثمارات قصيرة الأجل",
+     "en": "Generally at fair value, with defined exceptions for certain short-term investments"
+    },
+    {
+     "ar": "بالقيمة الاسمية",
+     "en": "At nominal value"
+    },
+    {
+     "ar": "لا تُقاس",
+     "en": "Not measured"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة العادلة تعكس القيمة القابلة للتحقق في تاريخ التقرير، وهي الأصدق للمستخدم، مع استثناءات عملية محددة.",
+    "en": "Fair value reflects realizable value at the reporting date and is most useful to users, with limited practical exceptions."
+   },
+   "x": [
+    {
+     "ar": "التكلفة تخفي التغيرات.",
+     "en": "Cost hides changes."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القيمة الاسمية لا تعكس القيمة.",
+     "en": "Nominal value misstates."
+    },
+    {
+     "ar": "القياس مطلوب.",
+     "en": "Measurement is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما معالجة المنح المشتركة بين الصناديق (interfund grants) في التقارير؟",
+    "en": "How are interfund grants treated in reporting?"
+   },
+   "o": [
+    {
+     "ar": "إيرادًا ومصروفًا خارجيًا",
+     "en": "External revenue and expense"
+    },
+    {
+     "ar": "تحويلات داخلية تُعرض منفصلة وتُحذف في العرض الشامل",
+     "en": "Internal transfers shown separately and eliminated government-wide"
+    },
+    {
+     "ar": "تُهمل كليًا",
+     "en": "Fully ignored"
+    },
+    {
+     "ar": "تُضاف إلى الدين",
+     "en": "Added to debt"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحويل بين صناديق الحكومة نفسها لا يُنشئ إيرادًا خارجيًا، فيُعرض في قوائم الصناديق ويُحذف عند التوحيد.",
+    "en": "A transfer among the government’s own funds creates no external revenue, shown in fund statements and eliminated on consolidation."
+   },
+   "x": [
+    {
+     "ar": "ليس إيرادًا خارجيًا.",
+     "en": "It is not external revenue."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال يخالف الاكتمال.",
+     "en": "Ignoring breaks completeness."
+    },
+    {
+     "ar": "ليس دينًا.",
+     "en": "It is not debt."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الذي يجعل رصيد الصندوق «مقيدًا» (restricted)؟",
+    "en": "What makes fund balance restricted?"
+   },
+   "o": [
+    {
+     "ar": "قرار الإدارة",
+     "en": "Management decision"
+    },
+    {
+     "ar": "قيد خارجي من مانح أو قانون أو جهة دستورية يحدد الغرض",
+     "en": "An external constraint from grantor, law or constitution specifying purpose"
+    },
+    {
+     "ar": "خطة داخلية",
+     "en": "An internal plan"
+    },
+    {
+     "ar": "طلب الموظفين",
+     "en": "Staff request"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيد يجب أن يكون خارجيًا ليكون «مقيدًا»، أما القرارات الإدارية فتُصنف ملتزمًا أو مخصصًا بحسب سلطة اتخاذ القرار.",
+    "en": "Restriction must be externally imposed; management decisions classify as committed or assigned depending on who decides."
+   },
+   "x": [
+    {
+     "ar": "قرار الإدارة يخص الملتزم أو المخصص.",
+     "en": "Management decisions yield committed or assigned."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخطة الداخلية ليست قيدًا خارجيًا.",
+     "en": "An internal plan is not external."
+    },
+    {
+     "ar": "طلب الموظفين غير ذي صلة.",
+     "en": "A staff request is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الفرق بين الرصيد «الملتزم» و«المخصص»؟",
+    "en": "What distinguishes committed from assigned fund balance?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الملتزم ينشأ بقرار رسمي من الجهة التشريعية العليا ولا يُلغى إلا بمثلها، والمخصص بقرار إداري أقل درجة",
+     "en": "Committed arises by formal action of the highest authority and needs the same to change; assigned arises by lesser administrative action"
+    },
+    {
+     "ar": "المخصص خارجي",
+     "en": "Assigned is external"
+    },
+    {
+     "ar": "الملتزم للديون فقط",
+     "en": "Committed is debt only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدرجة تحدد من يستطيع رفع القيد: الالتزام يتطلب إجراءً رسميًا مماثلًا، والتخصيص يخضع لسلطة إدارية أعلى في التسلسل.",
+    "en": "The degree decides who can lift the constraint: commitment needs equivalent formal action, assignment follows a higher administrative authority."
+   },
+   "x": [
+    {
+     "ar": "الفرق في مصدر القيد.",
+     "en": "The difference is the source."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المخصص داخلي.",
+     "en": "Assigned is internal."
+    },
+    {
+     "ar": "الملتزم ليس للديون فقط.",
+     "en": "Committed is not debt-only."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه القسم الإحصائي في التقرير الشامل (ACFR)؟",
+    "en": "What belongs in the statistical section of a comprehensive annual report?"
+   },
+   "o": [
+    {
+     "ar": "القوائم المالية الأساسية",
+     "en": "The basic financial statements"
+    },
+    {
+     "ar": "بيانات مالية واقتصادية وديموغرافية لعشر سنوات لبيان الاتجاهات",
+     "en": "Ten years of financial, economic and demographic data to show trends"
+    },
+    {
+     "ar": "رأي المدقق",
+     "en": "The auditor’s opinion"
+    },
+    {
+     "ar": "الموازنة القادمة",
+     "en": "Next year’s budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القسم الإحصائي معلومات تكميلية غير مدققة تعرض الاتجاهات طويلة الأجل، ولا تُغني عن القوائم أو رأي المدقق.",
+    "en": "The statistical section is unaudited supplementary information showing long-term trends and does not replace statements or the audit opinion."
+   },
+   "x": [
+    {
+     "ar": "القوائم في قسم آخر.",
+     "en": "Statements are elsewhere."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرأي في بداية التقرير.",
+     "en": "The opinion sits at the front."
+    },
+    {
+     "ar": "الموازنة ليست موضوعه.",
+     "en": "The budget is not its subject."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما معالجة الديون التي تُصدرها الحكومة لصالح جهة أخرى وتُسدد من إيراداتها؟",
+    "en": "How is debt issued by a government for another party and repaid from its revenues reported?"
+   },
+   "o": [
+    {
+     "ar": "دينًا حكوميًا دائمًا",
+     "en": "Always government debt"
+    },
+    {
+     "ar": "قد يُعرض كالتزام إذا تحملت الحكومة السداد، أو كدين خاص إذا كان السداد من جهة أخرى",
+     "en": "A liability if the government bears repayment, or conduit debt if another party repays"
+    },
+    {
+     "ar": "لا يُفصح عنه",
+     "en": "Not disclosed"
+    },
+    {
+     "ar": "أصلًا",
+     "en": "An asset"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعيار هو من يتحمل السداد فعليًا، فإن كان الغير هو الملتزم يُعرض الدين الخاص مع إفصاح، وإلا فهو التزام على الحكومة.",
+    "en": "The test is who actually bears repayment: a conduit debt is disclosed where another party pays, otherwise it is a government liability."
+   },
+   "x": [
+    {
+     "ar": "ليس دينًا حكوميًا بالضرورة.",
+     "en": "Not necessarily government debt."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح مطلوب.",
+     "en": "Disclosure is required."
+    },
+    {
+     "ar": "ليس أصلًا.",
+     "en": "It is not an asset."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "كيف تُعالج المنح والاشتراكات المستحقة من جهات أعلى (entitlements)؟",
+    "en": "How are entitlements and grants from higher levels of government recognized?"
+   },
+   "o": [
+    {
+     "ar": "عند الإعلان فقط",
+     "en": "Only on announcement"
+    },
+    {
+     "ar": "عند استيفاء شروط الأهلية وقابلية القياس والتوافر بحسب الصندوق",
+     "en": "When eligibility requirements are met with measurability and availability depending on the fund"
+    },
+    {
+     "ar": "عند التحصيل النقدي فقط",
+     "en": "Only when collected"
+    },
+    {
+     "ar": "لا تُعترف",
+     "en": "Not recognized"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستحقاق لا ينشأ بالإعلان بل باستيفاء الشروط، ويُقاس بحسب أساس الصندوق وقاعدة التوافر.",
+    "en": "Entitlement arises on meeting conditions rather than announcement and is measured by the fund’s basis and availability rule."
+   },
+   "x": [
+    {
+     "ar": "الإعلان وحده لا يكفي.",
+     "en": "Announcement alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأساس ليس نقديًا صرفًا.",
+     "en": "The basis is not pure cash."
+    },
+    {
+     "ar": "الاعتراف مطلوب.",
+     "en": "Recognition is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الذي يجب الإفصاح عنه بشأن مخاطر التركّز في الإيرادات؟",
+    "en": "What must be disclosed about revenue concentration risk?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "مصدر الإيراد الجوهري الذي يعتمد عليه الكيان ونسبته وأثر فقدانه",
+     "en": "The material revenue source relied upon, its share and the effect of its loss"
+    },
+    {
+     "ar": "أسماء دافعي الضرائب",
+     "en": "Taxpayer names"
+    },
+    {
+     "ar": "أسعار الفائدة",
+     "en": "Interest rates"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد على مصدر واحد مخاطرة جوهيرة للمستخدم، فيُفصح عن المصدر وحجم الاعتماد لا عن أسماء الأفراد.",
+    "en": "Reliance on one source is a material risk for users, so the source and extent are disclosed, not individual names."
+   },
+   "x": [
+    {
+     "ar": "الإفصاح مطلوب.",
+     "en": "Disclosure is required."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأسماء ليست مطلوبة.",
+     "en": "Names are not required."
+    },
+    {
+     "ar": "الفائدة موضوع آخر.",
+     "en": "Interest rates are separate."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما معالجة بيع أصل رأسمالي حكومي بربح؟",
+    "en": "How is a gain on sale of a government capital asset treated?"
+   },
+   "o": [
+    {
+     "ar": "إيرادًا في الصندوق العام",
+     "en": "Revenue in the general fund"
+    },
+    {
+     "ar": "مصدر تمويل آخر أو بندًا خاصًا في الصندوق، ويُعرض في القوائم الشاملة كربح",
+     "en": "An other financing source or special item in the fund, shown as a gain government-wide"
+    },
+    {
+     "ar": "يُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "يُسجل في حقوق الملكية",
+     "en": "Recorded in equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الصندوق الحكومي لا يحمل الأصل، فالمتحصلات تُعرض مصدر تمويل، ويُظهر العرض الشامل صافي الربح أو الخسارة.",
+    "en": "The governmental fund does not carry the asset, so proceeds are a financing source, with the net gain shown government-wide."
+   },
+   "x": [
+    {
+     "ar": "ليس إيرادًا تشغيليًا.",
+     "en": "It is not operating revenue."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال يخالف الاكتمال.",
+     "en": "Ignoring breaks completeness."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما أهمية الإفصاح عن الالتزامات المخصصة (encumbrances) في نهاية السنة؟",
+    "en": "Why disclose outstanding encumbrances at year end?"
+   },
+   "o": [
+    {
+     "ar": "لإخفاء المصروف",
+     "en": "To hide expenditure"
+    },
+    {
+     "ar": "لأنها التزامات مستقبلية على الاعتمادات تؤثر في مرونة الإنفاق القادم",
+     "en": "They are future claims on appropriations affecting next period flexibility"
+    },
+    {
+     "ar": "لأنها ديون",
+     "en": "They are debts"
+    },
+    {
+     "ar": "لا أهمية لها",
+     "en": "They are irrelevant"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الالتزامات المخصصة تحجز موارد للفترة القادمة، فإغفالها يبالغ في المرونة المتاحة ويضلل القارئ.",
+    "en": "Encumbrances reserve resources for the coming period, so omitting them overstates available flexibility."
+   },
+   "x": [
+    {
+     "ar": "الإخفاء يخالف الشفافية.",
+     "en": "Concealment breaches transparency."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست ديونًا مستحقة.",
+     "en": "They are not matured debts."
+    },
+    {
+     "ar": "لها أهمية للمستخدم.",
+     "en": "They matter to users."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "كيف تُعالج الأصول الرأسمالية المشتراة بمنحة مقيدة للإنشاء؟",
+    "en": "How is a capital asset acquired with a restricted construction grant treated?"
+   },
+   "o": [
+    {
+     "ar": "يُعرض في الصندوق الرأسمالي كمصروف دائم",
+     "en": "Expensed permanently in the capital projects fund"
+    },
+    {
+     "ar": "يُعرض مصروفًا في صندوق المشروع وأصلًا في القوائم الشاملة",
+     "en": "Expenditure in the project fund and an asset in government-wide statements"
+    },
+    {
+     "ar": "لا يُسجل",
+     "en": "Not recorded"
+    },
+    {
+     "ar": "يُسجل إيرادًا في القوائم الشاملة",
+     "en": "Recorded as revenue government-wide"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العرض يتبع الأساس: الصناديق الحكومية تعرض الإنفاق، والقوائم الشاملة تعرض الأصل وإهلاكه على مدة منفعته.",
+    "en": "Presentation follows basis: governmental funds show spending, government-wide statements show the asset and its depreciation."
+   },
+   "x": [
+    {
+     "ar": "المصروف الدائم لا يعرض الأصل.",
+     "en": "Permanent expensing hides the asset."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التسجيل مطلوب.",
+     "en": "Recording is required."
+    },
+    {
+     "ar": "المنحة ليست إيرادًا تشغيليًا.",
+     "en": "The grant is not operating revenue."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما معالجة خسائر الكوارث على الأصول الحكومية؟",
+    "en": "How are disaster losses on government assets treated?"
+   },
+   "o": [
+    {
+     "ar": "تُعرض في حقوق الملكية",
+     "en": "Shown in equity"
+    },
+    {
+     "ar": "تُعرض كخسارة في القوائم الشاملة، وكمصروف أو بند خاص في الصناديق بحسب الحالة",
+     "en": "Shown as a loss government-wide, and as expenditure or special item in funds depending on circumstances"
+    },
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُرسمل",
+     "en": "Capitalized"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأثر الاقتصادي خسارة تُعرض في القوائم الشاملة، وتصنيفها في الصناديق يتبع طبيعتها وحجمها.",
+    "en": "The economic effect is a loss in government-wide statements, with fund classification following nature and size."
+   },
+   "x": [
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال يخالف الاكتمال.",
+     "en": "Ignoring breaks completeness."
+    },
+    {
+     "ar": "الرسملة غير مناسبة لخسارة.",
+     "en": "Capitalizing a loss is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الذي يميز التقرير المالي الشامل للحكومة عن تقريرها السنوي المبسط؟",
+    "en": "What distinguishes a comprehensive annual financial report from a simplified annual report?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الشامل يتضمن القوائم والإفصاحات الكاملة والبيانات الإحصائية، والمبسط يقدم ملخصًا موجزًا للمواطن",
+     "en": "The comprehensive report includes full statements, notes and statistical data, while the simplified one summarizes for citizens"
+    },
+    {
+     "ar": "المبسط أكثر تفصيلًا",
+     "en": "The simplified one is more detailed"
+    },
+    {
+     "ar": "الشامل غير مدقق",
+     "en": "The comprehensive one is unaudited"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الغرض مختلف: الأول يخدم المستخدم المتخصص بالتفصيل الكامل، والثاني يقدم صورة مفهومة للجمهور العام.",
+    "en": "Purposes differ: the first serves specialist users with full detail, the second gives the public an accessible picture."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التفصيل في الشامل.",
+     "en": "Detail is in the comprehensive one."
+    },
+    {
+     "ar": "الشامل مدقق.",
+     "en": "The comprehensive report is audited."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما معالجة عقد إيجار حكومي طويل الأجل في القوائم الشاملة؟",
+    "en": "How is a long-term government lease reflected in government-wide statements?"
+   },
+   "o": [
+    {
+     "ar": "مصروف عند الدفع",
+     "en": "Expense when paid"
+    },
+    {
+     "ar": "أصل حق استخدام والتزام إيجار يقاسان بالقيمة الحالية، مع إهلاك وفائدة",
+     "en": "A right-of-use asset and lease liability at present value, with depreciation and interest"
+    },
+    {
+     "ar": "لا يُسجل",
+     "en": "Not recorded"
+    },
+    {
+     "ar": "إيرادًا",
+     "en": "Revenue"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعايير الحكومية تعامل الإيجار كأصل والتزام في العرض الاقتصادي، فتُفصل تكلفة الأصل عن تكلفة التمويل.",
+    "en": "Government standards treat the lease as an asset and liability in the economic view, separating asset cost from financing."
+   },
+   "x": [
+    {
+     "ar": "الدفع الفعلي أساس نقدي.",
+     "en": "Pay-as-paid is a cash basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التسجيل مطلوب.",
+     "en": "Recording is required."
+    },
+    {
+     "ar": "ليس إيرادًا.",
+     "en": "It is not revenue."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الذي يضعف مقارنة تقارير حكومتين؟",
+    "en": "What weakens comparison between two governments’ reports?"
+   },
+   "o": [
+    {
+     "ar": "اختلاف السياسات المحاسبية أو نهاية السنة المالية أو هيكل الصناديق",
+     "en": "Differing accounting policies, fiscal year ends or fund structures"
+    },
+    {
+     "ar": "استخدام نفس المعايير",
+     "en": "Using the same standards"
+    },
+    {
+     "ar": "الإفصاح الكامل",
+     "en": "Full disclosure"
+    },
+    {
+     "ar": "تدقيق القوائم",
+     "en": "Audited statements"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "المقارنة تحتاج أساسًا مشتركًا، فاختلاف السنة المالية أو هيكل الصناديق أو السياسات يجعل الأرقام غير قابلة للمقارنة مباشرة.",
+    "en": "Comparison needs a common basis; differing fiscal years, fund structure or policies make figures not directly comparable."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المعايير المشتركة تدعم المقارنة.",
+     "en": "Shared standards support comparison."
+    },
+    {
+     "ar": "الإفصاح يساعد.",
+     "en": "Disclosure helps."
+    },
+    {
+     "ar": "التدقيق يعزز الثقة.",
+     "en": "Audit builds confidence."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
