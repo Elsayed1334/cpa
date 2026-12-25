@@ -1,344 +1,1237 @@
 {
  "topic": "a-06",
  "questions": [
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "ما الشرط الأساسي في الدليل ليُعتمد عليه؟",
-         "en": "What is the essential condition for evidence to be relied on?"},
-   "o": [{"ar": "أن يكون كثيرًا", "en": "That it is abundant"},
-         {"ar": "أن يكون كافيًا وملائمًا لمصدره وموثوقًا", "en": "That it is sufficient, appropriate to its source and reliable"},
-         {"ar": "أن يكون من الإدارة", "en": "That it comes from management"},
-         {"ar": "أن يكون إلكترونيًا", "en": "That it is electronic"}],
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "ما الشرط الأساسي في الدليل ليُعتمد عليه؟",
+    "en": "What is the essential condition for evidence to be relied on?"
+   },
+   "o": [
+    {
+     "ar": "أن يكون كثيرًا",
+     "en": "That it is abundant"
+    },
+    {
+     "ar": "أن يكون كافيًا وملائمًا لمصدره وموثوقًا",
+     "en": "That it is sufficient, appropriate to its source and reliable"
+    },
+    {
+     "ar": "أن يكون من الإدارة",
+     "en": "That it comes from management"
+    },
+    {
+     "ar": "أن يكون إلكترونيًا",
+     "en": "That it is electronic"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الكفاية تتعلق بالكم، والملاءمة بالصلة والموثوقية. دليل كثير من مصدر ضعيف لا يكفي.",
-         "en": "Sufficiency is about quantity and appropriateness about relevance and reliability. Plenty of evidence from a weak source is not enough."},
-   "x": [{"ar": "الكم بلا موثوقية لا يفيد.", "en": "Quantity without reliability is useless."},
-         {"ar": "المصدر الداخلي قد يكون أضعف.", "en": "An internal source may be weaker."},
-         {"ar": "الشكل الإلكتروني ليس معيارًا.", "en": "Electronic form is not the criterion."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "أي مصدر للدليل يُعد الأقوى عادةً؟",
-         "en": "Which source of evidence is usually the strongest?"},
-   "o": [{"ar": "إفادة شفهية من المدير", "en": "An oral statement from the manager"},
-         {"ar": "تأكيد مكتوب مباشر من طرف ثالث مستقل", "en": "A written confirmation directly from an independent third party"},
-         {"ar": "مذكرة داخلية أعدها القسم", "en": "An internal memo prepared by the department"},
-         {"ar": "بريد إلكتروني غير موقّع", "en": "An unsigned email"}],
+   "w": {
+    "ar": "الكفاية تتعلق بالكم، والملاءمة بالصلة والموثوقية. دليل كثير من مصدر ضعيف لا يكفي.",
+    "en": "Sufficiency is about quantity and appropriateness about relevance and reliability. Plenty of evidence from a weak source is not enough."
+   },
+   "x": [
+    {
+     "ar": "الكم بلا موثوقية لا يفيد.",
+     "en": "Quantity without reliability is useless."
+    },
+    {
+     "ar": "المصدر الداخلي قد يكون أضعف.",
+     "en": "An internal source may be weaker."
+    },
+    {
+     "ar": "الشكل الإلكتروني ليس معيارًا.",
+     "en": "Electronic form is not the criterion."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "أي مصدر للدليل يُعد الأقوى عادةً؟",
+    "en": "Which source of evidence is usually the strongest?"
+   },
+   "o": [
+    {
+     "ar": "إفادة شفهية من المدير",
+     "en": "An oral statement from the manager"
+    },
+    {
+     "ar": "تأكيد مكتوب مباشر من طرف ثالث مستقل",
+     "en": "A written confirmation directly from an independent third party"
+    },
+    {
+     "ar": "مذكرة داخلية أعدها القسم",
+     "en": "An internal memo prepared by the department"
+    },
+    {
+     "ar": "بريد إلكتروني غير موقّع",
+     "en": "An unsigned email"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الدليل من مصدر مستقل خارجي ومكتوب وموجه للمدقق مباشرةً هو الأقوى، لأن احتمال تحيّزه أقل.",
-         "en": "Evidence from an independent external source, in writing and sent directly to the auditor, is strongest because bias is less likely."},
-   "x": [{"ar": "الإفادة الشفهية الأضعف.", "en": "Oral evidence is weakest."},
-         {"ar": "المذكرة الداخلية من داخل الموضوع.", "en": "An internal memo comes from within."},
-         {"ar": "البريد غير الموقّع ضعيف الموثوقية.", "en": "An unsigned email is weakly reliable."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "ما الذي يتحكم فيه المدقق عند إرسال طلبات التأكيد الخارجي؟",
-         "en": "What does the auditor control when sending external confirmation requests?"},
-   "o": [{"ar": "اختيار العملاء فقط", "en": "Only selecting the customers"},
-         {"ar": "اختيار العينة وإعداد الطلب وإرساله واستلام الرد مباشرة", "en": "Selecting the sample, preparing and sending the request, and receiving the reply directly"},
-         {"ar": "إعداد الرد بدلًا من الطرف الثالث", "en": "Preparing the reply instead of the third party"},
-         {"ar": "الاحتفاظ بالردود عند الإدارة", "en": "Keeping replies with management"}],
+   "w": {
+    "ar": "الدليل من مصدر مستقل خارجي ومكتوب وموجه للمدقق مباشرةً هو الأقوى، لأن احتمال تحيّزه أقل.",
+    "en": "Evidence from an independent external source, in writing and sent directly to the auditor, is strongest because bias is less likely."
+   },
+   "x": [
+    {
+     "ar": "الإفادة الشفهية الأضعف.",
+     "en": "Oral evidence is weakest."
+    },
+    {
+     "ar": "المذكرة الداخلية من داخل الموضوع.",
+     "en": "An internal memo comes from within."
+    },
+    {
+     "ar": "البريد غير الموقّع ضعيف الموثوقية.",
+     "en": "An unsigned email is weakly reliable."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "ما الذي يتحكم فيه المدقق عند إرسال طلبات التأكيد الخارجي؟",
+    "en": "What does the auditor control when sending external confirmation requests?"
+   },
+   "o": [
+    {
+     "ar": "اختيار العملاء فقط",
+     "en": "Only selecting the customers"
+    },
+    {
+     "ar": "اختيار العينة وإعداد الطلب وإرساله واستلام الرد مباشرة",
+     "en": "Selecting the sample, preparing and sending the request, and receiving the reply directly"
+    },
+    {
+     "ar": "إعداد الرد بدلًا من الطرف الثالث",
+     "en": "Preparing the reply instead of the third party"
+    },
+    {
+     "ar": "الاحتفاظ بالردود عند الإدارة",
+     "en": "Keeping replies with management"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "قوة التأكيد في استقلال المسار: المدقق يختار ويُرسل ويستلم مباشرة. أي تدخل من الإدارة في المسار يُضعف الدليل.",
-         "en": "The strength lies in an independent path: the auditor selects, sends and receives directly. Management intervention in that path weakens the evidence."},
-   "x": [{"ar": "الاختيار جزء لا كل.", "en": "Selection is only part."},
-         {"ar": "إعداد الرد يُلغي الاستقلال.", "en": "Preparing the reply removes independence."},
-         {"ar": "الاحتفاظ عند الإدارة يُضعف الدليل.", "en": "Holding replies at management weakens evidence."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "إذا لم يصل رد على طلب تأكيد، فالإجراء الصحيح هو:",
-         "en": "If no reply arrives to a confirmation request, the correct step is to:"},
-   "o": [{"ar": "اعتبار الرصيد صحيحًا", "en": "Treat the balance as correct"},
-         {"ar": "إجراءات بديلة مثل فحص المستندات اللاحقة والاتصال الموثق", "en": "Apply alternative procedures such as subsequent document inspection and documented follow-up"},
-         {"ar": "شطب الرصيد", "en": "Write off the balance"},
-         {"ar": "الاعتماد على إفادة الإدارة", "en": "Rely on management’s statement"}],
+   "w": {
+    "ar": "قوة التأكيد في استقلال المسار: المدقق يختار ويُرسل ويستلم مباشرة. أي تدخل من الإدارة في المسار يُضعف الدليل.",
+    "en": "The strength lies in an independent path: the auditor selects, sends and receives directly. Management intervention in that path weakens the evidence."
+   },
+   "x": [
+    {
+     "ar": "الاختيار جزء لا كل.",
+     "en": "Selection is only part."
+    },
+    {
+     "ar": "إعداد الرد يُلغي الاستقلال.",
+     "en": "Preparing the reply removes independence."
+    },
+    {
+     "ar": "الاحتفاظ عند الإدارة يُضعف الدليل.",
+     "en": "Holding replies at management weakens evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "إذا لم يصل رد على طلب تأكيد، فالإجراء الصحيح هو:",
+    "en": "If no reply arrives to a confirmation request, the correct step is to:"
+   },
+   "o": [
+    {
+     "ar": "اعتبار الرصيد صحيحًا",
+     "en": "Treat the balance as correct"
+    },
+    {
+     "ar": "إجراءات بديلة مثل فحص المستندات اللاحقة والاتصال الموثق",
+     "en": "Apply alternative procedures such as subsequent document inspection and documented follow-up"
+    },
+    {
+     "ar": "شطب الرصيد",
+     "en": "Write off the balance"
+    },
+    {
+     "ar": "الاعتماد على إفادة الإدارة",
+     "en": "Rely on management’s statement"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "عدم الرد ليس دليلًا على شيء. تُستخدم إجراءات بديلة تُنتج دليلًا على الوجود والحقوق والتقييم.",
-         "en": "No reply proves nothing. Alternative procedures produce evidence on existence, rights and valuation."},
-   "x": [{"ar": "الافتراض بلا دليل خطر.", "en": "Assuming without evidence is risky."},
-         {"ar": "الشطب قرار محاسبي لا تدقيقي.", "en": "Write-off is an accounting decision."},
-         {"ar": "إفادة الإدارة ليست بديلًا كافيًا.", "en": "A management statement is not a sufficient substitute."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "الغرض الأساسي من حضور الجرد المادي هو:",
-         "en": "The primary purpose of attending a physical count is to:"},
-   "o": [{"ar": "إحصاء كل الأصناف بنفسه", "en": "Count every item personally"},
-         {"ar": "ملاحظة إجراءات العدّ واختبار دقتها والكشف عن أصناف تالفة أو بطيئة الحركة", "en": "Observe count procedures, test their accuracy and identify damaged or slow-moving items"},
-         {"ar": "إعداد القوائم المالية", "en": "Prepare the financial statements"},
-         {"ar": "تقييم الموظفين", "en": "Assess employees"}],
+   "w": {
+    "ar": "عدم الرد ليس دليلًا على شيء. تُستخدم إجراءات بديلة تُنتج دليلًا على الوجود والحقوق والتقييم.",
+    "en": "No reply proves nothing. Alternative procedures produce evidence on existence, rights and valuation."
+   },
+   "x": [
+    {
+     "ar": "الافتراض بلا دليل خطر.",
+     "en": "Assuming without evidence is risky."
+    },
+    {
+     "ar": "الشطب قرار محاسبي لا تدقيقي.",
+     "en": "Write-off is an accounting decision."
+    },
+    {
+     "ar": "إفادة الإدارة ليست بديلًا كافيًا.",
+     "en": "A management statement is not a sufficient substitute."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "الغرض الأساسي من حضور الجرد المادي هو:",
+    "en": "The primary purpose of attending a physical count is to:"
+   },
+   "o": [
+    {
+     "ar": "إحصاء كل الأصناف بنفسه",
+     "en": "Count every item personally"
+    },
+    {
+     "ar": "ملاحظة إجراءات العدّ واختبار دقتها والكشف عن أصناف تالفة أو بطيئة الحركة",
+     "en": "Observe count procedures, test their accuracy and identify damaged or slow-moving items"
+    },
+    {
+     "ar": "إعداد القوائم المالية",
+     "en": "Prepare the financial statements"
+    },
+    {
+     "ar": "تقييم الموظفين",
+     "en": "Assess employees"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الحضور يثبت وجود إجراء سليم ويكشف الحالات الشاذة. العدّ الكامل ليس مهمة المدقق ولا يصح أن يحل محل مسؤولية الإدارة.",
-         "en": "Attendance confirms a sound procedure and reveals exceptions. A full count is not the auditor’s job and must not replace management’s responsibility."},
-   "x": [{"ar": "العدّ الكامل مسؤولية الإدارة.", "en": "Counting is management’s responsibility."},
-         {"ar": "القوائم ليست نتاج الجرد.", "en": "Statements are not the count’s output."},
-         {"ar": "تقييم الموظفين خارج النطاق.", "en": "Staff appraisal is outside scope."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "الفرق بين الفحص (inspection) والملاحظة (observation) أن الفحص:",
-         "en": "The difference between inspection and observation is that inspection:"},
-   "o": [{"ar": "يعتمد على المشاهدة أثناء الحدث", "en": "Relies on watching an event as it happens"},
-         {"ar": "يفحص سجلًا أو مستندًا أو أصلًا ماديًا", "en": "Examines a record, document or physical asset"},
-         {"ar": "يعتمد على الحساب", "en": "Relies on computation"},
-         {"ar": "يعتمد على رأي الغير", "en": "Relies on another’s opinion"}],
+   "w": {
+    "ar": "الحضور يثبت وجود إجراء سليم ويكشف الحالات الشاذة. العدّ الكامل ليس مهمة المدقق ولا يصح أن يحل محل مسؤولية الإدارة.",
+    "en": "Attendance confirms a sound procedure and reveals exceptions. A full count is not the auditor’s job and must not replace management’s responsibility."
+   },
+   "x": [
+    {
+     "ar": "العدّ الكامل مسؤولية الإدارة.",
+     "en": "Counting is management’s responsibility."
+    },
+    {
+     "ar": "القوائم ليست نتاج الجرد.",
+     "en": "Statements are not the count’s output."
+    },
+    {
+     "ar": "تقييم الموظفين خارج النطاق.",
+     "en": "Staff appraisal is outside scope."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "الفرق بين الفحص (inspection) والملاحظة (observation) أن الفحص:",
+    "en": "The difference between inspection and observation is that inspection:"
+   },
+   "o": [
+    {
+     "ar": "يعتمد على المشاهدة أثناء الحدث",
+     "en": "Relies on watching an event as it happens"
+    },
+    {
+     "ar": "يفحص سجلًا أو مستندًا أو أصلًا ماديًا",
+     "en": "Examines a record, document or physical asset"
+    },
+    {
+     "ar": "يعتمد على الحساب",
+     "en": "Relies on computation"
+    },
+    {
+     "ar": "يعتمد على رأي الغير",
+     "en": "Relies on another’s opinion"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الفحص يقع على شيء قائم (مستند أو أصل)، والملاحظة على عملية تجري. الاثنان دليلان لكن بحدود مختلفة.",
-         "en": "Inspection examines something that exists, while observation watches a process in progress. Both are evidence with different limits."},
-   "x": [{"ar": "المشاهدة هي الملاحظة.", "en": "Watching is observation."},
-         {"ar": "الحساب إجراء تحليلي.", "en": "Computation is analytical."},
-         {"ar": "رأي الغير تأكيد.", "en": "Another’s opinion is confirmation."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "أي مما يلي يُضعف موثوقية دليل إلكتروني؟",
-         "en": "Which weakens the reliability of electronic evidence?"},
-   "o": [{"ar": "وجود سجل تدقيق غير قابل للتعديل", "en": "An immutable audit log exists"},
-         {"ar": "إمكانية تعديل السجلات بعد الاعتماد بلا أثر", "en": "Records can be altered after approval without trace"},
-         {"ar": "نسخ احتياطي يومي", "en": "Daily backups"},
-         {"ar": "تشفير البيانات", "en": "Data encryption"}],
+   "w": {
+    "ar": "الفحص يقع على شيء قائم (مستند أو أصل)، والملاحظة على عملية تجري. الاثنان دليلان لكن بحدود مختلفة.",
+    "en": "Inspection examines something that exists, while observation watches a process in progress. Both are evidence with different limits."
+   },
+   "x": [
+    {
+     "ar": "المشاهدة هي الملاحظة.",
+     "en": "Watching is observation."
+    },
+    {
+     "ar": "الحساب إجراء تحليلي.",
+     "en": "Computation is analytical."
+    },
+    {
+     "ar": "رأي الغير تأكيد.",
+     "en": "Another’s opinion is confirmation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "أي مما يلي يُضعف موثوقية دليل إلكتروني؟",
+    "en": "Which weakens the reliability of electronic evidence?"
+   },
+   "o": [
+    {
+     "ar": "وجود سجل تدقيق غير قابل للتعديل",
+     "en": "An immutable audit log exists"
+    },
+    {
+     "ar": "إمكانية تعديل السجلات بعد الاعتماد بلا أثر",
+     "en": "Records can be altered after approval without trace"
+    },
+    {
+     "ar": "نسخ احتياطي يومي",
+     "en": "Daily backups"
+    },
+    {
+     "ar": "تشفير البيانات",
+     "en": "Data encryption"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "قيمة الدليل الإلكتروني في إثبات عدم التغيير. إمكانية التعديل بلا أثر تُلغي هذه القيمة.",
-         "en": "Electronic evidence is valuable for proving nothing changed. Alteration without trace destroys that value."},
-   "x": [{"ar": "سجل غير قابل للتعديل يقوّي.", "en": "An immutable log strengthens."},
-         {"ar": "النسخ الاحتياطي يقوّي.", "en": "Backups strengthen."},
-         {"ar": "التشفير يقوّي.", "en": "Encryption strengthens."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "الإجراء التحليلي الأكثر فائدة في مرحلة التخطيط هو:",
-         "en": "The most useful analytical procedure in the planning phase is one that:"},
-   "o": [{"ar": "يؤكد الأرقام المعروفة", "en": "Confirms known figures"},
-         {"ar": "يكشف علاقات غير متوقعة تستدعي توسيع الفحص", "en": "Reveals unexpected relationships that warrant extended testing"},
-         {"ar": "يقلل حجم العينة", "en": "Reduces sample size"},
-         {"ar": "يحل محل الفحص التفصيلي", "en": "Replaces detailed testing"}],
+   "w": {
+    "ar": "قيمة الدليل الإلكتروني في إثبات عدم التغيير. إمكانية التعديل بلا أثر تُلغي هذه القيمة.",
+    "en": "Electronic evidence is valuable for proving nothing changed. Alteration without trace destroys that value."
+   },
+   "x": [
+    {
+     "ar": "سجل غير قابل للتعديل يقوّي.",
+     "en": "An immutable log strengthens."
+    },
+    {
+     "ar": "النسخ الاحتياطي يقوّي.",
+     "en": "Backups strengthen."
+    },
+    {
+     "ar": "التشفير يقوّي.",
+     "en": "Encryption strengthens."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "الإجراء التحليلي الأكثر فائدة في مرحلة التخطيط هو:",
+    "en": "The most useful analytical procedure in the planning phase is one that:"
+   },
+   "o": [
+    {
+     "ar": "يؤكد الأرقام المعروفة",
+     "en": "Confirms known figures"
+    },
+    {
+     "ar": "يكشف علاقات غير متوقعة تستدعي توسيع الفحص",
+     "en": "Reveals unexpected relationships that warrant extended testing"
+    },
+    {
+     "ar": "يقلل حجم العينة",
+     "en": "Reduces sample size"
+    },
+    {
+     "ar": "يحل محل الفحص التفصيلي",
+     "en": "Replaces detailed testing"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "قيمة التحليل في التخطيط أنه يوجّه الانتباه إلى ما يخرج عن النمط المتوقع، فيُبنى عليه تركيز الإجراءات.",
-         "en": "Its planning value is directing attention to departures from expected patterns, which then focus the procedures."},
-   "x": [{"ar": "تأكيد المعروف قليل الفائدة.", "en": "Confirming the known adds little."},
-         {"ar": "تقليل العينة يحتاج مبررًا.", "en": "Reducing the sample needs justification."},
-         {"ar": "لا يستبدل الفحص التفصيلي.", "en": "It does not replace detailed testing."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "أي مما يلي يمثل دليلًا على «الوجود» (existence) وليس على «التقييم» (valuation)؟",
-         "en": "Which provides evidence of existence rather than valuation?"},
-   "o": [{"ar": "فاتورة شراء تُثبت تكلفة الأصل", "en": "A purchase invoice showing the asset’s cost"},
-         {"ar": "معاينة الأصل ماديًا في الموقع", "en": "Physically inspecting the asset on site"},
-         {"ar": "تقرير تقييم مستقل", "en": "An independent valuation report"},
-         {"ar": "مقارنة بسعر السوق", "en": "Comparison with market price"}],
+   "w": {
+    "ar": "قيمة التحليل في التخطيط أنه يوجّه الانتباه إلى ما يخرج عن النمط المتوقع، فيُبنى عليه تركيز الإجراءات.",
+    "en": "Its planning value is directing attention to departures from expected patterns, which then focus the procedures."
+   },
+   "x": [
+    {
+     "ar": "تأكيد المعروف قليل الفائدة.",
+     "en": "Confirming the known adds little."
+    },
+    {
+     "ar": "تقليل العينة يحتاج مبررًا.",
+     "en": "Reducing the sample needs justification."
+    },
+    {
+     "ar": "لا يستبدل الفحص التفصيلي.",
+     "en": "It does not replace detailed testing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "أي مما يلي يمثل دليلًا على «الوجود» (existence) وليس على «التقييم» (valuation)؟",
+    "en": "Which provides evidence of existence rather than valuation?"
+   },
+   "o": [
+    {
+     "ar": "فاتورة شراء تُثبت تكلفة الأصل",
+     "en": "A purchase invoice showing the asset’s cost"
+    },
+    {
+     "ar": "معاينة الأصل ماديًا في الموقع",
+     "en": "Physically inspecting the asset on site"
+    },
+    {
+     "ar": "تقرير تقييم مستقل",
+     "en": "An independent valuation report"
+    },
+    {
+     "ar": "مقارنة بسعر السوق",
+     "en": "Comparison with market price"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المعاينة تُثبت أن الأصل موجود. أما التكلفة والتقييم فيُختبران بأدلة أخرى كالفواتير وتقارير التقييم.",
-         "en": "Inspection proves the asset exists, while cost and valuation are tested by invoices and valuation reports."},
-   "x": [{"ar": "الفاتورة دليل تقييم.", "en": "An invoice supports valuation."},
-         {"ar": "تقرير التقييم دليل تقييم.", "en": "A valuation report supports valuation."},
-         {"ar": "سعر السوق دليل تقييم.", "en": "Market price supports valuation."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "عندما تُظهر المقابلة معلومة مهمة، يجب على المدقق:",
-         "en": "Where an interview yields important information, the auditor should:"},
-   "o": [{"ar": "الاعتماد عليها مباشرة", "en": "Rely on it directly"},
-         {"ar": "تأكيدها بدليل مستقل أو مستندي قبل الاعتماد", "en": "Corroborate it with independent or documentary evidence before relying"},
-         {"ar": "تجاهلها لأنها شفهية", "en": "Ignore it because it is oral"},
-         {"ar": "تسجيلها في التقرير كحقيقة", "en": "Record it in the report as fact"}],
+   "w": {
+    "ar": "المعاينة تُثبت أن الأصل موجود. أما التكلفة والتقييم فيُختبران بأدلة أخرى كالفواتير وتقارير التقييم.",
+    "en": "Inspection proves the asset exists, while cost and valuation are tested by invoices and valuation reports."
+   },
+   "x": [
+    {
+     "ar": "الفاتورة دليل تقييم.",
+     "en": "An invoice supports valuation."
+    },
+    {
+     "ar": "تقرير التقييم دليل تقييم.",
+     "en": "A valuation report supports valuation."
+    },
+    {
+     "ar": "سعر السوق دليل تقييم.",
+     "en": "Market price supports valuation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "عندما تُظهر المقابلة معلومة مهمة، يجب على المدقق:",
+    "en": "Where an interview yields important information, the auditor should:"
+   },
+   "o": [
+    {
+     "ar": "الاعتماد عليها مباشرة",
+     "en": "Rely on it directly"
+    },
+    {
+     "ar": "تأكيدها بدليل مستقل أو مستندي قبل الاعتماد",
+     "en": "Corroborate it with independent or documentary evidence before relying"
+    },
+    {
+     "ar": "تجاهلها لأنها شفهية",
+     "en": "Ignore it because it is oral"
+    },
+    {
+     "ar": "تسجيلها في التقرير كحقيقة",
+     "en": "Record it in the report as fact"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المقابلة مصدر للتوجيه لا للاستنتاج. المعلومة الجوهرية تحتاج تأكيدًا لأن الشهادة الشفهية قابلة للخطأ والنسيان.",
-         "en": "An interview directs, it does not conclude. Material information needs corroboration because oral testimony is fallible."},
-   "x": [{"ar": "الاعتماد المباشر ضعيف.", "en": "Direct reliance is weak."},
-         {"ar": "التجاهل يُفقد مصدرًا مفيدًا.", "en": "Ignoring loses a useful lead."},
-         {"ar": "التقرير يحتاج دليلًا لا رواية.", "en": "A report needs evidence, not narrative."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "أي مما يلي يُعد خطرًا خاصًا عند الاعتماد على مستندات مصورة (scanned)؟",
-         "en": "Which is a particular risk when relying on scanned documents?"},
-   "o": [{"ar": "صعوبة القراءة", "en": "Difficulty reading them"},
-         {"ar": "احتمال التعديل أو التزوير بلا أثر أصلي يمكن التحقق منه", "en": "Possible alteration or forgery with no verifiable original"},
-         {"ar": "كبر حجم الملف", "en": "Large file size"},
-         {"ar": "الحاجة إلى طابعة", "en": "Need for a printer"}],
+   "w": {
+    "ar": "المقابلة مصدر للتوجيه لا للاستنتاج. المعلومة الجوهرية تحتاج تأكيدًا لأن الشهادة الشفهية قابلة للخطأ والنسيان.",
+    "en": "An interview directs, it does not conclude. Material information needs corroboration because oral testimony is fallible."
+   },
+   "x": [
+    {
+     "ar": "الاعتماد المباشر ضعيف.",
+     "en": "Direct reliance is weak."
+    },
+    {
+     "ar": "التجاهل يُفقد مصدرًا مفيدًا.",
+     "en": "Ignoring loses a useful lead."
+    },
+    {
+     "ar": "التقرير يحتاج دليلًا لا رواية.",
+     "en": "A report needs evidence, not narrative."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد خطرًا خاصًا عند الاعتماد على مستندات مصورة (scanned)؟",
+    "en": "Which is a particular risk when relying on scanned documents?"
+   },
+   "o": [
+    {
+     "ar": "صعوبة القراءة",
+     "en": "Difficulty reading them"
+    },
+    {
+     "ar": "احتمال التعديل أو التزوير بلا أثر أصلي يمكن التحقق منه",
+     "en": "Possible alteration or forgery with no verifiable original"
+    },
+    {
+     "ar": "كبر حجم الملف",
+     "en": "Large file size"
+    },
+    {
+     "ar": "الحاجة إلى طابعة",
+     "en": "Need for a printer"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الصورة تفقد خصائص الأصل المادي، فيلزم التحقق من المصدر أو مطابقة النسخة بالأصل عند الجوهرية.",
-         "en": "A scan loses physical characteristics, so source verification or matching to the original is needed where material."},
-   "x": [{"ar": "القراءة ليست الخطر الجوهري.", "en": "Readability is not the core risk."},
-         {"ar": "حجم الملف مسألة تقنية.", "en": "File size is technical."},
-         {"ar": "الطابعة غير ذات صلة.", "en": "A printer is irrelevant."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "أي مما يلي يُعد دليلًا على «الحقوق والالتزامات»؟",
-         "en": "Which provides evidence on rights and obligations?"},
-   "o": [{"ar": "معاينة الأصل في المخزن", "en": "Inspecting the asset in the warehouse"},
-         {"ar": "عقد ملكية أو سند ملكية مسجل باسم المنشأة", "en": "A title deed or ownership contract registered in the entity’s name"},
-         {"ar": "مقارنة التكلفة بالميزانية", "en": "Comparing cost with budget"},
-         {"ar": "إفادة أمين المخزن", "en": "The storekeeper’s statement"}],
+   "w": {
+    "ar": "الصورة تفقد خصائص الأصل المادي، فيلزم التحقق من المصدر أو مطابقة النسخة بالأصل عند الجوهرية.",
+    "en": "A scan loses physical characteristics, so source verification or matching to the original is needed where material."
+   },
+   "x": [
+    {
+     "ar": "القراءة ليست الخطر الجوهري.",
+     "en": "Readability is not the core risk."
+    },
+    {
+     "ar": "حجم الملف مسألة تقنية.",
+     "en": "File size is technical."
+    },
+    {
+     "ar": "الطابعة غير ذات صلة.",
+     "en": "A printer is irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد دليلًا على «الحقوق والالتزامات»؟",
+    "en": "Which provides evidence on rights and obligations?"
+   },
+   "o": [
+    {
+     "ar": "معاينة الأصل في المخزن",
+     "en": "Inspecting the asset in the warehouse"
+    },
+    {
+     "ar": "عقد ملكية أو سند ملكية مسجل باسم المنشأة",
+     "en": "A title deed or ownership contract registered in the entity’s name"
+    },
+    {
+     "ar": "مقارنة التكلفة بالميزانية",
+     "en": "Comparing cost with budget"
+    },
+    {
+     "ar": "إفادة أمين المخزن",
+     "en": "The storekeeper’s statement"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الحقوق تُثبت بوثيقة ملكية أو عقد. المعاينة تُثبت الوجود، وإفادة الأمين دليل ضعيف على الملكية.",
-         "en": "Rights are proven by title or contract. Inspection proves existence, and a storekeeper’s statement is weak evidence of ownership."},
-   "x": [{"ar": "المعاينة للوجود.", "en": "Inspection is existence."},
-         {"ar": "المقارنة بالميزانية تحليلية.", "en": "Budget comparison is analytical."},
-         {"ar": "إفادة الأمين ضعيفة للملكية.", "en": "A statement is weak for ownership."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "ما المقصود بـ«إجراءات بديلة» في سياق التأكيدات؟",
-         "en": "What are alternative procedures in the context of confirmations?"},
-   "o": [{"ar": "إعادة إرسال نفس الطلب فقط", "en": "Resending the same request only"},
-         {"ar": "إجراءات أخرى تعطي دليلًا على نفس التأكيد عند تعذر التأكيد", "en": "Other procedures giving evidence on the same assertion where confirmation is not possible"},
-         {"ar": "تخفيض العينة", "en": "Reducing the sample"},
-         {"ar": "استخدام رأي الإدارة", "en": "Using management’s view"}],
+   "w": {
+    "ar": "الحقوق تُثبت بوثيقة ملكية أو عقد. المعاينة تُثبت الوجود، وإفادة الأمين دليل ضعيف على الملكية.",
+    "en": "Rights are proven by title or contract. Inspection proves existence, and a storekeeper’s statement is weak evidence of ownership."
+   },
+   "x": [
+    {
+     "ar": "المعاينة للوجود.",
+     "en": "Inspection is existence."
+    },
+    {
+     "ar": "المقارنة بالميزانية تحليلية.",
+     "en": "Budget comparison is analytical."
+    },
+    {
+     "ar": "إفادة الأمين ضعيفة للملكية.",
+     "en": "A statement is weak for ownership."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "ما المقصود بـ«إجراءات بديلة» في سياق التأكيدات؟",
+    "en": "What are alternative procedures in the context of confirmations?"
+   },
+   "o": [
+    {
+     "ar": "إعادة إرسال نفس الطلب فقط",
+     "en": "Resending the same request only"
+    },
+    {
+     "ar": "إجراءات أخرى تعطي دليلًا على نفس التأكيد عند تعذر التأكيد",
+     "en": "Other procedures giving evidence on the same assertion where confirmation is not possible"
+    },
+    {
+     "ar": "تخفيض العينة",
+     "en": "Reducing the sample"
+    },
+    {
+     "ar": "استخدام رأي الإدارة",
+     "en": "Using management’s view"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الإجراءات البديلة تُنتج دليلًا بديلًا على التأكيد المطلوب، مثل فحص الدفعات اللاحقة أو مستندات الشحن.",
-         "en": "Alternative procedures produce substitute evidence on the assertion, such as subsequent payments or shipping documents."},
-   "x": [{"ar": "إعادة الإرسال ليست إجراءً بديلًا.", "en": "Resending is not an alternative."},
-         {"ar": "تخفيض العينة يزيد الخطر.", "en": "Reducing the sample raises risk."},
-         {"ar": "رأي الإدارة ليس دليلًا.", "en": "Management’s view is not evidence."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "أي مما يلي يقلل خطر أن تكون المستندات المقدمة منتقاة بشكل مضلل؟",
-         "en": "Which reduces the risk that documents provided are misleadingly selected?"},
-   "o": [{"ar": "الاعتماد على ما تقدمه الإدارة", "en": "Relying on what management provides"},
-         {"ar": "اختيار العينة من المصدر الكامل مباشرة بواسطة المدقق", "en": "Selecting the sample from the complete source directly by the auditor"},
-         {"ar": "زيادة عدد المقابلات", "en": "More interviews"},
-         {"ar": "تأجيل الفحص", "en": "Postponing the test"}],
+   "w": {
+    "ar": "الإجراءات البديلة تُنتج دليلًا بديلًا على التأكيد المطلوب، مثل فحص الدفعات اللاحقة أو مستندات الشحن.",
+    "en": "Alternative procedures produce substitute evidence on the assertion, such as subsequent payments or shipping documents."
+   },
+   "x": [
+    {
+     "ar": "إعادة الإرسال ليست إجراءً بديلًا.",
+     "en": "Resending is not an alternative."
+    },
+    {
+     "ar": "تخفيض العينة يزيد الخطر.",
+     "en": "Reducing the sample raises risk."
+    },
+    {
+     "ar": "رأي الإدارة ليس دليلًا.",
+     "en": "Management’s view is not evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "أي مما يلي يقلل خطر أن تكون المستندات المقدمة منتقاة بشكل مضلل؟",
+    "en": "Which reduces the risk that documents provided are misleadingly selected?"
+   },
+   "o": [
+    {
+     "ar": "الاعتماد على ما تقدمه الإدارة",
+     "en": "Relying on what management provides"
+    },
+    {
+     "ar": "اختيار العينة من المصدر الكامل مباشرة بواسطة المدقق",
+     "en": "Selecting the sample from the complete source directly by the auditor"
+    },
+    {
+     "ar": "زيادة عدد المقابلات",
+     "en": "More interviews"
+    },
+    {
+     "ar": "تأجيل الفحص",
+     "en": "Postponing the test"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "خطر الانتقاء يُدار بأن يختار المدقق من المصدر الكامل لا من قائمة أعدتها الإدارة، مع اختبار اكتمال المصدر.",
-         "en": "Selection risk is managed by the auditor choosing from the complete source rather than a management-prepared list, with the source’s completeness tested."},
-   "x": [{"ar": "الاعتماد على اختيار الإدارة يزيد الخطر.", "en": "Management selection increases risk."},
-         {"ar": "المقابلات لا تعالج الانتقاء.", "en": "Interviews do not address selection."},
-         {"ar": "التأجيل لا يعالج الخطر.", "en": "Delay does not address it."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "ما الذي يجب أن يفعله المدقق قبل الاعتماد على تقرير أعدّه طرف آخر داخل المنشأة؟",
-         "en": "What should the auditor do before relying on a report prepared by another party inside the entity?"},
-   "o": [{"ar": "قراءة التقرير فقط", "en": "Just read the report"},
-         {"ar": "اختبار دقة التقرير واكتمال مصدره والضوابط على إعداده", "en": "Test the report’s accuracy, the completeness of its source and the controls over its preparation"},
-         {"ar": "سؤال معدّه إن كان واثقًا", "en": "Ask the preparer whether they are confident"},
-         {"ar": "مقارنته بتقرير سابق", "en": "Compare it with an earlier report"}],
+   "w": {
+    "ar": "خطر الانتقاء يُدار بأن يختار المدقق من المصدر الكامل لا من قائمة أعدتها الإدارة، مع اختبار اكتمال المصدر.",
+    "en": "Selection risk is managed by the auditor choosing from the complete source rather than a management-prepared list, with the source’s completeness tested."
+   },
+   "x": [
+    {
+     "ar": "الاعتماد على اختيار الإدارة يزيد الخطر.",
+     "en": "Management selection increases risk."
+    },
+    {
+     "ar": "المقابلات لا تعالج الانتقاء.",
+     "en": "Interviews do not address selection."
+    },
+    {
+     "ar": "التأجيل لا يعالج الخطر.",
+     "en": "Delay does not address it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المدقق قبل الاعتماد على تقرير أعدّه طرف آخر داخل المنشأة؟",
+    "en": "What should the auditor do before relying on a report prepared by another party inside the entity?"
+   },
+   "o": [
+    {
+     "ar": "قراءة التقرير فقط",
+     "en": "Just read the report"
+    },
+    {
+     "ar": "اختبار دقة التقرير واكتمال مصدره والضوابط على إعداده",
+     "en": "Test the report’s accuracy, the completeness of its source and the controls over its preparation"
+    },
+    {
+     "ar": "سؤال معدّه إن كان واثقًا",
+     "en": "Ask the preparer whether they are confident"
+    },
+    {
+     "ar": "مقارنته بتقرير سابق",
+     "en": "Compare it with an earlier report"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التقرير وسيط لا دليل. يُختبر بإعادة الحساب أو المطابقة واختبار اكتمال البيانات والضوابط على الإعداد.",
-         "en": "A report is an intermediary, not evidence. It is tested by recomputation or reconciliation and by testing data completeness and preparation controls."},
-   "x": [{"ar": "القراءة وحدها لا تكفي.", "en": "Reading alone is insufficient."},
-         {"ar": "الثقة الشخصية ليست دليلًا.", "en": "Confidence is not evidence."},
-         {"ar": "المقارنة لا تُثبت الدقة.", "en": "Comparison does not prove accuracy."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "أي مما يلي يمثل تأكيدًا إيجابيًا (positive confirmation)؟",
-         "en": "Which is a positive confirmation?"},
-   "o": [{"ar": "طلب رد فقط عند وجود اختلاف", "en": "A request to reply only if there is a difference"},
-         {"ar": "طلب رد في كل الأحوال بالموافقة أو الاعتراض", "en": "A request to reply in all cases, agreeing or disagreeing"},
-         {"ar": "اتصال هاتفي غير موثق", "en": "An undocumented phone call"},
-         {"ar": "فحص مستندات لاحقة", "en": "Inspecting subsequent documents"}],
+   "w": {
+    "ar": "التقرير وسيط لا دليل. يُختبر بإعادة الحساب أو المطابقة واختبار اكتمال البيانات والضوابط على الإعداد.",
+    "en": "A report is an intermediary, not evidence. It is tested by recomputation or reconciliation and by testing data completeness and preparation controls."
+   },
+   "x": [
+    {
+     "ar": "القراءة وحدها لا تكفي.",
+     "en": "Reading alone is insufficient."
+    },
+    {
+     "ar": "الثقة الشخصية ليست دليلًا.",
+     "en": "Confidence is not evidence."
+    },
+    {
+     "ar": "المقارنة لا تُثبت الدقة.",
+     "en": "Comparison does not prove accuracy."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "أي مما يلي يمثل تأكيدًا إيجابيًا (positive confirmation)؟",
+    "en": "Which is a positive confirmation?"
+   },
+   "o": [
+    {
+     "ar": "طلب رد فقط عند وجود اختلاف",
+     "en": "A request to reply only if there is a difference"
+    },
+    {
+     "ar": "طلب رد في كل الأحوال بالموافقة أو الاعتراض",
+     "en": "A request to reply in all cases, agreeing or disagreeing"
+    },
+    {
+     "ar": "اتصال هاتفي غير موثق",
+     "en": "An undocumented phone call"
+    },
+    {
+     "ar": "فحص مستندات لاحقة",
+     "en": "Inspecting subsequent documents"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التأكيد الإيجابي يطلب ردًا دائمًا، وهو أقوى من السلبي الذي يعتمد على عدم الرد كدليل، وهو أضعف.",
-         "en": "A positive confirmation always requests a reply and is stronger than a negative one, which treats silence as evidence."},
-   "x": [{"ar": "الرد عند الاختلاف فقط هو السلبي.", "en": "Reply only on difference is negative."},
-         {"ar": "الاتصال غير الموثق ضعيف.", "en": "An undocumented call is weak."},
-         {"ar": "فحص المستندات إجراء بديل.", "en": "Document inspection is an alternative procedure."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "أي مما يلي يُعد دليلًا على «الاكتمال» (completeness) في الالتزامات؟",
-         "en": "Which provides evidence on completeness of liabilities?"},
-   "o": [{"ar": "فحص الفواتير المسجلة", "en": "Inspecting recorded invoices"},
-         {"ar": "فحص المدفوعات اللاحقة وتأكيدات الموردين والبحث عن التزامات غير مسجلة", "en": "Examining subsequent payments, supplier confirmations and searching for unrecorded liabilities"},
-         {"ar": "مراجعة أرصدة الأصول", "en": "Reviewing asset balances"},
-         {"ar": "مقابلة أمين الصندوق", "en": "Interviewing the cashier"}],
+   "w": {
+    "ar": "التأكيد الإيجابي يطلب ردًا دائمًا، وهو أقوى من السلبي الذي يعتمد على عدم الرد كدليل، وهو أضعف.",
+    "en": "A positive confirmation always requests a reply and is stronger than a negative one, which treats silence as evidence."
+   },
+   "x": [
+    {
+     "ar": "الرد عند الاختلاف فقط هو السلبي.",
+     "en": "Reply only on difference is negative."
+    },
+    {
+     "ar": "الاتصال غير الموثق ضعيف.",
+     "en": "An undocumented call is weak."
+    },
+    {
+     "ar": "فحص المستندات إجراء بديل.",
+     "en": "Document inspection is an alternative procedure."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد دليلًا على «الاكتمال» (completeness) في الالتزامات؟",
+    "en": "Which provides evidence on completeness of liabilities?"
+   },
+   "o": [
+    {
+     "ar": "فحص الفواتير المسجلة",
+     "en": "Inspecting recorded invoices"
+    },
+    {
+     "ar": "فحص المدفوعات اللاحقة وتأكيدات الموردين والبحث عن التزامات غير مسجلة",
+     "en": "Examining subsequent payments, supplier confirmations and searching for unrecorded liabilities"
+    },
+    {
+     "ar": "مراجعة أرصدة الأصول",
+     "en": "Reviewing asset balances"
+    },
+    {
+     "ar": "مقابلة أمين الصندوق",
+     "en": "Interviewing the cashier"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "خطر الالتزامات هو الإغفال لا الإثبات. لذلك يُختبر الاكتمال بالبحث عن غير المسجل: مدفوعات لاحقة وتأكيدات ومستندات لم تُقيَّد.",
-         "en": "The liability risk is omission, not existence, so completeness is tested by searching for the unrecorded: later payments, confirmations and unmatched documents."},
-   "x": [{"ar": "المسجل يُثبت الوجود لا الاكتمال.", "en": "Recorded items prove existence, not completeness."},
-         {"ar": "أرصدة الأصول اتجاه آخر.", "en": "Asset balances are the other direction."},
-         {"ar": "المقابلة لا تكشف الإغفال.", "en": "An interview does not reveal omission."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "ما الشرط اللازم قبل استخدام عينات إحصائية في اختبار الضوابط؟",
-         "en": "What is required before using statistical sampling in control testing?"},
-   "o": [{"ar": "موافقة الإدارة على النتيجة", "en": "Management’s agreement with the result"},
-         {"ar": "وجود مجتمع كامل محدد وتعريف واضح للانحراف", "en": "A defined complete population and a clear definition of deviation"},
-         {"ar": "أن يكون المجتمع صغيرًا", "en": "A small population"},
-         {"ar": "أن يكون الاختبار يدويًا", "en": "A manual test"}],
+   "w": {
+    "ar": "خطر الالتزامات هو الإغفال لا الإثبات. لذلك يُختبر الاكتمال بالبحث عن غير المسجل: مدفوعات لاحقة وتأكيدات ومستندات لم تُقيَّد.",
+    "en": "The liability risk is omission, not existence, so completeness is tested by searching for the unrecorded: later payments, confirmations and unmatched documents."
+   },
+   "x": [
+    {
+     "ar": "المسجل يُثبت الوجود لا الاكتمال.",
+     "en": "Recorded items prove existence, not completeness."
+    },
+    {
+     "ar": "أرصدة الأصول اتجاه آخر.",
+     "en": "Asset balances are the other direction."
+    },
+    {
+     "ar": "المقابلة لا تكشف الإغفال.",
+     "en": "An interview does not reveal omission."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "ما الشرط اللازم قبل استخدام عينات إحصائية في اختبار الضوابط؟",
+    "en": "What is required before using statistical sampling in control testing?"
+   },
+   "o": [
+    {
+     "ar": "موافقة الإدارة على النتيجة",
+     "en": "Management’s agreement with the result"
+    },
+    {
+     "ar": "وجود مجتمع كامل محدد وتعريف واضح للانحراف",
+     "en": "A defined complete population and a clear definition of deviation"
+    },
+    {
+     "ar": "أن يكون المجتمع صغيرًا",
+     "en": "A small population"
+    },
+    {
+     "ar": "أن يكون الاختبار يدويًا",
+     "en": "A manual test"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "العينة الإحصائية تحتاج مجتمعًا محددًا كاملاً وتعريفًا للانحراف، وإلا فاحتمال الاستدلال غير معروف ولا يمكن تعميم النتيجة.",
-         "en": "Statistical sampling needs a defined complete population and a deviation definition, otherwise the inference is unknown and cannot be generalised."},
-   "x": [{"ar": "موافقة الإدارة ليست شرطًا.", "en": "Management agreement is not required."},
-         {"ar": "الحجم الصغير يقيّد الإحصاء.", "en": "A small population limits statistics."},
-         {"ar": "اليدوي أو الآلي لا يغيّر الشرط.", "en": "Manual or automated does not change it."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "أي مما يلي يُعد مثالًا على دليل غير كافٍ لاستنتاج جوهري؟",
-         "en": "Which is an example of insufficient evidence for a material conclusion?"},
-   "o": [{"ar": "تأكيدات خارجية لعينة عشوائية موثقة", "en": "Documented external confirmations from a random sample"},
-         {"ar": "مقابلة واحدة مع موظف واحد بلا مستندات", "en": "One interview with one employee and no documents"},
-         {"ar": "فحص كل المستندات الداعمة لعينة كبيرة", "en": "Inspecting all supporting documents for a large sample"},
-         {"ar": "مطابقة الحسابات مع الأطراف الخارجية", "en": "Reconciling accounts with external parties"}],
+   "w": {
+    "ar": "العينة الإحصائية تحتاج مجتمعًا محددًا كاملاً وتعريفًا للانحراف، وإلا فاحتمال الاستدلال غير معروف ولا يمكن تعميم النتيجة.",
+    "en": "Statistical sampling needs a defined complete population and a deviation definition, otherwise the inference is unknown and cannot be generalised."
+   },
+   "x": [
+    {
+     "ar": "موافقة الإدارة ليست شرطًا.",
+     "en": "Management agreement is not required."
+    },
+    {
+     "ar": "الحجم الصغير يقيّد الإحصاء.",
+     "en": "A small population limits statistics."
+    },
+    {
+     "ar": "اليدوي أو الآلي لا يغيّر الشرط.",
+     "en": "Manual or automated does not change it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مثالًا على دليل غير كافٍ لاستنتاج جوهري؟",
+    "en": "Which is an example of insufficient evidence for a material conclusion?"
+   },
+   "o": [
+    {
+     "ar": "تأكيدات خارجية لعينة عشوائية موثقة",
+     "en": "Documented external confirmations from a random sample"
+    },
+    {
+     "ar": "مقابلة واحدة مع موظف واحد بلا مستندات",
+     "en": "One interview with one employee and no documents"
+    },
+    {
+     "ar": "فحص كل المستندات الداعمة لعينة كبيرة",
+     "en": "Inspecting all supporting documents for a large sample"
+    },
+    {
+     "ar": "مطابقة الحسابات مع الأطراف الخارجية",
+     "en": "Reconciling accounts with external parties"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "مقابلة فردية بلا دليل مستندي لا تكفي لاستنتاج جوهري، لأنها عرضة للخطأ ولا تمثل المجتمع.",
-         "en": "A single interview without documentary evidence cannot support a material conclusion, because it is error-prone and not representative."},
-   "x": [{"ar": "التأكيدات الموثقة دليل قوي.", "en": "Documented confirmations are strong."},
-         {"ar": "فحص عينة كبيرة دليل كافٍ.", "en": "A large inspected sample is sufficient."},
-         {"ar": "المطابقة الخارجية دليل قوي.", "en": "External reconciliation is strong."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-06",
-   "d": {"ar": "إجراءات الأدلة: التأكيدات والجرد والفحص", "en": "Evidence procedures: confirmations, observation and inspection"},
-   "q": {"ar": "ما الغرض من توثيق إجراءات جمع الأدلة؟",
-         "en": "What is the purpose of documenting evidence-gathering procedures?"},
-   "o": [{"ar": "إثبات عدد ساعات العمل", "en": "Prove hours worked"},
-         {"ar": "تمكين مدقق آخر من فهم ما فُعل والوصول للاستنتاج نفسه", "en": "Enable another auditor to understand what was done and reach the same conclusion"},
-         {"ar": "حماية المدقق من المسؤولية فقط", "en": "Protect the auditor from liability only"},
-         {"ar": "إرضاء الإدارة", "en": "Satisfy management"}],
+   "w": {
+    "ar": "مقابلة فردية بلا دليل مستندي لا تكفي لاستنتاج جوهري، لأنها عرضة للخطأ ولا تمثل المجتمع.",
+    "en": "A single interview without documentary evidence cannot support a material conclusion, because it is error-prone and not representative."
+   },
+   "x": [
+    {
+     "ar": "التأكيدات الموثقة دليل قوي.",
+     "en": "Documented confirmations are strong."
+    },
+    {
+     "ar": "فحص عينة كبيرة دليل كافٍ.",
+     "en": "A large inspected sample is sufficient."
+    },
+    {
+     "ar": "المطابقة الخارجية دليل قوي.",
+     "en": "External reconciliation is strong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "ما الغرض من توثيق إجراءات جمع الأدلة؟",
+    "en": "What is the purpose of documenting evidence-gathering procedures?"
+   },
+   "o": [
+    {
+     "ar": "إثبات عدد ساعات العمل",
+     "en": "Prove hours worked"
+    },
+    {
+     "ar": "تمكين مدقق آخر من فهم ما فُعل والوصول للاستنتاج نفسه",
+     "en": "Enable another auditor to understand what was done and reach the same conclusion"
+    },
+    {
+     "ar": "حماية المدقق من المسؤولية فقط",
+     "en": "Protect the auditor from liability only"
+    },
+    {
+     "ar": "إرضاء الإدارة",
+     "en": "Satisfy management"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التوثيق شرط للمراجعة والاتساق. ملف لا يفهمه غيره لا يمكن مراجعته ولا الاعتماد عليه.",
-         "en": "Documentation is a condition of review and consistency. A file others cannot follow cannot be reviewed or relied on."},
-   "x": [{"ar": "الساعات ليست الغرض.", "en": "Hours are not the aim."},
-         {"ar": "الحماية نتيجة لا غرض.", "en": "Protection is a by-product."},
-         {"ar": "الإدارة ليست معيار التوثيق.", "en": "Management is not the documentation standard."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"}
+   "w": {
+    "ar": "التوثيق شرط للمراجعة والاتساق. ملف لا يفهمه غيره لا يمكن مراجعته ولا الاعتماد عليه.",
+    "en": "Documentation is a condition of review and consistency. A file others cannot follow cannot be reviewed or relied on."
+   },
+   "x": [
+    {
+     "ar": "الساعات ليست الغرض.",
+     "en": "Hours are not the aim."
+    },
+    {
+     "ar": "الحماية نتيجة لا غرض.",
+     "en": "Protection is a by-product."
+    },
+    {
+     "ar": "الإدارة ليست معيار التوثيق.",
+     "en": "Management is not the documentation standard."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "أي مما يلي يزيد خطر أن يكون الجرد المادي غير دقيق؟",
+    "en": "Which increases the risk that a physical count is inaccurate?"
+   },
+   "o": [
+    {
+     "ar": "تعليمات عدّ مكتوبة مسبقًا",
+     "en": "Written count instructions issued in advance"
+    },
+    {
+     "ar": "حركة أصناف مستمرة أثناء العدّ بلا ضابط قطع",
+     "en": "Continuous movement of items during the count with no cut-off control"
+    },
+    {
+     "ar": "فريق عدّ مدرب",
+     "en": "A trained counting team"
+    },
+    {
+     "ar": "عدّ مزدوج لعينة",
+     "en": "Double counting of a sample"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "بلا ضابط قطع، قد تُحسب الأصناف مرتين أو تُغفل، فيصبح رقم الجرد غير موثوق بغض النظر عن دقة الفريق.",
+    "en": "Without a cut-off control, items may be counted twice or missed, making the count unreliable regardless of team accuracy."
+   },
+   "x": [
+    {
+     "ar": "التعليمات تقلل الخطر.",
+     "en": "Instructions reduce risk."
+    },
+    {
+     "ar": "التدريب يقلل الخطر.",
+     "en": "Training reduces risk."
+    },
+    {
+     "ar": "العدّ المزدوج يقلل الخطر.",
+     "en": "Double counting reduces risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-06",
+   "d": {
+    "ar": "إجراءات الأدلة: التأكيدات والجرد والفحص",
+    "en": "Evidence procedures: confirmations, observation and inspection"
+   },
+   "q": {
+    "ar": "أفضل تفسير لكون الدليل من داخل المنشأة أضعف من دليل خارجي هو:",
+    "en": "The best reason internal evidence is weaker than external evidence is:"
+   },
+   "o": [
+    {
+     "ar": "لأنه أرخص",
+     "en": "It is cheaper"
+    },
+    {
+     "ar": "لأن من أعدّه قد يكون له مصلحة في النتيجة",
+     "en": "Its preparer may have an interest in the outcome"
+    },
+    {
+     "ar": "لأنه إلكتروني",
+     "en": "It is electronic"
+    },
+    {
+     "ar": "لأنه غير مكتوب",
+     "en": "It is unwritten"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الموثوقية تُقاس بمدى استقلال المصدر عن الموضوع، لا بالتكلفة أو الشكل. المصدر الداخلي قد يكون متحيّزًا بغير قصد.",
+    "en": "Reliability follows the source’s independence from the subject matter, not cost or form. An internal source may be unintentionally biased."
+   },
+   "x": [
+    {
+     "ar": "التكلفة ليست معيار موثوقية.",
+     "en": "Cost is not a reliability criterion."
+    },
+    {
+     "ar": "الشكل الإلكتروني ليس السبب.",
+     "en": "Electronic form is not the reason."
+    },
+    {
+     "ar": "عدم الكتابة يخص نوعًا واحدًا.",
+     "en": "Being unwritten applies only to one type."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }

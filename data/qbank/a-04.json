@@ -1,361 +1,1237 @@
 {
  "topic": "a-04",
  "questions": [
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "ما الهدف الأساسي من الرقابة الداخلية؟",
-         "en": "What is the primary objective of internal control?"},
-   "o": [{"ar": "ضمان عدم وجود أخطاء", "en": "Guarantee that no errors exist"},
-         {"ar": "تقديم تأكيد معقول بتحقيق الأهداف التشغيلية والتقارير والامتثال", "en": "Provide reasonable assurance over operating, reporting and compliance objectives"},
-         {"ar": "زيادة عدد الموافقات", "en": "Increase the number of approvals"},
-         {"ar": "تقليل عدد الموظفين", "en": "Reduce headcount"}],
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "ما الهدف الأساسي من الرقابة الداخلية؟",
+    "en": "What is the primary objective of internal control?"
+   },
+   "o": [
+    {
+     "ar": "ضمان عدم وجود أخطاء",
+     "en": "Guarantee that no errors exist"
+    },
+    {
+     "ar": "تقديم تأكيد معقول بتحقيق الأهداف التشغيلية والتقارير والامتثال",
+     "en": "Provide reasonable assurance over operating, reporting and compliance objectives"
+    },
+    {
+     "ar": "زيادة عدد الموافقات",
+     "en": "Increase the number of approvals"
+    },
+    {
+     "ar": "تقليل عدد الموظفين",
+     "en": "Reduce headcount"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الرقابة تعطي تأكيدًا معقولًا لا مطلقًا، وتغطي التشغيل والتقارير والامتثال. الضمان المطلق غير ممكن بسبب القيود المتأصلة.",
-         "en": "Control gives reasonable, not absolute, assurance and covers operations, reporting and compliance. Absolute assurance is impossible because of inherent limitations."},
-   "x": [{"ar": "الضمان المطلق غير قابل للتحقق.", "en": "Absolute assurance is not attainable."},
-         {"ar": "كثرة الموافقات قد تعيق لا تحمي.", "en": "More approvals can obstruct rather than protect."},
-         {"ar": "تقليل الموظفين هدف إداري لا رقابي.", "en": "Headcount reduction is a management aim."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي يُعد قيدًا متأصلًا على فعالية الرقابة الداخلية؟",
-         "en": "Which is an inherent limitation of internal control?"},
-   "o": [{"ar": "عدم كفاية التدريب", "en": "Insufficient training"},
-         {"ar": "تواطؤ الموظفين أو تجاوز الإدارة للضوابط", "en": "Collusion among staff or management override of controls"},
-         {"ar": "قِصَر وقت المراجعة", "en": "A short audit timetable"},
-         {"ar": "كثرة الفروع", "en": "Many branches"}],
+   "w": {
+    "ar": "الرقابة تعطي تأكيدًا معقولًا لا مطلقًا، وتغطي التشغيل والتقارير والامتثال. الضمان المطلق غير ممكن بسبب القيود المتأصلة.",
+    "en": "Control gives reasonable, not absolute, assurance and covers operations, reporting and compliance. Absolute assurance is impossible because of inherent limitations."
+   },
+   "x": [
+    {
+     "ar": "الضمان المطلق غير قابل للتحقق.",
+     "en": "Absolute assurance is not attainable."
+    },
+    {
+     "ar": "كثرة الموافقات قد تعيق لا تحمي.",
+     "en": "More approvals can obstruct rather than protect."
+    },
+    {
+     "ar": "تقليل الموظفين هدف إداري لا رقابي.",
+     "en": "Headcount reduction is a management aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد قيدًا متأصلًا على فعالية الرقابة الداخلية؟",
+    "en": "Which is an inherent limitation of internal control?"
+   },
+   "o": [
+    {
+     "ar": "عدم كفاية التدريب",
+     "en": "Insufficient training"
+    },
+    {
+     "ar": "تواطؤ الموظفين أو تجاوز الإدارة للضوابط",
+     "en": "Collusion among staff or management override of controls"
+    },
+    {
+     "ar": "قِصَر وقت المراجعة",
+     "en": "A short audit timetable"
+    },
+    {
+     "ar": "كثرة الفروع",
+     "en": "Many branches"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التواطؤ وتجاوز الإدارة من القيود المتأصلة التي لا تُحل بالتصميم. نقص التدريب وقِصَر الوقت أخطاء قابلة للمعالجة.",
-         "en": "Collusion and management override are inherent limits that design cannot remove. Training gaps and short timetables are fixable failures."},
-   "x": [{"ar": "التدريب قابل للمعالجة.", "en": "Training is fixable."},
-         {"ar": "وقت المراجعة ليس قيدًا على الضابط.", "en": "Audit timing is not a control limitation."},
-         {"ar": "الفروع مسألة تعقيد لا قيد متأصل.", "en": "Branches are complexity, not an inherent limit."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي ضابط وقائي (preventive) وليس كاشفًا (detective)؟",
-         "en": "Which is a preventive control rather than a detective one?"},
-   "o": [{"ar": "مراجعة تقرير الاستثناءات الشهري", "en": "Reviewing the monthly exception report"},
-         {"ar": "منع إدخال أمر شراء يتجاوز حد الصلاحية", "en": "Blocking a purchase order above the authorisation limit"},
-         {"ar": "جرد المخزون السنوي", "en": "An annual inventory count"},
-         {"ar": "مطابقة الحساب البنكي", "en": "A bank reconciliation"}],
+   "w": {
+    "ar": "التواطؤ وتجاوز الإدارة من القيود المتأصلة التي لا تُحل بالتصميم. نقص التدريب وقِصَر الوقت أخطاء قابلة للمعالجة.",
+    "en": "Collusion and management override are inherent limits that design cannot remove. Training gaps and short timetables are fixable failures."
+   },
+   "x": [
+    {
+     "ar": "التدريب قابل للمعالجة.",
+     "en": "Training is fixable."
+    },
+    {
+     "ar": "وقت المراجعة ليس قيدًا على الضابط.",
+     "en": "Audit timing is not a control limitation."
+    },
+    {
+     "ar": "الفروع مسألة تعقيد لا قيد متأصل.",
+     "en": "Branches are complexity, not an inherent limit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي ضابط وقائي (preventive) وليس كاشفًا (detective)؟",
+    "en": "Which is a preventive control rather than a detective one?"
+   },
+   "o": [
+    {
+     "ar": "مراجعة تقرير الاستثناءات الشهري",
+     "en": "Reviewing the monthly exception report"
+    },
+    {
+     "ar": "منع إدخال أمر شراء يتجاوز حد الصلاحية",
+     "en": "Blocking a purchase order above the authorisation limit"
+    },
+    {
+     "ar": "جرد المخزون السنوي",
+     "en": "An annual inventory count"
+    },
+    {
+     "ar": "مطابقة الحساب البنكي",
+     "en": "A bank reconciliation"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الضابط الوقائي يمنع الخطأ قبل وقوعه (منع الإدخال)، والكاشف يكتشفه بعد الوقوع (جرد، مطابقة، تقرير استثناءات).",
-         "en": "A preventive control stops the error before it happens, while a detective control finds it afterwards: count, reconciliation, exception report."},
-   "x": [{"ar": "تقرير الاستثناءات كاشف.", "en": "An exception report is detective."},
-         {"ar": "الجرد كاشف.", "en": "A count is detective."},
-         {"ar": "المطابقة كاشفة.", "en": "Reconciliation is detective."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "إذا قرر المدقق أن مخاطر الرقابة منخفضة، فإن ذلك يعني:",
-         "en": "If the auditor concludes that control risk is low, this means:"},
-   "o": [{"ar": "لا حاجة لأي إجراءات إضافية", "en": "No further procedures are needed"},
-         {"ar": "يمكن الاعتماد على الضوابط بعد اختبارها، فتقل الحاجة إلى إجراءات جوهرية لكن لا تُلغى", "en": "Controls can be relied on after testing, reducing but not eliminating substantive procedures"},
-         {"ar": "الخطر الكامن صفر", "en": "Inherent risk is zero"},
-         {"ar": "لا حاجة لاختبار الضوابط", "en": "Controls need not be tested"}],
+   "w": {
+    "ar": "الضابط الوقائي يمنع الخطأ قبل وقوعه (منع الإدخال)، والكاشف يكتشفه بعد الوقوع (جرد، مطابقة، تقرير استثناءات).",
+    "en": "A preventive control stops the error before it happens, while a detective control finds it afterwards: count, reconciliation, exception report."
+   },
+   "x": [
+    {
+     "ar": "تقرير الاستثناءات كاشف.",
+     "en": "An exception report is detective."
+    },
+    {
+     "ar": "الجرد كاشف.",
+     "en": "A count is detective."
+    },
+    {
+     "ar": "المطابقة كاشفة.",
+     "en": "Reconciliation is detective."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "إذا قرر المدقق أن مخاطر الرقابة منخفضة، فإن ذلك يعني:",
+    "en": "If the auditor concludes that control risk is low, this means:"
+   },
+   "o": [
+    {
+     "ar": "لا حاجة لأي إجراءات إضافية",
+     "en": "No further procedures are needed"
+    },
+    {
+     "ar": "يمكن الاعتماد على الضوابط بعد اختبارها، فتقل الحاجة إلى إجراءات جوهرية لكن لا تُلغى",
+     "en": "Controls can be relied on after testing, reducing but not eliminating substantive procedures"
+    },
+    {
+     "ar": "الخطر الكامن صفر",
+     "en": "Inherent risk is zero"
+    },
+    {
+     "ar": "لا حاجة لاختبار الضوابط",
+     "en": "Controls need not be tested"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "تقييم مخاطر الرقابة منخفضًا لا يُعتمد عليه بلا اختبار فعالية، ولا يلغي الإجراءات الجوهرية لأن الخطر الكامن يبقى.",
-         "en": "A low control risk assessment cannot be relied on without testing effectiveness, and it does not remove substantive procedures because inherent risk remains."},
-   "x": [{"ar": "الإجراءات الجوهرية تبقى مطلوبة.", "en": "Substantive procedures remain required."},
-         {"ar": "الخطر الكامن مستقل عن الرقابة.", "en": "Inherent risk is independent of controls."},
-         {"ar": "الاعتماد يستلزم اختبارًا.", "en": "Reliance requires testing."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي يوصف بأنه ضعف جوهري في الرقابة؟",
-         "en": "Which is a material weakness in internal control?"},
-   "o": [{"ar": "تأخر إعداد تقرير داخلي يومًا", "en": "An internal report delayed by a day"},
-         {"ar": "احتمال معقول بأن تحريفًا جوهريًا لن يُمنع أو يُكتشف في الوقت المناسب", "en": "A reasonable possibility that a material misstatement will not be prevented or detected on time"},
-         {"ar": "عدم توثيق اجتماع واحد", "en": "One meeting undocumented"},
-         {"ar": "تغيير موعد الجرد", "en": "A change of count date"}],
+   "w": {
+    "ar": "تقييم مخاطر الرقابة منخفضًا لا يُعتمد عليه بلا اختبار فعالية، ولا يلغي الإجراءات الجوهرية لأن الخطر الكامن يبقى.",
+    "en": "A low control risk assessment cannot be relied on without testing effectiveness, and it does not remove substantive procedures because inherent risk remains."
+   },
+   "x": [
+    {
+     "ar": "الإجراءات الجوهرية تبقى مطلوبة.",
+     "en": "Substantive procedures remain required."
+    },
+    {
+     "ar": "الخطر الكامن مستقل عن الرقابة.",
+     "en": "Inherent risk is independent of controls."
+    },
+    {
+     "ar": "الاعتماد يستلزم اختبارًا.",
+     "en": "Reliance requires testing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يوصف بأنه ضعف جوهري في الرقابة؟",
+    "en": "Which is a material weakness in internal control?"
+   },
+   "o": [
+    {
+     "ar": "تأخر إعداد تقرير داخلي يومًا",
+     "en": "An internal report delayed by a day"
+    },
+    {
+     "ar": "احتمال معقول بأن تحريفًا جوهريًا لن يُمنع أو يُكتشف في الوقت المناسب",
+     "en": "A reasonable possibility that a material misstatement will not be prevented or detected on time"
+    },
+    {
+     "ar": "عدم توثيق اجتماع واحد",
+     "en": "One meeting undocumented"
+    },
+    {
+     "ar": "تغيير موعد الجرد",
+     "en": "A change of count date"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الضعف الجوهري يُقاس باحتمال معقول لتحريف جوهري غير مُمنوع أو غير مُكتشف، لا بحادثة منفردة بلا أثر جوهري.",
-         "en": "A material weakness is a reasonable possibility of material misstatement escaping prevention or detection, not an isolated incident without material effect."},
-   "x": [{"ar": "التأخير اليومي ليس ضعفًا جوهريًا.", "en": "A one-day delay is not a material weakness."},
-         {"ar": "توثيق اجتماع مسألة إجرائية.", "en": "Documenting a meeting is procedural."},
-         {"ar": "تغيير موعد الجرد إداري.", "en": "A count date change is administrative."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي يُعد ضابطًا يدويًا يمكن أن يضعف عند زيادة حجم المعاملات؟",
-         "en": "Which is a manual control likely to weaken as transaction volume grows?"},
-   "o": [{"ar": "تسلسل تلقائي لأرقام الفواتير", "en": "Automatic invoice numbering"},
-         {"ar": "مراجعة عينة من المعاملات يدويًا كل أسبوع", "en": "A weekly manual review of a transaction sample"},
-         {"ar": "تشفير قاعدة البيانات", "en": "Database encryption"},
-         {"ar": "تسجيل الدخول بكلمة مرور", "en": "Password login"}],
+   "w": {
+    "ar": "الضعف الجوهري يُقاس باحتمال معقول لتحريف جوهري غير مُمنوع أو غير مُكتشف، لا بحادثة منفردة بلا أثر جوهري.",
+    "en": "A material weakness is a reasonable possibility of material misstatement escaping prevention or detection, not an isolated incident without material effect."
+   },
+   "x": [
+    {
+     "ar": "التأخير اليومي ليس ضعفًا جوهريًا.",
+     "en": "A one-day delay is not a material weakness."
+    },
+    {
+     "ar": "توثيق اجتماع مسألة إجرائية.",
+     "en": "Documenting a meeting is procedural."
+    },
+    {
+     "ar": "تغيير موعد الجرد إداري.",
+     "en": "A count date change is administrative."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد ضابطًا يدويًا يمكن أن يضعف عند زيادة حجم المعاملات؟",
+    "en": "Which is a manual control likely to weaken as transaction volume grows?"
+   },
+   "o": [
+    {
+     "ar": "تسلسل تلقائي لأرقام الفواتير",
+     "en": "Automatic invoice numbering"
+    },
+    {
+     "ar": "مراجعة عينة من المعاملات يدويًا كل أسبوع",
+     "en": "A weekly manual review of a transaction sample"
+    },
+    {
+     "ar": "تشفير قاعدة البيانات",
+     "en": "Database encryption"
+    },
+    {
+     "ar": "تسجيل الدخول بكلمة مرور",
+     "en": "Password login"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الضوابط اليدوية تعتمد على الجهد البشري وتضعف مع الحجم أو الضغط. الضوابط المؤتمتة تعمل بثبات إذا لم تُغيَّر.",
-         "en": "Manual controls depend on human effort and degrade under volume or pressure, while automated controls run consistently unless changed."},
-   "x": [{"ar": "التسلسل التلقائي مؤتمت.", "en": "Numbering is automated."},
-         {"ar": "التشفير مؤتمت.", "en": "Encryption is automated."},
-         {"ar": "كلمة المرور ضابط تقني.", "en": "A password is a technical control."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أفضل طريقة لاختبار ضابط مؤتمت على حد الصلاحية هي:",
-         "en": "The best way to test an automated authorisation limit control is to:"},
-   "o": [{"ar": "مقابلة الموظف المسؤول", "en": "Interview the responsible employee"},
-         {"ar": "فحص إعدادات النظام ثم تجربة معاملة تتجاوز الحد للتأكد من المنع", "en": "Inspect system settings and then attempt a transaction above the limit to confirm it is blocked"},
-         {"ar": "قراءة سياسة الصلاحيات", "en": "Read the authorisation policy"},
-         {"ar": "مراجعة تقرير الإدارة", "en": "Review a management report"}],
+   "w": {
+    "ar": "الضوابط اليدوية تعتمد على الجهد البشري وتضعف مع الحجم أو الضغط. الضوابط المؤتمتة تعمل بثبات إذا لم تُغيَّر.",
+    "en": "Manual controls depend on human effort and degrade under volume or pressure, while automated controls run consistently unless changed."
+   },
+   "x": [
+    {
+     "ar": "التسلسل التلقائي مؤتمت.",
+     "en": "Numbering is automated."
+    },
+    {
+     "ar": "التشفير مؤتمت.",
+     "en": "Encryption is automated."
+    },
+    {
+     "ar": "كلمة المرور ضابط تقني.",
+     "en": "A password is a technical control."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أفضل طريقة لاختبار ضابط مؤتمت على حد الصلاحية هي:",
+    "en": "The best way to test an automated authorisation limit control is to:"
+   },
+   "o": [
+    {
+     "ar": "مقابلة الموظف المسؤول",
+     "en": "Interview the responsible employee"
+    },
+    {
+     "ar": "فحص إعدادات النظام ثم تجربة معاملة تتجاوز الحد للتأكد من المنع",
+     "en": "Inspect system settings and then attempt a transaction above the limit to confirm it is blocked"
+    },
+    {
+     "ar": "قراءة سياسة الصلاحيات",
+     "en": "Read the authorisation policy"
+    },
+    {
+     "ar": "مراجعة تقرير الإدارة",
+     "en": "Review a management report"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الضابط المؤتمت يُختبر بفحص منطق الإعداد وتجربة تشغيلية تُثبت أن النظام يمنع فعلًا، لا بالمقابلة أو قراءة السياسة.",
-         "en": "An automated control is tested by inspecting configuration logic and a test run proving the system blocks it, not by interview or reading policy."},
-   "x": [{"ar": "المقابلة دليل ضعيف على السلوك التقني.", "en": "An interview is weak evidence of technical behaviour."},
-         {"ar": "السياسة تصف النية لا التشغيل.", "en": "Policy describes intent, not operation."},
-         {"ar": "تقرير الإدارة ثانوي.", "en": "A management report is secondary."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "عندما لا توجد ضوابط يمكن الاعتماد عليها، يتصرف المدقق بـ:",
-         "en": "Where there are no controls that can be relied on, the auditor:"},
-   "o": [{"ar": "تخفيض الإجراءات", "en": "Reduces procedures"},
-         {"ar": "تقييم مخاطر الرقابة مرتفعًا وتوسيع الإجراءات الجوهرية", "en": "Assesses control risk high and extends substantive procedures"},
-         {"ar": "إلغاء المهمة", "en": "Cancels the engagement"},
-         {"ar": "الاعتماد على إقرار الإدارة", "en": "Relies on management representation"}],
+   "w": {
+    "ar": "الضابط المؤتمت يُختبر بفحص منطق الإعداد وتجربة تشغيلية تُثبت أن النظام يمنع فعلًا، لا بالمقابلة أو قراءة السياسة.",
+    "en": "An automated control is tested by inspecting configuration logic and a test run proving the system blocks it, not by interview or reading policy."
+   },
+   "x": [
+    {
+     "ar": "المقابلة دليل ضعيف على السلوك التقني.",
+     "en": "An interview is weak evidence of technical behaviour."
+    },
+    {
+     "ar": "السياسة تصف النية لا التشغيل.",
+     "en": "Policy describes intent, not operation."
+    },
+    {
+     "ar": "تقرير الإدارة ثانوي.",
+     "en": "A management report is secondary."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "عندما لا توجد ضوابط يمكن الاعتماد عليها، يتصرف المدقق بـ:",
+    "en": "Where there are no controls that can be relied on, the auditor:"
+   },
+   "o": [
+    {
+     "ar": "تخفيض الإجراءات",
+     "en": "Reduces procedures"
+    },
+    {
+     "ar": "تقييم مخاطر الرقابة مرتفعًا وتوسيع الإجراءات الجوهرية",
+     "en": "Assesses control risk high and extends substantive procedures"
+    },
+    {
+     "ar": "إلغاء المهمة",
+     "en": "Cancels the engagement"
+    },
+    {
+     "ar": "الاعتماد على إقرار الإدارة",
+     "en": "Relies on management representation"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "غياب الضوابط يرفع مخاطر الرقابة، فيُعوَّض بزيادة الإجراءات الجوهرية. إقرار الإدارة ليس بديلًا عن الدليل.",
-         "en": "Absent controls, control risk rises and is compensated by more substantive work. A management representation is not evidence."},
-   "x": [{"ar": "التخفيض يزيد خطر التدقيق.", "en": "Reducing procedures raises audit risk."},
-         {"ar": "الإلغاء مبالغة.", "en": "Cancellation is excessive."},
-         {"ar": "الإقرار ليس دليلًا.", "en": "A representation is not evidence."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي يُعد ضابطًا على مستوى تقنية المعلومات يؤثر في الاعتماد على تقارير النظام؟",
-         "en": "Which IT control affects reliance on system reports?"},
-   "o": [{"ar": "عدد المستخدمين", "en": "The number of users"},
-         {"ar": "ضوابط الوصول والتغيير على النظام الذي يُنتج التقرير", "en": "Access and change controls over the system producing the report"},
-         {"ar": "سرعة الشبكة", "en": "Network speed"},
-         {"ar": "حجم قاعدة البيانات", "en": "Database size"}],
+   "w": {
+    "ar": "غياب الضوابط يرفع مخاطر الرقابة، فيُعوَّض بزيادة الإجراءات الجوهرية. إقرار الإدارة ليس بديلًا عن الدليل.",
+    "en": "Absent controls, control risk rises and is compensated by more substantive work. A management representation is not evidence."
+   },
+   "x": [
+    {
+     "ar": "التخفيض يزيد خطر التدقيق.",
+     "en": "Reducing procedures raises audit risk."
+    },
+    {
+     "ar": "الإلغاء مبالغة.",
+     "en": "Cancellation is excessive."
+    },
+    {
+     "ar": "الإقرار ليس دليلًا.",
+     "en": "A representation is not evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد ضابطًا على مستوى تقنية المعلومات يؤثر في الاعتماد على تقارير النظام؟",
+    "en": "Which IT control affects reliance on system reports?"
+   },
+   "o": [
+    {
+     "ar": "عدد المستخدمين",
+     "en": "The number of users"
+    },
+    {
+     "ar": "ضوابط الوصول والتغيير على النظام الذي يُنتج التقرير",
+     "en": "Access and change controls over the system producing the report"
+    },
+    {
+     "ar": "سرعة الشبكة",
+     "en": "Network speed"
+    },
+    {
+     "ar": "حجم قاعدة البيانات",
+     "en": "Database size"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "لا يمكن الاعتماد على تقرير إذا كان من الممكن تعديل النظام أو البيانات بلا ضابط. ضوابط الوصول والتغيير هي ما يمنح التقرير قيمته.",
-         "en": "A report cannot be relied on if the system or data can be altered without control. Access and change controls are what give the report its value."},
-   "x": [{"ar": "عدد المستخدمين ليس ضابطًا.", "en": "User count is not a control."},
-         {"ar": "سرعة الشبكة مسألة أداء.", "en": "Network speed is performance."},
-         {"ar": "الحجم مسألة سعة.", "en": "Size is capacity."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "فصل الواجبات يهدف أساسًا إلى:",
-         "en": "Segregation of duties primarily aims to:"},
-   "o": [{"ar": "تقليل التكلفة", "en": "Reduce cost"},
-         {"ar": "منع شخص واحد من الإذن والتنفيذ والتسجيل والحيازة لنفس المعاملة", "en": "Prevent one person from authorising, executing, recording and custodying the same transaction"},
-         {"ar": "زيادة سرعة العمل", "en": "Speed up the work"},
-         {"ar": "تقليل عدد الموافقات", "en": "Reduce approvals"}],
+   "w": {
+    "ar": "لا يمكن الاعتماد على تقرير إذا كان من الممكن تعديل النظام أو البيانات بلا ضابط. ضوابط الوصول والتغيير هي ما يمنح التقرير قيمته.",
+    "en": "A report cannot be relied on if the system or data can be altered without control. Access and change controls are what give the report its value."
+   },
+   "x": [
+    {
+     "ar": "عدد المستخدمين ليس ضابطًا.",
+     "en": "User count is not a control."
+    },
+    {
+     "ar": "سرعة الشبكة مسألة أداء.",
+     "en": "Network speed is performance."
+    },
+    {
+     "ar": "الحجم مسألة سعة.",
+     "en": "Size is capacity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "فصل الواجبات يهدف أساسًا إلى:",
+    "en": "Segregation of duties primarily aims to:"
+   },
+   "o": [
+    {
+     "ar": "تقليل التكلفة",
+     "en": "Reduce cost"
+    },
+    {
+     "ar": "منع شخص واحد من الإذن والتنفيذ والتسجيل والحيازة لنفس المعاملة",
+     "en": "Prevent one person from authorising, executing, recording and custodying the same transaction"
+    },
+    {
+     "ar": "زيادة سرعة العمل",
+     "en": "Speed up the work"
+    },
+    {
+     "ar": "تقليل عدد الموافقات",
+     "en": "Reduce approvals"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "جمع الوظائف المتعارضة في شخص واحد يفتح باب الخطأ والغش بلا كشف. الفصل يوزّعها بحيث يكشف كل طرف الآخر.",
-         "en": "Combining incompatible functions in one person opens the way to undetected error or fraud. Separation distributes them so each party can catch the other."},
-   "x": [{"ar": "قد يزيد التكلفة لا يقللها.", "en": "It may raise cost rather than lower it."},
-         {"ar": "قد يبطئ العمل.", "en": "It can slow work."},
-         {"ar": "يزيد الموافقات عادةً.", "en": "It usually adds approvals."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "الغرض من اختبار المشي (walkthrough) هو:",
-         "en": "The purpose of a walkthrough is to:"},
-   "o": [{"ar": "اختبار كل المعاملات", "en": "Test every transaction"},
-         {"ar": "تتبع معاملة واحدة من البداية للنهاية لفهم التدفق والضوابط فعليًا", "en": "Trace one transaction end to end to understand the actual flow and controls"},
-         {"ar": "حساب الأهمية النسبية", "en": "Calculate materiality"},
-         {"ar": "تقييم أداء الموظفين", "en": "Assess employee performance"}],
+   "w": {
+    "ar": "جمع الوظائف المتعارضة في شخص واحد يفتح باب الخطأ والغش بلا كشف. الفصل يوزّعها بحيث يكشف كل طرف الآخر.",
+    "en": "Combining incompatible functions in one person opens the way to undetected error or fraud. Separation distributes them so each party can catch the other."
+   },
+   "x": [
+    {
+     "ar": "قد يزيد التكلفة لا يقللها.",
+     "en": "It may raise cost rather than lower it."
+    },
+    {
+     "ar": "قد يبطئ العمل.",
+     "en": "It can slow work."
+    },
+    {
+     "ar": "يزيد الموافقات عادةً.",
+     "en": "It usually adds approvals."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "الغرض من اختبار المشي (walkthrough) هو:",
+    "en": "The purpose of a walkthrough is to:"
+   },
+   "o": [
+    {
+     "ar": "اختبار كل المعاملات",
+     "en": "Test every transaction"
+    },
+    {
+     "ar": "تتبع معاملة واحدة من البداية للنهاية لفهم التدفق والضوابط فعليًا",
+     "en": "Trace one transaction end to end to understand the actual flow and controls"
+    },
+    {
+     "ar": "حساب الأهمية النسبية",
+     "en": "Calculate materiality"
+    },
+    {
+     "ar": "تقييم أداء الموظفين",
+     "en": "Assess employee performance"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "اختبار المشي يثبت أن الفهم المكتوب يطابق الواقع، ويكشف الخطوات غير الموثقة. وهو ليس اختبار فعالية إحصائيًا.",
-         "en": "A walkthrough confirms that the documented understanding matches reality and reveals undocumented steps. It is not a statistical test of effectiveness."},
-   "x": [{"ar": "اختبار الكل غير ممكن عمليًا.", "en": "Testing everything is impractical."},
-         {"ar": "الأهمية النسبية تُحسب بشكل منفصل.", "en": "Materiality is computed separately."},
-         {"ar": "أداء الموظفين خارج نطاقه.", "en": "Employee performance is outside scope."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي يوصف بأنه ضابط تعويضي عندما يتعذر فصل الواجبات؟",
-         "en": "Which is a compensating control where segregation of duties is impractical?"},
-   "o": [{"ar": "زيادة راتب الموظف", "en": "Raising the employee’s salary"},
-         {"ar": "مراجعة مستقلة دورية لمعاملات الموظف وتقارير الاستثناءات", "en": "Independent periodic review of the employee’s transactions and exception reports"},
-         {"ar": "توقيع الموظف على تعهد", "en": "The employee signing an undertaking"},
-         {"ar": "تغيير النظام", "en": "Changing the system"}],
+   "w": {
+    "ar": "اختبار المشي يثبت أن الفهم المكتوب يطابق الواقع، ويكشف الخطوات غير الموثقة. وهو ليس اختبار فعالية إحصائيًا.",
+    "en": "A walkthrough confirms that the documented understanding matches reality and reveals undocumented steps. It is not a statistical test of effectiveness."
+   },
+   "x": [
+    {
+     "ar": "اختبار الكل غير ممكن عمليًا.",
+     "en": "Testing everything is impractical."
+    },
+    {
+     "ar": "الأهمية النسبية تُحسب بشكل منفصل.",
+     "en": "Materiality is computed separately."
+    },
+    {
+     "ar": "أداء الموظفين خارج نطاقه.",
+     "en": "Employee performance is outside scope."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يوصف بأنه ضابط تعويضي عندما يتعذر فصل الواجبات؟",
+    "en": "Which is a compensating control where segregation of duties is impractical?"
+   },
+   "o": [
+    {
+     "ar": "زيادة راتب الموظف",
+     "en": "Raising the employee’s salary"
+    },
+    {
+     "ar": "مراجعة مستقلة دورية لمعاملات الموظف وتقارير الاستثناءات",
+     "en": "Independent periodic review of the employee’s transactions and exception reports"
+    },
+    {
+     "ar": "توقيع الموظف على تعهد",
+     "en": "The employee signing an undertaking"
+    },
+    {
+     "ar": "تغيير النظام",
+     "en": "Changing the system"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الضابط التعويضي يعوّض غياب الفصل بمراجعة مستقلة تكشف ما قد يمر بلا فحص. التعهد لا يكشف الخطأ.",
-         "en": "A compensating control substitutes independent review that detects what would otherwise pass unchecked. An undertaking detects nothing."},
-   "x": [{"ar": "الراتب لا يعالج الخطر.", "en": "Salary does not address the risk."},
-         {"ar": "التعهد إقرار بلا كشف.", "en": "An undertaking is a declaration without detection."},
-         {"ar": "تغيير النظام حل جذري وليس تعويضيًا.", "en": "A system change is a fix, not a compensating control."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي يقلل خطر تجاوز الإدارة للضوابط؟",
-         "en": "Which reduces the risk of management override of controls?"},
-   "o": [{"ar": "إعطاء الإدارة صلاحية تعديل أي سجل", "en": "Giving management authority to amend any record"},
-         {"ar": "مراجعة القيود اليدوية غير المتكررة وسجلات التغيير من جهة مستقلة", "en": "Independent review of unusual manual entries and change logs"},
-         {"ar": "إلغاء التدقيق الداخلي", "en": "Abolishing internal audit"},
-         {"ar": "تقليل عدد التقارير", "en": "Reducing the number of reports"}],
+   "w": {
+    "ar": "الضابط التعويضي يعوّض غياب الفصل بمراجعة مستقلة تكشف ما قد يمر بلا فحص. التعهد لا يكشف الخطأ.",
+    "en": "A compensating control substitutes independent review that detects what would otherwise pass unchecked. An undertaking detects nothing."
+   },
+   "x": [
+    {
+     "ar": "الراتب لا يعالج الخطر.",
+     "en": "Salary does not address the risk."
+    },
+    {
+     "ar": "التعهد إقرار بلا كشف.",
+     "en": "An undertaking is a declaration without detection."
+    },
+    {
+     "ar": "تغيير النظام حل جذري وليس تعويضيًا.",
+     "en": "A system change is a fix, not a compensating control."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يقلل خطر تجاوز الإدارة للضوابط؟",
+    "en": "Which reduces the risk of management override of controls?"
+   },
+   "o": [
+    {
+     "ar": "إعطاء الإدارة صلاحية تعديل أي سجل",
+     "en": "Giving management authority to amend any record"
+    },
+    {
+     "ar": "مراجعة القيود اليدوية غير المتكررة وسجلات التغيير من جهة مستقلة",
+     "en": "Independent review of unusual manual entries and change logs"
+    },
+    {
+     "ar": "إلغاء التدقيق الداخلي",
+     "en": "Abolishing internal audit"
+    },
+    {
+     "ar": "تقليل عدد التقارير",
+     "en": "Reducing the number of reports"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "تجاوز الإدارة يُكتشف بمراجعة القيود غير المعتادة وسجلات التغيير ومقارنة النتائج بالتوقعات، لا بمنح صلاحيات أوسع.",
-         "en": "Override is detected by reviewing unusual entries and change logs and comparing results with expectations, not by widening authority."},
-   "x": [{"ar": "توسيع الصلاحية يزيد الخطر.", "en": "Wider authority increases risk."},
-         {"ar": "إلغاء التدقيق يزيد الخطر.", "en": "Abolishing audit increases risk."},
-         {"ar": "التقارير ليست العامل.", "en": "Reports are not the factor."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي يُعد مؤشرًا على ضعف بيئة الرقابة في التقنية؟",
-         "en": "Which indicates a weak IT control environment?"},
-   "o": [{"ar": "سياسة كلمات مرور مطبقة تقنيًا", "en": "A technically enforced password policy"},
-         {"ar": "حسابات مشتركة بين عدة موظفين بلا سجل استخدام", "en": "Shared accounts across employees with no usage log"},
-         {"ar": "نسخ احتياطي يومي مختبَر", "en": "Daily tested backups"},
-         {"ar": "مراجعة صلاحيات ربع سنوية", "en": "Quarterly access review"}],
+   "w": {
+    "ar": "تجاوز الإدارة يُكتشف بمراجعة القيود غير المعتادة وسجلات التغيير ومقارنة النتائج بالتوقعات، لا بمنح صلاحيات أوسع.",
+    "en": "Override is detected by reviewing unusual entries and change logs and comparing results with expectations, not by widening authority."
+   },
+   "x": [
+    {
+     "ar": "توسيع الصلاحية يزيد الخطر.",
+     "en": "Wider authority increases risk."
+    },
+    {
+     "ar": "إلغاء التدقيق يزيد الخطر.",
+     "en": "Abolishing audit increases risk."
+    },
+    {
+     "ar": "التقارير ليست العامل.",
+     "en": "Reports are not the factor."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مؤشرًا على ضعف بيئة الرقابة في التقنية؟",
+    "en": "Which indicates a weak IT control environment?"
+   },
+   "o": [
+    {
+     "ar": "سياسة كلمات مرور مطبقة تقنيًا",
+     "en": "A technically enforced password policy"
+    },
+    {
+     "ar": "حسابات مشتركة بين عدة موظفين بلا سجل استخدام",
+     "en": "Shared accounts across employees with no usage log"
+    },
+    {
+     "ar": "نسخ احتياطي يومي مختبَر",
+     "en": "Daily tested backups"
+    },
+    {
+     "ar": "مراجعة صلاحيات ربع سنوية",
+     "en": "Quarterly access review"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الحسابات المشتركة تُلغي إمكانية إرجاع الإجراء لشخص محدد وتُفقد السجل قيمته، وهي ضعف جوهري في بيئة الرقابة التقنية.",
-         "en": "Shared accounts remove attribution and destroy the value of logs, a material weakness in the IT control environment."},
-   "x": [{"ar": "سياسة مطبقة تقنيًا علامة قوة.", "en": "Enforced policy is a strength."},
-         {"ar": "النسخ المختبَر علامة قوة.", "en": "Tested backups are a strength."},
-         {"ar": "مراجعة الصلاحيات علامة قوة.", "en": "Access review is a strength."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "عند تقييم ضابط مكتوب لم يُنفَّذ فعليًا في العينة، الاستنتاج الصحيح:",
-         "en": "Where a documented control was not actually performed in the sample, the correct conclusion is:"},
-   "o": [{"ar": "الضابط يعمل لأن الوثيقة موجودة", "en": "The control works because the document exists"},
-         {"ar": "الضابط لم يعمل، ويجب تقييم أثر الانحراف وتوسيع الاختبار قبل الاعتماد", "en": "The control did not operate, so the deviation’s effect is assessed and testing extended before reliance"},
-         {"ar": "تجاهل الحالة لأنها واحدة", "en": "Ignore it because it is a single case"},
-         {"ar": "إلغاء المهمة", "en": "Cancel the engagement"}],
+   "w": {
+    "ar": "الحسابات المشتركة تُلغي إمكانية إرجاع الإجراء لشخص محدد وتُفقد السجل قيمته، وهي ضعف جوهري في بيئة الرقابة التقنية.",
+    "en": "Shared accounts remove attribution and destroy the value of logs, a material weakness in the IT control environment."
+   },
+   "x": [
+    {
+     "ar": "سياسة مطبقة تقنيًا علامة قوة.",
+     "en": "Enforced policy is a strength."
+    },
+    {
+     "ar": "النسخ المختبَر علامة قوة.",
+     "en": "Tested backups are a strength."
+    },
+    {
+     "ar": "مراجعة الصلاحيات علامة قوة.",
+     "en": "Access review is a strength."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "عند تقييم ضابط مكتوب لم يُنفَّذ فعليًا في العينة، الاستنتاج الصحيح:",
+    "en": "Where a documented control was not actually performed in the sample, the correct conclusion is:"
+   },
+   "o": [
+    {
+     "ar": "الضابط يعمل لأن الوثيقة موجودة",
+     "en": "The control works because the document exists"
+    },
+    {
+     "ar": "الضابط لم يعمل، ويجب تقييم أثر الانحراف وتوسيع الاختبار قبل الاعتماد",
+     "en": "The control did not operate, so the deviation’s effect is assessed and testing extended before reliance"
+    },
+    {
+     "ar": "تجاهل الحالة لأنها واحدة",
+     "en": "Ignore it because it is a single case"
+    },
+    {
+     "ar": "إلغاء المهمة",
+     "en": "Cancel the engagement"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الوثيقة تُثبت التصميم لا التنفيذ. أي انحراف يُقيَّم: هل هو شاذ أم نمط؟ ولا اعتماد قبل تقييم أثره.",
-         "en": "Documentation proves design, not operation. Each deviation is assessed as isolated or systematic, and no reliance follows before its effect is evaluated."},
-   "x": [{"ar": "الوثيقة لا تُثبت التنفيذ.", "en": "Documentation does not prove execution."},
-         {"ar": "الحالة الواحدة قد تكون نمطًا.", "en": "A single case may be a pattern."},
-         {"ar": "الإلغاء مبالغة.", "en": "Cancellation is excessive."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي يُعد ضابطًا على مدخلات النظام؟",
-         "en": "Which is an input control in an application system?"},
-   "o": [{"ar": "مطابقة إجمالي المبيعات مع دفتر الأستاذ", "en": "Reconciling total sales to the ledger"},
-         {"ar": "رفض النظام لأي تاريخ خارج الفترة المالية", "en": "The system rejecting any date outside the financial period"},
-         {"ar": "توزيع التقرير على المستخدمين المصرح لهم", "en": "Restricting report distribution to authorised users"},
-         {"ar": "تشفير النسخ الاحتياطي", "en": "Encrypting backups"}],
+   "w": {
+    "ar": "الوثيقة تُثبت التصميم لا التنفيذ. أي انحراف يُقيَّم: هل هو شاذ أم نمط؟ ولا اعتماد قبل تقييم أثره.",
+    "en": "Documentation proves design, not operation. Each deviation is assessed as isolated or systematic, and no reliance follows before its effect is evaluated."
+   },
+   "x": [
+    {
+     "ar": "الوثيقة لا تُثبت التنفيذ.",
+     "en": "Documentation does not prove execution."
+    },
+    {
+     "ar": "الحالة الواحدة قد تكون نمطًا.",
+     "en": "A single case may be a pattern."
+    },
+    {
+     "ar": "الإلغاء مبالغة.",
+     "en": "Cancellation is excessive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد ضابطًا على مدخلات النظام؟",
+    "en": "Which is an input control in an application system?"
+   },
+   "o": [
+    {
+     "ar": "مطابقة إجمالي المبيعات مع دفتر الأستاذ",
+     "en": "Reconciling total sales to the ledger"
+    },
+    {
+     "ar": "رفض النظام لأي تاريخ خارج الفترة المالية",
+     "en": "The system rejecting any date outside the financial period"
+    },
+    {
+     "ar": "توزيع التقرير على المستخدمين المصرح لهم",
+     "en": "Restricting report distribution to authorised users"
+    },
+    {
+     "ar": "تشفير النسخ الاحتياطي",
+     "en": "Encrypting backups"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "ضوابط الإدخال تتحقق من صحة البيانات قبل قبولها: صيغة ونطاق وتاريخ وتكرار. المطابقة ضابط معالجة/إخراج.",
-         "en": "Input controls validate data before acceptance: format, range, date and duplicates. Reconciliation is a processing or output control."},
-   "x": [{"ar": "المطابقة ضابط معالجة أو إخراج.", "en": "Reconciliation is processing or output."},
-         {"ar": "توزيع التقرير ضابط إخراج.", "en": "Distribution is an output control."},
-         {"ar": "التشفير ضابط حماية بيانات.", "en": "Encryption protects data at rest."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "الغرض من تقرير الاستثناءات كضابط كاشف هو:",
-         "en": "The purpose of an exception report as a detective control is to:"},
-   "o": [{"ar": "إثبات أن كل شيء سليم", "en": "Prove everything is fine"},
-         {"ar": "توجيه الانتباه إلى الحالات الخارجة عن القاعدة لمراجعتها في الوقت المناسب", "en": "Direct attention to items outside the norm for timely review"},
-         {"ar": "تقليل عدد المعاملات", "en": "Reduce transaction volume"},
-         {"ar": "استبدال الجرد", "en": "Replace counting"}],
+   "w": {
+    "ar": "ضوابط الإدخال تتحقق من صحة البيانات قبل قبولها: صيغة ونطاق وتاريخ وتكرار. المطابقة ضابط معالجة/إخراج.",
+    "en": "Input controls validate data before acceptance: format, range, date and duplicates. Reconciliation is a processing or output control."
+   },
+   "x": [
+    {
+     "ar": "المطابقة ضابط معالجة أو إخراج.",
+     "en": "Reconciliation is processing or output."
+    },
+    {
+     "ar": "توزيع التقرير ضابط إخراج.",
+     "en": "Distribution is an output control."
+    },
+    {
+     "ar": "التشفير ضابط حماية بيانات.",
+     "en": "Encryption protects data at rest."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "الغرض من تقرير الاستثناءات كضابط كاشف هو:",
+    "en": "The purpose of an exception report as a detective control is to:"
+   },
+   "o": [
+    {
+     "ar": "إثبات أن كل شيء سليم",
+     "en": "Prove everything is fine"
+    },
+    {
+     "ar": "توجيه الانتباه إلى الحالات الخارجة عن القاعدة لمراجعتها في الوقت المناسب",
+     "en": "Direct attention to items outside the norm for timely review"
+    },
+    {
+     "ar": "تقليل عدد المعاملات",
+     "en": "Reduce transaction volume"
+    },
+    {
+     "ar": "استبدال الجرد",
+     "en": "Replace counting"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "قيمة التقرير في أنه يُبرز الحالات غير الطبيعية، لكنه لا يعمل إلا إذا راجعه شخص مختص واتخذ إجراءً موثقًا.",
-         "en": "Its value is highlighting abnormal items, but it only works if a competent person reviews it and takes documented action."},
-   "x": [{"ar": "غياب الاستثناءات قد يعني ضعف المعايير.", "en": "No exceptions may mean weak criteria."},
-         {"ar": "حجم المعاملات لا يتغير به.", "en": "Volume does not change."},
-         {"ar": "لا يستبدل الجرد المادي.", "en": "It does not replace physical counting."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي يوضح العلاقة الصحيحة بين الضوابط والمخاطر؟",
-         "en": "Which shows the correct relationship between controls and risk?"},
-   "o": [{"ar": "كل ضابط يقلل كل المخاطر", "en": "Every control reduces every risk"},
-         {"ar": "الضابط يعالج خطرًا محددًا، وقد يترك مخاطر أخرى بلا معالجة", "en": "A control addresses a specific risk and may leave other risks untreated"},
-         {"ar": "الضوابط تزيد الخطر دائمًا", "en": "Controls always increase risk"},
-         {"ar": "المخاطر تُدار بالسياسات فقط", "en": "Risk is managed by policy alone"}],
+   "w": {
+    "ar": "قيمة التقرير في أنه يُبرز الحالات غير الطبيعية، لكنه لا يعمل إلا إذا راجعه شخص مختص واتخذ إجراءً موثقًا.",
+    "en": "Its value is highlighting abnormal items, but it only works if a competent person reviews it and takes documented action."
+   },
+   "x": [
+    {
+     "ar": "غياب الاستثناءات قد يعني ضعف المعايير.",
+     "en": "No exceptions may mean weak criteria."
+    },
+    {
+     "ar": "حجم المعاملات لا يتغير به.",
+     "en": "Volume does not change."
+    },
+    {
+     "ar": "لا يستبدل الجرد المادي.",
+     "en": "It does not replace physical counting."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يوضح العلاقة الصحيحة بين الضوابط والمخاطر؟",
+    "en": "Which shows the correct relationship between controls and risk?"
+   },
+   "o": [
+    {
+     "ar": "كل ضابط يقلل كل المخاطر",
+     "en": "Every control reduces every risk"
+    },
+    {
+     "ar": "الضابط يعالج خطرًا محددًا، وقد يترك مخاطر أخرى بلا معالجة",
+     "en": "A control addresses a specific risk and may leave other risks untreated"
+    },
+    {
+     "ar": "الضوابط تزيد الخطر دائمًا",
+     "en": "Controls always increase risk"
+    },
+    {
+     "ar": "المخاطر تُدار بالسياسات فقط",
+     "en": "Risk is managed by policy alone"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الضابط مصمم لخطر بعينه؛ ولا يفترض أن يغطي غيره. لذلك يُبنى تقييم الخطر على خريطة الضوابط لا على وجود ضوابط عامة.",
-         "en": "A control is designed for a specific risk and is not assumed to cover others, so risk assessment maps controls to risks rather than counting controls."},
-   "x": [{"ar": "التعميم خطأ شائع.", "en": "Generalisation is a common error."},
-         {"ar": "الضوابط تخفض الخطر عادة.", "en": "Controls usually reduce risk."},
-         {"ar": "السياسة بلا تنفيذ لا تدير خطرًا.", "en": "Policy without execution manages nothing."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "عند تصميم إجراء لاختبار فعالية ضابط رقابي، أهم عامل في تحديد حجم العينة هو:",
-         "en": "When designing a test of a control’s operating effectiveness, the main driver of sample size is:"},
-   "o": [{"ar": "عدد الموظفين في الإدارة", "en": "The number of staff in the department"},
-         {"ar": "مستوى الاعتماد المطلوب على الضابط وتكرار عمله ومخاطر الانحراف", "en": "The intended reliance on the control, its frequency and the risk of deviation"},
-         {"ar": "حجم الشركة", "en": "The size of the company"},
-         {"ar": "رأي الإدارة", "en": "Management’s view"}],
+   "w": {
+    "ar": "الضابط مصمم لخطر بعينه؛ ولا يفترض أن يغطي غيره. لذلك يُبنى تقييم الخطر على خريطة الضوابط لا على وجود ضوابط عامة.",
+    "en": "A control is designed for a specific risk and is not assumed to cover others, so risk assessment maps controls to risks rather than counting controls."
+   },
+   "x": [
+    {
+     "ar": "التعميم خطأ شائع.",
+     "en": "Generalisation is a common error."
+    },
+    {
+     "ar": "الضوابط تخفض الخطر عادة.",
+     "en": "Controls usually reduce risk."
+    },
+    {
+     "ar": "السياسة بلا تنفيذ لا تدير خطرًا.",
+     "en": "Policy without execution manages nothing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "عند تصميم إجراء لاختبار فعالية ضابط رقابي، أهم عامل في تحديد حجم العينة هو:",
+    "en": "When designing a test of a control’s operating effectiveness, the main driver of sample size is:"
+   },
+   "o": [
+    {
+     "ar": "عدد الموظفين في الإدارة",
+     "en": "The number of staff in the department"
+    },
+    {
+     "ar": "مستوى الاعتماد المطلوب على الضابط وتكرار عمله ومخاطر الانحراف",
+     "en": "The intended reliance on the control, its frequency and the risk of deviation"
+    },
+    {
+     "ar": "حجم الشركة",
+     "en": "The size of the company"
+    },
+    {
+     "ar": "رأي الإدارة",
+     "en": "Management’s view"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "حجم العينة يتحدد بالاعتماد المطلوب وتكرار الضابط ومخاطر انحرافه. زيادة الاعتماد تعني عينة أكبر وأدلة أقوى.",
-         "en": "Sample size follows the reliance intended, the control’s frequency and deviation risk. More reliance means a larger sample and stronger evidence."},
-   "x": [{"ar": "عدد الموظفين ليس المحدد.", "en": "Staff count is not the driver."},
-         {"ar": "حجم الشركة عامل غير مباشر.", "en": "Company size is indirect."},
-         {"ar": "رأي الإدارة ليس معيارًا.", "en": "Management’s view is not a criterion."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي يعد ضابطًا على مستوى العملية (process-level)؟",
-         "en": "Which is a process-level control?"},
-   "o": [{"ar": "مدونة السلوك", "en": "A code of conduct"},
-         {"ar": "مطابقة كشف المورد مع الأرصدة قبل السداد", "en": "Reconciling the supplier statement before payment"},
-         {"ar": "هيكل الحوكمة", "en": "The governance structure"},
-         {"ar": "سياسة التعيين", "en": "A hiring policy"}],
+   "w": {
+    "ar": "حجم العينة يتحدد بالاعتماد المطلوب وتكرار الضابط ومخاطر انحرافه. زيادة الاعتماد تعني عينة أكبر وأدلة أقوى.",
+    "en": "Sample size follows the reliance intended, the control’s frequency and deviation risk. More reliance means a larger sample and stronger evidence."
+   },
+   "x": [
+    {
+     "ar": "عدد الموظفين ليس المحدد.",
+     "en": "Staff count is not the driver."
+    },
+    {
+     "ar": "حجم الشركة عامل غير مباشر.",
+     "en": "Company size is indirect."
+    },
+    {
+     "ar": "رأي الإدارة ليس معيارًا.",
+     "en": "Management’s view is not a criterion."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد ضابطًا على مستوى العملية (process-level)؟",
+    "en": "Which is a process-level control?"
+   },
+   "o": [
+    {
+     "ar": "مدونة السلوك",
+     "en": "A code of conduct"
+    },
+    {
+     "ar": "مطابقة كشف المورد مع الأرصدة قبل السداد",
+     "en": "Reconciling the supplier statement before payment"
+    },
+    {
+     "ar": "هيكل الحوكمة",
+     "en": "The governance structure"
+    },
+    {
+     "ar": "سياسة التعيين",
+     "en": "A hiring policy"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "ضوابط العملية تعمل داخل دورة محددة كالمشتريات والسداد. الباقي ضوابط على مستوى المنشأة.",
-         "en": "Process controls operate inside a defined cycle such as purchasing and payment; the rest are entity-level."},
-   "x": [{"ar": "المدونة على مستوى المنشأة.", "en": "A code is entity-level."},
-         {"ar": "الحوكمة على مستوى المنشأة.", "en": "Governance is entity-level."},
-         {"ar": "سياسة التعيين على مستوى المنشأة.", "en": "Hiring policy is entity-level."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-04",
-   "d": {"ar": "الرقابة الداخلية ومخاطر الرقابة", "en": "Internal control and the assessment of control risk"},
-   "q": {"ar": "أي مما يلي يُعد مؤشرًا على أن الضوابط الكاشفة تعمل بكفاءة؟",
-         "en": "Which indicates that detective controls are working well?"},
-   "o": [{"ar": "عدم وجود أي استثناءات أبدًا", "en": "No exceptions ever appear"},
-         {"ar": "وجود استثناءات مُكتشفة ومعالجة وموثقة في الوقت المناسب", "en": "Exceptions are detected, resolved and documented on time"},
-         {"ar": "كثرة الاستثناءات بلا معالجة", "en": "Many exceptions with no resolution"},
-         {"ar": "إلغاء التقارير الدورية", "en": "Periodic reports are cancelled"}],
+   "w": {
+    "ar": "ضوابط العملية تعمل داخل دورة محددة كالمشتريات والسداد. الباقي ضوابط على مستوى المنشأة.",
+    "en": "Process controls operate inside a defined cycle such as purchasing and payment; the rest are entity-level."
+   },
+   "x": [
+    {
+     "ar": "المدونة على مستوى المنشأة.",
+     "en": "A code is entity-level."
+    },
+    {
+     "ar": "الحوكمة على مستوى المنشأة.",
+     "en": "Governance is entity-level."
+    },
+    {
+     "ar": "سياسة التعيين على مستوى المنشأة.",
+     "en": "Hiring policy is entity-level."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مؤشرًا على أن الضوابط الكاشفة تعمل بكفاءة؟",
+    "en": "Which indicates that detective controls are working well?"
+   },
+   "o": [
+    {
+     "ar": "عدم وجود أي استثناءات أبدًا",
+     "en": "No exceptions ever appear"
+    },
+    {
+     "ar": "وجود استثناءات مُكتشفة ومعالجة وموثقة في الوقت المناسب",
+     "en": "Exceptions are detected, resolved and documented on time"
+    },
+    {
+     "ar": "كثرة الاستثناءات بلا معالجة",
+     "en": "Many exceptions with no resolution"
+    },
+    {
+     "ar": "إلغاء التقارير الدورية",
+     "en": "Periodic reports are cancelled"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الضابط الكاشف الفعّال يُنتج استثناءات ويُظهر معالجتها. غياب الاستثناءات كليًا قد يعني ضعف المعايير أو عدم المراجعة.",
-         "en": "An effective detective control produces exceptions and shows them resolved. A complete absence may mean weak criteria or no review."},
-   "x": [{"ar": "غياب تام يثير الشك.", "en": "Total absence raises doubt."},
-         {"ar": "بلا معالجة لا قيمة.", "en": "Without resolution there is no value."},
-         {"ar": "الإلغاء يلغي الكشف.", "en": "Cancellation removes detection."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"}
+   "w": {
+    "ar": "الضابط الكاشف الفعّال يُنتج استثناءات ويُظهر معالجتها. غياب الاستثناءات كليًا قد يعني ضعف المعايير أو عدم المراجعة.",
+    "en": "An effective detective control produces exceptions and shows them resolved. A complete absence may mean weak criteria or no review."
+   },
+   "x": [
+    {
+     "ar": "غياب تام يثير الشك.",
+     "en": "Total absence raises doubt."
+    },
+    {
+     "ar": "بلا معالجة لا قيمة.",
+     "en": "Without resolution there is no value."
+    },
+    {
+     "ar": "الإلغاء يلغي الكشف.",
+     "en": "Cancellation removes detection."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-04",
+   "d": {
+    "ar": "الرقابة الداخلية ومخاطر الرقابة",
+    "en": "Internal control and the assessment of control risk"
+   },
+   "q": {
+    "ar": "ما المقصود بـ«نقطة الرقابة الحرجة» (key control)؟",
+    "en": "What is a key control?"
+   },
+   "o": [
+    {
+     "ar": "أي ضابط مكتوب في الإجراءات",
+     "en": "Any control written in the procedures"
+    },
+    {
+     "ar": "ضابط يعالج خطرًا جوهريًا ولا يوجد ضابط آخر يعوّضه بفاعلية",
+     "en": "A control addressing a significant risk with no other effective compensating control"
+    },
+    {
+     "ar": "الضابط الذي ينفذه المدير فقط",
+     "en": "A control performed only by the manager"
+    },
+    {
+     "ar": "الضابط المؤتمت فقط",
+     "en": "An automated control only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضابط الحرجة تُحدد بأثرها على خطر جوهري وبغياب بديل يعوّضها، فتصبح محور الاختبار وليس مجرد بند في الإجراءات.",
+    "en": "Key controls are identified by their effect on a significant risk and the absence of an effective substitute, which makes them the focus of testing."
+   },
+   "x": [
+    {
+     "ar": "كل ضابط مكتوب ليس حرجًا.",
+     "en": "Not every documented control is key."
+    },
+    {
+     "ar": "من ينفذه ليس معيارًا.",
+     "en": "The performer is not the criterion."
+    },
+    {
+     "ar": "الآلي ليس شرطًا.",
+     "en": "Automation is not required."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }
