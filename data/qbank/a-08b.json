@@ -1,0 +1,567 @@
+{
+ "topic": "a-08",
+ "questions": [
+  {
+   "p": 1,
+   "s": "a-08",
+   "d": {
+    "ar": "التقديرات والأطراف ذات العلاقة وإجراءات الغش",
+    "en": "Estimates, related parties and fraud procedures"
+   },
+   "q": {
+    "ar": "ما الذي يزيد خطر تحريف التقديرات المحاسبية؟",
+    "en": "What increases the risk of misstatement in accounting estimates?"
+   },
+   "o": [
+    {
+     "ar": "بساطة النموذج",
+     "en": "A simple model"
+    },
+    {
+     "ar": "عدم اليقين العالي والافتراضات الذاتية ووجود حوافز إدارية",
+     "en": "High uncertainty, subjective assumptions and management incentives"
+    },
+    {
+     "ar": "استخدام بيانات تاريخية",
+     "en": "Using historical data"
+    },
+    {
+     "ar": "مراجعة التقدير سنويًا",
+     "en": "Annual review of the estimate"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقدير موضع تحيّز عندما تكون الافتراضات ذاتية والحوافز مرتبطة بالنتيجة، فيُفحص بتحدي المدخلات ومقارنة النتائج اللاحقة.",
+    "en": "Estimates invite bias where assumptions are subjective and incentives link to outcomes, so inputs are challenged and later results compared."
+   },
+   "x": [
+    {
+     "ar": "البساطة تخفض الخطر.",
+     "en": "Simplicity lowers risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "البيانات التاريخية مفيدة.",
+     "en": "Historical data helps."
+    },
+    {
+     "ar": "المراجعة تخفض الخطر.",
+     "en": "Review lowers risk."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-08",
+   "d": {
+    "ar": "التقديرات والأطراف ذات العلاقة وإجراءات الغش",
+    "en": "Estimates, related parties and fraud procedures"
+   },
+   "q": {
+    "ar": "ما معالجة فرق التقدير في الفترات اللاحقة كمؤشر على تحيّز الإدارة؟",
+    "en": "How are subsequent estimate outcomes used as bias indicators?"
+   },
+   "o": [
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُقارن النتائج الفعلية بالتقديرات السابقة لكشف نمط تحيّز متسق",
+     "en": "Actual results are compared with prior estimates to detect a consistent bias pattern"
+    },
+    {
+     "ar": "تُعالج كخطأ جوهري دائمًا",
+     "en": "Always treated as material error"
+    },
+    {
+     "ar": "تُبلَّغ للجهة الرقابية فقط",
+     "en": "Reported only to governance"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحيز يظهر في الاتجاه عبر السنوات، ومقارنة التقدير بالنتيجة تكشفه حتى لو كان كل تقدير مقبولًا في حينه.",
+    "en": "Bias shows as a directional pattern over years, and comparing estimates with outcomes reveals it even when each seemed acceptable."
+   },
+   "x": [
+    {
+     "ar": "الإهمال يخفي النمط.",
+     "en": "Ignoring hides the pattern."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس خطأً جوهريًا بالضرورة.",
+     "en": "It is not necessarily material error."
+    },
+    {
+     "ar": "الإبلاغ ليس الخطوة الأولى.",
+     "en": "Reporting is not the first step."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-08",
+   "d": {
+    "ar": "التقديرات والأطراف ذات العلاقة وإجراءات الغش",
+    "en": "Estimates, related parties and fraud procedures"
+   },
+   "q": {
+    "ar": "ما الغرض من إجراءات تحديد الأطراف ذات العلاقة؟",
+    "en": "What is the purpose of related-party identification procedures?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الإفصاح فقط",
+     "en": "Only increasing disclosure"
+    },
+    {
+     "ar": "التأكد من اكتشاف العلاقات والمعاملات وإفصاحها، لأنها قد تُستخدم لنقل المنافع أو إخفاء التزامات",
+     "en": "Ensuring relationships and transactions are identified and disclosed, since they may shift benefits or conceal obligations"
+    },
+    {
+     "ar": "تقييم الإدارة",
+     "en": "Assessing management"
+    },
+    {
+     "ar": "تحديد الأتعاب",
+     "en": "Setting fees"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعاملات بين الأطراف المرتبطة قد تُجرى بشروط غير سوقية، فاكتشافها وفحصها يحمي القوائم من التحريف والإفصاح الناقص.",
+    "en": "Related-party transactions may occur on non-market terms; detecting and examining them protects against misstatement and incomplete disclosure."
+   },
+   "x": [
+    {
+     "ar": "الإفصاح جزء لا كل.",
+     "en": "Disclosure is part, not all."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقييم الإدارة ليس الغرض.",
+     "en": "Assessing management is not the aim."
+    },
+    {
+     "ar": "الأتعاب غير ذات صلة.",
+     "en": "Fees are unrelated."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-08",
+   "d": {
+    "ar": "التقديرات والأطراف ذات العلاقة وإجراءات الغش",
+    "en": "Estimates, related parties and fraud procedures"
+   },
+   "q": {
+    "ar": "ما الذي يشير إلى وجود معاملات مع أطراف ذات علاقة غير مفصح عنها؟",
+    "en": "What may indicate undisclosed related-party transactions?"
+   },
+   "o": [
+    {
+     "ar": "أسعار سوقية منشورة",
+     "en": "Published market prices"
+    },
+    {
+     "ar": "شروط غير معتادة وتوقيت غير منطقي وحسابات وسيطة وضمانات متبادلة",
+     "en": "Unusual terms, implausible timing, intermediary accounts and mutual guarantees"
+    },
+    {
+     "ar": "زيادة عدد الموردين",
+     "en": "More suppliers"
+    },
+    {
+     "ar": "تغيير المحاسب",
+     "en": "Changing accountants"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشروط غير التجارية والسيولة المتداخلة مؤشرات على علاقة مستورة، فتُفحص المستندات والاعتمادات والتحويلات.",
+    "en": "Non-commercial terms and intermingled cash flows suggest concealed relationships, prompting examination of documents, approvals and transfers."
+   },
+   "x": [
+    {
+     "ar": "الأسعار المنشورة طبيعية.",
+     "en": "Published prices are normal."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "زيادة الموردين ليست مؤشرًا.",
+     "en": "More suppliers is not an indicator."
+    },
+    {
+     "ar": "تغيير المحاسب غير ذي صلة.",
+     "en": "Changing accountants is unrelated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-08",
+   "d": {
+    "ar": "التقديرات والأطراف ذات العلاقة وإجراءات الغش",
+    "en": "Estimates, related parties and fraud procedures"
+   },
+   "q": {
+    "ar": "ما مسؤولية المدقق تجاه الغش؟",
+    "en": "What is the auditor’s responsibility for fraud?"
+   },
+   "o": [
+    {
+     "ar": "الكشف الكامل عن كل غش",
+     "en": "Detecting all fraud"
+    },
+    {
+     "ar": "الحصول على تأكيد معقول بأن القوائم خالية من تحريف جوهري، بسبب غش أو خطأ",
+     "en": "Obtaining reasonable assurance the statements are free of material misstatement from fraud or error"
+    },
+    {
+     "ar": "ضمان عدم وجود غش",
+     "en": "Guaranteeing no fraud exists"
+    },
+    {
+     "ar": "التحقيق الجنائي",
+     "en": "Criminal investigation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأكيد معقول لا مطلق، والمدقق يقيّم مخاطر الغش ويصمم إجراءات، لكنه لا يضمن الكشف عن كل غش خاصة الصغير أو المتواطأ.",
+    "en": "Assurance is reasonable not absolute: the auditor assesses fraud risk and designs procedures but does not guarantee detection of all fraud, especially collusive or minor."
+   },
+   "x": [
+    {
+     "ar": "الكشف الكامل غير مضمون.",
+     "en": "Full detection is not assured."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضمان المطلق غير ممكن.",
+     "en": "Absolute assurance is impossible."
+    },
+    {
+     "ar": "التحقيق الجنائي ليس دوره.",
+     "en": "Criminal investigation is not the role."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-08",
+   "d": {
+    "ar": "التقديرات والأطراف ذات العلاقة وإجراءات الغش",
+    "en": "Estimates, related parties and fraud procedures"
+   },
+   "q": {
+    "ar": "ما الإجراء الصحيح عند اكتشاف مؤشرات غش من الإدارة العليا؟",
+    "en": "What is the right step on detecting indicators of senior management fraud?"
+   },
+   "o": [
+    {
+     "ar": "مناقشته مع المشتبه به",
+     "en": "Discuss it with the suspect"
+    },
+    {
+     "ar": "توثيق المؤشرات وإبلاغ الحوكمة وتقييم أثره على المهمة والاستمرار فيها",
+     "en": "Document indicators, report to governance and assess the effect on the engagement and continuation"
+    },
+    {
+     "ar": "تجاهله حتى نهاية المهمة",
+     "en": "Ignore until the end"
+    },
+    {
+     "ar": "إبلاغ الصحافة",
+     "en": "Notify the press"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الغش الإداري يمس الثقة في الإقرارات والتعاون، فالإبلاغ للحوكمة وتقييم استمرار المهمة ضروريان، دون مواجهة قد تطمس الأدلة.",
+    "en": "Management fraud undermines representations and cooperation, so governance reporting and reassessing continuation are essential, avoiding confrontation that may destroy evidence."
+   },
+   "x": [
+    {
+     "ar": "المواجهة قد تطمس الأدلة.",
+     "en": "Confrontation may destroy evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التجاهل يخالف المسؤولية.",
+     "en": "Ignoring breaches duty."
+    },
+    {
+     "ar": "الإبلاغ الخارجي يخالف القنوات.",
+     "en": "External disclosure breaches channels."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-08",
+   "d": {
+    "ar": "التقديرات والأطراف ذات العلاقة وإجراءات الغش",
+    "en": "Estimates, related parties and fraud procedures"
+   },
+   "q": {
+    "ar": "ما الذي يقلل فاعلية «الإقرارات المكتوبة» من الإدارة؟",
+    "en": "What reduces the effectiveness of written management representations?"
+   },
+   "o": [
+    {
+     "ar": "توقيتها في نهاية المهمة",
+     "en": "Their timing at engagement end"
+    },
+    {
+     "ar": "أن تكون عامة أو غير متسقة مع الأدلة أو صادرة من غير المسؤولين",
+     "en": "Being generic, inconsistent with evidence or signed by those not responsible"
+    },
+    {
+     "ar": "أن تكون موقعة",
+     "en": "Being signed"
+    },
+    {
+     "ar": "أن تكون مكتوبة",
+     "en": "Being written"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإقرار دليل مكمل لا بديل: إذا كان عامًا أو مخالفًا للأدلة أو من غير المخوّلين يفقد قيمته ويستدعي إجراءات إضافية.",
+    "en": "A representation supplements rather than replaces evidence: generic, inconsistent or unauthorized representations lose value and require further procedures."
+   },
+   "x": [
+    {
+     "ar": "التوقيت مناسب في النهاية.",
+     "en": "End timing is appropriate."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوقيع مطلوب.",
+     "en": "Signature is required."
+    },
+    {
+     "ar": "الكتابة مطلوبة.",
+     "en": "Writing is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-08",
+   "d": {
+    "ar": "التقديرات والأطراف ذات العلاقة وإجراءات الغش",
+    "en": "Estimates, related parties and fraud procedures"
+   },
+   "q": {
+    "ar": "أي مما يلي يزيد خطر الغش في الإيراد تحديدًا؟",
+    "en": "Which raises fraud risk specifically in revenue?"
+   },
+   "o": [
+    {
+     "ar": "عقود موثقة",
+     "en": "Documented contracts"
+    },
+    {
+     "ar": "شروط إرجاع مرنة وأهداف ربحية مرتبطة بالحوافز وضغط نهاية الفترة",
+     "en": "Generous return terms, profit targets tied to incentives and period-end pressure"
+    },
+    {
+     "ar": "تحصيل نقدي سريع",
+     "en": "Fast cash collection"
+    },
+    {
+     "ar": "عملاء متعددون",
+     "en": "Many customers"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المرونة في الإرجاع والضغط الزمني والحوافز تخلق فرصة ودافعًا لتسجيل إيراد قبل استحقاقه أو لبيع صوري.",
+    "en": "Return flexibility, period-end pressure and incentives create opportunity and motive to recognize revenue early or record sham sales."
+   },
+   "x": [
+    {
+     "ar": "التوثيق يقلل الخطر.",
+     "en": "Documentation lowers risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التحصيل السريع مؤشر سليم.",
+     "en": "Fast collection is healthy."
+    },
+    {
+     "ar": "تعدد العملاء يشتت المخاطر.",
+     "en": "Many customers spread risk."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-08",
+   "ex": true,
+   "d": {
+    "ar": "التقديرات والأطراف ذات العلاقة وإجراءات الغش",
+    "en": "Estimates, related parties and fraud procedures"
+   },
+   "q": {
+    "ar": "مخصص الديون المشكوك فيها: العام الماضي ٣٪ من المدينين، وهذا العام ١.٥٪ مع زيادة المدينين ٤٠٪ وزيادة أعمار الديون فوق ١٢٠ يومًا من ٨٪ إلى ١٥٪. ما الاستنتاج السليم؟",
+    "en": "The doubtful debt allowance was 3% of receivables last year and 1.5% this year, while receivables rose 40% and the over-120-day bucket rose from 8% to 15%. What is the sound conclusion?"
+   },
+   "o": [
+    {
+     "ar": "التقدير متحفظ وسليم",
+     "en": "The estimate is conservative and sound"
+    },
+    {
+     "ar": "التقدير يخفض المخصص مع تدهور أعمار الديون، وهو مؤشر تحيّز إداري يستدعي فحصًا مستقلًا للتقدير",
+     "en": "The allowance fell while ageing deteriorated, an indicator of management bias requiring independent testing of the estimate"
+    },
+    {
+     "ar": "لا علاقة بين الأعمار والمخصص",
+     "en": "Ageing and allowance are unrelated"
+    },
+    {
+     "ar": "زيادة المدينين تبرر تخفيض النسبة",
+     "en": "Higher receivables justify a lower rate"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النسبة انخفضت للنصف بينما تضاعفت تقريبًا نسبة الديون المتأخرة جدًا، وهو اتجاه معاكس للمنطق الاقتصادي ويوحي بتقدير متحيز يخدم الربح، فيُختبر بنماذج مستقلة وبيانات تحصيل لاحقة.",
+    "en": "The rate halved while the very-delinquent share nearly doubled, a direction contrary to economics and suggesting biased profit-serving estimation, to be tested with independent models and subsequent collection data."
+   },
+   "x": [
+    {
+     "ar": "التخفيض مع التدهور ليس تحفظًا.",
+     "en": "Cutting amid deterioration is not conservative."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأعمار أساس التقدير.",
+     "en": "Ageing is the basis of estimation."
+    },
+    {
+     "ar": "الزيادة لا تبرر التخفيض.",
+     "en": "Growth does not justify a cut."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-08",
+   "ex": true,
+   "d": {
+    "ar": "التقديرات والأطراف ذات العلاقة وإجراءات الغش",
+    "en": "Estimates, related parties and fraud procedures"
+   },
+   "q": {
+    "ar": "شركة تبيع بضاعة إلى شركة يملكها مديرها بأسعار أعلى ٣٠٪ من السوق، وتمنحها مهلة ٣٦٠ يومًا، ولم تُفصح عن العلاقة. الأثر على المبيعات ٢ مليون من إجمالي ٢٠ مليون. ما التقييم السليم؟",
+    "en": "A company sells goods to an entity owned by its director at 30% above market with 360-day terms and does not disclose the relationship. The effect on sales is 2m out of 20m. What is the sound assessment?"
+   },
+   "o": [
+    {
+     "ar": "لا مشكلة لأن الأثر ١٠٪ فقط",
+     "en": "No issue since the effect is only 10%"
+    },
+    {
+     "ar": "تحريف جوهري في العرض والإفصاح، ويجب تعديل الشروط أو الإفصاح وتقييم أثرها على القوائم",
+     "en": "A material misstatement in presentation and disclosure, requiring adjustment of terms or disclosure and assessment of statement effect"
+    },
+    {
+     "ar": "تكفي الإشارة الشفهية",
+     "en": "Oral mention suffices"
+    },
+    {
+     "ar": "الأمر مسألة تسعير فقط",
+     "en": "It is only a pricing matter"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعاملة مع طرف ذي علاقة بشروط غير سوقية تُنتج ربحًا غير حقيقي ومخاطر تحصيل عالية، وعدم الإفصاح تحريف جوهري بذاته، فيُطلب التعديل أو الإفصاح الكامل مع تقييم الأثر على الربح والمدينين.",
+    "en": "A related-party transaction on non-market terms creates artificial profit and high collection risk, and non-disclosure is itself a material misstatement, requiring adjustment or full disclosure with assessment of profit and receivables effect."
+   },
+   "x": [
+    {
+     "ar": "الحجم لا يبرر غياب الإفصاح.",
+     "en": "Size does not excuse non-disclosure."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح الشفهي لا يكفي.",
+     "en": "Oral disclosure is insufficient."
+    },
+    {
+     "ar": "الأثر أوسع من التسعير.",
+     "en": "The effect exceeds pricing."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}

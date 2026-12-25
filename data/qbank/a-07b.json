@@ -1,0 +1,567 @@
+{
+ "topic": "a-07",
+ "questions": [
+  {
+   "p": 1,
+   "s": "a-07",
+   "d": {
+    "ar": "العينات والتحليلات وتقنيات البيانات",
+    "en": "Sampling, analytical procedures and data techniques"
+   },
+   "q": {
+    "ar": "ما الفرق بين العينة الإحصائية وغير الإحصائية؟",
+    "en": "What distinguishes statistical from non-statistical sampling?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الإحصائية تستخدم اختيارًا احتماليًا وتسمح بقياس مخاطر العينة كميًا",
+     "en": "Statistical uses probability selection and allows quantified sampling risk"
+    },
+    {
+     "ar": "غير الإحصائية أدق دائمًا",
+     "en": "Non-statistical is always more precise"
+    },
+    {
+     "ar": "الإحصائية لا تُستخدم في التدقيق",
+     "en": "Statistical is not used in audit"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفارق هو الاحتمالية والقياس الكمي للمخاطر، وكلتاهما طريقة سليمة إذا صُممت بحجم مناسب واختيار سليم.",
+    "en": "The difference is probability selection and quantified risk; both are valid if designed with suitable size and selection."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدقة ليست ميزة تلقائية.",
+     "en": "Precision is not automatic."
+    },
+    {
+     "ar": "الإحصائية مستخدمة.",
+     "en": "Statistical sampling is used."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-07",
+   "d": {
+    "ar": "العينات والتحليلات وتقنيات البيانات",
+    "en": "Sampling, analytical procedures and data techniques"
+   },
+   "q": {
+    "ar": "ما معنى «مخاطر العينة» (sampling risk)؟",
+    "en": "What is sampling risk?"
+   },
+   "o": [
+    {
+     "ar": "خطأ في الإدخال",
+     "en": "A data entry error"
+    },
+    {
+     "ar": "احتمال أن يختلف استنتاج العينة عن استنتاج لو فُحص المجتمع كله",
+     "en": "The chance the sample conclusion differs from what full-population testing would show"
+    },
+    {
+     "ar": "نقص في المستندات",
+     "en": "Missing documents"
+    },
+    {
+     "ar": "تأخر الاختبار",
+     "en": "Test delay"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مخاطر العينة أثر طبيعي للاستدلال الجزئي، وتُدار بحجم العينة وطريقة الاختيار، بخلاف مخاطر غير العينة كالتحيز في التصميم.",
+    "en": "Sampling risk is inherent to partial testing, managed by size and selection, distinct from non-sampling risk such as design bias."
+   },
+   "x": [
+    {
+     "ar": "خطأ الإدخال مخاطر غير عينة.",
+     "en": "Data entry error is non-sampling risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "نقص المستندات مخاطر غير عينة.",
+     "en": "Missing documents are non-sampling risk."
+    },
+    {
+     "ar": "التأخر ليس مخاطرة عينة.",
+     "en": "Delay is not sampling risk."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-07",
+   "d": {
+    "ar": "العينات والتحليلات وتقنيات البيانات",
+    "en": "Sampling, analytical procedures and data techniques"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد «مخاطر غير عينة» (non-sampling risk)؟",
+    "en": "Which is non-sampling risk?"
+   },
+   "o": [
+    {
+     "ar": "اختيار عينة صغيرة",
+     "en": "Selecting a small sample"
+    },
+    {
+     "ar": "استخدام إجراء غير مناسب أو سوء تفسير النتيجة",
+     "en": "Using an inappropriate procedure or misinterpreting the result"
+    },
+    {
+     "ar": "اختيار عينة غير ممثلة",
+     "en": "Selecting an unrepresentative sample"
+    },
+    {
+     "ar": "زيادة حجم العينة",
+     "en": "Increasing sample size"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المخاطر غير العينة تخص حكم المدقق وتصميم الإجراء وتفسير النتيجة، ولا يعالجها زيادة الحجم بل التدريب والمراجعة.",
+    "en": "Non-sampling risk concerns auditor judgment, procedure design and interpretation; larger samples do not cure it, review and competence do."
+   },
+   "x": [
+    {
+     "ar": "الصغر مخاطرة عينة.",
+     "en": "Small size is sampling risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدم التمثيل مخاطرة عينة.",
+     "en": "Non-representative selection is sampling risk."
+    },
+    {
+     "ar": "زيادة الحجم تقلل مخاطر العينة.",
+     "en": "Larger size reduces sampling risk."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-07",
+   "d": {
+    "ar": "العينات والتحليلات وتقنيات البيانات",
+    "en": "Sampling, analytical procedures and data techniques"
+   },
+   "q": {
+    "ar": "ما الشرط الأساسي لاستخدام الإجراءات التحليلية كإجراء جوهري؟",
+    "en": "What is required to use analytical procedures as substantive procedures?"
+   },
+   "o": [
+    {
+     "ar": "سرعة التنفيذ",
+     "en": "Speed of execution"
+    },
+    {
+     "ar": "وجود علاقات متوقعة دقيقة بما يكفي وحد أدنى للفرق يُفحص",
+     "en": "Sufficiently precise expected relationships with a threshold for investigation"
+    },
+    {
+     "ar": "موافقة الإدارة",
+     "en": "Management approval"
+    },
+    {
+     "ar": "توفر برامج تحليل",
+     "en": "Analytics software"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليل لا يكشف إلا إذا كانت التوقعات دقيقة وحدد المدقق فرقًا يستحق الفحص، وإلا صار إجراءً شكليًا بلا قوة دليل.",
+    "en": "Analysis detects only if expectations are precise and a threshold is set; otherwise it is a formality with no evidential power."
+   },
+   "x": [
+    {
+     "ar": "السرعة ليست معيارًا.",
+     "en": "Speed is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الموافقة لا تمنح دليلًا.",
+     "en": "Approval gives no evidence."
+    },
+    {
+     "ar": "الأدوات وسيلة.",
+     "en": "Tools are means."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-07",
+   "d": {
+    "ar": "العينات والتحليلات وتقنيات البيانات",
+    "en": "Sampling, analytical procedures and data techniques"
+   },
+   "q": {
+    "ar": "ما الذي يجعل نتائج التحليل غير موثوقة؟",
+    "en": "What makes analytical results unreliable?"
+   },
+   "o": [
+    {
+     "ar": "استخدام بيانات داخلية",
+     "en": "Using internal data"
+    },
+    {
+     "ar": "بيانات غير دقيقة أو علاقات متغيرة أو موسمية أو تغير في الظروف يفسر الفرق",
+     "en": "Inaccurate data, unstable or seasonal relationships, or changed conditions explaining the difference"
+    },
+    {
+     "ar": "استخدام مقارنة سنوية",
+     "en": "Using year-on-year comparison"
+    },
+    {
+     "ar": "حساب النسب",
+     "en": "Computing ratios"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليل يعتمد على قابلية التنبؤ واستقرار العلاقة ودقة البيانات، وأي خلل فيها يجعل النتيجة مضللة.",
+    "en": "Analysis depends on predictability, stable relationships and data accuracy; any weakness makes results misleading."
+   },
+   "x": [
+    {
+     "ar": "البيانات الداخلية مقبولة إن كانت موثوقة.",
+     "en": "Internal data is acceptable if reliable."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المقارنة السنوية مفيدة.",
+     "en": "Year-on-year comparison is useful."
+    },
+    {
+     "ar": "النسب أداة سليمة.",
+     "en": "Ratios are a sound tool."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-07",
+   "d": {
+    "ar": "العينات والتحليلات وتقنيات البيانات",
+    "en": "Sampling, analytical procedures and data techniques"
+   },
+   "q": {
+    "ar": "ما فائدة تحليل «المجتمع الكامل» (100% testing) باستخدام تقنيات البيانات؟",
+    "en": "What is the benefit of full-population analysis using data techniques?"
+   },
+   "o": [
+    {
+     "ar": "إلغاء الحاجة إلى الحكم المهني",
+     "en": "Removing the need for professional judgment"
+    },
+    {
+     "ar": "فحص كل البنود لكشف الشذوذ والاستثناءات مع تركيز الجهد على المخاطر",
+     "en": "Examining all items to detect anomalies and exceptions while focusing effort on risk"
+    },
+    {
+     "ar": "تقليل عدد المستندات",
+     "en": "Reducing documentation"
+    },
+    {
+     "ar": "تحديد الأتعاب",
+     "en": "Setting fees"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليل الشامل يزيل مخاطر العينة لكنه لا يزيل مخاطر فهم البيانات أو جودتها، والحكم المهني يبقى في تفسير النتائج.",
+    "en": "Full analysis removes sampling risk but not data quality or interpretation risk, and judgment remains in interpreting results."
+   },
+   "x": [
+    {
+     "ar": "الحكم يبقى.",
+     "en": "Judgment remains."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوثيق مطلوب.",
+     "en": "Documentation is required."
+    },
+    {
+     "ar": "الأتعاب غير ذات صلة.",
+     "en": "Fees are unrelated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-07",
+   "d": {
+    "ar": "العينات والتحليلات وتقنيات البيانات",
+    "en": "Sampling, analytical procedures and data techniques"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المدقق عند اختيار عينة من مجتمع غير مكتمل أو غير دقيق؟",
+    "en": "What should the auditor do when the population is incomplete or inaccurate?"
+   },
+   "o": [
+    {
+     "ar": "الاستمرار كما هو",
+     "en": "Proceed as is"
+    },
+    {
+     "ar": "التحقق من اكتمال ودقة المجتمع قبل الاختيار، وإلا كانت النتيجة بلا قيمة",
+     "en": "Verify population completeness and accuracy before selection, otherwise results are worthless"
+    },
+    {
+     "ar": "زيادة حجم العينة فقط",
+     "en": "Only increase sample size"
+    },
+    {
+     "ar": "تغيير طريقة الاختيار",
+     "en": "Change the selection method"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العينة لا تصحح مجتمعًا ناقصًا؛ فحص الاكتمال والدقة شرط سابق لأي استدلال سليم.",
+    "en": "Sampling cannot fix an incomplete population; verifying completeness and accuracy precedes any valid inference."
+   },
+   "x": [
+    {
+     "ar": "الاستمرار يضاعف الخطأ.",
+     "en": "Proceeding compounds the error."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحجم لا يعالج مجتمعًا ناقصًا.",
+     "en": "Size cannot fix a flawed population."
+    },
+    {
+     "ar": "تغيير الطريقة لا يكفي.",
+     "en": "Changing the method is insufficient."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-07",
+   "d": {
+    "ar": "العينات والتحليلات وتقنيات البيانات",
+    "en": "Sampling, analytical procedures and data techniques"
+   },
+   "q": {
+    "ar": "ما الفرق بين عينة «السمة» وعينة «القيمة النقدية»؟",
+    "en": "What distinguishes attribute from monetary-unit sampling?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "السمة تقيس معدل الانحراف، والقيمة النقدية تركز على المبالغ الكبيرة وتقيس التحريف النقدي",
+     "en": "Attribute sampling measures deviation rate while monetary-unit sampling focuses on larger amounts and measures monetary misstatement"
+    },
+    {
+     "ar": "السمة تخص المخزون فقط",
+     "en": "Attribute is inventory only"
+    },
+    {
+     "ar": "القيمة النقدية لا تُستخدم للتحقق",
+     "en": "Monetary-unit is not used for testing"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اختيار الطريقة يتبع الهدف: اختبار ضابط يحتاج معدل انحراف، وتقدير مبالغ التحريف يحتاج أسلوبًا نقديًا.",
+    "en": "Method follows objective: control testing needs deviation rates, while estimating misstatement amounts needs a monetary approach."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السمة أوسع من المخزون.",
+     "en": "Attribute is broader than inventory."
+    },
+    {
+     "ar": "القيمة النقدية مستخدمة.",
+     "en": "Monetary-unit is used."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-07",
+   "ex": true,
+   "d": {
+    "ar": "العينات والتحليلات وتقنيات البيانات",
+    "en": "Sampling, analytical procedures and data techniques"
+   },
+   "q": {
+    "ar": "مبيعات الربع الأول ١.٢ مليون، والثاني ١.٣، والثالث ١.٢٥، والرابع ٢.١ مليون، مع ثبات الأسعار والطاقة الإنتاجية، ولا إطلاق منتج جديد. الفرق عن التوقع ٦٨٪. ما التصرف السليم؟",
+    "en": "Quarterly sales were 1.2m, 1.3m, 1.25m and 2.1m, with stable prices and capacity and no new product launch. The variance from expectation is 68%. What is the right response?"
+   },
+   "o": [
+    {
+     "ar": "قبول الأرقام لأن المبيعات تزيد دائمًا",
+     "en": "Accept the figures since sales always grow"
+    },
+    {
+     "ar": "اعتبار الفرق مؤشر خطر جوهريًا يستدعي فحصًا مستهدفًا للقطع والاستحقاق والمرتجعات",
+     "en": "Treating the variance as a significant risk indicator requiring targeted cut-off, occurrence and returns testing"
+    },
+    {
+     "ar": "تخفيض الأهمية النسبية فقط",
+     "en": "Only lowering materiality"
+    },
+    {
+     "ar": "إلغاء الإجراءات التحليلية",
+     "en": "Abandoning analytical procedures"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قفزة ٦٨٪ في ربع واحد مع ثبات الأسعار والطاقة لا يفسرها النشاط، فهي مؤشر على إيراد مسجل قبل استحقاقه أو مبيعات غير حقيقية، فيُوجَّه الفحص إلى القطع والاستحقاق والمرتجعات.",
+    "en": "A 68% jump in one quarter with stable prices and capacity is unexplained by operations, indicating revenue recognized early or fictitious sales, so testing targets cut-off, occurrence and returns."
+   },
+   "x": [
+    {
+     "ar": "النمو ليس مبررًا بلا سبب.",
+     "en": "Growth needs explanation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تخفيض الأهمية وحده لا يفحص الفرق.",
+     "en": "Lowering materiality does not investigate."
+    },
+    {
+     "ar": "التحليل أداة كشف لا تُلغى.",
+     "en": "Analysis is a detection tool, not to be dropped."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-07",
+   "ex": true,
+   "d": {
+    "ar": "العينات والتحليلات وتقنيات البيانات",
+    "en": "Sampling, analytical procedures and data techniques"
+   },
+   "q": {
+    "ar": "مجتمع ٢٠,٠٠٠ فاتورة بإجمالي ٥ مليون. عينة ٢٠٠ فاتورة أظهرت تحريفات ١٢,٠٠٠. ما التقدير السليم للتحريف في المجتمع وأثره إذا كانت الأهمية ٣٠٠,٠٠٠؟",
+    "en": "A population of 20,000 invoices totals 5m. A sample of 200 shows misstatements of 12,000. What is the projected misstatement and its effect if materiality is 300,000?"
+   },
+   "o": [
+    {
+     "ar": "١٢,٠٠٠ فقط، فلا أثر",
+     "en": "Only 12,000, so no effect"
+    },
+    {
+     "ar": "التقدير ١٢,٠٠٠ × (٢٠,٠٠٠ ÷ ٢٠٠) = ١,٢٠٠,٠٠٠، وهو يتجاوز الأهمية جوهريًا فيستدعي توسيع العمل",
+     "en": "Projection is 12,000 × (20,000 ÷ 200) = 1,200,000, materially exceeding materiality and requiring expanded work"
+    },
+    {
+     "ar": "التقدير ١٢٠,٠٠٠ فلا أثر",
+     "en": "Projection of 120,000 with no effect"
+    },
+    {
+     "ar": "لا يمكن التقدير",
+     "en": "It cannot be projected"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقدير يمتد من العينة إلى المجتمع: ١٢,٠٠٠ × ١٠٠ = ١,٢٠٠,٠٠٠، وهو أكبر من ٣٠٠,٠٠٠ بأربعة أضعاف، فالمجتمع يحتمل تحريفًا جوهريًا ويجب توسيع الاختبار أو تعديل الاستنتاج.",
+    "en": "Projection scales the sample to the population: 12,000 × 100 = 1,200,000, four times materiality, meaning the population may be materially misstated and testing must expand or the conclusion change."
+   },
+   "x": [
+    {
+     "ar": "إهمال التقدير يخفي الأثر.",
+     "en": "Ignoring projection hides the effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١٢٠,٠٠٠ نتيجة ضرب خاطئ.",
+     "en": "120,000 comes from a wrong multiplication."
+    },
+    {
+     "ar": "التقدير ممكن بمنهج سليم.",
+     "en": "Projection is possible with sound method."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
