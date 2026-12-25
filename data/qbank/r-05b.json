@@ -1,0 +1,511 @@
+{
+ "topic": "r-05",
+ "questions": [
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما الذي يُعد دخلًا شاملًا خاضعًا للضريبة؟",
+    "en": "What counts as includible gross income?"
+   },
+   "o": [
+    {
+     "ar": "كل استلام نقدي دون استثناء",
+     "en": "Every cash receipt without exception"
+    },
+    {
+     "ar": "الزيادة في الثروة من أي مصدر ما لم يستثنها النظام",
+     "en": "Any accession to wealth unless specifically excluded by law"
+    },
+    {
+     "ar": "الرواتب فقط",
+     "en": "Salaries only"
+    },
+    {
+     "ar": "الأرباح الرأسمالية فقط",
+     "en": "Capital gains only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدخل الشامل يشمل كل زيادة في الثروة من أي مصدر، ويستثني النظام بعض البنود صريحًا.",
+    "en": "Gross income covers any accession to wealth from whatever source, with specific statutory exclusions."
+   },
+   "x": [
+    {
+     "ar": "الشمول بلا استثناء يخالف النظام.",
+     "en": "Inclusion without exceptions contradicts the statute."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرواتب ليست المصدر الوحيد.",
+     "en": "Salaries are not the only source."
+    },
+    {
+     "ar": "الأرباح الرأسمالية جزء فقط.",
+     "en": "Capital gains are only part."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "كيف تُعالج المنحة النقدية من جهة حكومية للتعليم؟",
+    "en": "How is a government grant for education treated?"
+   },
+   "o": [
+    {
+     "ar": "دخل خاضع بالكامل",
+     "en": "Fully taxable income"
+    },
+    {
+     "ar": "مستثناة إذا استُخدمت لمصروفات تعليمية مؤهلة",
+     "en": "Excluded when used for qualified education expenses"
+    },
+    {
+     "ar": "خصم من الدخل",
+     "en": "A deduction"
+    },
+    {
+     "ar": "قرض",
+     "en": "A loan"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المنحة التعليمية مستثناة بقدر استخدامها في مصروفات مؤهلة، والزائد يُعد دخلًا.",
+    "en": "An education grant is excluded to the extent spent on qualified expenses, with any excess taxable."
+   },
+   "x": [
+    {
+     "ar": "الخضوع الكامل يخالف الاستثناء.",
+     "en": "Full taxation contradicts the exclusion."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصم وصف غير دقيق.",
+     "en": "A deduction mischaracterizes it."
+    },
+    {
+     "ar": "القرض لا يُمنح بلا سداد.",
+     "en": "A loan requires repayment."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما الفرق بين الخصم والإعفاء الضريبي؟",
+    "en": "What is the difference between a deduction and a tax credit?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الخصم يقلل الدخل الخاضع، والإعفاء يقلل الضريبة المستحقة مباشرة",
+     "en": "A deduction reduces taxable income; a credit reduces the tax itself"
+    },
+    {
+     "ar": "الإعفاء يقلل الدخل",
+     "en": "A credit reduces income"
+    },
+    {
+     "ar": "الخصم يقلل الضريبة مباشرة",
+     "en": "A deduction reduces tax directly"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم يعمل على الوعاء الضريبي، والإعفاء يعمل على الضريبة، فالإعفاء بقيمة نقدية أكبر عادة.",
+    "en": "A deduction works on the tax base while a credit works on the tax, so a credit is usually worth more per unit."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is real."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عكس التعريف خطأ.",
+     "en": "The reverse definitions are wrong."
+    },
+    {
+     "ar": "الخصم لا يقلل الضريبة مباشرة.",
+     "en": "A deduction does not cut tax directly."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما شرط خصم مصروفات العمل للفرد؟",
+    "en": "What condition applies to deducting an individual’s business expenses?"
+   },
+   "o": [
+    {
+     "ar": "أن تكون عادية وضرورية للنشاط",
+     "en": "They are ordinary and necessary to the activity"
+    },
+    {
+     "ar": "أن تكون كبيرة",
+     "en": "They are large"
+    },
+    {
+     "ar": "أن تُدفع نقدًا",
+     "en": "They are paid in cash"
+    },
+    {
+     "ar": "أن تُوثق شفهيًا",
+     "en": "They are orally confirmed"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الخصم التجاري يشترط العادية والضرورة والارتباط بالنشاط، مع مستندات تثبت المصروف.",
+    "en": "A business deduction requires the expense to be ordinary, necessary and connected to the activity, with supporting records."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحجم ليس المعيار.",
+     "en": "Size is not the test."
+    },
+    {
+     "ar": "الدفع النقدي ليس شرطًا.",
+     "en": "Cash payment is not required."
+    },
+    {
+     "ar": "التوثيق الشفهي غير كافٍ.",
+     "en": "Oral confirmation is insufficient."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "كيف تُعالج النفقات الرأسمالية للفرد في نشاط تجاري؟",
+    "en": "How are an individual’s capital expenditures in a business treated?"
+   },
+   "o": [
+    {
+     "ar": "تُصرف كاملة في سنة الشراء",
+     "en": "Fully expensed in the year of purchase"
+    },
+    {
+     "ar": "تُستنفد أو تُهلك على عمر الأصل أو وفق نظام الاستنفاد المسموح",
+     "en": "Recovered through depreciation or amortization, or an allowed expensing provision"
+    },
+    {
+     "ar": "لا تُخصم أبدًا",
+     "en": "Never deducted"
+    },
+    {
+     "ar": "تُضاف للدخل",
+     "en": "Added to income"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النفقات الرأسمالية تُسترد على مدى الاستخدام عبر الإهلاك أو الاستنفاد، وقد يسمح النظام بخصم فوري محدود.",
+    "en": "Capital costs are recovered over use through depreciation or amortization, with limited immediate expensing sometimes allowed."
+   },
+   "x": [
+    {
+     "ar": "الصرف الكامل يخالف الرأسمالية.",
+     "en": "Full expensing ignores capitalization."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المنع المطلق خطأ.",
+     "en": "A blanket denial is wrong."
+    },
+    {
+     "ar": "الإضافة للدخل خطأ.",
+     "en": "Adding to income is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما معالجة دخل الإيجار المستلم مقدمًا؟",
+    "en": "How is prepaid rent received treated?"
+   },
+   "o": [
+    {
+     "ar": "يُعترف كله عند الاستلام في الأساس النقدي",
+     "en": "Fully recognized on receipt under the cash basis"
+    },
+    {
+     "ar": "يُوزع على فترات الإيجار دائمًا",
+     "en": "Always spread over the rental periods"
+    },
+    {
+     "ar": "لا يُعترف به",
+     "en": "Not recognized"
+    },
+    {
+     "ar": "يُعامل كقرض",
+     "en": "Treated as a loan"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الممول الفردي على الأساس النقدي يعترف بالإيجار عند الاستلام، مع استثناءات تنظيمية لبعض المدفوعات المقدمة.",
+    "en": "A cash-basis individual generally recognizes rent when received, subject to regulatory exceptions for certain advance payments."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوزيع الدائم يخالف الأساس النقدي.",
+     "en": "Always spreading contradicts the cash basis."
+    },
+    {
+     "ar": "عدم الاعتراف خطأ.",
+     "en": "Non-recognition is wrong."
+    },
+    {
+     "ar": "القرض وصف غير دقيق.",
+     "en": "A loan mischaracterizes it."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما حدود خصم خسائر النشاط التجاري للفرد مقابل دخل آخر؟",
+    "en": "What limits apply to an individual deducting business losses against other income?"
+   },
+   "o": [
+    {
+     "ar": "لا حدود",
+     "en": "No limits"
+    },
+    {
+     "ar": "قيود المخاطرة والمشاركة السلبية وقواعد الخسارة الزائدة",
+     "en": "At-risk limits, passive activity rules and excess business loss rules"
+    },
+    {
+     "ar": "الخصم ممنوع",
+     "en": "Deduction barred"
+    },
+    {
+     "ar": "الحد بلا سقف",
+     "en": "Unlimited ceiling"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخسائر تمر عبر قيود متعددة: المخاطرة، والمشاركة السلبية، وقواعد الخسارة الزائدة، قبل أن تُخصم من الدخل الآخر.",
+    "en": "Losses pass through several limits such as at-risk, passive activity and excess business loss rules before offsetting other income."
+   },
+   "x": [
+    {
+     "ar": "غياب الحدود خطأ.",
+     "en": "No limits is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المنع الكامل خطأ.",
+     "en": "A full bar is wrong."
+    },
+    {
+     "ar": "السقف المفتوح خطأ.",
+     "en": "An open ceiling is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "ex": true,
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "فرد: راتب ١٢٠,٠٠٠، فوائد ٦,٠٠٠، أرباح رأسمالية طويلة ١٥,٠٠٠، خسارة رأسمالية قصيرة ٩,٠٠٠، نفقات عمل مؤهلة ٨,٠٠٠. ما إجمالي الدخل الخاضع قبل الخصومات القياسية؟",
+    "en": "An individual has 120,000 salary, 6,000 interest, 15,000 long-term capital gain, a 9,000 short-term capital loss and 8,000 of qualified business expenses. What is adjusted gross income before standard deductions?"
+   },
+   "o": [
+    {
+     "ar": "١٢٤,٠٠٠",
+     "en": "124,000"
+    },
+    {
+     "ar": "١٣٢,٠٠٠",
+     "en": "132,000"
+    },
+    {
+     "ar": "١٤١,٠٠٠",
+     "en": "141,000"
+    },
+    {
+     "ar": "١٢٦,٠٠٠",
+     "en": "126,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "١٢٠,٠٠٠ + ٦,٠٠٠ + ١٥,٠٠٠ − ٩,٠٠٠ − ٨,٠٠٠ = ١٢٤,٠٠٠. الخسارة قصيرة الأجل تُقاصّ الأرباح الرأسمالية أولًا، ثم تُخصم نفقات العمل.",
+    "en": "120,000 + 6,000 + 15,000 − 9,000 − 8,000 = 124,000, with the short-term loss netted against capital gains first and business expenses deducted."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١٣٢,٠٠٠ يهمل الخسارة والنفقات.",
+     "en": "132,000 omits the loss and expenses."
+    },
+    {
+     "ar": "١٤١,٠٠٠ يجمع الخسارة بدل خصمها.",
+     "en": "141,000 adds the loss instead of deducting."
+    },
+    {
+     "ar": "١٢٦,٠٠٠ يهمل النفقات.",
+     "en": "126,000 omits the expenses."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "ex": true,
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "شركة صغيرة تلقّت ٢٠٠,٠٠٠ دخلًا ودفعت ٦٠,٠٠٠ مصروفات تشغيل و٥,٠٠٠ غرامة حكومية و١٢,٠٠٠ مساهمة خيرية. ما الدخل الخاضع؟",
+    "en": "A small business has 200,000 of income, 60,000 operating expenses, a 5,000 government fine and 12,000 of charitable contributions. What is taxable income?"
+   },
+   "o": [
+    {
+     "ar": "١٢٨,٠٠٠",
+     "en": "128,000"
+    },
+    {
+     "ar": "١٤٠,٠٠٠",
+     "en": "140,000"
+    },
+    {
+     "ar": "١٢٣,٠٠٠",
+     "en": "123,000"
+    },
+    {
+     "ar": "١١٦,٠٠٠",
+     "en": "116,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "٢٠٠,٠٠٠ − ٦٠,٠٠٠ = ١٤٠,٠٠٠. الغرامات الحكومية غير قابلة للخصم لأنها عقوبة، والمساهمة الخيرية للشركة تُخصم في حدود النظام لا كخصم كامل تلقائي في هذا الحساب المبسط.",
+    "en": "200,000 − 60,000 = 140,000. Government fines are non-deductible penalties, and corporate charitable contributions are deductible only within statutory limits rather than automatically in full."
+   },
+   "x": [
+    {
+     "ar": "١٢٨,٠٠٠ يخصم المساهمة كاملة.",
+     "en": "128,000 deducts the contribution in full."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١٢٣,٠٠٠ يخصم الغرامة.",
+     "en": "123,000 deducts the fine."
+    },
+    {
+     "ar": "١١٦,٠٠٠ يخصم الاثنين.",
+     "en": "116,000 deducts both."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}

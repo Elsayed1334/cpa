@@ -1,0 +1,567 @@
+{
+ "topic": "r-06",
+ "questions": [
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما أثر الضريبة المزدوجة على الشركة المساهمة؟",
+    "en": "What is the effect of double taxation on a C corporation?"
+   },
+   "o": [
+    {
+     "ar": "لا وجود لها",
+     "en": "It does not exist"
+    },
+    {
+     "ar": "الأرباح تُفرض عليها ضريبة على مستوى الشركة ثم على التوزيعات على المساهمين",
+     "en": "Profits are taxed at the entity level and again on distributions to shareholders"
+    },
+    {
+     "ar": "تُفرض على المساهمين فقط",
+     "en": "Taxed only at the shareholder level"
+    },
+    {
+     "ar": "تُفرض على المبيعات",
+     "en": "Levied on sales"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشركة المساهمة كيان خاضع بذاته، فتُفرض الضريبة على دخلها ثم على التوزيعات التي يتلقاها المساهمون.",
+    "en": "A C corporation is a separate taxable entity, so tax applies to its income and again to dividends received by shareholders."
+   },
+   "x": [
+    {
+     "ar": "النفي خطأ.",
+     "en": "Denying it is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المساهمون وحدهم يخالف الكيان.",
+     "en": "Shareholders only contradicts entity taxation."
+    },
+    {
+     "ar": "المبيعات ليست الوعاء.",
+     "en": "Sales are not the base."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما شرط أن تكون الشركة «شفافة» ضريبيًا؟",
+    "en": "What qualifies an entity as an S corporation?"
+   },
+   "o": [
+    {
+     "ar": "أي شركة",
+     "en": "Any corporation"
+    },
+    {
+     "ar": "شركة محلية محدودة المساهمين بأنواع محددة مع اختيار نظامي وشروط ملكية",
+     "en": "A domestic corporation with eligible shareholders, a valid election and ownership limits"
+    },
+    {
+     "ar": "شركة مساهمة عامة",
+     "en": "A public corporation"
+    },
+    {
+     "ar": "شركة أجنبية",
+     "en": "A foreign corporation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشفافية الضريبية تحتاج أهلية الكيان والمساهمين واختيارًا نظاميًا ساريًا، وإلا بقي الكيان خاضعًا كشركة مساهمة.",
+    "en": "Pass-through status requires entity and shareholder eligibility plus a valid election; otherwise the entity is taxed as a corporation."
+   },
+   "x": [
+    {
+     "ar": "الأهلية ليست عامة.",
+     "en": "Eligibility is not universal."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشركة العامة لا تكون شفافة.",
+     "en": "A public corporation cannot qualify."
+    },
+    {
+     "ar": "الأجنبية مستبعدة.",
+     "en": "Foreign entities are excluded."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "كيف يُعامل الشريك في شراكة ضريبيًا؟",
+    "en": "How is a partner taxed in a partnership?"
+   },
+   "o": [
+    {
+     "ar": "يُفرض على الشراكة فقط",
+     "en": "Only the partnership is taxed"
+    },
+    {
+     "ar": "يُفرض على الشريك على نصيبه من الدخل ولو لم يُوزع نقدًا",
+     "en": "The partner is taxed on its distributive share even if no cash is distributed"
+    },
+    {
+     "ar": "لا ضريبة على أحد",
+     "en": "No one is taxed"
+    },
+    {
+     "ar": "عند التوزيع فقط",
+     "en": "Only on distribution"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشراكة كيان شفاف، فيُفرض على الشريك على نصيبه من الدخل بنهاية سنة الشراكة سواء قُبض نقدًا أم لا.",
+    "en": "A partnership is a pass-through entity, so partners are taxed on their share at the entity’s year end whether or not cash is received."
+   },
+   "x": [
+    {
+     "ar": "الشراكة لا تُفرض عليها.",
+     "en": "The partnership is not taxed."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "نفي الضريبة خطأ.",
+     "en": "Denying tax is wrong."
+    },
+    {
+     "ar": "التوزيع ليس شرطًا.",
+     "en": "Distribution is not the trigger."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة توزيع أرباح الشركة المساهمة على المساهمين؟",
+    "en": "How are dividends received by shareholders treated?"
+   },
+   "o": [
+    {
+     "ar": "معفاة دائمًا",
+     "en": "Always exempt"
+    },
+    {
+     "ar": "خاضعة مع احتمال إعفاء جزئي أو معدل تفضيلي بحسب النظام",
+     "en": "Taxable with possible partial exclusion or preferential rate under the rules"
+    },
+    {
+     "ar": "خصم للشركة",
+     "en": "A deduction for the corporation"
+    },
+    {
+     "ar": "لا تظهر في الإقرار",
+     "en": "Not reported"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيعات دخل للمساهم، وقد يمنح النظام إعفاءً جزئيًا أو معدلًا أقل، ولا تُخصم عند الشركة.",
+    "en": "Dividends are shareholder income, possibly with a partial exclusion or lower rate, and are not deductible to the corporation."
+   },
+   "x": [
+    {
+     "ar": "الإعفاء الدائم خطأ.",
+     "en": "Blanket exemption is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصم عند الشركة خطأ.",
+     "en": "A corporate deduction is wrong."
+    },
+    {
+     "ar": "عدم الإبلاغ خطأ.",
+     "en": "Non-reporting is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الأساس الضريبي لحصة الشريك عند تكوين الشراكة مقابل أصل؟",
+    "en": "What is a partner’s tax basis on contributing property to a partnership?"
+   },
+   "o": [
+    {
+     "ar": "القيمة العادلة للأصل مع الاعتراف بالربح",
+     "en": "The asset’s fair value with gain recognized"
+    },
+    {
+     "ar": "الأساس المرحّل للأصل مع مراعاة ما يفترضه الشريك من التزامات",
+     "en": "Carryover basis of the property adjusted for liabilities assumed"
+    },
+    {
+     "ar": "صفر",
+     "en": "Zero"
+    },
+    {
+     "ar": "القيمة الاسمية للحصة",
+     "en": "The interest’s nominal value"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مساهمة الشريك لا تحقق ربحًا عادة، فيُنقل الأساس ويُعدل بما يفترضه الشريك من التزامات.",
+    "en": "A contribution normally realizes no gain, so basis carries over and is adjusted for liabilities the partner is treated as assuming."
+   },
+   "x": [
+    {
+     "ar": "القيمة العادلة مع الربح تخص البيع.",
+     "en": "Fair value with gain fits a sale."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الصفر خطأ.",
+     "en": "Zero is wrong."
+    },
+    {
+     "ar": "القيمة الاسمية غير ذات صلة.",
+     "en": "Nominal value is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما مضمون مبدأ «السنة الضريبية للكيان الشفاف»؟",
+    "en": "What does the required tax year rule for pass-through entities provide?"
+   },
+   "o": [
+    {
+     "ar": "أي سنة يختارها الشركاء",
+     "en": "Any year the partners choose"
+    },
+    {
+     "ar": "السنة يجب أن تتوافق عادة مع سنة أغلبية الشركاء أو مصلحتهم الرئيسية، وإلا فالسنة التقويمية",
+     "en": "The year generally must match the majority partners’ year or the entity’s principal purpose, otherwise the calendar year"
+    },
+    {
+     "ar": "السنة المالية للعميل الأكبر",
+     "en": "The largest client’s fiscal year"
+    },
+    {
+     "ar": "لا شرط",
+     "en": "No requirement"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قاعدة السنة الضريبية تمنع تأجيل الضريبة، فتُقيّد الشراكة والشركة الشفافة بسنة شركائها أو غرضها الرئيسي أو السنة التقويمية.",
+    "en": "The tax year rule prevents deferral by tying partnerships and S corporations to their owners’ year, a business purpose or the calendar year."
+   },
+   "x": [
+    {
+     "ar": "الاختيار الحر يخالف القاعدة.",
+     "en": "Free choice contradicts the rule."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "سنة العميل الأكبر غير ذات صلة.",
+     "en": "A client’s year is irrelevant."
+    },
+    {
+     "ar": "غياب الشرط خطأ.",
+     "en": "No requirement is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة الخسارة التشغيلية الصافية للشركة المساهمة؟",
+    "en": "How is a C corporation’s net operating loss treated?"
+   },
+   "o": [
+    {
+     "ar": "تنتقل للشركاء",
+     "en": "Passes to shareholders"
+    },
+    {
+     "ar": "تُرحّل لمقاصة أرباح سنوات أخرى وفق حدود النظام",
+     "en": "Carried to offset profits in other years within statutory limits"
+    },
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُحوّل إلى إعفاء ضريبي دائم",
+     "en": "Converted to a permanent credit"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخسارة التشغيلية للشركة تبقى داخل الكيان وتُرحّل بحدود النظام، ولا تنتقل للمساهمين.",
+    "en": "A corporation’s operating loss stays inside the entity and is carried within statutory limits rather than passing to shareholders."
+   },
+   "x": [
+    {
+     "ar": "الانتقال للمساهمين يخالف الكيان.",
+     "en": "Passing to shareholders contradicts entity status."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال خطأ.",
+     "en": "Ignoring is wrong."
+    },
+    {
+     "ar": "التحويل إلى إعفاء دائم خطأ.",
+     "en": "A permanent credit is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "ex": true,
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "شركة مساهمة حققت دخلًا خاضعًا ٤٠٠,٠٠٠ بمعدل ٢١٪، ووزّعت ١٠٠,٠٠٠ على مساهم يخضع بمعدل ٢٠٪. ما إجمالي العبء الضريبي التقريبي؟",
+    "en": "A C corporation has 400,000 taxable income taxed at 21% and distributes 100,000 to a shareholder taxed at 20%. What is the approximate total tax burden?"
+   },
+   "o": [
+    {
+     "ar": "٨٤,٠٠٠",
+     "en": "84,000"
+    },
+    {
+     "ar": "١٠٤,٠٠٠",
+     "en": "104,000"
+    },
+    {
+     "ar": "٩٦,٠٠٠",
+     "en": "96,000"
+    },
+    {
+     "ar": "١٠٠,٠٠٠",
+     "en": "100,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "ضريبة الشركة = ٤٠٠,٠٠٠ × ٢١٪ = ٨٤,٠٠٠، وضريبة المساهم على التوزيع = ١٠٠,٠٠٠ × ٢٠٪ = ٢٠,٠٠٠، والإجمالي ١٠٤,٠٠٠.",
+    "en": "Corporate tax = 400,000 × 21% = 84,000; shareholder tax = 100,000 × 20% = 20,000; total 104,000."
+   },
+   "x": [
+    {
+     "ar": "٨٤,٠٠٠ يهمل ضريبة التوزيع.",
+     "en": "84,000 omits the dividend tax."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٩٦,٠٠٠ يستخدم معدلًا خاطئًا.",
+     "en": "96,000 uses a wrong rate."
+    },
+    {
+     "ar": "١٠٠,٠٠٠ رقم مستدير لا يطابق الحساب.",
+     "en": "100,000 is a round figure that does not follow."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "ex": true,
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "شراكة نصيب شريك فيها ٤٠٪، حققت دخلًا عاديًا ٢٠٠,٠٠٠ وأرباحًا رأسمالية ٥٠,٠٠٠، ووزّعت نقدًا ٣٠,٠٠٠. ما الذي يُفرض على الشريك؟",
+    "en": "A partner has a 40% interest; the partnership earns 200,000 ordinary income and 50,000 capital gain, distributing 30,000 cash. What is the partner taxed on?"
+   },
+   "o": [
+    {
+     "ar": "٣٠,٠٠٠ فقط",
+     "en": "30,000 only"
+    },
+    {
+     "ar": "١٠٠,٠٠٠: ٨٠,٠٠٠ دخل عادي و٢٠,٠٠٠ ربح رأسمالي، بغض النظر عن التوزيع النقدي",
+     "en": "100,000: 80,000 ordinary and 20,000 capital gain, regardless of the cash distribution"
+    },
+    {
+     "ar": "١٠٠,٠٠٠ كلها دخل عادي",
+     "en": "100,000 all ordinary"
+    },
+    {
+     "ar": "٢٥٠,٠٠٠ كاملة",
+     "en": "All 250,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نصيب الشريك = ٤٠٪ × (٢٠٠,٠٠٠ + ٥٠,٠٠٠) = ١٠٠,٠٠٠، ويُحافظ على طبيعة كل بند: ٨٠,٠٠٠ عادي و٢٠,٠٠٠ رأسمالي. التوزيع النقدي لا يحدد الخضوع.",
+    "en": "The share is 40% × (200,000 + 50,000) = 100,000, preserving character: 80,000 ordinary and 20,000 capital gain. The cash distribution does not drive taxation."
+   },
+   "x": [
+    {
+     "ar": "٣٠,٠٠٠ يعتمد على التوزيع.",
+     "en": "30,000 relies on the distribution."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تحويل الكل لعادي يخالف الطبيعة.",
+     "en": "All ordinary ignores character."
+    },
+    {
+     "ar": "٢٥٠,٠٠٠ يتجاهل نسبة الشراكة.",
+     "en": "250,000 ignores the interest percentage."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة التوزيعات العينية للشركة الشفافة؟",
+    "en": "How are property distributions from a pass-through entity treated?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر ضريبي",
+     "en": "No tax effect"
+    },
+    {
+     "ar": "يُعترف بالربح كما لو أن الأصل بيع بقيمته العادلة عند التوزيع",
+     "en": "Gain is recognized as if the property were sold at fair value on distribution"
+    },
+    {
+     "ar": "تُفرض ضريبة على الكيان",
+     "en": "The entity is taxed"
+    },
+    {
+     "ar": "يُعاد تقييم الأصل فقط",
+     "en": "The asset is merely revalued"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع العيني يُعالج كبيع افتراضي بالقيمة العادلة، فيُعترف بالربح ويُحدد أساس المستلم بالقيمة العادلة.",
+    "en": "A property distribution is treated as a deemed sale at fair value, recognizing gain and giving the recipient a fair value basis."
+   },
+   "x": [
+    {
+     "ar": "غياب الأثر خطأ.",
+     "en": "No effect is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضريبة على الكيان تخص الشركة المساهمة.",
+     "en": "Entity-level tax fits a C corporation."
+    },
+    {
+     "ar": "إعادة التقييم وحدها ناقصة.",
+     "en": "Revaluation alone is incomplete."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
