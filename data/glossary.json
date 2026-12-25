@@ -1,0 +1,58 @@
+{
+ "cats": [
+  {"k": "aud", "ar": "التدقيق والتأكيد", "en": "Auditing and attestation"},
+  {"k": "far", "ar": "المحاسبة والتقارير", "en": "Accounting and reporting"},
+  {"k": "reg", "ar": "الضريبة والقانون", "en": "Tax and law"},
+  {"k": "bar", "ar": "التحليل والتقييم", "en": "Analysis and valuation"},
+  {"k": "isc", "ar": "النظم والأمن", "en": "Systems and security"},
+  {"k": "tcp", "ar": "التخطيط الضريبي", "en": "Tax planning"}
+ ],
+ "terms": [
+  {"c": "aud", "a": "الأهمية النسبية", "e": "Materiality", "da": "المبلغ الذي قد يغيّر قرار مستخدم القوائم لو حُذف أو حُرّف.", "de": "The amount that could change a user’s decision if omitted or misstated."},
+  {"c": "aud", "a": "خطر التدقيق", "e": "Audit risk", "da": "احتمال إبداء رأي غير مناسب على قوائم بها تحريف جوهري.", "de": "The risk of expressing an inappropriate opinion on materially misstated statements."},
+  {"c": "aud", "a": "خطر الرقابة", "e": "Control risk", "da": "احتمال ألا تمنع ضوابط المنشأة أو تكتشف تحريفًا جوهريًا في الوقت المناسب.", "de": "The risk that entity controls fail to prevent or detect a material misstatement on time."},
+  {"c": "aud", "a": "إجراءات جوهرية", "e": "Substantive procedures", "da": "اختبارات تفصيلية وإجراءات تحليلية لجمع دليل على صحة الأرصدة.", "de": "Tests of detail and analytical procedures gathering evidence on balances."},
+  {"c": "aud", "a": "تأكيد خارجي", "e": "External confirmation", "da": "دليل مكتوب مباشر من طرف ثالث مستقل عن المنشأة.", "de": "Written evidence obtained directly from an independent third party."},
+  {"c": "aud", "a": "رأي معدل", "e": "Modified opinion", "da": "رأي يخالف الرأي غير المعدل بسبب تحريف جوهري أو عدم كفاية الدليل.", "de": "An opinion departing from unmodified because of material misstatement or insufficient evidence."},
+  {"c": "aud", "a": "الاستمرارية", "e": "Going concern", "da": "افتراض أن المنشأة ستستمر في العمل في المستقبل المنظور.", "de": "The assumption that the entity will continue operating in the foreseeable future."},
+  {"c": "aud", "a": "إدارة الجودة", "e": "Quality management", "da": "نظام في مكتب التدقيق يضمن جودة المهام وقبول المخاطر وإدارة الأفراد.", "de": "A firm-wide system ensuring engagement quality, risk acceptance and people management."},
+
+  {"c": "far", "a": "الإيراد من العقود", "e": "Revenue from contracts", "da": "يُعترف عند نقل السيطرة على السلعة أو الخدمة بمبلغ يعكس المقابل المتوقع.", "de": "Recognised when control of the good or service transfers, at the expected consideration."},
+  {"c": "far", "a": "حق الاستخدام", "e": "Right-of-use asset", "da": "أصل يعترف به المستأجر يمثل حقه في استخدام الأصل المؤجر.", "de": "The lessee’s asset representing the right to use the leased asset."},
+  {"c": "far", "a": "الاسترداد", "e": "Recapture", "da": "إعادة جزء من الربح إلى الدخل العادي بمقدار الإهلاك المسموح.", "de": "Returning part of the gain to ordinary income up to depreciation allowed."},
+  {"c": "far", "a": "الشهرة", "e": "Goodwill", "da": "فرق بين المقابل المدفوع وصافي الأصول المحددة في الاستحواذ.", "de": "The excess of consideration paid over net identifiable assets acquired."},
+  {"c": "far", "a": "حصة غير المسيطرين", "e": "Non-controlling interest", "da": "حصة في شركة تابعة لا تمنح سيطرة، تُعرض منفصلة في حقوق الملكية.", "de": "An ownership share in a subsidiary without control, presented separately in equity."},
+  {"c": "far", "a": "الاستحقاق المعدّل", "e": "Modified accrual", "da": "أساس يقيس الموارد المالية المتاحة في الصندوق الحكومي.", "de": "The basis measuring available financial resources in a governmental fund."},
+  {"c": "far", "a": "رصيد الصندوق المقيّد", "e": "Restricted fund balance", "da": "جزء من رصيد الصندوق مقيد بشرط خارجي من مانح أو قانون.", "de": "Fund balance constrained by an external grantor or legal requirement."},
+
+  {"c": "reg", "a": "العناية الواجبة", "e": "Due diligence", "da": "التحقق من المعلومات قبل الاعتماد عليها في إقرار أو رأي.", "de": "Verifying information before relying on it in a return or an opinion."},
+  {"c": "reg", "a": "السلطة الجوهرية", "e": "Substantial authority", "da": "مستوى دعم لمركز ضريبي يحمي من عقوبة عدم الدقة.", "de": "A level of support for a tax position that avoids the accuracy penalty."},
+  {"c": "reg", "a": "الأساس المعدّل", "e": "Adjusted basis", "da": "التكلفة زائد التحسينات ناقص الإهلاك المسموح.", "de": "Cost plus improvements minus depreciation allowed."},
+  {"c": "reg", "a": "الصلاحية الظاهرة", "e": "Apparent authority", "da": "صلاحية تنشأ من سلوك الأصل وتُلزمه تجاه الغير حسن النية.", "de": "Authority arising from the principal’s conduct that binds it toward good faith third parties."},
+  {"c": "reg", "a": "الإخلال المادي", "e": "Material breach", "da": "إخلال يمنح الطرف الآخر حق الإنهاء والمطالبة بالتعويض.", "de": "A breach giving the other party the right to terminate and claim damages."},
+  {"c": "reg", "a": "الاختيار بالسلوك", "e": "Acceptance by conduct", "da": "قبول الإيجاب بتنفيذ فعلي بدل التصريح اللفظي.", "de": "Accepting an offer through performance rather than express words."},
+  {"c": "reg", "a": "اختراق حماية المسؤولية", "e": "Piercing the liability shield", "da": "إسقاط حماية المسؤولية المحدودة عند الغش أو الخلط المالي.", "de": "Removing limited liability protection on fraud or commingling."},
+
+  {"c": "bar", "a": "صافي القيمة الحالية", "e": "Net present value", "da": "القيمة الحالية للتدفقات ناقص الاستثمار الأولي.", "de": "Present value of future flows minus the initial investment."},
+  {"c": "bar", "a": "متوسط تكلفة رأس المال", "e": "Weighted average cost of capital", "da": "متوسط مرجح لتكلفة الدين بعد الضريبة وتكلفة حقوق الملكية.", "de": "A weighted average of after-tax debt cost and equity cost."},
+  {"c": "bar", "a": "تحليل دوبونت", "e": "DuPont analysis", "da": "تفكيك العائد على حقوق الملكية إلى هامش ودوران ورفع مالي.", "de": "Splitting return on equity into margin, turnover and leverage."},
+  {"c": "bar", "a": "جودة الأرباح", "e": "Earnings quality", "da": "قدرة الربح المحاسبي على التحول إلى نقد من العمليات.", "de": "How well accounting profit converts into operating cash."},
+  {"c": "bar", "a": "التكلفة الغارقة", "e": "Sunk cost", "da": "تكلفة دُفعت ولا تتغير بالقرار فلا تدخل التحليل.", "de": "A cost already incurred that does not change with the decision."},
+  {"c": "bar", "a": "الرفع التشغيلي", "e": "Operating leverage", "da": "حساسية الربح التشغيلي للتغير في المبيعات بسبب الهيكل الثابت.", "de": "The sensitivity of operating profit to sales change from fixed structure."},
+  {"c": "bar", "a": "القيمة النهائية", "e": "Terminal value", "da": "قيمة التدفقات بعد فترة التنبؤ الصريحة في التقييم.", "de": "The value of flows beyond the explicit forecast period."},
+
+  {"c": "isc", "a": "ضوابط عامة", "e": "IT general controls", "da": "ضوابط تحمي بيئة التقنية كلها: وصول وتغيير وتشغيل ونسخ.", "de": "Controls protecting the whole technology environment: access, change, operations, backup."},
+  {"c": "isc", "a": "ضوابط تطبيقية", "e": "Application controls", "da": "ضوابط على المعاملة: إدخال ومعالجة وإخراج.", "de": "Controls over the transaction: input, processing and output."},
+  {"c": "isc", "a": "التحقق متعدد العوامل", "e": "Multi-factor authentication", "da": "إثبات الهوية بعاملين مختلفين على الأقل قبل منح الوصول.", "de": "Proving identity with at least two different factors before access."},
+  {"c": "isc", "a": "تقرير SOC 1", "e": "SOC 1 report", "da": "تقرير عن ضوابط مزود خدمة ذات صلة بالتقارير المالية للعميل.", "de": "A report on a provider’s controls relevant to the client’s financial reporting."},
+  {"c": "isc", "a": "ضوابط تكميلية", "e": "Complementary user controls", "da": "ضوابط يجب أن يطبقها العميل لتتحقق أهداف تقرير المزود.", "de": "Controls the client must apply for the provider report objectives to be met."},
+  {"c": "isc", "a": "الاستجابة للحادث", "e": "Incident response", "da": "مراحل التعامل مع اختراق: احتواء واستئصال واستعادة ودرس مستفاد.", "de": "The phases of handling a breach: containment, eradication, recovery and lessons."},
+  {"c": "isc", "a": "الخصوصية من التصميم", "e": "Privacy by design", "da": "دمج حماية البيانات الشخصية في تصميم النظام لا بعد بنائه.", "de": "Building personal data protection into system design rather than adding it later."},
+
+  {"c": "tcp", "a": "الوعاء المؤجل", "e": "Deferred vehicle", "da": "أداة تؤجل الضريبة إلى وقت السحب مقابل قيود على السيولة.", "de": "An instrument deferring tax to withdrawal in exchange for liquidity limits."},
+  {"c": "tcp", "a": "إجمالي نسبة الربح", "e": "Gross profit ratio", "da": "نسبة الربح إلى سعر البيع في البيع بالتقسيط.", "de": "The ratio of profit to selling price in an instalment sale."},
+  {"c": "tcp", "a": "بيع الأسهم مقابل الأصول", "e": "Share versus asset sale", "da": "هيكلان لبيع النشاط يختلفان في عدد طبقات الضريبة وأساس المشتري.", "de": "Two structures for selling a business differing in tax layers and buyer basis."},
+  {"c": "tcp", "a": "الأجر المعقول", "e": "Reasonable compensation", "da": "أجر لمساهم عامل في شركة شفافة يقابل الخدمة الفعلية.", "de": "Pay to a working shareholder in a transparent entity matching real services."},
+  {"c": "tcp", "a": "الأثر الاقتصادي الجوهري", "e": "Substantial economic effect", "da": "شرط لصحة توزيع بنود الشراكة بما يخالف نسب الملكية.", "de": "The condition for partnership allocations that depart from ownership shares."}
+ ]
+}
