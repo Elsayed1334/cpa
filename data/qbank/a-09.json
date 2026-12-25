@@ -1,344 +1,1237 @@
 {
  "topic": "a-09",
  "questions": [
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "ما المقصود بافتراض الاستمرارية؟",
-         "en": "What is the going concern assumption?"},
-   "o": [{"ar": "أن المنشأة ستحقق ربحًا هذه السنة", "en": "The entity will make a profit this year"},
-         {"ar": "أن المنشأة ستستمر في العمل في المستقبل المنظور بلا نية أو ضرورة للتصفية", "en": "The entity will continue operating in the foreseeable future without intention or need to liquidate"},
-         {"ar": "أن المنشأة ستنمو في المبيعات", "en": "The entity will grow sales"},
-         {"ar": "أن المنشأة ستُباع", "en": "The entity will be sold"}],
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما المقصود بافتراض الاستمرارية؟",
+    "en": "What is the going concern assumption?"
+   },
+   "o": [
+    {
+     "ar": "أن المنشأة ستحقق ربحًا هذه السنة",
+     "en": "The entity will make a profit this year"
+    },
+    {
+     "ar": "أن المنشأة ستستمر في العمل في المستقبل المنظور بلا نية أو ضرورة للتصفية",
+     "en": "The entity will continue operating in the foreseeable future without intention or need to liquidate"
+    },
+    {
+     "ar": "أن المنشأة ستنمو في المبيعات",
+     "en": "The entity will grow sales"
+    },
+    {
+     "ar": "أن المنشأة ستُباع",
+     "en": "The entity will be sold"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الاستمرارية افتراض محاسبي أساسي لقياس الأصول والالتزامات على أساس غير التصفية، لا توقع ربح أو نمو.",
-         "en": "Going concern is the accounting assumption that supports non-liquidation measurement of assets and liabilities, not a profit or growth forecast."},
-   "x": [{"ar": "الربح نتيجة لا افتراض.", "en": "Profit is a result, not the assumption."},
-         {"ar": "النمو ليس شرطًا.", "en": "Growth is not required."},
-         {"ar": "البيع المحتمل يناقض الافتراض.", "en": "A possible sale contradicts it."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "أي مما يلي يُعد مؤشرًا على وجود شك جوهري في الاستمرارية؟",
-         "en": "Which is an indicator of a material going concern doubt?"},
-   "o": [{"ar": "زيادة المبيعات مع تحسن التحصيل", "en": "Sales growth with improving collections"},
-         {"ar": "عجز متكرر في رأس المال العامل وتعثر في سداد الديون المستحقة", "en": "Recurring working capital deficit and defaults on due debts"},
-         {"ar": "تجديد قرض بشروط مماثلة", "en": "Refinancing a loan on similar terms"},
-         {"ar": "تعيين مدير مالي جديد", "en": "Appointing a new finance director"}],
+   "w": {
+    "ar": "الاستمرارية افتراض محاسبي أساسي لقياس الأصول والالتزامات على أساس غير التصفية، لا توقع ربح أو نمو.",
+    "en": "Going concern is the accounting assumption that supports non-liquidation measurement of assets and liabilities, not a profit or growth forecast."
+   },
+   "x": [
+    {
+     "ar": "الربح نتيجة لا افتراض.",
+     "en": "Profit is a result, not the assumption."
+    },
+    {
+     "ar": "النمو ليس شرطًا.",
+     "en": "Growth is not required."
+    },
+    {
+     "ar": "البيع المحتمل يناقض الافتراض.",
+     "en": "A possible sale contradicts it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مؤشرًا على وجود شك جوهري في الاستمرارية؟",
+    "en": "Which is an indicator of a material going concern doubt?"
+   },
+   "o": [
+    {
+     "ar": "زيادة المبيعات مع تحسن التحصيل",
+     "en": "Sales growth with improving collections"
+    },
+    {
+     "ar": "عجز متكرر في رأس المال العامل وتعثر في سداد الديون المستحقة",
+     "en": "Recurring working capital deficit and defaults on due debts"
+    },
+    {
+     "ar": "تجديد قرض بشروط مماثلة",
+     "en": "Refinancing a loan on similar terms"
+    },
+    {
+     "ar": "تعيين مدير مالي جديد",
+     "en": "Appointing a new finance director"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "مؤشرات الاستمرارية مالية وتشغيلية: عجز متكرر، تعثر، اعتماد على تمويل قصير لالتزامات طويلة، وفقدان عميل رئيسي.",
-         "en": "Going concern indicators are financial and operating: recurring deficits, defaults, short-term funding of long-term obligations and loss of a key customer."},
-   "x": [{"ar": "التحسن مؤشر إيجابي.", "en": "Improvement is positive."},
-         {"ar": "التجديد يقلل الشك.", "en": "Refinancing reduces doubt."},
-         {"ar": "تعيين مدير ليس مؤشرًا.", "en": "An appointment is not an indicator."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "ما الفرق بين الحدث اللاحق المعدّل وغير المعدّل؟",
-         "en": "What distinguishes an adjusting subsequent event from a non-adjusting one?"},
-   "o": [{"ar": "لا فرق", "en": "There is no difference"},
-         {"ar": "المعدّل يوضح ظروفًا كانت قائمة في تاريخ القوائم، وغير المعدّل ينشأ عن ظروف جديدة بعده", "en": "An adjusting event clarifies conditions existing at the reporting date, while a non-adjusting one arises from new conditions after it"},
-         {"ar": "المعدّل مالي وغير المعدّل تشغيلي", "en": "Adjusting is financial and non-adjusting operational"},
-         {"ar": "المعدّل يُفصح عنه وغير المعدّل يُهمل", "en": "Adjusting is disclosed and non-adjusting ignored"}],
+   "w": {
+    "ar": "مؤشرات الاستمرارية مالية وتشغيلية: عجز متكرر، تعثر، اعتماد على تمويل قصير لالتزامات طويلة، وفقدان عميل رئيسي.",
+    "en": "Going concern indicators are financial and operating: recurring deficits, defaults, short-term funding of long-term obligations and loss of a key customer."
+   },
+   "x": [
+    {
+     "ar": "التحسن مؤشر إيجابي.",
+     "en": "Improvement is positive."
+    },
+    {
+     "ar": "التجديد يقلل الشك.",
+     "en": "Refinancing reduces doubt."
+    },
+    {
+     "ar": "تعيين مدير ليس مؤشرًا.",
+     "en": "An appointment is not an indicator."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الفرق بين الحدث اللاحق المعدّل وغير المعدّل؟",
+    "en": "What distinguishes an adjusting subsequent event from a non-adjusting one?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "المعدّل يوضح ظروفًا كانت قائمة في تاريخ القوائم، وغير المعدّل ينشأ عن ظروف جديدة بعده",
+     "en": "An adjusting event clarifies conditions existing at the reporting date, while a non-adjusting one arises from new conditions after it"
+    },
+    {
+     "ar": "المعدّل مالي وغير المعدّل تشغيلي",
+     "en": "Adjusting is financial and non-adjusting operational"
+    },
+    {
+     "ar": "المعدّل يُفصح عنه وغير المعدّل يُهمل",
+     "en": "Adjusting is disclosed and non-adjusting ignored"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المعيار هو توقيت الظرف لا نوعه: ظرف قائم يُعدّل الأرقام، وظرف جديد يُفصح عنه إن كان جوهريًا.",
-         "en": "The criterion is when the condition arose: an existing condition adjusts the figures, while a new one is disclosed if material."},
-   "x": [{"ar": "الفرق جوهري.", "en": "The distinction is substantive."},
-         {"ar": "التقسيم ليس بحسب النوع.", "en": "The split is not by type."},
-         {"ar": "غير المعدّل يُفصح عنه ولا يُهمل.", "en": "Non-adjusting events are disclosed, not ignored."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "حتى أي تاريخ يستمر واجب المدقق في متابعة الأحداث اللاحقة؟",
-         "en": "Until what date does the auditor’s subsequent events work continue?"},
-   "o": [{"ar": "تاريخ نهاية السنة", "en": "The year end"},
-         {"ar": "تاريخ تقرير المدقق أو أقرب تاريخ ممكن قبله", "en": "The date of the auditor’s report, or as near as practicable before it"},
-         {"ar": "تاريخ الاجتماع السنوي", "en": "The annual meeting date"},
-         {"ar": "تاريخ إصدار القوائم للمساهمين", "en": "The date the statements go to shareholders"}],
+   "w": {
+    "ar": "المعيار هو توقيت الظرف لا نوعه: ظرف قائم يُعدّل الأرقام، وظرف جديد يُفصح عنه إن كان جوهريًا.",
+    "en": "The criterion is when the condition arose: an existing condition adjusts the figures, while a new one is disclosed if material."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The distinction is substantive."
+    },
+    {
+     "ar": "التقسيم ليس بحسب النوع.",
+     "en": "The split is not by type."
+    },
+    {
+     "ar": "غير المعدّل يُفصح عنه ولا يُهمل.",
+     "en": "Non-adjusting events are disclosed, not ignored."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "حتى أي تاريخ يستمر واجب المدقق في متابعة الأحداث اللاحقة؟",
+    "en": "Until what date does the auditor’s subsequent events work continue?"
+   },
+   "o": [
+    {
+     "ar": "تاريخ نهاية السنة",
+     "en": "The year end"
+    },
+    {
+     "ar": "تاريخ تقرير المدقق أو أقرب تاريخ ممكن قبله",
+     "en": "The date of the auditor’s report, or as near as practicable before it"
+    },
+    {
+     "ar": "تاريخ الاجتماع السنوي",
+     "en": "The annual meeting date"
+    },
+    {
+     "ar": "تاريخ إصدار القوائم للمساهمين",
+     "en": "The date the statements go to shareholders"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "مسؤولية المدقق تنتهي بتاريخ التقرير، لأن ما بعده لا يكون قد فُحص. وأي حدث لاحق جوهري يُدار بحسب طبيعته.",
-         "en": "Responsibility runs to the report date, since later events were not examined. Any later material event is handled according to its nature."},
-   "x": [{"ar": "نهاية السنة بداية الفترة.", "en": "Year end starts the period."},
-         {"ar": "الاجتماع السنوي لاحق.", "en": "The annual meeting is later."},
-         {"ar": "الإصدار للمساهمين لاحق.", "en": "Issue to shareholders is later."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "ما الغرض من مراجعة الأحداث اللاحقة؟",
-         "en": "What is the purpose of subsequent events review?"},
-   "o": [{"ar": "تأكيد صحة كل الأرصدة", "en": "Confirm all balances"},
-         {"ar": "التأكد من أن القوائم تعكس معلومات يجب أن تُعدّل أو تُفصح عنها حتى تاريخ التقرير", "en": "Ensure the statements reflect information that should be adjusted or disclosed up to the report date"},
-         {"ar": "إعداد توقعات السنة القادمة", "en": "Prepare next year’s forecast"},
-         {"ar": "تقييم أداء الإدارة", "en": "Assess management performance"}],
+   "w": {
+    "ar": "مسؤولية المدقق تنتهي بتاريخ التقرير، لأن ما بعده لا يكون قد فُحص. وأي حدث لاحق جوهري يُدار بحسب طبيعته.",
+    "en": "Responsibility runs to the report date, since later events were not examined. Any later material event is handled according to its nature."
+   },
+   "x": [
+    {
+     "ar": "نهاية السنة بداية الفترة.",
+     "en": "Year end starts the period."
+    },
+    {
+     "ar": "الاجتماع السنوي لاحق.",
+     "en": "The annual meeting is later."
+    },
+    {
+     "ar": "الإصدار للمساهمين لاحق.",
+     "en": "Issue to shareholders is later."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الغرض من مراجعة الأحداث اللاحقة؟",
+    "en": "What is the purpose of subsequent events review?"
+   },
+   "o": [
+    {
+     "ar": "تأكيد صحة كل الأرصدة",
+     "en": "Confirm all balances"
+    },
+    {
+     "ar": "التأكد من أن القوائم تعكس معلومات يجب أن تُعدّل أو تُفصح عنها حتى تاريخ التقرير",
+     "en": "Ensure the statements reflect information that should be adjusted or disclosed up to the report date"
+    },
+    {
+     "ar": "إعداد توقعات السنة القادمة",
+     "en": "Prepare next year’s forecast"
+    },
+    {
+     "ar": "تقييم أداء الإدارة",
+     "en": "Assess management performance"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المراجعة تهدف إلى اكتشاف ما يستلزم تعديلًا أو إفصاحًا، لا إلى التحقق الكامل من الأرصدة ولا إلى التنبؤ.",
-         "en": "The review seeks what requires adjustment or disclosure, not full verification of balances nor forecasting."},
-   "x": [{"ar": "التحقق الكامل مسألة أخرى.", "en": "Full verification is separate."},
-         {"ar": "التوقع ليس من عمل التدقيق.", "en": "Forecasting is not audit work."},
-         {"ar": "تقييم الأداء خارج النطاق.", "en": "Performance appraisal is outside scope."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "ما الإجراء الأنسب عند اكتشاف حدث لاحق جوهري قبل إصدار التقرير يستلزم تعديلًا؟",
-         "en": "What is the best action on finding a material adjusting subsequent event before issuing the report?"},
-   "o": [{"ar": "إصدار التقرير كما هو", "en": "Issue the report unchanged"},
-         {"ar": "مطالبة الإدارة بتعديل القوائم وتعديل التقرير بحسب النتيجة", "en": "Ask management to adjust the statements and modify the report accordingly"},
-         {"ar": "حذف الحدث من الملف", "en": "Remove the event from the file"},
-         {"ar": "تأجيل التقرير سنة", "en": "Delay the report a year"}],
+   "w": {
+    "ar": "المراجعة تهدف إلى اكتشاف ما يستلزم تعديلًا أو إفصاحًا، لا إلى التحقق الكامل من الأرصدة ولا إلى التنبؤ.",
+    "en": "The review seeks what requires adjustment or disclosure, not full verification of balances nor forecasting."
+   },
+   "x": [
+    {
+     "ar": "التحقق الكامل مسألة أخرى.",
+     "en": "Full verification is separate."
+    },
+    {
+     "ar": "التوقع ليس من عمل التدقيق.",
+     "en": "Forecasting is not audit work."
+    },
+    {
+     "ar": "تقييم الأداء خارج النطاق.",
+     "en": "Performance appraisal is outside scope."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الإجراء الأنسب عند اكتشاف حدث لاحق جوهري قبل إصدار التقرير يستلزم تعديلًا؟",
+    "en": "What is the best action on finding a material adjusting subsequent event before issuing the report?"
+   },
+   "o": [
+    {
+     "ar": "إصدار التقرير كما هو",
+     "en": "Issue the report unchanged"
+    },
+    {
+     "ar": "مطالبة الإدارة بتعديل القوائم وتعديل التقرير بحسب النتيجة",
+     "en": "Ask management to adjust the statements and modify the report accordingly"
+    },
+    {
+     "ar": "حذف الحدث من الملف",
+     "en": "Remove the event from the file"
+    },
+    {
+     "ar": "تأجيل التقرير سنة",
+     "en": "Delay the report a year"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الحدث المعدّل يغيّر الأرقام. إذا رفضت الإدارة التعديل، يُعبَّر عن ذلك في التقرير بحسب جوهرية الأثر.",
-         "en": "An adjusting event changes the figures. If management refuses, the report reflects it according to the effect’s materiality."},
-   "x": [{"ar": "الإصدار بلا تعديل تحريف.", "en": "Issuing unchanged is misstatement."},
-         {"ar": "الحذف انتهاك.", "en": "Removal is a breach."},
-         {"ar": "التأجيل مبالغة.", "en": "Delay is excessive."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "ما الغرض من الحصول على إقرارات الإدارة في نهاية المهمة؟",
-         "en": "What is the purpose of obtaining management representations at the end of the engagement?"},
-   "o": [{"ar": "استبدال الأدلة", "en": "Replace evidence"},
-         {"ar": "تأكيد مسؤولية الإدارة عن القوائم واكتمال الإفصاح ودعم الاستنتاج", "en": "Confirm management’s responsibility for the statements, completeness of disclosure and support for the conclusion"},
-         {"ar": "حماية المدقق من المسؤولية", "en": "Protect the auditor from liability"},
-         {"ar": "تقليل حجم الملف", "en": "Reduce the file size"}],
+   "w": {
+    "ar": "الحدث المعدّل يغيّر الأرقام. إذا رفضت الإدارة التعديل، يُعبَّر عن ذلك في التقرير بحسب جوهرية الأثر.",
+    "en": "An adjusting event changes the figures. If management refuses, the report reflects it according to the effect’s materiality."
+   },
+   "x": [
+    {
+     "ar": "الإصدار بلا تعديل تحريف.",
+     "en": "Issuing unchanged is misstatement."
+    },
+    {
+     "ar": "الحذف انتهاك.",
+     "en": "Removal is a breach."
+    },
+    {
+     "ar": "التأجيل مبالغة.",
+     "en": "Delay is excessive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الغرض من الحصول على إقرارات الإدارة في نهاية المهمة؟",
+    "en": "What is the purpose of obtaining management representations at the end of the engagement?"
+   },
+   "o": [
+    {
+     "ar": "استبدال الأدلة",
+     "en": "Replace evidence"
+    },
+    {
+     "ar": "تأكيد مسؤولية الإدارة عن القوائم واكتمال الإفصاح ودعم الاستنتاج",
+     "en": "Confirm management’s responsibility for the statements, completeness of disclosure and support for the conclusion"
+    },
+    {
+     "ar": "حماية المدقق من المسؤولية",
+     "en": "Protect the auditor from liability"
+    },
+    {
+     "ar": "تقليل حجم الملف",
+     "en": "Reduce the file size"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الإقرارات تدعم الأدلة ولا تحل محلها، وتُثبت أن الإدارة أقرّت بمسؤوليتها. غيابها أو تعارضها مؤشر جوهري.",
-         "en": "Representations support evidence rather than replace it and record management’s acknowledgement. Absence or conflict is a significant indicator."},
-   "x": [{"ar": "لا تُستبدل الأدلة.", "en": "Evidence is not replaced."},
-         {"ar": "الحماية نتيجة لا غرض.", "en": "Protection is a by-product."},
-         {"ar": "حجم الملف ليس هدفًا.", "en": "File size is not the aim."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "ما الإجراء المطلوب قبل اعتماد الملف بعد إكمال العمل الميداني؟",
-         "en": "What is required before finalising the file after fieldwork?"},
-   "o": [{"ar": "أرشفة الملف بلا مراجعة", "en": "Archive the file without review"},
-         {"ar": "مراجعة الملف للتأكد من كفاية الأدلة والاستنتاج والالتزام بالمعايير", "en": "Review the file to confirm sufficiency of evidence, the conclusion and standards compliance"},
-         {"ar": "إرسال الملف للإدارة", "en": "Send the file to management"},
-         {"ar": "حذف المسودات", "en": "Delete drafts"}],
+   "w": {
+    "ar": "الإقرارات تدعم الأدلة ولا تحل محلها، وتُثبت أن الإدارة أقرّت بمسؤوليتها. غيابها أو تعارضها مؤشر جوهري.",
+    "en": "Representations support evidence rather than replace it and record management’s acknowledgement. Absence or conflict is a significant indicator."
+   },
+   "x": [
+    {
+     "ar": "لا تُستبدل الأدلة.",
+     "en": "Evidence is not replaced."
+    },
+    {
+     "ar": "الحماية نتيجة لا غرض.",
+     "en": "Protection is a by-product."
+    },
+    {
+     "ar": "حجم الملف ليس هدفًا.",
+     "en": "File size is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الإجراء المطلوب قبل اعتماد الملف بعد إكمال العمل الميداني؟",
+    "en": "What is required before finalising the file after fieldwork?"
+   },
+   "o": [
+    {
+     "ar": "أرشفة الملف بلا مراجعة",
+     "en": "Archive the file without review"
+    },
+    {
+     "ar": "مراجعة الملف للتأكد من كفاية الأدلة والاستنتاج والالتزام بالمعايير",
+     "en": "Review the file to confirm sufficiency of evidence, the conclusion and standards compliance"
+    },
+    {
+     "ar": "إرسال الملف للإدارة",
+     "en": "Send the file to management"
+    },
+    {
+     "ar": "حذف المسودات",
+     "en": "Delete drafts"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المراجعة قبل الاعتماد ضمان الجودة النهائي: هل الأدلة كافية، والاستنتاج متسق، والملف مكتمل.",
-         "en": "Review before finalisation is the final quality gate: is evidence sufficient, the conclusion consistent and the file complete."},
-   "x": [{"ar": "الأرشفة بلا مراجعة تُثبت أخطاء.", "en": "Archiving without review preserves errors."},
-         {"ar": "الملف داخلي لا يُرسل للإدارة.", "en": "The file stays internal."},
-         {"ar": "حذف المسودات يخالف التوثيق.", "en": "Deleting drafts breaches documentation."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "عندما تخطط الإدارة لخطة لمعالجة شك الاستمرارية، ما الإجراء المناسب؟",
-         "en": "Where management plans to address a going concern doubt, the appropriate step is to:"},
-   "o": [{"ar": "قبول الخطة بلا فحص", "en": "Accept the plan without examination"},
-         {"ar": "تقييم جدوى الخطة وإمكانية تنفيذها وتوفر الموارد لها", "en": "Assess the plan’s feasibility, its practicability and the resources available to execute it"},
-         {"ar": "تجاهل الخطة والاكتفاء بالإفصاح", "en": "Ignore the plan and rely on disclosure"},
-         {"ar": "إلغاء المهمة", "en": "Cancel the engagement"}],
+   "w": {
+    "ar": "المراجعة قبل الاعتماد ضمان الجودة النهائي: هل الأدلة كافية، والاستنتاج متسق، والملف مكتمل.",
+    "en": "Review before finalisation is the final quality gate: is evidence sufficient, the conclusion consistent and the file complete."
+   },
+   "x": [
+    {
+     "ar": "الأرشفة بلا مراجعة تُثبت أخطاء.",
+     "en": "Archiving without review preserves errors."
+    },
+    {
+     "ar": "الملف داخلي لا يُرسل للإدارة.",
+     "en": "The file stays internal."
+    },
+    {
+     "ar": "حذف المسودات يخالف التوثيق.",
+     "en": "Deleting drafts breaches documentation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "عندما تخطط الإدارة لخطة لمعالجة شك الاستمرارية، ما الإجراء المناسب؟",
+    "en": "Where management plans to address a going concern doubt, the appropriate step is to:"
+   },
+   "o": [
+    {
+     "ar": "قبول الخطة بلا فحص",
+     "en": "Accept the plan without examination"
+    },
+    {
+     "ar": "تقييم جدوى الخطة وإمكانية تنفيذها وتوفر الموارد لها",
+     "en": "Assess the plan’s feasibility, its practicability and the resources available to execute it"
+    },
+    {
+     "ar": "تجاهل الخطة والاكتفاء بالإفصاح",
+     "en": "Ignore the plan and rely on disclosure"
+    },
+    {
+     "ar": "إلغاء المهمة",
+     "en": "Cancel the engagement"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الخطة تُقاس بالجدوى: هل التمويل متاح؟ هل الافتراضات واقعية؟ هل التنفيذ في يد الإدارة؟ الخطة غير الواقعية لا تُزيل الشك.",
-         "en": "A plan is judged by feasibility: is funding available, are assumptions realistic, is execution within management’s control? An unrealistic plan does not remove the doubt."},
-   "x": [{"ar": "القبول بلا فحص يخالف العناية.", "en": "Acceptance without examination breaches care."},
-         {"ar": "الإفصاح وحده لا يعالج الشك.", "en": "Disclosure alone does not address the doubt."},
-         {"ar": "الإلغاء مبالغة.", "en": "Cancellation is excessive."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "أي مما يلي يعد حدثًا لاحقًا غير معدّل يجب الإفصاح عنه إذا كان جوهريًا؟",
-         "en": "Which is a non-adjusting subsequent event to be disclosed if material?"},
-   "o": [{"ar": "تسوية قضية كانت قائمة في نهاية السنة", "en": "Settlement of a case existing at year end"},
-         {"ar": "حريق كبير في مستودع بعد نهاية السنة", "en": "A major warehouse fire after year end"},
-         {"ar": "اكتشاف خطأ في جرد نهاية السنة", "en": "Discovery of an error in the year-end count"},
-         {"ar": "تحصيل دين مشكوك فيه سبق تجنيبه", "en": "Collection of a doubtful debt previously provided for"}],
+   "w": {
+    "ar": "الخطة تُقاس بالجدوى: هل التمويل متاح؟ هل الافتراضات واقعية؟ هل التنفيذ في يد الإدارة؟ الخطة غير الواقعية لا تُزيل الشك.",
+    "en": "A plan is judged by feasibility: is funding available, are assumptions realistic, is execution within management’s control? An unrealistic plan does not remove the doubt."
+   },
+   "x": [
+    {
+     "ar": "القبول بلا فحص يخالف العناية.",
+     "en": "Acceptance without examination breaches care."
+    },
+    {
+     "ar": "الإفصاح وحده لا يعالج الشك.",
+     "en": "Disclosure alone does not address the doubt."
+    },
+    {
+     "ar": "الإلغاء مبالغة.",
+     "en": "Cancellation is excessive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد حدثًا لاحقًا غير معدّل يجب الإفصاح عنه إذا كان جوهريًا؟",
+    "en": "Which is a non-adjusting subsequent event to be disclosed if material?"
+   },
+   "o": [
+    {
+     "ar": "تسوية قضية كانت قائمة في نهاية السنة",
+     "en": "Settlement of a case existing at year end"
+    },
+    {
+     "ar": "حريق كبير في مستودع بعد نهاية السنة",
+     "en": "A major warehouse fire after year end"
+    },
+    {
+     "ar": "اكتشاف خطأ في جرد نهاية السنة",
+     "en": "Discovery of an error in the year-end count"
+    },
+    {
+     "ar": "تحصيل دين مشكوك فيه سبق تجنيبه",
+     "en": "Collection of a doubtful debt previously provided for"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الحريق ظرف جديد نشأ بعد تاريخ القوائم، فلا يُعدّل الأرقام لكنه يُفصح عنه إن كان أثره جوهريًا.",
-         "en": "The fire is a new condition arising after the reporting date, so figures are not adjusted but the event is disclosed if material."},
-   "x": [{"ar": "التسوية توضح ظرفًا قائمًا.", "en": "Settlement clarifies an existing condition."},
-         {"ar": "اكتشاف الخطأ يصحح رقمًا.", "en": "An error discovery corrects a figure."},
-         {"ar": "التحصيل يؤكد تقديرًا سابقًا.", "en": "Collection confirms an earlier estimate."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "ما معنى «فجوة التوقعات» في تقرير المدقق؟",
-         "en": "What is the expectation gap in an audit report?"},
-   "o": [{"ar": "فرق بين رأي المدقق ورأي الإدارة", "en": "The difference between the auditor’s and management’s views"},
-         {"ar": "فرق بين ما يفهمه المستخدمون من التأكيد وما يقدمه المدقق فعلًا", "en": "The difference between what users understand assurance to be and what the auditor actually provides"},
-         {"ar": "فرق بين الأتعاب المتفق عليها والمنفقة", "en": "The gap between agreed and spent fees"},
-         {"ar": "فرق بين الخطة والتنفيذ", "en": "The gap between plan and execution"}],
+   "w": {
+    "ar": "الحريق ظرف جديد نشأ بعد تاريخ القوائم، فلا يُعدّل الأرقام لكنه يُفصح عنه إن كان أثره جوهريًا.",
+    "en": "The fire is a new condition arising after the reporting date, so figures are not adjusted but the event is disclosed if material."
+   },
+   "x": [
+    {
+     "ar": "التسوية توضح ظرفًا قائمًا.",
+     "en": "Settlement clarifies an existing condition."
+    },
+    {
+     "ar": "اكتشاف الخطأ يصحح رقمًا.",
+     "en": "An error discovery corrects a figure."
+    },
+    {
+     "ar": "التحصيل يؤكد تقديرًا سابقًا.",
+     "en": "Collection confirms an earlier estimate."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما معنى «فجوة التوقعات» في تقرير المدقق؟",
+    "en": "What is the expectation gap in an audit report?"
+   },
+   "o": [
+    {
+     "ar": "فرق بين رأي المدقق ورأي الإدارة",
+     "en": "The difference between the auditor’s and management’s views"
+    },
+    {
+     "ar": "فرق بين ما يفهمه المستخدمون من التأكيد وما يقدمه المدقق فعلًا",
+     "en": "The difference between what users understand assurance to be and what the auditor actually provides"
+    },
+    {
+     "ar": "فرق بين الأتعاب المتفق عليها والمنفقة",
+     "en": "The gap between agreed and spent fees"
+    },
+    {
+     "ar": "فرق بين الخطة والتنفيذ",
+     "en": "The gap between plan and execution"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الفجوة في الفهم: المستخدم قد يتوقع ضمانًا مطلقًا وكشف كل غش، والتأكيد المعقول لا يقدم ذلك. وضوح التقرير يقلل الفجوة.",
-         "en": "The gap is in understanding: a user may expect absolute assurance and detection of all fraud, which reasonable assurance does not provide. Clear reporting narrows it."},
-   "x": [{"ar": "اختلاف الآراء مسألة أخرى.", "en": "A difference of views is separate."},
-         {"ar": "الأتعاب ليست موضوع التقرير.", "en": "Fees are not the subject."},
-         {"ar": "الخطة والتنفيذ مسألة إدارية.", "en": "Plan and execution is management."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "أي مما يلي يجب أن يُدرج في ملخص التقرير النهائي؟",
-         "en": "What must be included in the final report summary?"},
-   "o": [{"ar": "كل تفاصيل العمل الميداني", "en": "All fieldwork detail"},
-         {"ar": "الهدف والنطاق والملاحظات الجوهرية والاستنتاج والتوصيات ورد الإدارة", "en": "Objective, scope, material findings, conclusion, recommendations and management response"},
-         {"ar": "أسماء المخالفين", "en": "Names of individuals at fault"},
-         {"ar": "بيانات الرواتب", "en": "Payroll data"}],
+   "w": {
+    "ar": "الفجوة في الفهم: المستخدم قد يتوقع ضمانًا مطلقًا وكشف كل غش، والتأكيد المعقول لا يقدم ذلك. وضوح التقرير يقلل الفجوة.",
+    "en": "The gap is in understanding: a user may expect absolute assurance and detection of all fraud, which reasonable assurance does not provide. Clear reporting narrows it."
+   },
+   "x": [
+    {
+     "ar": "اختلاف الآراء مسألة أخرى.",
+     "en": "A difference of views is separate."
+    },
+    {
+     "ar": "الأتعاب ليست موضوع التقرير.",
+     "en": "Fees are not the subject."
+    },
+    {
+     "ar": "الخطة والتنفيذ مسألة إدارية.",
+     "en": "Plan and execution is management."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "أي مما يلي يجب أن يُدرج في ملخص التقرير النهائي؟",
+    "en": "What must be included in the final report summary?"
+   },
+   "o": [
+    {
+     "ar": "كل تفاصيل العمل الميداني",
+     "en": "All fieldwork detail"
+    },
+    {
+     "ar": "الهدف والنطاق والملاحظات الجوهرية والاستنتاج والتوصيات ورد الإدارة",
+     "en": "Objective, scope, material findings, conclusion, recommendations and management response"
+    },
+    {
+     "ar": "أسماء المخالفين",
+     "en": "Names of individuals at fault"
+    },
+    {
+     "ar": "بيانات الرواتب",
+     "en": "Payroll data"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التقرير يجب أن يمكّن القارئ من فهم ما فُحص وما وُجد وما يُقترح، مع رد الإدارة الذي يوازن الصورة.",
-         "en": "The report must let the reader understand what was examined, what was found and what is proposed, with management’s response balancing the picture."},
-   "x": [{"ar": "كل التفاصيل تُثقل التقرير.", "en": "All detail burdens the report."},
-         {"ar": "الأسماء مسألة إدارية.", "en": "Names are a management matter."},
-         {"ar": "الرواتب خارج النطاق.", "en": "Payroll is outside scope."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "عندما ترفض الإدارة تقديم إقرار مطلوب، فالأثر على المهمة:",
-         "en": "Where management refuses to provide a required representation, the effect on the engagement is:"},
-   "o": [{"ar": "لا أثر", "en": "No effect"},
-         {"ar": "قيد على نطاق المهمة يستدعي تقييم أثره على الاستنتاج والإفصاح عنه", "en": "A scope limitation requiring assessment of its effect on the conclusion and disclosure"},
-         {"ar": "إلغاء كل العمل", "en": "Cancelling all work"},
-         {"ar": "الاعتماد على إقرار سابق", "en": "Relying on a prior representation"}],
+   "w": {
+    "ar": "التقرير يجب أن يمكّن القارئ من فهم ما فُحص وما وُجد وما يُقترح، مع رد الإدارة الذي يوازن الصورة.",
+    "en": "The report must let the reader understand what was examined, what was found and what is proposed, with management’s response balancing the picture."
+   },
+   "x": [
+    {
+     "ar": "كل التفاصيل تُثقل التقرير.",
+     "en": "All detail burdens the report."
+    },
+    {
+     "ar": "الأسماء مسألة إدارية.",
+     "en": "Names are a management matter."
+    },
+    {
+     "ar": "الرواتب خارج النطاق.",
+     "en": "Payroll is outside scope."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "عندما ترفض الإدارة تقديم إقرار مطلوب، فالأثر على المهمة:",
+    "en": "Where management refuses to provide a required representation, the effect on the engagement is:"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "قيد على نطاق المهمة يستدعي تقييم أثره على الاستنتاج والإفصاح عنه",
+     "en": "A scope limitation requiring assessment of its effect on the conclusion and disclosure"
+    },
+    {
+     "ar": "إلغاء كل العمل",
+     "en": "Cancelling all work"
+    },
+    {
+     "ar": "الاعتماد على إقرار سابق",
+     "en": "Relying on a prior representation"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الإقرار جزء من الدليل المطلوب؛ رفضه يترك فجوة تُقيَّم بحسب جوهرية البند، وقد تؤدي إلى استنتاج معدّل.",
-         "en": "A representation is part of required evidence; refusal leaves a gap assessed by the item’s materiality and may lead to a modified conclusion."},
-   "x": [{"ar": "الرفض مؤشر جوهري.", "en": "Refusal is significant."},
-         {"ar": "الإلغاء مبالغة.", "en": "Cancellation is excessive."},
-         {"ar": "الإقرار السابق لا يغطي الفترة.", "en": "A prior representation does not cover the period."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "أي مما يلي يُعد مؤشرًا على مشكلة في إدارة المهمة لا في الموضوع؟",
-         "en": "Which indicates a problem in engagement management rather than the subject matter?"},
-   "o": [{"ar": "وجود تحريف جوهري في الأرصدة", "en": "A material misstatement in balances"},
-         {"ar": "تجاوز الوقت المخطط بسبب عدم تحديد النطاق بوضوح", "en": "Overrunning the time plan because scope was not defined clearly"},
-         {"ar": "ضعف الضوابط في النشاط", "en": "Weak controls in the activity"},
-         {"ar": "مخاطر عالية في النشاط", "en": "High risk in the activity"}],
+   "w": {
+    "ar": "الإقرار جزء من الدليل المطلوب؛ رفضه يترك فجوة تُقيَّم بحسب جوهرية البند، وقد تؤدي إلى استنتاج معدّل.",
+    "en": "A representation is part of required evidence; refusal leaves a gap assessed by the item’s materiality and may lead to a modified conclusion."
+   },
+   "x": [
+    {
+     "ar": "الرفض مؤشر جوهري.",
+     "en": "Refusal is significant."
+    },
+    {
+     "ar": "الإلغاء مبالغة.",
+     "en": "Cancellation is excessive."
+    },
+    {
+     "ar": "الإقرار السابق لا يغطي الفترة.",
+     "en": "A prior representation does not cover the period."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مؤشرًا على مشكلة في إدارة المهمة لا في الموضوع؟",
+    "en": "Which indicates a problem in engagement management rather than the subject matter?"
+   },
+   "o": [
+    {
+     "ar": "وجود تحريف جوهري في الأرصدة",
+     "en": "A material misstatement in balances"
+    },
+    {
+     "ar": "تجاوز الوقت المخطط بسبب عدم تحديد النطاق بوضوح",
+     "en": "Overrunning the time plan because scope was not defined clearly"
+    },
+    {
+     "ar": "ضعف الضوابط في النشاط",
+     "en": "Weak controls in the activity"
+    },
+    {
+     "ar": "مخاطر عالية في النشاط",
+     "en": "High risk in the activity"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التحريف والضعف والمخاطر خصائص الموضوع. غموض النطاق وتجاوز الوقت نتيجة إدارة مهمة غير محكمة.",
-         "en": "Misstatement, weak controls and risk are subject characteristics. Vague scope and overrun are consequences of weak engagement management."},
-   "x": [{"ar": "التحريف موضوعي.", "en": "Misstatement is substantive."},
-         {"ar": "الضعف موضوعي.", "en": "Weakness is substantive."},
-         {"ar": "المخاطر موضوعية.", "en": "Risk is substantive."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "ما أفضل ممارسة لصياغة الملاحظة في التقرير؟",
-         "en": "What is best practice in wording a finding?"},
-   "o": [{"ar": "وصف عام بلا مثال", "en": "A general description with no example"},
-         {"ar": "وصف الحالة والمعيار والأثر والسبب والتوصية", "en": "State the condition, criterion, effect, cause and recommendation"},
-         {"ar": "ذكر اسم المسؤول فقط", "en": "Name the responsible person only"},
-         {"ar": "الإشارة إلى ملف العمل فقط", "en": "Refer only to the working paper"}],
+   "w": {
+    "ar": "التحريف والضعف والمخاطر خصائص الموضوع. غموض النطاق وتجاوز الوقت نتيجة إدارة مهمة غير محكمة.",
+    "en": "Misstatement, weak controls and risk are subject characteristics. Vague scope and overrun are consequences of weak engagement management."
+   },
+   "x": [
+    {
+     "ar": "التحريف موضوعي.",
+     "en": "Misstatement is substantive."
+    },
+    {
+     "ar": "الضعف موضوعي.",
+     "en": "Weakness is substantive."
+    },
+    {
+     "ar": "المخاطر موضوعية.",
+     "en": "Risk is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما أفضل ممارسة لصياغة الملاحظة في التقرير؟",
+    "en": "What is best practice in wording a finding?"
+   },
+   "o": [
+    {
+     "ar": "وصف عام بلا مثال",
+     "en": "A general description with no example"
+    },
+    {
+     "ar": "وصف الحالة والمعيار والأثر والسبب والتوصية",
+     "en": "State the condition, criterion, effect, cause and recommendation"
+    },
+    {
+     "ar": "ذكر اسم المسؤول فقط",
+     "en": "Name the responsible person only"
+    },
+    {
+     "ar": "الإشارة إلى ملف العمل فقط",
+     "en": "Refer only to the working paper"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الصيغة المهنية تجمع الحالة والمعيار والأثر والسبب والتوصية، فتمكّن الإدارة من الفهم والتصحيح وتمنع الجدل.",
-         "en": "Professional wording combines condition, criterion, effect, cause and recommendation, enabling management to understand and correct and preventing dispute."},
-   "x": [{"ar": "العموم لا يُنتج إجراءً.", "en": "Generality produces no action."},
-         {"ar": "الأسماء تُشخصن وتُضعف الأثر.", "en": "Names personalise and weaken impact."},
-         {"ar": "الإشارة للملف لا تُفيد القارئ.", "en": "A file reference does not help the reader."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "ما الغرض من متابعة التوصيات السابقة (follow-up)؟",
-         "en": "What is the purpose of follow-up on prior recommendations?"},
-   "o": [{"ar": "إحصاء عدد التوصيات", "en": "Counting recommendations"},
-         {"ar": "التأكد من أن الإدارة عالجت المخاطر فعليًا وأن الإجراء كان فعّالًا", "en": "Confirm that management actually addressed the risk and that the action was effective"},
-         {"ar": "تقييم الموظفين", "en": "Assess employees"},
-         {"ar": "إعداد الميزانية", "en": "Prepare the budget"}],
+   "w": {
+    "ar": "الصيغة المهنية تجمع الحالة والمعيار والأثر والسبب والتوصية، فتمكّن الإدارة من الفهم والتصحيح وتمنع الجدل.",
+    "en": "Professional wording combines condition, criterion, effect, cause and recommendation, enabling management to understand and correct and preventing dispute."
+   },
+   "x": [
+    {
+     "ar": "العموم لا يُنتج إجراءً.",
+     "en": "Generality produces no action."
+    },
+    {
+     "ar": "الأسماء تُشخصن وتُضعف الأثر.",
+     "en": "Names personalise and weaken impact."
+    },
+    {
+     "ar": "الإشارة للملف لا تُفيد القارئ.",
+     "en": "A file reference does not help the reader."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الغرض من متابعة التوصيات السابقة (follow-up)؟",
+    "en": "What is the purpose of follow-up on prior recommendations?"
+   },
+   "o": [
+    {
+     "ar": "إحصاء عدد التوصيات",
+     "en": "Counting recommendations"
+    },
+    {
+     "ar": "التأكد من أن الإدارة عالجت المخاطر فعليًا وأن الإجراء كان فعّالًا",
+     "en": "Confirm that management actually addressed the risk and that the action was effective"
+    },
+    {
+     "ar": "تقييم الموظفين",
+     "en": "Assess employees"
+    },
+    {
+     "ar": "إعداد الميزانية",
+     "en": "Prepare the budget"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المتابعة تختبر الأثر لا الوجود: هل تغيّر الوضع؟ هل الضابط الجديد يعمل؟ التوصية غير المنفذة تبقى خطرًا.",
-         "en": "Follow-up tests effect rather than existence: has the position changed, does the new control work? An unimplemented recommendation remains a risk."},
-   "x": [{"ar": "العدد ليس أثرًا.", "en": "Count is not effect."},
-         {"ar": "تقييم الموظفين خارج النطاق.", "en": "Staff appraisal is outside scope."},
-         {"ar": "الميزانية غير ذات صلة.", "en": "The budget is irrelevant."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "أي مما يلي يستدعي تعديل التقرير بعد إصداره؟",
-         "en": "Which requires revising a report after issue?"},
-   "o": [{"ar": "تغيّر مدير النشاط", "en": "A change of the activity manager"},
-         {"ar": "اكتشاف أن استنتاجًا سابقًا بُني على بيانات غير صحيحة وجوهرية", "en": "Discovering a prior conclusion rested on material incorrect data"},
-         {"ar": "تأخر تنفيذ توصية", "en": "Delay in implementing a recommendation"},
-         {"ar": "إعادة تنظيم إداري", "en": "An administrative reorganisation"}],
+   "w": {
+    "ar": "المتابعة تختبر الأثر لا الوجود: هل تغيّر الوضع؟ هل الضابط الجديد يعمل؟ التوصية غير المنفذة تبقى خطرًا.",
+    "en": "Follow-up tests effect rather than existence: has the position changed, does the new control work? An unimplemented recommendation remains a risk."
+   },
+   "x": [
+    {
+     "ar": "العدد ليس أثرًا.",
+     "en": "Count is not effect."
+    },
+    {
+     "ar": "تقييم الموظفين خارج النطاق.",
+     "en": "Staff appraisal is outside scope."
+    },
+    {
+     "ar": "الميزانية غير ذات صلة.",
+     "en": "The budget is irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "أي مما يلي يستدعي تعديل التقرير بعد إصداره؟",
+    "en": "Which requires revising a report after issue?"
+   },
+   "o": [
+    {
+     "ar": "تغيّر مدير النشاط",
+     "en": "A change of the activity manager"
+    },
+    {
+     "ar": "اكتشاف أن استنتاجًا سابقًا بُني على بيانات غير صحيحة وجوهرية",
+     "en": "Discovering a prior conclusion rested on material incorrect data"
+    },
+    {
+     "ar": "تأخر تنفيذ توصية",
+     "en": "Delay in implementing a recommendation"
+    },
+    {
+     "ar": "إعادة تنظيم إداري",
+     "en": "An administrative reorganisation"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الخطأ الجوهري في البيانات يُبطل الاستنتاج، فيلزم إصدار تصحيح موثق يُبلَّغ للجهات المعنية.",
-         "en": "Materially incorrect data invalidates the conclusion, requiring a documented correction communicated to the relevant parties."},
-   "x": [{"ar": "تغيّر المدير لا يؤثر في الاستنتاج.", "en": "A manager change does not affect the conclusion."},
-         {"ar": "تأخر التنفيذ يُتابع لا يصحح التقرير.", "en": "Delay is followed up, not a report correction."},
-         {"ar": "إعادة التنظيم لا تُغيّر الأدلة.", "en": "Reorganisation does not change evidence."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "عند وجود شك جوهري في الاستمرارية مع إفصاح كافٍ في القوائم، الاستنتاج المناسب في تقرير المدقق:",
-         "en": "Where a material going concern doubt exists with adequate disclosure, the fitting conclusion in the report is:"},
-   "o": [{"ar": "رأي غير معدل بلا إشارة", "en": "An unmodified conclusion with no reference"},
-         {"ar": "إشارة واضحة إلى الشك الجوهري والإفصاح المرتبط به", "en": "A clear reference to the material doubt and the related disclosure"},
-         {"ar": "رأي معاكس دائمًا", "en": "Always an adverse conclusion"},
-         {"ar": "امتناع عن الاستنتاج دائمًا", "en": "Always a disclaimer"}],
+   "w": {
+    "ar": "الخطأ الجوهري في البيانات يُبطل الاستنتاج، فيلزم إصدار تصحيح موثق يُبلَّغ للجهات المعنية.",
+    "en": "Materially incorrect data invalidates the conclusion, requiring a documented correction communicated to the relevant parties."
+   },
+   "x": [
+    {
+     "ar": "تغيّر المدير لا يؤثر في الاستنتاج.",
+     "en": "A manager change does not affect the conclusion."
+    },
+    {
+     "ar": "تأخر التنفيذ يُتابع لا يصحح التقرير.",
+     "en": "Delay is followed up, not a report correction."
+    },
+    {
+     "ar": "إعادة التنظيم لا تُغيّر الأدلة.",
+     "en": "Reorganisation does not change evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "عند وجود شك جوهري في الاستمرارية مع إفصاح كافٍ في القوائم، الاستنتاج المناسب في تقرير المدقق:",
+    "en": "Where a material going concern doubt exists with adequate disclosure, the fitting conclusion in the report is:"
+   },
+   "o": [
+    {
+     "ar": "رأي غير معدل بلا إشارة",
+     "en": "An unmodified conclusion with no reference"
+    },
+    {
+     "ar": "إشارة واضحة إلى الشك الجوهري والإفصاح المرتبط به",
+     "en": "A clear reference to the material doubt and the related disclosure"
+    },
+    {
+     "ar": "رأي معاكس دائمًا",
+     "en": "Always an adverse conclusion"
+    },
+    {
+     "ar": "امتناع عن الاستنتاج دائمًا",
+     "en": "Always a disclaimer"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الإفصاح الكافي يحمي القارئ، لكن المدقق يُبرز الشك في تقريره لأن وجوده معلومة جوهرية للمستخدم.",
-         "en": "Adequate disclosure protects the reader, yet the auditor highlights the doubt because its existence is material information."},
-   "x": [{"ar": "السكوت يخفي معلومة جوهرية.", "en": "Silence hides material information."},
-         {"ar": "الرأي المعاكس لحالة عدم يقين مبالغة.", "en": "Adverse for uncertainty is excessive."},
-         {"ar": "الامتناع ليس النتيجة التلقائية.", "en": "A disclaimer is not automatic."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "أي مما يلي يُعد مؤشرًا على وجود تحريف غير مكتشف في نهاية المهمة؟",
-         "en": "Which suggests an undetected misstatement at engagement completion?"},
-   "o": [{"ar": "تطابق كل المطابقات", "en": "All reconciliations agree"},
-         {"ar": "وجود فروق غير مفسرة في المطابقات أو ملاحظات متكررة من سنوات سابقة لم تُعالج", "en": "Unexplained reconciliation differences or recurring prior-year findings left unaddressed"},
-         {"ar": "اكتمال الأدلة", "en": "Evidence is complete"},
-         {"ar": "إقرار الإدارة", "en": "A management representation"}],
+   "w": {
+    "ar": "الإفصاح الكافي يحمي القارئ، لكن المدقق يُبرز الشك في تقريره لأن وجوده معلومة جوهرية للمستخدم.",
+    "en": "Adequate disclosure protects the reader, yet the auditor highlights the doubt because its existence is material information."
+   },
+   "x": [
+    {
+     "ar": "السكوت يخفي معلومة جوهرية.",
+     "en": "Silence hides material information."
+    },
+    {
+     "ar": "الرأي المعاكس لحالة عدم يقين مبالغة.",
+     "en": "Adverse for uncertainty is excessive."
+    },
+    {
+     "ar": "الامتناع ليس النتيجة التلقائية.",
+     "en": "A disclaimer is not automatic."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مؤشرًا على وجود تحريف غير مكتشف في نهاية المهمة؟",
+    "en": "Which suggests an undetected misstatement at engagement completion?"
+   },
+   "o": [
+    {
+     "ar": "تطابق كل المطابقات",
+     "en": "All reconciliations agree"
+    },
+    {
+     "ar": "وجود فروق غير مفسرة في المطابقات أو ملاحظات متكررة من سنوات سابقة لم تُعالج",
+     "en": "Unexplained reconciliation differences or recurring prior-year findings left unaddressed"
+    },
+    {
+     "ar": "اكتمال الأدلة",
+     "en": "Evidence is complete"
+    },
+    {
+     "ar": "إقرار الإدارة",
+     "en": "A management representation"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الفروق غير المفسرة والملاحظات المتكررة إشارتان قويتان: الأولى تشير إلى خطأ قائم، والثانية إلى خطر لم يُعالج.",
-         "en": "Unexplained differences and recurring findings are strong signals: the first points to an existing error, the second to unmanaged risk."},
-   "x": [{"ar": "التطابق علامة سليمة.", "en": "Agreement is healthy."},
-         {"ar": "اكتمال الأدلة علامة سليمة.", "en": "Complete evidence is healthy."},
-         {"ar": "الإقرار ليس دليلًا.", "en": "A representation is not evidence."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-09",
-   "d": {"ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة", "en": "Engagement completion, going concern and subsequent events"},
-   "q": {"ar": "ما الذي يجعل مراجعة الملف بعد الاعتماد (post-issuance review) مفيدة؟",
-         "en": "What makes a post-issuance file review useful?"},
-   "o": [{"ar": "أنها تبطئ العمل", "en": "It slows the work"},
-         {"ar": "أنها تكشف فجوات المنهجية والتدريب وتُغذّي تحسين الجودة", "en": "It reveals methodology and training gaps and feeds quality improvement"},
-         {"ar": "أنها تستبدل المراجعة قبل الإصدار", "en": "It replaces pre-issue review"},
-         {"ar": "أنها تقلل عدد المهام", "en": "It reduces the number of engagements"}],
+   "w": {
+    "ar": "الفروق غير المفسرة والملاحظات المتكررة إشارتان قويتان: الأولى تشير إلى خطأ قائم، والثانية إلى خطر لم يُعالج.",
+    "en": "Unexplained differences and recurring findings are strong signals: the first points to an existing error, the second to unmanaged risk."
+   },
+   "x": [
+    {
+     "ar": "التطابق علامة سليمة.",
+     "en": "Agreement is healthy."
+    },
+    {
+     "ar": "اكتمال الأدلة علامة سليمة.",
+     "en": "Complete evidence is healthy."
+    },
+    {
+     "ar": "الإقرار ليس دليلًا.",
+     "en": "A representation is not evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الذي يجعل مراجعة الملف بعد الاعتماد (post-issuance review) مفيدة؟",
+    "en": "What makes a post-issuance file review useful?"
+   },
+   "o": [
+    {
+     "ar": "أنها تبطئ العمل",
+     "en": "It slows the work"
+    },
+    {
+     "ar": "أنها تكشف فجوات المنهجية والتدريب وتُغذّي تحسين الجودة",
+     "en": "It reveals methodology and training gaps and feeds quality improvement"
+    },
+    {
+     "ar": "أنها تستبدل المراجعة قبل الإصدار",
+     "en": "It replaces pre-issue review"
+    },
+    {
+     "ar": "أنها تقلل عدد المهام",
+     "en": "It reduces the number of engagements"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المراجعة اللاحقة أداة تعلّم مؤسسي: تكشف الأنماط المتكررة وتوجّه التدريب وتحديث المنهجية.",
-         "en": "Post-issuance review is an institutional learning tool: it reveals recurring patterns and directs training and methodology updates."},
-   "x": [{"ar": "البطء ليس فائدة.", "en": "Slowness is not a benefit."},
-         {"ar": "لا تستبدل المراجعة قبل الإصدار.", "en": "It does not replace pre-issue review."},
-         {"ar": "تقليل المهام ليس هدف جودة.", "en": "Fewer engagements is not a quality aim."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"}
+   "w": {
+    "ar": "المراجعة اللاحقة أداة تعلّم مؤسسي: تكشف الأنماط المتكررة وتوجّه التدريب وتحديث المنهجية.",
+    "en": "Post-issuance review is an institutional learning tool: it reveals recurring patterns and directs training and methodology updates."
+   },
+   "x": [
+    {
+     "ar": "البطء ليس فائدة.",
+     "en": "Slowness is not a benefit."
+    },
+    {
+     "ar": "لا تستبدل المراجعة قبل الإصدار.",
+     "en": "It does not replace pre-issue review."
+    },
+    {
+     "ar": "تقليل المهام ليس هدف جودة.",
+     "en": "Fewer engagements is not a quality aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الفترة التي يجب أن يفحص فيها المدقق الأحداث اللاحقة؟",
+    "en": "Over what period should the auditor review subsequent events?"
+   },
+   "o": [
+    {
+     "ar": "يوم إصدار التقرير فقط",
+     "en": "The report date only"
+    },
+    {
+     "ar": "من تاريخ القوائم حتى تاريخ التقرير",
+     "en": "From the statement date to the report date"
+    },
+    {
+     "ar": "سنة كاملة بعد التقرير",
+     "en": "A full year after the report"
+    },
+    {
+     "ar": "لا فترة محددة",
+     "en": "No defined period"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المسؤولية تغطي الفترة بين تاريخ القوائم وتاريخ التقرير، لأن التقرير يشهد على الحالة عند تاريخه.",
+    "en": "Responsibility covers the period between the statement date and the report date, because the report speaks to the position at its date."
+   },
+   "x": [
+    {
+     "ar": "تاريخ التقرير نهاية الفترة لا كلها.",
+     "en": "The report date ends the period, it is not the whole of it."
+    },
+    {
+     "ar": "سنة كاملة تتجاوز المسؤولية.",
+     "en": "A full year exceeds the duty."
+    },
+    {
+     "ar": "الفترة محددة.",
+     "en": "The period is defined."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الإجراء الأنسب عند وقوع حدث لاحق جوهري يستدعي تعديل القوائم ورفضت الإدارة التعديل؟",
+    "en": "What is the right step where a material subsequent event requires adjustment and management refuses?"
+   },
+   "o": [
+    {
+     "ar": "إصدار رأي غير معدل",
+     "en": "Issue an unmodified opinion"
+    },
+    {
+     "ar": "تعديل الاستنتاج وإبلاغ الحوكمة",
+     "en": "Modify the conclusion and report to governance"
+    },
+    {
+     "ar": "تأجيل الإصدار سنة",
+     "en": "Delay issuance for a year"
+    },
+    {
+     "ar": "إخفاء الحدث",
+     "en": "Conceal the event"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحدث الجوهري غير المعالج يجعل القوائم مضللة، فيُعدَّل الاستنتاج ويُبلَّغ للحوكمة.",
+    "en": "An unaddressed material event makes the statements misleading, so the conclusion is modified and governance informed."
+   },
+   "x": [
+    {
+     "ar": "الرأي غير المعدل يخالف المسؤولية.",
+     "en": "An unmodified opinion breaches duty."
+    },
+    {
+     "ar": "التأجيل الطويل تعطيل.",
+     "en": "A long delay is obstruction."
+    },
+    {
+     "ar": "الإخفاء انتهاك.",
+     "en": "Concealment is a breach."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }
