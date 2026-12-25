@@ -1,0 +1,567 @@
+{
+ "topic": "b-03",
+ "questions": [
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما الذي يميز عقد الإيجار التمويلي عن التشغيلي من منظور المستأجر؟",
+    "en": "What distinguishes a finance lease from an operating lease for a lessee?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق محاسبي",
+     "en": "No accounting difference"
+    },
+    {
+     "ar": "التمويلي ينقل مخاطر ومنافع الملكية ويُعترف بأصل والتزام",
+     "en": "A finance lease transfers risks and rewards of ownership and is recognized as an asset and liability"
+    },
+    {
+     "ar": "التشغيلي يُعترف بأصل",
+     "en": "An operating lease is recognized as an asset"
+    },
+    {
+     "ar": "التمويلي يُصرف فورًا",
+     "en": "A finance lease is expensed immediately"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعيار يعتمد على نقل المخاطر والمنافع لا على اسم العقد، والتمويلي يُرسمل لأن المستأجر يحصل على منافع الأصل.",
+    "en": "The test is transfer of risks and rewards rather than the contract label, and a finance lease is capitalized as the lessee obtains the asset’s benefits."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is real."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التشغيلي لا يُرسمل بنفس الطريقة.",
+     "en": "An operating lease is not capitalized the same way."
+    },
+    {
+     "ar": "الصرف الفوري يخالف الرسملة.",
+     "en": "Immediate expensing contradicts capitalization."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "كيف تُعالج فروق العملة في الأصول النقدية للأنشطة الأجنبية؟",
+    "en": "How are currency differences on a foreign operation’s net assets treated?"
+   },
+   "o": [
+    {
+     "ar": "في قائمة الدخل دائمًا",
+     "en": "Always in the income statement"
+    },
+    {
+     "ar": "في الدخل الشامل الآخر ضمن حقوق الملكية حتى التخلص",
+     "en": "In other comprehensive income within equity until disposal"
+    },
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُضاف للتكلفة",
+     "en": "Added to cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "فروق الترجمة تُجمع في الدخل الشامل الآخر وتُعاد إلى قائمة الدخل عند التخلص من النشاط الأجنبي.",
+    "en": "Translation differences accumulate in other comprehensive income and are recycled to income when the foreign operation is disposed of."
+   },
+   "x": [
+    {
+     "ar": "قائمة الدخل الفورية تخالف الترجمة.",
+     "en": "Immediate income recognition contradicts translation rules."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال خطأ.",
+     "en": "Ignoring is wrong."
+    },
+    {
+     "ar": "الإضافة للتكلفة خطأ.",
+     "en": "Adding to cost is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة الدفعات المقدمة من العملاء عند عدم استيفاء شرط الاعتراف بالإيراد؟",
+    "en": "How are customer prepayments treated when revenue recognition conditions are unmet?"
+   },
+   "o": [
+    {
+     "ar": "إيراد",
+     "en": "Revenue"
+    },
+    {
+     "ar": "التزام تعاقدي",
+     "en": "A contract liability"
+    },
+    {
+     "ar": "أصل",
+     "en": "An asset"
+    },
+    {
+     "ar": "حقوق ملكية",
+     "en": "Equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدفعة المقدمة تخلق التزامًا بالأداء، فتُعرض كالتزام تعاقدي حتى الوفاء بالتزام الأداء.",
+    "en": "A prepayment creates a performance obligation, presented as a contract liability until the performance obligation is satisfied."
+   },
+   "x": [
+    {
+     "ar": "الإيراد يسبق الأداء.",
+     "en": "Revenue would precede performance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأصل يعكس حقًا لا التزامًا.",
+     "en": "An asset reflects a right, not an obligation."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما مضمون محاسبة تغطية المخاطر عند تطبيق محاسبة التحوط؟",
+    "en": "What does hedge accounting require?"
+   },
+   "o": [
+    {
+     "ar": "تعويض تلقائي",
+     "en": "Automatic offset"
+    },
+    {
+     "ar": "توثيق العلاقة وفعالية التحوط قبل التطبيق",
+     "en": "Documented relationship and hedge effectiveness before application"
+    },
+    {
+     "ar": "موافقة المراجع",
+     "en": "Auditor approval"
+    },
+    {
+     "ar": "إلغاء الأدوات المشتقة",
+     "en": "Eliminating derivatives"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "محاسبة التحوط استثناء من القياس العادي، ويشترط توثيق العلاقة واختبار الفعالية بشكل دوري.",
+    "en": "Hedge accounting is an exception to normal measurement, requiring documented relationships and periodic effectiveness testing."
+   },
+   "x": [
+    {
+     "ar": "التعويض التلقائي غير مضمون.",
+     "en": "Automatic offset is not assured."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "موافقة المراجع ليست شرطًا.",
+     "en": "Auditor approval is not required."
+    },
+    {
+     "ar": "الإلغاء عكس الغرض.",
+     "en": "Eliminating contradicts the purpose."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "كيف تُعالج خسائر الاضمحلال في محفظة قروض؟",
+    "en": "How are expected credit losses on a loan portfolio treated?"
+   },
+   "o": [
+    {
+     "ar": "عند التأخر فقط",
+     "en": "Only when overdue"
+    },
+    {
+     "ar": "بالاعتراف بالخسائر الائتمانية المتوقعة قبل حدوث التأخر",
+     "en": "Expected credit losses are recognized before default occurs"
+    },
+    {
+     "ar": "لا تُعترف",
+     "en": "Not recognized"
+    },
+    {
+     "ar": "تُعترف عند البيع",
+     "en": "Recognized on sale"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نموذج الخسائر المتوقعة يعترف بالمخصص قبل تحقق الخسارة، استنادًا إلى معلومات مستقبلية وخبرة التحصيل.",
+    "en": "The expected-loss model recognizes an allowance before the loss materializes, using forward-looking information and collection experience."
+   },
+   "x": [
+    {
+     "ar": "التأخر شرط متأخر جدًا.",
+     "en": "Default is too late a trigger."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدم الاعتراف خطأ.",
+     "en": "Non-recognition is wrong."
+    },
+    {
+     "ar": "البيع ليس توقيتًا مناسبًا.",
+     "en": "Sale is not the right timing."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما أثر التغير في التقدير المحاسبي على القوائم؟",
+    "en": "What is the effect of a change in accounting estimate?"
+   },
+   "o": [
+    {
+     "ar": "يُطبق بأثر رجعي بتعديل الأرباح المحتجزة",
+     "en": "Applied retrospectively through retained earnings"
+    },
+    {
+     "ar": "يُطبق مستقبليًا في الفترة الحالية والمستقبلية",
+     "en": "Applied prospectively in current and future periods"
+    },
+    {
+     "ar": "لا يُعالج",
+     "en": "Not accounted for"
+    },
+    {
+     "ar": "يُعرض كخطأ",
+     "en": "Reported as an error"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقديرات تتغير بطبيعتها، فتُطبق مستقبليًا دون إعادة صياغة، بخلاف تغيير السياسة أو تصحيح الخطأ.",
+    "en": "Estimates change by nature and apply prospectively without restatement, unlike a policy change or error correction."
+   },
+   "x": [
+    {
+     "ar": "الرجعي يخص السياسات والأخطاء.",
+     "en": "Retrospective treatment fits policies and errors."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غياب المعالجة خطأ.",
+     "en": "No treatment is wrong."
+    },
+    {
+     "ar": "الخطأ وصف غير صحيح.",
+     "en": "An error mischaracterizes it."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة برنامج مكافأة الأسهم للموظفين؟",
+    "en": "How is an employee share-based award accounted for?"
+   },
+   "o": [
+    {
+     "ar": "لا تُعترف حتى الإصدار",
+     "en": "Not recognized until issued"
+    },
+    {
+     "ar": "تُقاس بالقيمة العادلة في تاريخ المنح وتُصرف على فترة الاستحقاق",
+     "en": "Measured at grant-date fair value and expensed over the vesting period"
+    },
+    {
+     "ar": "تُعترف عند البيع فقط",
+     "en": "Recognized only on sale"
+    },
+    {
+     "ar": "تُعامل كتوزيع أرباح",
+     "en": "Treated as a dividend"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التكلفة تُقاس في تاريخ المنح وتُعترف على فترة الاستحقاق مقابل حقوق الملكية، لأنها تعويض عن خدمات.",
+    "en": "Cost is measured at grant date and recognized over vesting against equity, as it compensates employee services."
+   },
+   "x": [
+    {
+     "ar": "التأجيل للإصدار يخالف الاستحقاق.",
+     "en": "Deferring to issuance ignores vesting."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "البيع ليس التوقيت.",
+     "en": "Sale is not the trigger."
+    },
+    {
+     "ar": "التوزيع وصف غير صحيح.",
+     "en": "A dividend mischaracterizes it."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "ex": true,
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "منحت شركة ١٠,٠٠٠ خيار بقيمة عادلة ٦ للسهم، تستحق على ٤ سنوات بنسبة متساوية. ما مصروف السنة الثانية؟",
+    "en": "A company grants 10,000 options with a fair value of 6 each, vesting over four years equally. What is year-two expense?"
+   },
+   "o": [
+    {
+     "ar": "٦٠,٠٠٠",
+     "en": "60,000"
+    },
+    {
+     "ar": "١٥,٠٠٠",
+     "en": "15,000"
+    },
+    {
+     "ar": "٣٠,٠٠٠",
+     "en": "30,000"
+    },
+    {
+     "ar": "٧,٥٠٠",
+     "en": "7,500"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة الإجمالية = ١٠,٠٠٠ × ٦ = ٦٠,٠٠٠، تُوزع على ٤ سنوات = ١٥,٠٠٠ سنويًا، فمصروف السنة الثانية ١٥,٠٠٠ ويُعترف تراكميًا ٣٠,٠٠٠ بنهايتها.",
+    "en": "Total value = 10,000 × 6 = 60,000 spread over four years at 15,000 a year, so year two is 15,000 with 30,000 cumulative."
+   },
+   "x": [
+    {
+     "ar": "٦٠,٠٠٠ هو الإجمالي.",
+     "en": "60,000 is the total."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٣٠,٠٠٠ هو التراكمي بعد سنتين لا مصروف السنة.",
+     "en": "30,000 is cumulative after two years."
+    },
+    {
+     "ar": "٧,٥٠٠ يقسم خطأً.",
+     "en": "7,500 divides incorrectly."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "ex": true,
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "شركة لديها قرض بعملة أجنبية ١٠٠,٠٠٠ وحدة، سعر الصرف عند القرض ٣.٧٥ وعند نهاية السنة ٣.٩٠. ما أثر إعادة القياس على النتيجة؟",
+    "en": "A company has a 100,000-unit foreign currency loan at an exchange rate of 3.75 when raised and 3.90 at year end. What is the remeasurement effect on income?"
+   },
+   "o": [
+    {
+     "ar": "ربح ١٥,٠٠٠",
+     "en": "Gain 15,000"
+    },
+    {
+     "ar": "خسارة ١٥,٠٠٠",
+     "en": "Loss 15,000"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "خسارة ٣٧٥,٠٠٠",
+     "en": "Loss 375,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الالتزام ارتفع من ٣٧٥,٠٠٠ إلى ٣٩٠,٠٠٠، فالخسارة ١٥,٠٠٠ تُعترف في النتيجة لأن القرض بند نقدي.",
+    "en": "The liability rose from 375,000 to 390,000, giving a 15,000 loss recognized in income as the loan is a monetary item."
+   },
+   "x": [
+    {
+     "ar": "الربح عكس الاتجاه.",
+     "en": "A gain reverses direction."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا أثر خطأ.",
+     "en": "No effect is wrong."
+    },
+    {
+     "ar": "٣٧٥,٠٠٠ هو الرصيد لا الفرق.",
+     "en": "375,000 is the balance, not the difference."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة الأصول غير الملموسة المولّدة داخليًا (مثل العلامات التجارية)؟",
+    "en": "How are internally generated intangibles such as brands treated?"
+   },
+   "o": [
+    {
+     "ar": "تُرسمل تكاليف التطوير كلها",
+     "en": "All development costs are capitalized"
+    },
+    {
+     "ar": "لا تُرسمل عادة لأن التكلفة لا تُفصل عن تطوير النشاط ككل",
+     "en": "Generally not capitalized as cost cannot be separated from developing the business as a whole"
+    },
+    {
+     "ar": "تُقاس بالقيمة العادلة",
+     "en": "Measured at fair value"
+    },
+    {
+     "ar": "تُعترف كشهرة",
+     "en": "Recognized as goodwill"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العلامات المولّدة داخليًا لا تُعترف كأصول لأن تكلفتها لا يمكن تمييزها بشكل موثوق، بخلاف الأصول المكتسبة.",
+    "en": "Internally generated brands are not recognized as assets because their cost cannot be reliably distinguished, unlike acquired intangibles."
+   },
+   "x": [
+    {
+     "ar": "الرسملة الكاملة تبالغ.",
+     "en": "Full capitalization overstates."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القيمة العادلة لا تُستخدم هنا.",
+     "en": "Fair value is not used here."
+    },
+    {
+     "ar": "الشهرة لا تنشأ داخليًا.",
+     "en": "Goodwill is not internally generated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}

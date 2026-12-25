@@ -1,0 +1,567 @@
+{
+ "topic": "b-04",
+ "questions": [
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الذي تتضمنه القوائم المالية الأساسية للحكومة؟",
+    "en": "What do a government’s basic financial statements include?"
+   },
+   "o": [
+    {
+     "ar": "قائمة الدخل فقط",
+     "en": "An income statement only"
+    },
+    {
+     "ar": "قوائم صندوقية وقوائم حكومية شاملة وإيضاحات",
+     "en": "Fund statements, government-wide statements and notes"
+    },
+    {
+     "ar": "تقرير الميزانية فقط",
+     "en": "A budget report only"
+    },
+    {
+     "ar": "قائمة التدفقات النقدية فقط",
+     "en": "A cash flow statement only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير المالي الأساسي يجمع قوائم الصناديق مع القوائم الحكومية الشاملة والإيضاحات، ليعطي صورة الالتزام والاستدامة.",
+    "en": "The basic report combines fund statements with government-wide statements and notes, showing both compliance and sustainability."
+   },
+   "x": [
+    {
+     "ar": "قائمة واحدة لا تكفي.",
+     "en": "A single statement is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الميزانية جزء لا كل.",
+     "en": "Budget reporting is a part."
+    },
+    {
+     "ar": "التدفقات النقدية وحدها ناقصة.",
+     "en": "Cash flow alone is incomplete."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الفرق بين الصندوق العام وصندوق الإيرادات الخاصة؟",
+    "en": "What distinguishes the general fund from a special revenue fund?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الصندوق العام يخدم أغراضًا عامة، والخاص يُقيّد لغرص محدد بنظام أو منحة",
+     "en": "The general fund serves general purposes; a special revenue fund is legally restricted to a specific purpose"
+    },
+    {
+     "ar": "الخاص للاستثمار",
+     "en": "The special fund is for investments"
+    },
+    {
+     "ar": "العام للدين",
+     "en": "The general fund handles debt"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تصنيف الصندوق يتبع القيود النظامية على استخدام الموارد، فالصندوق الخاص يُستخدم لغرض مقيد فقط.",
+    "en": "Fund classification follows legal restrictions on resources, so a special revenue fund is used only for its restricted purpose."
+   },
+   "x": [
+    {
+     "ar": "الفرق في القيود.",
+     "en": "The difference is restriction."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستثمار يخص صندوقًا استثماريًا.",
+     "en": "Investments fit a proprietary fund."
+    },
+    {
+     "ar": "الدين يخص صندوق خدمة الدين.",
+     "en": "Debt fits a debt service fund."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "كيف تُصنف الصناديق إلى رئيسية وغير رئيسية؟",
+    "en": "How are funds classified as major or nonmajor?"
+   },
+   "o": [
+    {
+     "ar": "بحسب رأي الإدارة فقط",
+     "en": "Management opinion only"
+    },
+    {
+     "ar": "بمعايير كمية نوعية تشمل نسبة من إجمالي الأصول أو الإيرادات",
+     "en": "Quantitative and qualitative criteria such as a share of total assets or revenues"
+    },
+    {
+     "ar": "بحسب عدد الموظفين",
+     "en": "By headcount"
+    },
+    {
+     "ar": "بحسب موقع الصندوق",
+     "en": "By location"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصنيف الرئيسي يعتمد على معايير نسبية مقارنة بالإجماليات، مع جواز تصنيف صندوق رئيسي بأسباب نوعية.",
+    "en": "Major fund status uses percentage tests against totals, with qualitative reasons also allowing major classification."
+   },
+   "x": [
+    {
+     "ar": "الرأي وحده لا يكفي.",
+     "en": "Opinion alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد الموظفين غير ذي صلة.",
+     "en": "Headcount is irrelevant."
+    },
+    {
+     "ar": "الموقع غير ذي صلة.",
+     "en": "Location is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما معالجة السندات في القوائم الحكومية الشاملة؟",
+    "en": "How are bonds presented in government-wide statements?"
+   },
+   "o": [
+    {
+     "ar": "مصدر تمويل آخر",
+     "en": "Another financing source"
+    },
+    {
+     "ar": "التزام طويل الأجل بالتكلفة المطفأة",
+     "en": "A long-term liability at amortized cost"
+    },
+    {
+     "ar": "إيراد",
+     "en": "Revenue"
+    },
+    {
+     "ar": "حقوق ملكية",
+     "en": "Equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القوائم الشاملة على أساس الاستحقاق، فالسندات التزام يُقاس بالتكلفة المطفأة مع علاوة أو خصم.",
+    "en": "Government-wide statements use accrual, so bonds are liabilities measured at amortized cost including premium or discount."
+   },
+   "x": [
+    {
+     "ar": "مصدر التمويل يخص القوائم الصندوقية.",
+     "en": "Financing source belongs to fund statements."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإيراد يخالف طبيعة الدين.",
+     "en": "Revenue contradicts debt."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما مضمون صافي الأصول في القوائم الحكومية الشاملة؟",
+    "en": "What does net position represent in government-wide statements?"
+   },
+   "o": [
+    {
+     "ar": "النقد المتاح",
+     "en": "Available cash"
+    },
+    {
+     "ar": "الفرق بين الأصول والالتزامات مصنفًا بحسب القيود على الاستخدام",
+     "en": "Assets less liabilities, classified by restrictions on use"
+    },
+    {
+     "ar": "إجمالي الإيرادات",
+     "en": "Total revenues"
+    },
+    {
+     "ar": "الفوائض النقدية",
+     "en": "Cash surpluses"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "صافي الأصول يعكس المركز المالي ويُصنف إلى صافي استثمار في رأس المال وصافي مقيّد وغير مقيّد.",
+    "en": "Net position reflects financial position, split into net investment in capital assets and restricted and unrestricted components."
+   },
+   "x": [
+    {
+     "ar": "النقد عنصر واحد.",
+     "en": "Cash is one element."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإيرادات حساب نتيجة.",
+     "en": "Revenue is a result account."
+    },
+    {
+     "ar": "الفوائض النقدية ليست المركز.",
+     "en": "Cash surplus is not position."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما الذي يتطلبه الإفصاح عن المخاطر المتعلقة بالدين؟",
+    "en": "What disclosure does debt risk require?"
+   },
+   "o": [
+    {
+     "ar": "لا إفصاح",
+     "en": "No disclosure"
+    },
+    {
+     "ar": "إفصاح عن المخاطر ومؤشراتها وأثر التغيرات في أسعار الفائدة",
+     "en": "Disclosure of risk, its indicators and sensitivity to interest rate changes"
+    },
+    {
+     "ar": "إفصاح عن أسماء المقرضين فقط",
+     "en": "Disclosure of lender names only"
+    },
+    {
+     "ar": "إفصاح عن سعر السهم",
+     "en": "Disclosure of share price"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المستخدم يحتاج فهم تعرض الحكومة لمخاطر الدين، فتُفصح عن المؤشرات وأثر تقلبات الأسعار.",
+    "en": "Users need to understand debt exposure, so risk indicators and sensitivity to rate changes are disclosed."
+   },
+   "x": [
+    {
+     "ar": "غياب الإفصاح يخالف المتطلب.",
+     "en": "No disclosure breaches the requirement."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "أسماء المقرضين وحدها ناقصة.",
+     "en": "Lender names alone are insufficient."
+    },
+    {
+     "ar": "سعر السهم غير ذي صلة.",
+     "en": "Share price is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "كيف تُعالج المنح المقيدة في القوائم الصندوقية؟",
+    "en": "How are restricted grants treated in fund statements?"
+   },
+   "o": [
+    {
+     "ar": "إيراد فورًا دائمًا",
+     "en": "Always immediate revenue"
+    },
+    {
+     "ar": "تُعترف إيرادًا عند القابلية للقياس والتوافر ووفاء شرط الاستخدام",
+     "en": "Recognized as revenue when measurable, available and eligibility requirements are met"
+    },
+    {
+     "ar": "تُعالج كدين",
+     "en": "Treated as debt"
+    },
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المنح المقيدة تخضع لشروط أهلية، فلا تُعترف إيرادًا قبل استيفائها، وقد تُعرض التزامًا أو إيرادًا مؤجلًا.",
+    "en": "Restricted grants carry eligibility requirements, so revenue waits until they are met and may be presented as a liability or deferred inflow."
+   },
+   "x": [
+    {
+     "ar": "الاعتراف الفوري يتجاهل الشروط.",
+     "en": "Immediate recognition ignores eligibility."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدين وصف غير صحيح.",
+     "en": "Debt mischaracterizes it."
+    },
+    {
+     "ar": "الإهمال خطأ.",
+     "en": "Ignoring is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "ex": true,
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "حكومة لديها أصول ٩,٠٠٠,٠٠٠ والتزامات ٦,٠٠٠,٠٠٠، منها سندات ٢,٠٠٠,٠٠٠ وصافي استثمار في رأس المال ٢,٥٠٠,٠٠٠ وأصول مقيدة ٨٠٠,٠٠٠. ما صافي الأصول غير المقيد؟",
+    "en": "A government has 9,000,000 of assets and 6,000,000 of liabilities, with 2,000,000 of bonds, 2,500,000 net investment in capital assets and 800,000 restricted. What is unrestricted net position?"
+   },
+   "o": [
+    {
+     "ar": "٣٠٠,٠٠٠",
+     "en": "300,000"
+    },
+    {
+     "ar": "١,٧٠٠,٠٠٠",
+     "en": "1,700,000"
+    },
+    {
+     "ar": "٨٠٠,٠٠٠",
+     "en": "800,000"
+    },
+    {
+     "ar": "٢,٥٠٠,٠٠٠",
+     "en": "2,500,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "صافي الأصول = ٩,٠٠٠,٠٠٠ − ٦,٠٠٠,٠٠٠ = ٣,٠٠٠,٠٠٠، ويُطرح منه صافي الاستثمار ٢,٥٠٠,٠٠٠ والمقيد ٨٠٠,٠٠٠، فيتبقى ٣٠٠,٠٠٠ غير مقيد. السندات جزء من الالتزامات ولا تُخصم مرة أخرى.",
+    "en": "Net position = 9,000,000 − 6,000,000 = 3,000,000, less 2,500,000 net investment and 800,000 restricted, leaving 300,000 unrestricted. The bonds are already inside liabilities."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١,٧٠٠,٠٠٠ يخصم السندات مرتين.",
+     "en": "1,700,000 double counts the bonds."
+    },
+    {
+     "ar": "٨٠٠,٠٠٠ هو المقيّد نفسه.",
+     "en": "800,000 is the restricted amount."
+    },
+    {
+     "ar": "٢,٥٠٠,٠٠٠ هو صافي الاستثمار.",
+     "en": "2,500,000 is the net investment."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "ex": true,
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "صندوق عام: إيرادات ٥٠٠,٠٠٠، مصروفات ٤٧٠,٠٠٠، حصيلة سندات ٢٠٠,٠٠٠ لصندوق رأسمالي، ونقل ٣٠,٠٠٠ إلى صندوق خدمة الدين. ما تغير رصيد الصندوق العام؟",
+    "en": "General fund: 500,000 revenue, 470,000 expenditures, 200,000 bond proceeds for a capital projects fund and a 30,000 transfer to a debt service fund. What is the change in fund balance?"
+   },
+   "o": [
+    {
+     "ar": "صفر",
+     "en": "Zero"
+    },
+    {
+     "ar": "زيادة ٣٠,٠٠٠",
+     "en": "Increase 30,000"
+    },
+    {
+     "ar": "زيادة ٢٣٠,٠٠٠",
+     "en": "Increase 230,000"
+    },
+    {
+     "ar": "نقص ٣٠,٠٠٠",
+     "en": "Decrease 30,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "٥٠٠,٠٠٠ − ٤٧٠,٠٠٠ = ٣٠,٠٠٠، ناقص التحويل الصادر ٣٠,٠٠٠ = صفر. حصيلة السندات لا تمر بالصندوق العام لأنها تخص صندوق المشاريع الرأسمالية.",
+    "en": "500,000 − 470,000 = 30,000 less the 30,000 transfer out leaves zero; the bond proceeds never enter the general fund as they belong to the capital projects fund."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٣٠,٠٠٠ زيادة يتجاهل التحويل.",
+     "en": "30,000 increase omits the transfer."
+    },
+    {
+     "ar": "٢٣٠,٠٠٠ يضيف حصيلة السندات للصندوق العام.",
+     "en": "230,000 adds bond proceeds to the general fund."
+    },
+    {
+     "ar": "٣٠,٠٠٠ نقص يتجاهل فائض الإيرادات.",
+     "en": "30,000 decrease omits the revenue surplus."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "ما معالجة الفوائض المخصصة في رصيد الصندوق؟",
+    "en": "How are committed fund balance amounts treated?"
+   },
+   "o": [
+    {
+     "ar": "تُعرض غير مقيدة",
+     "en": "Shown as unassigned"
+    },
+    {
+     "ar": "تُعرض كبند منفصل بحسب قوة القيد: مخصص أو ملتزم أو مخصص من الإدارة",
+     "en": "Presented separately by restriction strength: restricted, committed or assigned"
+    },
+    {
+     "ar": "تُلغى",
+     "en": "Eliminated"
+    },
+    {
+     "ar": "تُحوّل إلى إيراد",
+     "en": "Converted to revenue"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تصنيف رصيد الصندوق يعكس قوة القيد، ويتدرج من المقيّد نظامًا إلى الملتزم بقرار رسمي إلى المخصص إداريًا إلى غير المخصص.",
+    "en": "Fund balance classification reflects restriction strength, moving from legally restricted to formally committed, administratively assigned and finally unassigned."
+   },
+   "x": [
+    {
+     "ar": "العرض غير المقيد يخفي القيود.",
+     "en": "Unassigned presentation hides restrictions."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء خطأ.",
+     "en": "Eliminating is wrong."
+    },
+    {
+     "ar": "التحويل إلى إيراد خطأ.",
+     "en": "Converting to revenue is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}

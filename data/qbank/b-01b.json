@@ -506,6 +506,62 @@
    "lv": 3,
    "df": "hard",
    "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما دلالة انخفاض معدل دوران المدينين؟",
+    "en": "What does a declining receivables turnover indicate?"
+   },
+   "o": [
+    {
+     "ar": "تحسن التحصيل",
+     "en": "Improved collection"
+    },
+    {
+     "ar": "بطء التحصيل وارتفاع خطر الديون المشكوك فيها",
+     "en": "Slower collection and higher risk of doubtful debts"
+    },
+    {
+     "ar": "زيادة المبيعات النقدية",
+     "en": "Higher cash sales"
+    },
+    {
+     "ar": "انخفاض المخزون",
+     "en": "Lower inventory"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدوران المنخفض يعني أن المدينين يبقون مدة أطول، فيرتفع رأس المال المحتجز وخطر عدم التحصيل.",
+    "en": "Lower turnover means receivables stay outstanding longer, tying up capital and raising collection risk."
+   },
+   "x": [
+    {
+     "ar": "التحسن يرفع الدوران.",
+     "en": "Improvement raises turnover."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "البيع النقدي لا يظهر في المدينين.",
+     "en": "Cash sales never enter receivables."
+    },
+    {
+     "ar": "المخزون مؤشر آخر.",
+     "en": "Inventory is a separate measure."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
   }
  ]
 }
