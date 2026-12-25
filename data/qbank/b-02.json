@@ -1,0 +1,1237 @@
+{
+ "topic": "b-02",
+ "questions": [
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما معيار قبول مشروع استثماري بطريقة صافي القيمة الحالية (NPV)؟",
+    "en": "What is the acceptance rule under net present value?"
+   },
+   "o": [
+    {
+     "ar": "القبول إذا كان NPV سالبًا",
+     "en": "Accept if NPV is negative"
+    },
+    {
+     "ar": "القبول إذا كان NPV موجبًا لأن العائد يتجاوز تكلفة رأس المال",
+     "en": "Accept if NPV is positive because return exceeds the cost of capital"
+    },
+    {
+     "ar": "القبول دائمًا",
+     "en": "Always accept"
+    },
+    {
+     "ar": "القبول إذا كان المشروع كبيرًا",
+     "en": "Accept if the project is large"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "NPV الموجب يعني قيمة مضافة بعد تغطية تكلفة رأس المال، وهو المعيار الأكثر اتساقًا مع تعظيم قيمة المنشأة.",
+    "en": "A positive NPV means value created after covering the cost of capital, the measure most consistent with maximizing value."
+   },
+   "x": [
+    {
+     "ar": "السالب يعني تدمير قيمة.",
+     "en": "Negative destroys value."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القبول الدائم يخالف المعيار.",
+     "en": "Always accepting ignores the test."
+    },
+    {
+     "ar": "الحجم ليس معيارًا.",
+     "en": "Size is not the test."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "استثمار 100,000 يُدر تدفقًا نقديًا 112,000 بعد سنة، وتكلفة رأس المال 10%. ما NPV تقريبًا؟",
+    "en": "An investment of 100,000 returns 112,000 after one year; cost of capital 10%. What is NPV approximately?"
+   },
+   "o": [
+    {
+     "ar": "12,000",
+     "en": "12,000"
+    },
+    {
+     "ar": "1,818",
+     "en": "1,818"
+    },
+    {
+     "ar": "0",
+     "en": "0"
+    },
+    {
+     "ar": "−1,818",
+     "en": "−1,818"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة الحالية = 112,000 ÷ 1.10 = 101,818. NPV = 101,818 − 100,000 = 1,818 موجب فيُقبل المشروع.",
+    "en": "Present value = 112,000 ÷ 1.10 = 101,818. NPV = 101,818 − 100,000 = 1,818 positive, so accept."
+   },
+   "x": [
+    {
+     "ar": "12,000 هو التدفق بلا خصم.",
+     "en": "12,000 ignores discounting."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الصفر يعني تعادلًا.",
+     "en": "Zero means breakeven."
+    },
+    {
+     "ar": "الإشارة السالبة خطأ.",
+     "en": "The negative sign is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الذي يمثله معدل العائد الداخلي (IRR)؟",
+    "en": "What does the internal rate of return represent?"
+   },
+   "o": [
+    {
+     "ar": "العائد على الأصول",
+     "en": "Return on assets"
+    },
+    {
+     "ar": "معدل الخصم الذي يجعل صافي القيمة الحالية صفرًا",
+     "en": "The discount rate that makes net present value zero"
+    },
+    {
+     "ar": "تكلفة الدين فقط",
+     "en": "The cost of debt only"
+    },
+    {
+     "ar": "نسبة السيولة",
+     "en": "A liquidity ratio"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "IRR هو العائد الكامن في التدفقات، ويُقارن بتكلفة رأس المال: قبول إذا تجاوزها في المشاريع التقليدية.",
+    "en": "IRR is the return embedded in the cash flows, compared with the cost of capital: accept where it exceeds it for conventional projects."
+   },
+   "x": [
+    {
+     "ar": "العائد على الأصول مؤشر محاسبي.",
+     "en": "ROA is an accounting measure."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تكلفة الدين جزء من التكلفة.",
+     "en": "Debt cost is only a component."
+    },
+    {
+     "ar": "السيولة مؤشر آخر.",
+     "en": "Liquidity is separate."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما عيب فترة الاسترداد (payback period) كمقياس للقرار؟",
+    "en": "What is a drawback of the payback period?"
+   },
+   "o": [
+    {
+     "ar": "أنها معقدة الحساب",
+     "en": "It is hard to compute"
+    },
+    {
+     "ar": "أنها تتجاهل التدفقات بعد فترة الاسترداد والقيمة الزمنية للنقود",
+     "en": "It ignores cash flows after payback and the time value of money"
+    },
+    {
+     "ar": "أنها تعتمد على الخصم",
+     "en": "It relies on discounting"
+    },
+    {
+     "ar": "أنها تقيس الربحية",
+     "en": "It measures profitability"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاسترداد يقيس سرعة استعادة رأس المال فقط، فيهمل ما يأتي لاحقًا وقيمة التوقيت، إلا في النسخة المخصومة.",
+    "en": "Payback measures only how fast capital returns, ignoring later flows and timing, except in the discounted variant."
+   },
+   "x": [
+    {
+     "ar": "الحساب بسيط.",
+     "en": "It is simple to compute."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النسخة البسيطة بلا خصم.",
+     "en": "The simple version has no discounting."
+    },
+    {
+     "ar": "لا تقيس الربحية.",
+     "en": "It does not measure profitability."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «التكلفة الغارقة» (sunk cost) في قرار إداري؟",
+    "en": "What is a sunk cost in a management decision?"
+   },
+   "o": [
+    {
+     "ar": "تكلفة مستقبلية قابلة للتجنب",
+     "en": "A future avoidable cost"
+    },
+    {
+     "ar": "تكلفة وقعت ولا تتغير بالقرار فلا تُحتسب في المفاضلة",
+     "en": "A cost already incurred that the decision cannot change, so it is excluded"
+    },
+    {
+     "ar": "تكلفة الفرصة البديلة",
+     "en": "An opportunity cost"
+    },
+    {
+     "ar": "تكلفة متغيرة",
+     "en": "A variable cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القرار يخص المستقبل، والتكلفة الغارقة لا تتأثر به، فإدخالها يفسد المفاضلة بلا سبب.",
+    "en": "Decisions concern the future; sunk costs are unaffected and including them distorts the comparison."
+   },
+   "x": [
+    {
+     "ar": "المستقبلية غير غارقة.",
+     "en": "Future costs are not sunk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الفرصة البديلة مفهوم آخر.",
+     "en": "Opportunity cost is different."
+    },
+    {
+     "ar": "المتغيرة ليست غارقة بالضرورة.",
+     "en": "Variable costs are not necessarily sunk."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما معالجة تكلفة الفرصة البديلة في تحليل القرار؟",
+    "en": "How is opportunity cost handled in decision analysis?"
+   },
+   "o": [
+    {
+     "ar": "تُهمل لأنها غير مسجلة",
+     "en": "Ignored because it is unrecorded"
+    },
+    {
+     "ar": "تُحتسب ضمن التكاليف ذات الصلة لأنها منفعة مفوتة",
+     "en": "Included as a relevant cost because it is a forgone benefit"
+    },
+    {
+     "ar": "تُضاف إلى الإيراد",
+     "en": "Added to revenue"
+    },
+    {
+     "ar": "تُعالج كأصل",
+     "en": "Treated as an asset"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفرصة البديلة تكلفة اقتصادية حقيقية وإن لم تظهر في الدفاتر، وإغفالها يبالغ في جاذبية البديل.",
+    "en": "Opportunity cost is real economically even if unrecorded; omitting it overstates the appeal of the choice."
+   },
+   "x": [
+    {
+     "ar": "عدم التسجيل لا يلغي التكلفة.",
+     "en": "Unrecorded does not mean irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست إيرادًا.",
+     "en": "It is not revenue."
+    },
+    {
+     "ar": "ليست أصلًا.",
+     "en": "It is not an asset."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه تحليل قرار «التصنيع أو الشراء»؟",
+    "en": "What belongs in a make-or-buy analysis?"
+   },
+   "o": [
+    {
+     "ar": "كل التكاليف الثابتة دائمًا",
+     "en": "All fixed costs always"
+    },
+    {
+     "ar": "التكاليف المتجنبة والتكاليف الإضافية والفرصة البديلة والجودة والمخاطر",
+     "en": "Avoidable and incremental costs, opportunity cost, quality and risk"
+    },
+    {
+     "ar": "التكاليف الغارقة فقط",
+     "en": "Sunk costs only"
+    },
+    {
+     "ar": "سعر السوق فقط",
+     "en": "Market price only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المفاضلة تحتاج التكاليف التي تتغير بالقرار مع عوامل غير مالية كالجودة والاعتمادية، لا التكاليف الثابتة غير المتجنبة.",
+    "en": "The comparison needs costs that change with the decision plus non-financial factors like quality and reliability, not unavoidable fixed costs."
+   },
+   "x": [
+    {
+     "ar": "الثابتة غير المتجنبة غير ذات صلة.",
+     "en": "Unavoidable fixed costs are irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الغارقة تُهمل.",
+     "en": "Sunk costs are excluded."
+    },
+    {
+     "ar": "السعر وحده لا يكفي.",
+     "en": "Price alone is insufficient."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "متى يُقبل طلب خاص بسعر أقل من السعر المعتاد؟",
+    "en": "When is a special order below normal price acceptable?"
+   },
+   "o": [
+    {
+     "ar": "دائمًا",
+     "en": "Always"
+    },
+    {
+     "ar": "عندما يغطي السعر التكاليف المتغيرة الإضافية ولا يضر بالأسعار الحالية ولا يستهلك طاقة مطلوبة لعمل أفضل",
+     "en": "Where price covers incremental variable costs without harming existing prices or consuming capacity needed for better work"
+    },
+    {
+     "ar": "أبدًا",
+     "en": "Never"
+    },
+    {
+     "ar": "عندما يكون العميل كبيرًا",
+     "en": "When the customer is large"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الطلب الخاص قرار هامشي: يُقاس بالتكاليف الإضافية وأثر الطاقة والأسعار، وقد يكون مضرًا إن أضعف التسعير العادي.",
+    "en": "A special order is a marginal decision measured by incremental costs and effects on capacity and pricing, and can harm normal pricing."
+   },
+   "x": [
+    {
+     "ar": "الإطلاق يضر بالأسعار.",
+     "en": "Unrestricted acceptance harms pricing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرفض المطلق يفوّت فرصًا.",
+     "en": "Blanket refusal forgoes opportunities."
+    },
+    {
+     "ar": "حجم العميل ليس المعيار.",
+     "en": "Customer size is not the test."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الذي يقيسه معامل بيتا (beta) في نموذج تسعير الأصول الرأسمالية؟",
+    "en": "What does beta measure in the capital asset pricing model?"
+   },
+   "o": [
+    {
+     "ar": "الربحية",
+     "en": "Profitability"
+    },
+    {
+     "ar": "حساسية عائد السهم لتقلبات السوق، أي المخاطر المنتظمة",
+     "en": "Sensitivity of the share’s return to market movements, that is systematic risk"
+    },
+    {
+     "ar": "السيولة",
+     "en": "Liquidity"
+    },
+    {
+     "ar": "معدل الضريبة",
+     "en": "The tax rate"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "بيتا تقيس المخاطر التي لا يمكن تنويعها، وهي ما يعوض عنه السوق في تسعير العائد المطلوب.",
+    "en": "Beta measures undiversifiable risk, which the market compensates in the required return."
+   },
+   "x": [
+    {
+     "ar": "الربحية ليست بيتا.",
+     "en": "Profitability is not beta."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السيولة مؤشر آخر.",
+     "en": "Liquidity is separate."
+    },
+    {
+     "ar": "الضريبة غير ذات صلة.",
+     "en": "Tax is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما فائدة التنويع في المحفظة؟",
+    "en": "What does diversification achieve?"
+   },
+   "o": [
+    {
+     "ar": "زيادة المخاطر المنتظمة",
+     "en": "Increases systematic risk"
+    },
+    {
+     "ar": "تخفيض المخاطر غير المنتظمة المرتبطة بشركة أو قطاع معين",
+     "en": "Reduces unsystematic risk tied to a specific company or sector"
+    },
+    {
+     "ar": "ضمان الربح",
+     "en": "Guarantees profit"
+    },
+    {
+     "ar": "إلغاء كل المخاطر",
+     "en": "Eliminates all risk"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التنويع يخفف المخاطر الخاصة لأن تأثيرات الشركات لا تتحرك معًا، لكنه لا يلغي مخاطر السوق ولا يضمن ربحًا.",
+    "en": "Diversification dampens specific risk because company effects do not move together, but it neither removes market risk nor guarantees profit."
+   },
+   "x": [
+    {
+     "ar": "المنتظمة لا تُخفى بالتنويع.",
+     "en": "Systematic risk cannot be diversified away."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضمان غير موجود.",
+     "en": "No guarantee exists."
+    },
+    {
+     "ar": "مخاطر السوق تبقى.",
+     "en": "Market risk remains."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "كيف يُقدَّر سلوك التكلفة بطريقة أعلى وأدنى نقطة (high-low)؟",
+    "en": "How does the high-low method estimate cost behavior?"
+   },
+   "o": [
+    {
+     "ar": "بمتوسط كل التكاليف",
+     "en": "By averaging all costs"
+    },
+    {
+     "ar": "بفارق التكلفة بين أعلى وأدنى مستوى نشاط مقسومًا على فارق النشاط لإيجاد التكلفة المتغيرة للوحدة",
+     "en": "By dividing the cost difference between highest and lowest activity by the activity difference to find variable cost per unit"
+    },
+    {
+     "ar": "بمقارنة سنة بسنة",
+     "en": "By comparing year to year"
+    },
+    {
+     "ar": "بأخذ أعلى تكلفة فقط",
+     "en": "By taking the highest cost only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الطريقة تفصل المتغير عن الثابت باستخدام نقطتين متطرفتين، وهي بسيطة لكنها تتأثر بأي شذوذ في النقطتين.",
+    "en": "The method separates variable from fixed using two extreme points; it is simple but sensitive to anomalies in those points."
+   },
+   "x": [
+    {
+     "ar": "المتوسط لا يفصل المكونات.",
+     "en": "Averages do not separate components."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المقارنة الزمنية طريقة أخرى.",
+     "en": "Year comparisons are another approach."
+    },
+    {
+     "ar": "أعلى تكلفة وحدها لا تكفي.",
+     "en": "The highest cost alone is insufficient."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "في أعلى نشاط 10,000 وحدة تكلفة 80,000، وفي أدنى نشاط 6,000 وحدة تكلفة 60,000. ما التكلفة المتغيرة للوحدة؟",
+    "en": "At 10,000 units cost is 80,000; at 6,000 units cost is 60,000. What is variable cost per unit?"
+   },
+   "o": [
+    {
+     "ar": "5.00",
+     "en": "5.00"
+    },
+    {
+     "ar": "8.00",
+     "en": "8.00"
+    },
+    {
+     "ar": "10.00",
+     "en": "10.00"
+    },
+    {
+     "ar": "6.00",
+     "en": "6.00"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "المتغير للوحدة = (80,000 − 60,000) ÷ (10,000 − 6,000) = 20,000 ÷ 4,000 = 5.00، والثابت = 80,000 − 50,000 = 30,000.",
+    "en": "Variable per unit = (80,000 − 60,000) ÷ (10,000 − 6,000) = 20,000 ÷ 4,000 = 5.00; fixed cost = 80,000 − 50,000 = 30,000."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "8.00 هو متوسط التكلفة عند أعلى نشاط.",
+     "en": "8.00 is average cost at high activity."
+    },
+    {
+     "ar": "10.00 هو متوسط التكلفة عند أدنى نشاط.",
+     "en": "10.00 is average cost at low activity."
+    },
+    {
+     "ar": "6.00 لا يتسق مع الحساب.",
+     "en": "6.00 does not follow."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما القيمة المتوقعة (expected value) في قرار احتمالي؟",
+    "en": "What is expected value in a probabilistic decision?"
+   },
+   "o": [
+    {
+     "ar": "أفضل نتيجة ممكنة",
+     "en": "The best possible outcome"
+    },
+    {
+     "ar": "المتوسط المرجح للنتائج باحتمالاتها",
+     "en": "The probability-weighted average of outcomes"
+    },
+    {
+     "ar": "أسوأ نتيجة",
+     "en": "The worst outcome"
+    },
+    {
+     "ar": "النتيجة الأكثر تكرارًا",
+     "en": "The most frequent outcome"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة المتوقعة تعطي مقياسًا مركزيًا للمقارنة بين البدائل، لكنها لا تعكس توزيع المخاطر وحجم الخسارة المحتملة.",
+    "en": "Expected value gives a central measure for comparing alternatives, though it does not show risk dispersion or potential loss size."
+   },
+   "x": [
+    {
+     "ar": "الأفضل نتيجة حالة واحدة.",
+     "en": "Best outcome is a single case."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأسوأ نتيجة حالة واحدة.",
+     "en": "Worst outcome is a single case."
+    },
+    {
+     "ar": "التكرار مفهوم مختلف.",
+     "en": "Frequency is a different concept."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما دور تحليل الحساسية (sensitivity analysis)؟",
+    "en": "What is the role of sensitivity analysis?"
+   },
+   "o": [
+    {
+     "ar": "إعطاء نتيجة واحدة مؤكدة",
+     "en": "Producing one certain answer"
+    },
+    {
+     "ar": "بيان أثر تغير افتراض واحد أو أكثر على النتيجة، فيكشف نقاط الهشاشة",
+     "en": "Showing how changing one or more assumptions affects the result, revealing fragility"
+    },
+    {
+     "ar": "تحديد الضرائب",
+     "en": "Determining taxes"
+    },
+    {
+     "ar": "قياس السيولة",
+     "en": "Measuring liquidity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحساسية تختبر متانة القرار: أي افتراض إذا تغير يقلب النتيجة؟ هذا ما يحتاجه صاحب القرار قبل الالتزام.",
+    "en": "Sensitivity tests decision robustness: which assumption flips the result? That is what a decision-maker needs before committing."
+   },
+   "x": [
+    {
+     "ar": "النتيجة الواحدة تخفي المخاطر.",
+     "en": "A single answer hides risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضرائب ليست الغرض.",
+     "en": "Tax is not the aim."
+    },
+    {
+     "ar": "السيولة ليست الغرض.",
+     "en": "Liquidity is not the aim."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "كيف تُحسب دورة التحويل النقدي (cash conversion cycle)؟",
+    "en": "How is the cash conversion cycle computed?"
+   },
+   "o": [
+    {
+     "ar": "فترة المخزون + فترة المدينين + فترة الدائنين",
+     "en": "Inventory days plus receivable days plus payable days"
+    },
+    {
+     "ar": "فترة المخزون + فترة المدينين − فترة الدائنين",
+     "en": "Inventory days plus receivable days minus payable days"
+    },
+    {
+     "ar": "فترة الدائنين − المخزون",
+     "en": "Payable days minus inventory days"
+    },
+    {
+     "ar": "المبيعات ÷ الأصول",
+     "en": "Sales divided by assets"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدورة تقيس الزمن بين دفع النقد للموردين وتحصيله من العملاء، وتمويل الموردين يخفضها لأنه يؤجل الدفع.",
+    "en": "The cycle measures time between paying suppliers and collecting from customers; supplier financing lowers it by delaying payment."
+   },
+   "x": [
+    {
+     "ar": "الجمع يبالغ لأن الدائنين تمويل.",
+     "en": "Adding overstates since payables are financing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الصيغة غير مكتملة.",
+     "en": "The formula is incomplete."
+    },
+    {
+     "ar": "المبيعات على الأصول دوران.",
+     "en": "Sales over assets is turnover."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الهدف من نموذج كمية الطلب الاقتصادية (EOQ)؟",
+    "en": "What does the economic order quantity model optimize?"
+   },
+   "o": [
+    {
+     "ar": "تعظيم المخزون",
+     "en": "Maximizing inventory"
+    },
+    {
+     "ar": "الموازنة بين تكلفة الطلب وتكلفة الاحتفاظ لتقليل إجمالي تكلفة المخزون",
+     "en": "Balancing ordering and holding costs to minimize total inventory cost"
+    },
+    {
+     "ar": "تقليل المبيعات",
+     "en": "Minimizing sales"
+    },
+    {
+     "ar": "زيادة الدائنين",
+     "en": "Increasing payables"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكمية المثلى تقلل مجموع التكاليف المتعارضة: طلبات أكثر ترفع تكلفة الطلب ومخزون أكبر يرفع تكلفة الاحتفاظ.",
+    "en": "The optimal quantity minimizes opposing costs: more orders raise ordering cost while larger stock raises holding cost."
+   },
+   "x": [
+    {
+     "ar": "التعظيم يزيد التكلفة.",
+     "en": "Maximizing raises cost."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المبيعات ليست موضوعه.",
+     "en": "Sales are not its focus."
+    },
+    {
+     "ar": "الدائنون ليسوا موضوعه.",
+     "en": "Payables are not its focus."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الذي يرفع تكلفة رأس المال المرجحة (WACC)؟",
+    "en": "What raises the weighted average cost of capital?"
+   },
+   "o": [
+    {
+     "ar": "زيادة النقد",
+     "en": "More cash"
+    },
+    {
+     "ar": "زيادة نسبة الدين عالي المخاطر أو ارتفاع العائد المطلوب على حقوق الملكية",
+     "en": "A higher share of risky debt or a higher required return on equity"
+    },
+    {
+     "ar": "تخفيض المبيعات",
+     "en": "Lower sales"
+    },
+    {
+     "ar": "زيادة المخزون",
+     "en": "More inventory"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التكلفة المرجحة تجمع تكلفة كل مصدر بأوزانه، فالمخاطر الأعلى أو العائد المطلوب الأعلى يرفعانها ويشدّدان معيار القبول.",
+    "en": "WACC blends each source’s cost by weight, so higher risk or required return raises it and tightens the acceptance hurdle."
+   },
+   "x": [
+    {
+     "ar": "النقد لا يرفعها.",
+     "en": "Cash does not raise it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المبيعات ليست مكونًا.",
+     "en": "Sales are not a component."
+    },
+    {
+     "ar": "المخزون ليس مكونًا.",
+     "en": "Inventory is not a component."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما القيد الأساسي على التقييم بمضاعفات السوق (multiples)؟",
+    "en": "What is the main limitation of market multiple valuation?"
+   },
+   "o": [
+    {
+     "ar": "أنه يحتاج بيانات كثيرة",
+     "en": "It needs extensive data"
+    },
+    {
+     "ar": "أنه يفترض تشابه الشركات المقارنة في النمو والمخاطر والجودة",
+     "en": "It assumes comparable companies share growth, risk and quality"
+    },
+    {
+     "ar": "أنه لا يستخدم الأسعار",
+     "en": "It ignores prices"
+    },
+    {
+     "ar": "أنه لا يصلح للشركات المدرجة",
+     "en": "It does not suit listed companies"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المضاعف ينقل تقييم شركة إلى أخرى، ولا يصح النقل إلا إذا تشابهت محركات القيمة، وإلا كان التقييم مضللًا.",
+    "en": "A multiple transfers one company’s valuation to another, valid only if value drivers match; otherwise it misleads."
+   },
+   "x": [
+    {
+     "ar": "البيانات ليست العيب الأساسي.",
+     "en": "Data volume is not the core flaw."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأسعار أساسه.",
+     "en": "Prices are its basis."
+    },
+    {
+     "ar": "يُستخدم للمدرجة عادة.",
+     "en": "It is used for listed firms."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الذي يجعل التوقع (forecast) أقل موثوقية؟",
+    "en": "What reduces forecast reliability?"
+   },
+   "o": [
+    {
+     "ar": "استخدام بيانات تاريخية طويلة",
+     "en": "Using long historical data"
+    },
+    {
+     "ar": "افتراض استمرار العلاقات السابقة مع تغير جوهري في السوق أو نموذج العمل",
+     "en": "Assuming past relationships persist despite material market or business model change"
+    },
+    {
+     "ar": "مراجعة الافتراضات",
+     "en": "Reviewing assumptions"
+    },
+    {
+     "ar": "استخدام أكثر من سيناريو",
+     "en": "Using multiple scenarios"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوقع امتداد لعلاقات سابقة، فإذا تغيرت الظروف تصبح العلاقة غير صالحة وتُنتج أرقامًا مطمئنة لكنها خاطئة.",
+    "en": "A forecast extends past relationships; when conditions change, the relationship fails and produces reassuring but wrong numbers."
+   },
+   "x": [
+    {
+     "ar": "البيانات الطويلة تفيد.",
+     "en": "Long data helps."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المراجعة تحسن التوقع.",
+     "en": "Review improves it."
+    },
+    {
+     "ar": "السيناريوهات تحسن الفهم.",
+     "en": "Scenarios improve understanding."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «تحليل القرار بمخاطر» مقابل قرار بلا مخاطر؟",
+    "en": "What distinguishes a risky decision from a risk-free one?"
+   },
+   "o": [
+    {
+     "ar": "حجم المبلغ",
+     "en": "The amount"
+    },
+    {
+     "ar": "تعدد النتائج المحتملة وعدم التأكد من النتيجة مسبقًا",
+     "en": "Multiple possible outcomes with uncertainty about which occurs"
+    },
+    {
+     "ar": "طول المدة فقط",
+     "en": "Duration alone"
+    },
+    {
+     "ar": "نوع العملة",
+     "en": "Currency"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المخاطر تعني تعدد النتائج واحتمالاتها، فيُقيَّم القرار بالتوقع والتوزيع لا برقم واحد، ويُقارن بتكلفة تحمل المخاطرة.",
+    "en": "Risk means several possible outcomes with probabilities, so decisions are assessed by expected value and dispersion rather than one number."
+   },
+   "x": [
+    {
+     "ar": "المبلغ ليس المعيار.",
+     "en": "Amount is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المدة ليست المعيار.",
+     "en": "Duration is not the test."
+    },
+    {
+     "ar": "العملة غير ذات صلة.",
+     "en": "Currency is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الذي يجعل رأس المال العامل غير كافٍ حتى مع ربحية جيدة؟",
+    "en": "What makes working capital inadequate despite good profitability?"
+   },
+   "o": [
+    {
+     "ar": "زيادة التدفق النقدي",
+     "en": "Rising cash flow"
+    },
+    {
+     "ar": "نمو سريع في المبيعات يستهلك نقدًا في المدينين والمخزون قبل التحصيل",
+     "en": "Rapid sales growth consuming cash in receivables and inventory before collection"
+    },
+    {
+     "ar": "انخفاض الديون",
+     "en": "Lower debt"
+    },
+    {
+     "ar": "زيادة رأس المال",
+     "en": "Higher capital"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النمو يحتاج تمويلًا قبل أن يتحول إلى نقد، فشركة رابحة قد تتعثر سيولةً إذا كان نموها أسرع من دورة التحصيل.",
+    "en": "Growth needs funding before it converts to cash, so a profitable company can face a liquidity squeeze when growth outpaces collection."
+   },
+   "x": [
+    {
+     "ar": "التدفق المتزايد يدعم السيولة.",
+     "en": "Rising flow supports liquidity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "انخفاض الدين يخفف الأعباء.",
+     "en": "Lower debt eases burdens."
+    },
+    {
+     "ar": "زيادة رأس المال تعزز.",
+     "en": "Higher capital strengthens."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الذي يميز التكلفة «ذات الصلة» في قرار؟",
+    "en": "What makes a cost relevant to a decision?"
+   },
+   "o": [
+    {
+     "ar": "أن تكون كبيرة",
+     "en": "It is large"
+    },
+    {
+     "ar": "أن تختلف بين البدائل وتقع في المستقبل",
+     "en": "It differs among alternatives and occurs in the future"
+    },
+    {
+     "ar": "أن تكون مسجلة في الدفاتر",
+     "en": "It is recorded in the books"
+    },
+    {
+     "ar": "أن تكون ثابتة",
+     "en": "It is fixed"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملاءمة تعتمد على الاختلاف بين البدائل والتوقيت المستقبلي، فالتكلفة الثابتة المشتركة أو الغارقة لا تُغير القرار.",
+    "en": "Relevance depends on differing among alternatives and future timing; common fixed or sunk costs do not change the decision."
+   },
+   "x": [
+    {
+     "ar": "الحجم ليس معيارًا.",
+     "en": "Size is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التسجيل ليس معيارًا.",
+     "en": "Recording is not the test."
+    },
+    {
+     "ar": "الثابتة غالبًا غير ذات صلة.",
+     "en": "Fixed costs are often irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
