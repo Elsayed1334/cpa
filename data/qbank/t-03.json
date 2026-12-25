@@ -1,0 +1,1293 @@
+{
+ "topic": "t-03",
+ "questions": [
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما أهم عامل في اختيار شكل الكيان؟",
+    "en": "What is the most important factor in choosing an entity form?"
+   },
+   "o": [
+    {
+     "ar": "الاسم التجاري",
+     "en": "The trade name"
+    },
+    {
+     "ar": "مقارنة الضريبة والمسؤولية والتمويل والتوزيع والاستمرارية مع أهداف المالك",
+     "en": "Weighing tax, liability, financing, distributions and continuity against the owner’s goals"
+    },
+    {
+     "ar": "عدد المنافسين",
+     "en": "The number of competitors"
+    },
+    {
+     "ar": "مكان المقر",
+     "en": "Headquarters location"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "لا شكل أمثل دائمًا: كل شكل يوازن بين حماية المسؤولية والعبء الضريبي والمرونة، والاختيار يتبع الحالة.",
+    "en": "No form is always best: each balances liability protection, tax burden and flexibility, so the choice follows circumstances."
+   },
+   "x": [
+    {
+     "ar": "الاسم غير ذي صلة.",
+     "en": "The name is irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المنافسون ليسوا معيارًا.",
+     "en": "Competitors are not the test."
+    },
+    {
+     "ar": "المقر عامل ثانوي.",
+     "en": "Location is secondary."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "متى يكون التحول من شركة مساهمة إلى شركة شفافة مناسبًا؟",
+    "en": "When does converting from a C corporation to pass-through status make sense?"
+   },
+   "o": [
+    {
+     "ar": "دائمًا",
+     "en": "Always"
+    },
+    {
+     "ar": "عندما تكون الضريبة المزدوجة على التوزيعات أعلى من العبء على المالكين أفرادًا، مع تقييم القيود والالتزامات",
+     "en": "Where double tax on distributions exceeds the owners’ individual burden, after weighing eligibility limits and obligations"
+    },
+    {
+     "ar": "عندما تريد الشركة النمو",
+     "en": "When the company wants growth"
+    },
+    {
+     "ar": "عندما يزيد عدد المساهمين كثيرًا",
+     "en": "When shareholders multiply"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحول قد يخفض العبء الكلي لكنه يحمل قيودًا على الملاك والأسهم وضريبة أرباح كامنة، فالمقارنة بالأرقام ضرورية.",
+    "en": "Conversion may lower total burden but brings ownership and share limits and built-in gain tax, so quantification is essential."
+   },
+   "x": [
+    {
+     "ar": "الإطلاق غير صحيح.",
+     "en": "Always is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النمو ليس معيارًا مباشرًا.",
+     "en": "Growth is not the direct test."
+    },
+    {
+     "ar": "زيادة المساهمين تعارض الأهلية.",
+     "en": "More shareholders conflict with eligibility."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يجب مراعاته عند تحويل عقار شخصي إلى استخدام تجاري؟",
+    "en": "What must be considered when converting personal property to business use?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "الأساس للاستخدام التجاري والأثر الضريبي للإهلاك والاستخدام المختلط",
+     "en": "Business-use basis, depreciation effects and mixed-use allocation"
+    },
+    {
+     "ar": "قيمة السوق فقط",
+     "en": "Market value only"
+    },
+    {
+     "ar": "اسم المالك",
+     "en": "The owner’s name"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأساس المعدل للاستخدام التجاري يُحدد بقيمة أقل بين الأساس والقيمة العادلة عند التحويل، وهو ما يحدد الإهلاك والربح لاحقًا.",
+    "en": "Business-use basis is the lower of basis and fair value at conversion, driving depreciation and later gain."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القيمة وحدها لا تحدد الأساس.",
+     "en": "Value alone does not set basis."
+    },
+    {
+     "ar": "الاسم غير ذي صلة.",
+     "en": "The name is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما أثر بيع عقار مستخدم في النشاط بعد إهلاك جزئي؟",
+    "en": "What is the effect of selling business real property after partial depreciation?"
+   },
+   "o": [
+    {
+     "ar": "ربح رأسمالي كامل",
+     "en": "Entirely capital gain"
+    },
+    {
+     "ar": "استرداد إهلاك بالجزء المطابق للإهلاك المأخوذ والباقي ربح رأسمالي بحسب المدة",
+     "en": "Depreciation recapture on the portion previously deducted, with the rest capital gain by holding period"
+    },
+    {
+     "ar": "خسارة دائمًا",
+     "en": "Always a loss"
+    },
+    {
+     "ar": "لا أثر ضريبي",
+     "en": "No tax effect"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإهلاك خفّض الأساس، فما يُسترد منه يُعامل بوصفه استردادًا بمعدل أعلى من الربح الرأسمالي، والباقي يُصنف بالمدة.",
+    "en": "Depreciation lowered basis, so its recovery is treated as recapture at a higher rate while the remainder is classified by holding period."
+   },
+   "x": [
+    {
+     "ar": "الرأسمالي الكامل يخالف الاسترداد.",
+     "en": "Pure capital treatment ignores recapture."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخسارة ليست القاعدة.",
+     "en": "A loss is not the rule."
+    },
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يجعل التبرع بحصة في كيان خيارًا تخطيطيًا؟",
+    "en": "What makes gifting an ownership interest a planning option?"
+   },
+   "o": [
+    {
+     "ar": "زيادة السيطرة",
+     "en": "Increasing control"
+    },
+    {
+     "ar": "نقل الثروة وتوزيع الدخل مع مراعاة قواعد التقييم والخصم والقيود على الخسائر",
+     "en": "Transferring wealth and shifting income subject to valuation, deduction and loss limitation rules"
+    },
+    {
+     "ar": "إلغاء الضريبة",
+     "en": "Eliminating tax"
+    },
+    {
+     "ar": "زيادة الديون",
+     "en": "Increasing debt"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نقل الحصة ينقل الدخل المستقبلي والثروة، لكنه يخضع لقواعد التقييم والخصم وحدود استخدام الخسائر.",
+    "en": "Transferring an interest moves future income and wealth, subject to valuation, deduction and loss-use limits."
+   },
+   "x": [
+    {
+     "ar": "السيطرة تنقص لا تزيد.",
+     "en": "Control decreases."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء غير ممكن.",
+     "en": "Elimination is impossible."
+    },
+    {
+     "ar": "الديون تنتقل بقواعد.",
+     "en": "Debt transfers follow rules."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما مزايا وعيوب الدين مقابل حقوق الملكية في تمويل الكيان؟",
+    "en": "What are the trade-offs between debt and equity financing?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الدين يخفض الضريبة بالفوائد لكنه يزيد المخاطر والالتزامات، وحقوق الملكية تشارك المخاطر بلا خصم",
+     "en": "Debt deducts interest but adds risk and obligations, while equity shares risk without deduction"
+    },
+    {
+     "ar": "الدين بلا مخاطر",
+     "en": "Debt carries no risk"
+    },
+    {
+     "ar": "حقوق الملكية قابلة للخصم",
+     "en": "Equity is deductible"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التمويل قرار مقايضة: درع ضريبي مقابل التزام ثابت ومخاطر تعثر، وحقوق ملكية بلا درع لكن بمرونة.",
+    "en": "Financing is a trade-off: a tax shield against fixed obligations and default risk, versus flexible equity without a shield."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدين يحمل مخاطر.",
+     "en": "Debt carries risk."
+    },
+    {
+     "ar": "حقوق الملكية غير قابلة للخصم.",
+     "en": "Equity is not deductible."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يجب تقييمه قبل بيع أصل تجاري كبير؟",
+    "en": "What should be evaluated before a large business asset sale?"
+   },
+   "o": [
+    {
+     "ar": "سعر البيع فقط",
+     "en": "Price only"
+    },
+    {
+     "ar": "الأساس والاسترداد والمدة وتوقيت البيع وأثره على الوعاء والسيولة",
+     "en": "Basis, recapture, holding period, timing and effect on the base and liquidity"
+    },
+    {
+     "ar": "اسم المشتري",
+     "en": "Buyer name"
+    },
+    {
+     "ar": "لون المستند",
+     "en": "Document colour"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البيع يحمل أثرًا ضريبيًا مركبًا من الأساس والاسترداد والمدة والتوقيت، والتخطيط يوازن بينها وبين حاجة السيولة.",
+    "en": "A sale carries combined tax effects from basis, recapture, holding period and timing, balanced against liquidity needs."
+   },
+   "x": [
+    {
+     "ar": "السعر وحده ناقص.",
+     "en": "Price alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المشتري ليس المعيار الضريبي.",
+     "en": "Buyer is not the tax test."
+    },
+    {
+     "ar": "الشكل غير ذي صلة.",
+     "en": "Form is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما معالجة بيع أصل مقابل دفعات مؤجلة للكيان؟",
+    "en": "How is an asset sale on deferred payments treated for the entity?"
+   },
+   "o": [
+    {
+     "ar": "يُعترف بكل الربح فورًا",
+     "en": "All gain recognized immediately"
+    },
+    {
+     "ar": "قد تُستخدم طريقة التقسيط فيُعترف بالربح بنسبة التحصيل مع تقييد المخاطر",
+     "en": "The installment method may apply, recognizing gain with collections subject to risk limits"
+    },
+    {
+     "ar": "لا يُعترف بالربح",
+     "en": "No gain recognized"
+    },
+    {
+     "ar": "يُعترف بالخسارة",
+     "en": "A loss is recognized"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأجيل يربط الضريبة بالتحصيل الفعلي، لكنه يُقيَّد بمخاطر التحصيل وبقواعد خاصة لبعض أنواع الأصول.",
+    "en": "Deferral ties tax to actual collection, constrained by collection risk and special rules for certain asset types."
+   },
+   "x": [
+    {
+     "ar": "الفوري يخالف التقسيط.",
+     "en": "Immediate recognition ignores installments."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الربح يُعترف تدريجيًا.",
+     "en": "Gain is recognized progressively."
+    },
+    {
+     "ar": "الخسارة ليست القاعدة.",
+     "en": "A loss is not the rule."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما أثر نقل ملكية عقار بين كيانات يملكها نفس الأشخاص؟",
+    "en": "What is the effect of transferring property between entities owned by the same persons?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر دائمًا",
+     "en": "Always no effect"
+    },
+    {
+     "ar": "قد يُؤجل الاعتراف ضمن شروط، وإلا فيُعترف بالربح ويُعاد ترتيب الأساس",
+     "en": "Recognition may be deferred within conditions; otherwise gain is recognized and basis reset"
+    },
+    {
+     "ar": "يُعترف بخسارة",
+     "en": "A loss is recognized"
+    },
+    {
+     "ar": "يُلغى الأصل",
+     "en": "The asset is cancelled"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملكية المشتركة لا تعني تلقائيًا تأجيلًا؛ الشروط تحكم، وغيابها يعني معاملة بسعر السوق مع أثر ضريبي.",
+    "en": "Common ownership does not automatically defer; conditions govern, and without them the transfer is at market with tax effect."
+   },
+   "x": [
+    {
+     "ar": "التأجيل مشروط.",
+     "en": "Deferral is conditional."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخسارة ليست القاعدة.",
+     "en": "A loss is not the rule."
+    },
+    {
+     "ar": "الإلغاء غير صحيح.",
+     "en": "Cancellation is wrong."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يحدد أثر سحب شريك لمال من الشراكة في صورة أصل؟",
+    "en": "What determines the effect of a partner withdrawing property from the partnership?"
+   },
+   "o": [
+    {
+     "ar": "قيمة السوق فقط",
+     "en": "Market value only"
+    },
+    {
+     "ar": "الأساس في يد الشراكة مقابل أساس الشريك، مع اعتبارات للربح غير المحقق والتوزيعات",
+     "en": "The partnership’s basis versus the partner’s basis, with unrealized gain and distribution considerations"
+    },
+    {
+     "ar": "اسم الشريك",
+     "en": "The partner’s name"
+    },
+    {
+     "ar": "حجم الشراكة",
+     "en": "Partnership size"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع العيني يقارن أساسين، والفارق قد يُنشئ ربحًا للشريك أو تعديلًا للأساس بحسب الحالة.",
+    "en": "A property distribution compares two bases, and the difference may create partner gain or a basis adjustment by circumstance."
+   },
+   "x": [
+    {
+     "ar": "القيمة وحدها لا تكفي.",
+     "en": "Value alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاسم غير ذي صلة.",
+     "en": "The name is irrelevant."
+    },
+    {
+     "ar": "الحجم غير ذي صلة.",
+     "en": "Size is irrelevant."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما ميزة اتفاقية شراء الأسهم مقابل شراء الأصول للمشتري؟",
+    "en": "What is an advantage of a stock purchase over an asset purchase for a buyer?"
+   },
+   "o": [
+    {
+     "ar": "لا ميزة",
+     "en": "None"
+    },
+    {
+     "ar": "الاستحواذ على الكيان بعقوده وتصاريحه، مع احتمال تحمل التزامات سابقة",
+     "en": "Acquiring the entity with its contracts and permits, possibly assuming prior liabilities"
+    },
+    {
+     "ar": "تجنب كل الالتزامات",
+     "en": "Avoiding all liabilities"
+    },
+    {
+     "ar": "زيادة الضريبة دائمًا",
+     "en": "Always increasing tax"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "شراء الأسهم يحفظ الكيان وعلاقاته لكنه قد ينقل التزاماته، وشراء الأصول يحدد ما يُشترى بوضوح أكبر.",
+    "en": "A stock purchase preserves the entity and relationships but may carry its liabilities, while an asset purchase defines what is bought."
+   },
+   "x": [
+    {
+     "ar": "الميزة قائمة.",
+     "en": "There is an advantage."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التجنب الكامل غير مضمون.",
+     "en": "Full avoidance is not assured."
+    },
+    {
+     "ar": "الزيادة ليست القاعدة.",
+     "en": "Increase is not the rule."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يجعله تخطيط الملكية يحتاج مراجعة بعد كل تغيير جوهري؟",
+    "en": "Why does ownership planning need review after each material change?"
+   },
+   "o": [
+    {
+     "ar": "لتغيير المحاسب",
+     "en": "To change adviser"
+    },
+    {
+     "ar": "لأن تغير الملاك أو الأصول أو القانون يغير الأثر الضريبي والتوزيع والسيطرة",
+     "en": "Because changes in owners, assets or law alter tax effect, distributions and control"
+    },
+    {
+     "ar": "لزيادة الأوراق",
+     "en": "To add paperwork"
+    },
+    {
+     "ar": "لا حاجة للمراجعة",
+     "en": "No review needed"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة تعكس وقائع معينة، وتغيرها يستلزم إعادة تقييم لتفادي أثر ضريبي أو تعاقدي غير متوقع.",
+    "en": "The plan reflects specific facts; changes require reassessment to avoid unexpected tax or contractual effects."
+   },
+   "x": [
+    {
+     "ar": "المحاسب ليس الغرض.",
+     "en": "The adviser is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأوراق ليست غرضًا.",
+     "en": "Paperwork is not the aim."
+    },
+    {
+     "ar": "المراجعة ضرورية.",
+     "en": "Review is necessary."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما أثر بيع الأصل التجاري مع الاحتفاظ ببعض الأصول لدى البائع؟",
+    "en": "What is the effect of selling a business while retaining some assets?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "يُوزع الثمن على ما نُقل فقط، ويُعاد تقييم الأساس والاستهلاك لكل أصل",
+     "en": "Price is allocated only to transferred items, with basis and depreciation reassessed per asset"
+    },
+    {
+     "ar": "يبقى كل شيء كما هو",
+     "en": "Everything stays as before"
+    },
+    {
+     "ar": "يُلغى البيع",
+     "en": "The sale is void"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التخصيص يمنع نقل أثر ضريبي لأصل لم يُبع، ويضمن أن كل أصل يحمل أساسه وربحه الخاص.",
+    "en": "Allocation prevents shifting tax effect to an unsold asset and ensures each asset carries its own basis and gain."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوزيع مطلوب.",
+     "en": "Allocation is required."
+    },
+    {
+     "ar": "الإلغاء غير صحيح.",
+     "en": "Voiding is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الأرباح المحتجزة وسيلة تخطيط مشروعة؟",
+    "en": "What makes retained earnings a legitimate planning tool?"
+   },
+   "o": [
+    {
+     "ar": "إخفاء الأرباح",
+     "en": "Hiding profits"
+    },
+    {
+     "ar": "الاحتفاظ بالأرباح لأغراض النشاط يخفض التوزيعات والضريبة الفورية بشرط وجود سبب تجاري",
+     "en": "Retaining profits for business needs reduces distributions and current tax where a business purpose exists"
+    },
+    {
+     "ar": "تجنب الإفصاح",
+     "en": "Avoiding disclosure"
+    },
+    {
+     "ar": "تحويل الأرباح لأصول شخصية",
+     "en": "Converting profits to personal assets"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاحتفاظ مشروع عند وجود حاجة تشغيلية موثقة، ويصبح مشكلة عند تراكم غير مبرر بقصد تجنب التوزيع.",
+    "en": "Retention is legitimate with documented business need and problematic when accumulation lacks justification and avoids distributions."
+   },
+   "x": [
+    {
+     "ar": "الإخفاء مخالفة.",
+     "en": "Hiding is a breach."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح مطلوب.",
+     "en": "Disclosure is required."
+    },
+    {
+     "ar": "التحويل الشخصي غير مشروع.",
+     "en": "Personal conversion is improper."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما أهمية تحديد الأغراض التجارية للمعاملات بين الكيانات المرتبطة؟",
+    "en": "Why state business purposes for transactions among related entities?"
+   },
+   "o": [
+    {
+     "ar": "لإطالة العقود",
+     "en": "To lengthen contracts"
+    },
+    {
+     "ar": "لإثبات أن المعاملة ليست شكلية لنقل الربح، مع أسعار سوقية وتوثيق",
+     "en": "To show the transaction is not a sham to shift profit, with arm’s length pricing and documentation"
+    },
+    {
+     "ar": "لتقليل عدد الموظفين",
+     "en": "To reduce staff"
+    },
+    {
+     "ar": "لتجنب الإفصاح",
+     "en": "To avoid disclosure"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعاملة بين كيانات مرتبطة تُختبر بالجوهر والغرض والسعر، وغياب ذلك يعرضها للتعديل أو الرفض.",
+    "en": "Related-party transactions are tested on substance, purpose and price; failing these invites adjustment or disallowance."
+   },
+   "x": [
+    {
+     "ar": "الطول ليس غرضًا.",
+     "en": "Length is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الموظفون غير ذي صلة.",
+     "en": "Staff are unrelated."
+    },
+    {
+     "ar": "الإفصاح مطلوب.",
+     "en": "Disclosure is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما أثر إضافة شريك جديد بمساهمة نقدية على أساس الشركاء الحاليين؟",
+    "en": "What is the effect of admitting a new partner with a cash contribution on existing partners’ basis?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "قد تتغير حصص الدخل والأساس وقد تنشأ فروق تحتاج معالجة وإفصاحًا",
+     "en": "Income shares and basis may change, creating differences needing treatment and disclosure"
+    },
+    {
+     "ar": "تُلغى حصصهم",
+     "en": "Their shares are cancelled"
+    },
+    {
+     "ar": "يزيد الدين",
+     "en": "Debt increases"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "دخول شريك يعيد توزيع الحقوق والالتزامات، وقد يُنشئ تحويلًا اقتصاديًا بين الشركاء يُعالج بحسب الاتفاق.",
+    "en": "Admission redistributes rights and obligations and may create an economic shift among partners addressed per the agreement."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء غير صحيح.",
+     "en": "Cancellation is wrong."
+    },
+    {
+     "ar": "الدين غير ذي صلة.",
+     "en": "Debt is unrelated."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يحدد جدوى تحويل عقار إلى كيان مملوك؟",
+    "en": "What determines whether contributing property to an owned entity is worthwhile?"
+   },
+   "o": [
+    {
+     "ar": "عدد الملاك",
+     "en": "Owner count"
+    },
+    {
+     "ar": "الأثر الضريبي للنقل وقيود المسؤولية والتمويل والسيطرة والتكاليف",
+     "en": "Transfer tax effect plus liability, financing, control and cost considerations"
+    },
+    {
+     "ar": "قيمة العقار فقط",
+     "en": "Property value only"
+    },
+    {
+     "ar": "نوع العقار",
+     "en": "Property type"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النقل يخلط أثرًا ضريبيًا بأثر قانوني وتمويلي، والجدوى تُقاس بمجموعها لا بعامل واحد.",
+    "en": "Transfer combines tax, legal and financing effects, judged together rather than by one factor."
+   },
+   "x": [
+    {
+     "ar": "عدد الملاك عامل.",
+     "en": "Owner count is a factor."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القيمة عامل واحد.",
+     "en": "Value is one factor."
+    },
+    {
+     "ar": "النوع عامل ثانوي.",
+     "en": "Type is secondary."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يجعل التخطيط لخروج المالك من النشاط (exit planning) ضروريًا مبكرًا؟",
+    "en": "Why plan an owner’s exit early?"
+   },
+   "o": [
+    {
+     "ar": "لزيادة الضريبة",
+     "en": "To increase tax"
+    },
+    {
+     "ar": "لأن شكل الخروج وتوقيته ونوع المشتري يحددون الأثر الضريبي والسيولة واستمرارية النشاط",
+     "en": "Because exit form, timing and buyer type set the tax effect, liquidity and business continuity"
+    },
+    {
+     "ar": "لتقليل المبيعات",
+     "en": "To reduce sales"
+    },
+    {
+     "ar": "لإلغاء العقود",
+     "en": "To cancel contracts"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخروج قرار كبير يتطلب ترتيبًا مسبقًا للشكل والتوقيت والمشتري، والتأخر يقلل الخيارات ويرفع التكلفة.",
+    "en": "An exit is a major decision needing early arrangement of form, timing and buyer; delay narrows options and raises cost."
+   },
+   "x": [
+    {
+     "ar": "الزيادة ليست غرضًا.",
+     "en": "Increase is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المبيعات ليست موضوعه.",
+     "en": "Sales are not its subject."
+    },
+    {
+     "ar": "العقود لا تُلغى.",
+     "en": "Contracts are not cancelled."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يجب التحقق منه قبل تطبيق هيكل تخطيطي معقد؟",
+    "en": "What should be verified before implementing a complex planning structure?"
+   },
+   "o": [
+    {
+     "ar": "شهرة الهيكل",
+     "en": "The structure’s popularity"
+    },
+    {
+     "ar": "وجود سبب تجاري حقيقي وامتثال قانوني وتكلفة معقولة وإفصاح كافٍ",
+     "en": "Genuine business purpose, legal compliance, reasonable cost and adequate disclosure"
+    },
+    {
+     "ar": "عدد الكيانات",
+     "en": "Entity count"
+    },
+    {
+     "ar": "لغة العقود",
+     "en": "Contract language"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الهيكل المعقد بلا سبب حقيقي أو إفصاح معرض للطعن، والتكلفة قد تتجاوز المنفعة الضريبية.",
+    "en": "A complex structure without genuine purpose or disclosure risks challenge, and cost may exceed tax benefit."
+   },
+   "x": [
+    {
+     "ar": "الشهرة ليست معيارًا.",
+     "en": "Popularity is not a test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد الكيانات ليس معيارًا.",
+     "en": "Entity count is not a test."
+    },
+    {
+     "ar": "اللغة ليست معيارًا.",
+     "en": "Language is not a test."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما أثر تأجيل بيع أصل إلى سنة لاحقة على التخطيط؟",
+    "en": "What is the effect of deferring an asset sale into a later year?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "قد يخفض المعدل ويحسن المدة ويؤجل الضريبة، لكنه يعرض القيمة لمخاطر السوق",
+     "en": "It may lower the rate, improve holding period and defer tax while exposing value to market risk"
+    },
+    {
+     "ar": "يزيد الضريبة دائمًا",
+     "en": "Always increases tax"
+    },
+    {
+     "ar": "يُبطل البيع",
+     "en": "Voids the sale"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأجيل مقايضة بين منفعة ضريبية ومخاطرة سوقية، والتخطيط يقارن المنفعة بالخطر لا يكتفي بالوفر الضريبي.",
+    "en": "Deferral trades tax benefit against market exposure, and planning compares the benefit with the risk rather than tax savings alone."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الزيادة ليست القاعدة.",
+     "en": "Increase is not the rule."
+    },
+    {
+     "ar": "الإبطال غير صحيح.",
+     "en": "Voiding is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه ملف التخطيط الضريبي للكيان؟",
+    "en": "What should an entity’s tax planning file contain?"
+   },
+   "o": [
+    {
+     "ar": "قائمة الأصول فقط",
+     "en": "An asset list only"
+    },
+    {
+     "ar": "تحليل الخيارات والأثر الكمي والمبرر والأدلة والتوقيت والمراجعة الدورية",
+     "en": "Option analysis, quantified effects, rationale, evidence, timing and periodic review"
+    },
+    {
+     "ar": "نسخة من الميزانية",
+     "en": "A copy of the budget"
+    },
+    {
+     "ar": "أسماء الملاك فقط",
+     "en": "Owner names only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملف يحمي الخطة: يوضح لماذا اختير المسار وما أثرته وما الدليل عليه، وهو ما يُحتاج عند الفحص أو التغيير.",
+    "en": "The file protects the plan: why the route was chosen, its quantified effect and its evidence, needed on examination or change."
+   },
+   "x": [
+    {
+     "ar": "الأصول جزء.",
+     "en": "Assets are one part."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الميزانية جزء.",
+     "en": "The budget is one part."
+    },
+    {
+     "ar": "الأسماء ليست كافية.",
+     "en": "Names are insufficient."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يجعل استمرارية الكيان بعد وفاة المالك مسألة تخطيط؟",
+    "en": "Why is entity continuity after an owner’s death a planning issue?"
+   },
+   "o": [
+    {
+     "ar": "لأن الضريبة تُلغى",
+     "en": "Because tax disappears"
+    },
+    {
+     "ar": "لأن انتقال الحصص قد يغير السيطرة ويُنشئ التزامات ضريبية وسيولة للورثة",
+     "en": "Because interest transfer may change control and create tax and liquidity needs for heirs"
+    },
+    {
+     "ar": "لأن الكيان يتوقف دائمًا",
+     "en": "Because the entity always stops"
+    },
+    {
+     "ar": "لأن الموظفين يرحلون",
+     "en": "Because staff leave"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الموت ينقل الملكية، وقد يفرض سيولة للضرائب أو يضع السيطرة في يد غير مستعدة، فالتخطيط يحمي النشاط والورثة.",
+    "en": "Death transfers ownership, possibly requiring liquidity for taxes or placing control unprepared, so planning protects the business and heirs."
+   },
+   "x": [
+    {
+     "ar": "الضريبة لا تُلغى.",
+     "en": "Tax does not disappear."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوقف ليس حتميًا.",
+     "en": "Stopping is not inevitable."
+    },
+    {
+     "ar": "الموظفون ليسوا المحور.",
+     "en": "Staff are not the core."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يحدد أفضلية بيع الأصل مقابل بيع الأسهم للبائع؟",
+    "en": "What determines whether selling assets or shares is better for the seller?"
+   },
+   "o": [
+    {
+     "ar": "اسم المشتري",
+     "en": "The buyer’s name"
+    },
+    {
+     "ar": "الأساس والاسترداد ومعدلات البائع ومسؤولياته المتبقية وقابلية المشتري للدفع",
+     "en": "Basis, recapture, the seller’s rates, retained liabilities and the buyer’s ability to pay"
+    },
+    {
+     "ar": "عدد الموظفين",
+     "en": "Employee count"
+    },
+    {
+     "ar": "مكان المقر",
+     "en": "Headquarters"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المقارنة تجمع الأثر الضريبي للبائع مع المخاطر المتبقية وشروط المقابل، فالأفضل يختلف بحسب الوقائع.",
+    "en": "The comparison combines the seller’s tax effect with retained risk and consideration terms, so the better route varies by facts."
+   },
+   "x": [
+    {
+     "ar": "الاسم غير ذي صلة.",
+     "en": "The name is irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الموظفون عامل ثانوي.",
+     "en": "Employees are secondary."
+    },
+    {
+     "ar": "المقر غير ذي صلة.",
+     "en": "Location is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
