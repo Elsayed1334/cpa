@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cpa.itqan-ifrs.com/sitemap.xml
