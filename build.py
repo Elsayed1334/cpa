@@ -26,6 +26,7 @@ HEAD = '''<!doctype html>
 <a class="l" href="part3.html"><span class="ar">REG</span><span class="en">REG</span></a><a class="l" href="disc.html"><span class="ar">التخصص</span><span class="en">Discipline</span></a>
 <a class="l" href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a>
 <a class="l" href="exams.html"><span class="ar">الامتحان</span><span class="en">Exam</span></a>
+<a class="l" href="mock.html"><span class="ar">محاكي</span><span class="en">Mock</span></a>
 <button class="lang" id="lg" type="button">English</button>
 </div></header>
 <main>
