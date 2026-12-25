@@ -1,0 +1,855 @@
+{
+ "slug": "r-04",
+ "crumb_ar": "الجزء الثالث · القسم ج · الموضوع ٢٢",
+ "crumb_en": "Part 3 · Section C · Topic 22",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق المهني",
+   "Application"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "حفظ وأخطاء",
+   "Memory"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "القواعد",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضريبة على الملكية تُحسب بمعادلة واحدة: ما حصلت عليه ناقص ما استثمرته. الأول اسمه المبلغ المحقق، والثاني اسمه الأساس المعدّل، والفرق هو الربح أو الخسارة المحققة."
+    },
+    {
+     "type": "p",
+     "t": "الفكرة الثانية: ليس كل ربح سواء. الربح الرأسمالي طويل الأجل يُعامل بلطف أكبر من الربح العادي، وربح بيع أصل مستهلك قد يُعاد جزء منه إلى الدخل العادي كاسترداد إهلاك. لذلك أول سؤال في أي بيع: ما نوع الأصل؟ وكم مدة الحجز؟"
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: حدد الأساس ← المبلغ المحقق ← الفرق ← التصنيف (عادي/رأسمالي) ← الاسترداد ← صافي السنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Tax on property runs on one equation: what you received minus what you invested. The first is the amount realised, the second the adjusted basis, and the difference is the realised gain or loss."
+    },
+    {
+     "type": "p",
+     "t": "The second idea: not every gain is equal. Long-term capital gain is treated more favourably than ordinary income, and gain on a depreciated asset may be pulled back into ordinary income as depreciation recapture. So the first question on any sale is what kind of asset it is and how long it was held."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: establish basis, then amount realised, then the difference, then the character (ordinary or capital), then recapture, then the annual netting."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "الأساس"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "أساس التكلفة: ما دفعته زائد تكاليف الاقتناء (رسوم، نقل ملكية).",
+      "الأساس المعدّل: التكلفة زائد التحسينات الرأسمالية ناقص الإهلاك المسموح به.",
+      "الهدية: يرحّل أساس المُهدي إليه، ويُضاف إليه جزء من ضريبة الهدية المدفوعة في حالات محددة.",
+      "الهدية بأساس مزدوج: للربح يُستخدم أساس المُهدي، وللخسارة يُستخدم الأقل بين أساس المُهدي والقيمة العادلة يوم الهدية.",
+      "الميراث: يُرفع الأساس إلى القيمة العادلة بتاريخ الوفاة، فتُلغى الأرباح غير المحققة.",
+      "الممتلكات المجتمعية تُعالج بنصف أساس لكل زوج عادةً."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "حساب الربح"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المبلغ المحقق = النقد + القيمة العادلة للممتلكات المستلمة + الالتزامات المحمولة − تكاليف البيع.",
+      "الربح المحقق = المبلغ المحقق − الأساس المعدّل.",
+      "الخسارة المحققة تُعترف إلا إذا مُنعت بنص، مثل البيع لطرف ذي علاقة أو بيع خلال فترة الاستبدال.",
+      "قاعدة البيع القاصر (wash sale): الخسارة تُمنع إذا أُعيد شراء ورقة مماثلة خلال ٣٠ يومًا قبل أو بعد البيع، وتُضاف للمخزون الجديد.",
+      "الخسارة الرأسمالية تُخصم من الأرباح الرأسمالية، والزائد يُخصم بحد سنوي من الدخل العادي.",
+      "الأوراق التي تصبح بلا قيمة تُعد مباعة في آخر يوم من السنة."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التبادل والتحويل"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "التبادل المماثل للعقارات: لا يُعترف بالربح إذا كان مؤجلًا، ويُرحّل الأساس.",
+      "المقابل النقدي الإضافي (boot) يُعترف به ربحًا بحدود الربح المحقق.",
+      "التحويل القسري (تأميم أو تعويض عن حريق) قد يُؤجل إذا أُعيد الاستثمار في أصل مشابه خلال المدة المحددة.",
+      "أساس الأصل الجديد = أساس القديم − المقابل النقدي المستلم + الربح المعترف به.",
+      "البيع بالتقسيط: يُعترف بالربح على أقساط بنسبة إجمالي الربح إلى سعر البيع."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التصنيف والاسترداد"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "رأسمالي طويل الأجل إذا زادت مدة الحجز عن سنة.",
+      "استرداد الإهلاك على الأصول الشخصية والمعدات يُعاد للدخل العادي بحدود الإهلاك المسموح.",
+      "على العقارات، جزء من الربح الناتج عن إهلاك سابق يُعامل بنسبة تفضيلية خاصة أعلى من الرأسمالي وأقل من العادي.",
+      "الباقي بعد الاسترداد رأسمالي.",
+      "الأصول المستخدمة في التجارة المباعة بخسارة تُعامل عاديًا في معظم الحالات.",
+      "صافي الربح الرأسمالي يُجمع ويُصنّف بحسب فترات الحجز قبل تطبيق النسب."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الخصوم والحدود"
+    },
+    {
+     "type": "p",
+     "t": "حد خصم الخسارة الرأسمالية من الدخل العادي مبلغ محدد سنويًا، والباقي يُرحّل. والخصم يُطبّق بعد صافي الأرباح والخسائر، لا على كل صفقة منفصلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "Basis"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Cost basis: what you paid plus acquisition costs such as fees and transfer taxes.",
+      "Adjusted basis: cost plus capital improvements minus depreciation allowed.",
+      "Gifts: the donee carries over the donor’s basis, with a portion of gift tax added in defined cases.",
+      "Dual basis for gifts: the donor’s basis applies for gain and the lower of the donor’s basis and fair value at the gift date for loss.",
+      "Inheritance: basis steps up to fair value at the date of death, eliminating unrealised gain.",
+      "Community property is generally treated as half basis for each spouse."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Computing gain"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Amount realised = cash + fair value of property received + liabilities assumed − selling costs.",
+      "Realised gain = amount realised − adjusted basis.",
+      "A realised loss is recognised unless a rule denies it, such as a sale to a related party or a sale within the replacement period.",
+      "Wash sale rule: a loss is denied if a substantially identical security is bought within 30 days before or after, and the loss is added to the new holding."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Exchanges and conversions"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Like-kind exchange of real property: gain is deferred and basis carries over.",
+      "Boot received is recognised as gain up to the realised gain.",
+      "Involuntary conversion (condemnation or insurance for a casualty) may defer gain if reinvested in similar property within the set period.",
+      "Basis of the new property = old basis − boot received + gain recognised.",
+      "Installment sale: gain is recognised as payments arrive, using the gross profit ratio to selling price."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Character and recapture"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Long-term capital if the holding period exceeds one year.",
+      "Depreciation recapture on personal property and equipment returns gain to ordinary income up to depreciation taken.",
+      "On real property, the portion of gain from prior depreciation is taxed at a special rate above capital gain and below ordinary.",
+      "The remainder after recapture is capital.",
+      "Business assets sold at a loss are generally ordinary.",
+      "Net capital gain is combined and sorted by holding period before rates apply."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Deduction limits"
+    },
+    {
+     "type": "p",
+     "t": "The deduction of capital loss against ordinary income is capped annually and the excess carries forward. Netting is applied to the year’s total, not to each transaction separately."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في التخطيط، أكبر قيمة عملية هنا هي توقيت البيع وتحديد مدة الحجز. تأجيل البيع أيامًا قليلة قد ينقل الربح من قصير الأجل إلى طويل الأجل، ويغيّر النسبة."
+    },
+    {
+     "type": "p",
+     "t": "في الفحص، الملف الذي يُثبت الأساس هو الأساس. غياب مستندات التحسينات يعني أن الأساس المسموح أقل من الأساس المطالب به، فترتفع الضريبة."
+    },
+    {
+     "type": "p",
+     "t": "في التبادل المماثل، الخطأ الشائع هو نسيان أن المقابل النقدي المستلم يُعترف به ربحًا؛ فالتأجيل لا يشمل النقد."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: قبل أي بيع بخسارة، اسأل: هل سأشتري ورقة مماثلة خلال ٣٠ يومًا؟ إن كانت الإجابة نعم، فالخسارة ستُؤجل لا تُخصم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In planning, the greatest practical value here is sale timing and the holding period. Delaying a sale by a few days can move a gain from short-term to long-term and change the rate."
+    },
+    {
+     "type": "p",
+     "t": "On examination, the file that proves basis is the basis. Missing improvement records mean the allowed basis is lower than the basis claimed, which raises the tax."
+    },
+    {
+     "type": "p",
+     "t": "In a like-kind exchange, the common error is forgetting that boot received is recognised as gain; deferral does not cover cash."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: before selling at a loss, ask whether a substantially identical security will be bought within 30 days. If so, the loss is deferred rather than deducted."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اشترى شخص آلة بمبلغ ٥٠٠٫٠٠٠ ريال واستخدمها في نشاطه، وأخذ إهلاكًا ١٨٠٫٠٠٠، ثم باعها بمبلغ ٤٧٠٫٠٠٠ نقدًا وتكاليف بيع ٢٠٫٠٠٠. وفي السنة نفسها باع أرضًا اشتراها بـ٦٠٠٫٠٠٠ مقابل ١٫١٠٠٫٠٠٠ بعد حجز ٤ سنوات، وله خسارة رأسمالية قصيرة الأجل ٤٠٫٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "الاسترداد والتصنيف",
+     "lines": [
+      [
+       "الأساس المعدّل للآلة",
+       "٥٠٠٫٠٠٠ − ١٨٠٫٠٠٠ = ٣٢٠٫٠٠٠ ريال"
+      ],
+      [
+       "المبلغ المحقق",
+       "٤٧٠٫٠٠٠ − ٢٠٫٠٠٠ = ٤٥٠٫٠٠٠ ريال"
+      ],
+      [
+       "الربح المحقق",
+       "٤٥٠٫٠٠٠ − ٣٢٠٫٠٠٠ = ١٣٠٫٠٠٠ ريال"
+      ],
+      [
+       "الإهلاك المسموح",
+       "١٨٠٫٠٠٠ وهو أكبر من الربح المحقق"
+      ],
+      [
+       "الاسترداد العادي",
+       "١٣٠٫٠٠٠ كامل الربح، لأن الاسترداد محدود بالربح المحقق"
+      ],
+      [
+       "الباقي الرأسمالي من الآلة",
+       "صفر"
+      ],
+      [
+       "ربح الأرض",
+       "١٫١٠٠٫٠٠٠ − ٦٠٠٫٠٠٠ = ٥٠٠٫٠٠٠ ريال طويل الأجل"
+      ],
+      [
+       "صافي الربح الرأسمالي طويل الأجل",
+       "٥٠٠٫٠٠٠ − ٤٠٫٠٠٠ = ٤٦٠٫٠٠٠ ريال"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "الآلة: الربح المحقق ١٣٠٫٠٠٠ أقل من الإهلاك المسموح ١٨٠٫٠٠٠، فيُعاد كله دخلًا عاديًا كاسترداد إهلاك، ولا يبقى جزء رأسمالي.",
+      "الأرض: ربح ٥٠٠٫٠٠٠ طويل الأجل لأن الحجز أربع سنوات، ويُصافي مع الخسارة القصيرة ٤٠٫٠٠٠ فينتج ٤٦٠٫٠٠٠ صافي ربح رأسمالي طويل الأجل.",
+      "النتيجة: ١٣٠٫٠٠٠ دخل عادي استردادًا، و٤٦٠٫٠٠٠ ربح رأسمالي طويل الأجل، والاثنان لا يُجمعان في رقم واحد.",
+      "الإفصاح: جدول الأساس المعدّل، والإهلاك المسموح، ومدة الحجز لكل أصل، وتفاصيل الخسارة قصيرة الأجل."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: استرداد الإهلاك محدود بالربح المحقق. الربح الصغير كله عادي، وليس جزءًا منه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A person buys a machine for 500,000 for use in business, takes 180,000 of depreciation, and sells it for 470,000 cash with 20,000 of selling costs. In the same year a parcel bought for 600,000 is sold for 1,100,000 after a four-year holding period, and there is a 40,000 short-term capital loss."
+    },
+    {
+     "type": "calc",
+     "title": "Recapture and character",
+     "lines": [
+      [
+       "Adjusted basis of the machine",
+       "500,000 − 180,000 = SAR 320,000"
+      ],
+      [
+       "Amount realised",
+       "470,000 − 20,000 = SAR 450,000"
+      ],
+      [
+       "Realised gain",
+       "450,000 − 320,000 = SAR 130,000"
+      ],
+      [
+       "Depreciation allowed",
+       "180,000, above the gain realised"
+      ],
+      [
+       "Ordinary recapture",
+       "The full 130,000, since recapture is capped at the gain realised"
+      ],
+      [
+       "Remaining capital portion",
+       "Zero"
+      ],
+      [
+       "Gain on the land",
+       "1,100,000 − 600,000 = SAR 500,000 long-term"
+      ],
+      [
+       "Net long-term capital gain",
+       "500,000 − 40,000 = SAR 460,000"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "The machine: realised gain of 130,000 is below the 180,000 of depreciation allowed, so it returns entirely to ordinary income as recapture and no capital portion remains.",
+      "The land: a 500,000 long-term gain because the holding period is four years, netted against the 40,000 short-term loss to give 460,000 of net long-term gain.",
+      "The result: 130,000 of ordinary recapture income and 460,000 of net long-term capital gain, kept as two separate figures.",
+      "Disclose the adjusted basis schedule, depreciation allowed, the holding period for each asset and the details of the short-term loss."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: depreciation recapture is capped at the gain realised. A gain smaller than the depreciation taken is ordinary in full, not partly capital."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأساس المعدّل = التكلفة + التحسينات − الإهلاك.",
+      "المبلغ المحقق = النقد + القيمة العادلة − تكاليف البيع.",
+      "الهدية: أساس مرحّل مع قاعدة مزدوجة للخسارة.",
+      "الميراث: أساس مرفوع إلى القيمة العادلة.",
+      "التبادل المماثل: تأجيل الربح، ويُعترف بالمقابل النقدي.",
+      "الاسترداد: الإهلاك يعود عاديًا بحدود الربح المحقق.",
+      "مدة الحجز أكثر من سنة = طويل الأجل.",
+      "قاعدة البيع القاصر: ٣٠ يومًا قبل أو بعد."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: استخدام القيمة العادلة يوم الهدية أساسًا للربح.",
+      "خطأ شائع: الاعتقاد أن التبادل المماثل يعفي المقابل النقدي من الضريبة.",
+      "خطأ شائع: استرداد أكثر من الربح المحقق.",
+      "خطأ شائع: خصم خسارة بيع لطرف ذي علاقة.",
+      "خطأ شائع: صافي كل صفقة على حدة بدل صافي السنة.",
+      "خطأ شائع: احتساب تكاليف البيع جزءًا من المبلغ المحقق بلا خصم."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «هل الخسارة الرأسمالية تُخصم من الراتب؟» بحد سنوي فقط، والباقي يُرحّل."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Adjusted basis = cost + improvements − depreciation.",
+      "Amount realised = cash + fair value − selling costs.",
+      "Gifts: carryover basis with a dual basis rule for loss.",
+      "Inheritance: basis stepped up to fair value.",
+      "Like-kind exchange: gain deferred, boot recognised.",
+      "Recapture: depreciation returns as ordinary income up to the gain realised.",
+      "Holding period over one year means long-term.",
+      "Wash sale rule: 30 days before or after."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: using fair value at the gift date as gain basis.",
+      "Common mistake: believing a like-kind exchange exempts boot from tax.",
+      "Common mistake: recapturing more than the gain realised.",
+      "Common mistake: deducting a loss on a sale to a related party.",
+      "Common mistake: netting each transaction separately instead of the year’s total.",
+      "Common mistake: including selling costs in the amount realised without deducting them."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks whether a capital loss offsets salary: only up to the annual cap, with the excess carried forward."
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضريبة على الملكية تُبنى على الأساس والمبلغ المحقق. الأساس يتغير بحسب طريقة الاقتناء: تكلفة، أو مرحّل للهدية، أو مرفوع للميراث. الربح يُصنّف بحسب نوع الأصل ومدة الحجز، ويُعاد جزء منه عاديًا كاسترداد إهلاك. التبادل المماثل يؤجل الربح ويُرحّل الأساس، والمقابل النقدي يُعترف به. الخسائر تُصافى سنويًا بحدود، وبعض الخسائر تُمنع بنصوص كالبيع القاصر والبيع لطرف ذي علاقة."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: الأساس يحكم الحساب، والحجز يحكم التصنيف، والاسترداد يعيد التوازن للدخل العادي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Tax on property rests on basis and amount realised. Basis varies with how the property was acquired: cost, carryover for a gift, or stepped up for inheritance. Gain is classified by asset type and holding period, and part of it returns to ordinary income as depreciation recapture. A like-kind exchange defers gain and carries basis over, while boot is recognised. Losses are netted annually within limits, and some are denied by rules such as the wash sale and related party rules."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: basis governs the arithmetic, holding period governs the character, and recapture restores the ordinary income balance."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "صيغ متكررة",
+     "lines": [
+      [
+       "الأساس المعدّل",
+       "التكلفة + التحسينات − الإهلاك"
+      ],
+      [
+       "المبلغ المحقق",
+       "النقد + القيمة العادلة − تكاليف البيع"
+      ],
+      [
+       "الربح المحقق",
+       "المبلغ المحقق − الأساس المعدّل"
+      ],
+      [
+       "الربح المعترف به في التبادل",
+       "الأقل بين المقابل النقدي والربح المحقق"
+      ],
+      [
+       "أساس الأصل الجديد",
+       "أساس القديم − المقابل النقدي + الربح المعترف به"
+      ],
+      [
+       "الاسترداد",
+       "الأقل بين الإهلاك المسموح والربح المحقق"
+      ],
+      [
+       "إجمالي نسبة الربح (تقسيط)",
+       "(سعر البيع − الأساس) ÷ سعر البيع"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "الأساس بحسب طريقة الاقتناء",
+     "head": [
+      "طريقة الاقتناء",
+      "الأساس",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "شراء",
+       "التكلفة",
+       "تُضاف تكاليف الاقتناء"
+      ],
+      [
+       "هدية",
+       "مرحّل من المُهدي",
+       "قاعدة مزدوجة للخسارة"
+      ],
+      [
+       "ميراث",
+       "القيمة العادلة بتاريخ الوفاة",
+       "يُلغي الأرباح غير المحققة"
+      ],
+      [
+       "تبادل مماثل",
+       "مرحّل",
+       "يُعدّل بالمقابل النقدي"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Recurring formulas",
+     "lines": [
+      [
+       "Adjusted basis",
+       "cost + improvements − depreciation"
+      ],
+      [
+       "Amount realised",
+       "cash + fair value − selling costs"
+      ],
+      [
+       "Realised gain",
+       "amount realised − adjusted basis"
+      ],
+      [
+       "Gain recognised in an exchange",
+       "the lower of boot and realised gain"
+      ],
+      [
+       "Basis of the new property",
+       "old basis − boot + gain recognised"
+      ],
+      [
+       "Recapture",
+       "the lower of depreciation allowed and realised gain"
+      ],
+      [
+       "Gross profit ratio (installment)",
+       "(selling price − basis) ÷ selling price"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Basis by acquisition",
+     "head": [
+      "Acquisition",
+      "Basis",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Purchase",
+       "Cost",
+       "Acquisition costs added"
+      ],
+      [
+       "Gift",
+       "Carryover from donor",
+       "Dual basis rule for loss"
+      ],
+      [
+       "Inheritance",
+       "Fair value at death",
+       "Eliminates unrealised gain"
+      ],
+      [
+       "Like-kind exchange",
+       "Carryover",
+       "Adjusted for boot"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+  "sub": "الجزء الثالث · القسم ج — حساب الأساس المعدّل، تصنيف الربح، استرداد الإهلاك، وتأجيل التبادل",
+  "tree": [
+   {
+    "t": "الأساس",
+    "kids": [
+     "التكلفة",
+     "الهدية",
+     "الميراث",
+     "التحسينات والإهلاك"
+    ]
+   },
+   {
+    "t": "البيع",
+    "kids": [
+     "المبلغ المحقق",
+     "الخسائر الممنوعة",
+     "البيع القاصر"
+    ]
+   },
+   {
+    "t": "التبادل",
+    "kids": [
+     "مماثل",
+     "مقابل نقدي",
+     "تحويل قسري"
+    ]
+   },
+   {
+    "t": "التصنيف",
+    "kids": [
+     "طويل/قصير",
+     "استرداد الإهلاك",
+     "صافي السنة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "آلة تكلفتها ٥٠٠٫٠٠٠ وإهلاكها ١٨٠٫٠٠٠ بيعت بـ٤٧٠٫٠٠٠ وتكاليف بيع ٢٠٫٠٠٠. الربح المحقق:",
+    "opts": [
+     "١٠٠٫٠٠٠",
+     "١٣٠٫٠٠٠",
+     "١٥٠٫٠٠٠",
+     "١٨٠٫٠٠٠"
+    ],
+    "a": 1,
+    "why": "(٤٧٠٫٠٠٠ − ٢٠٫٠٠٠) − (٥٠٠٫٠٠٠ − ١٨٠٫٠٠٠) = ١٣٠٫٠٠٠ ريال."
+   },
+   {
+    "q": "الربح ١٣٠٫٠٠٠ والإهلاك المسموح ١٨٠٫٠٠٠. الاسترداد العادي:",
+    "opts": [
+     "١٨٠٫٠٠٠",
+     "١٣٠٫٠٠٠",
+     "٥٠٫٠٠٠",
+     "صفر"
+    ],
+    "a": 1,
+    "why": "الاسترداد محدود بالربح المحقق، فيكون ١٣٠٫٠٠٠ كله عاديًا."
+   },
+   {
+    "q": "أساس الميراث:",
+    "opts": [
+     "أساس المُورّث",
+     "القيمة العادلة بتاريخ الوفاة",
+     "الأقل بينهما",
+     "التكلفة الأصلية"
+    ],
+    "a": 1,
+    "why": "الأساس يُرفع إلى القيمة العادلة بتاريخ الوفاة."
+   },
+   {
+    "q": "قاعدة البيع القاصر تمنع الخسارة إذا أُعيد الشراء خلال:",
+    "opts": [
+     "١٠ أيام",
+     "٣٠ يومًا",
+     "٦٠ يومًا",
+     "سنة"
+    ],
+    "a": 1,
+    "why": "إذا أُعيد شراء ورقة مماثلة خلال ٣٠ يومًا قبل أو بعد البيع."
+   },
+   {
+    "q": "المقابل النقدي في تبادل مماثل:",
+    "opts": [
+     "يُؤجل كله",
+     "يُعترف به ربحًا بحدود الربح المحقق",
+     "لا أثر له",
+     "يُعامل هدية"
+    ],
+    "a": 1,
+    "why": "التأجيل لا يشمل المقابل النقدي؛ يُعترف به بحدود الربح المحقق."
+   },
+   {
+    "q": "الأصل الذي يزيد حجزه عن سنة يُصنّف:",
+    "opts": [
+     "عاديًا",
+     "رأسماليًا طويل الأجل",
+     "استرداد إهلاك",
+     "دخلًا شاملًا"
+    ],
+    "a": 1,
+    "why": "مدة الحجز أكثر من سنة تعني رأسماليًا طويل الأجل."
+   },
+   {
+    "q": "تكلفة ٦٠٠٫٠٠٠ وبيع ١٫١٠٠٫٠٠٠. الربح المحقق:",
+    "opts": [
+     "٤٠٠٫٠٠٠",
+     "٥٠٠٫٠٠٠",
+     "٦٠٠٫٠٠٠",
+     "١٫١٠٠٫٠٠٠"
+    ],
+    "a": 1,
+    "why": "١٫١٠٠٫٠٠٠ − ٦٠٠٫٠٠٠ = ٥٠٠٫٠٠٠ ريال."
+   },
+   {
+    "q": "الخسارة الرأسمالية الزائدة عن الأرباح:",
+    "opts": [
+     "تُهمل",
+     "تُخصم من الدخل العادي بحد سنوي ويُرحّل الباقي",
+     "تُخصم كاملة",
+     "تُؤجل للأبد"
+    ],
+    "a": 1,
+    "why": "تُخصم بحد سنوي من الدخل العادي ويُرحّل الباقي للسنوات التالية."
+   }
+  ]
+ },
+ "en": {
+  "title": "Basis, sales, exchanges and capital gains",
+  "sub": "Part 3 · Section C — adjusted basis, character of gain, depreciation recapture and deferred exchanges",
+  "tree": [
+   {
+    "t": "Basis",
+    "kids": [
+     "Cost",
+     "Gift",
+     "Inheritance",
+     "Improvements and depreciation"
+    ]
+   },
+   {
+    "t": "Sales",
+    "kids": [
+     "Amount realised",
+     "Denied losses",
+     "Wash sale"
+    ]
+   },
+   {
+    "t": "Exchanges",
+    "kids": [
+     "Like-kind",
+     "Boot",
+     "Involuntary conversion"
+    ]
+   },
+   {
+    "t": "Character",
+    "kids": [
+     "Long/short",
+     "Recapture",
+     "Annual netting"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A machine costing 500,000 with 180,000 depreciation sells for 470,000 with 20,000 selling costs. Realised gain:",
+    "opts": [
+     "100,000",
+     "130,000",
+     "150,000",
+     "180,000"
+    ],
+    "a": 1,
+    "why": "(470,000 − 20,000) − (500,000 − 180,000) = SAR 130,000."
+   },
+   {
+    "q": "Gain is 130,000 and depreciation allowed 180,000. Ordinary recapture is:",
+    "opts": [
+     "180,000",
+     "130,000",
+     "50,000",
+     "Zero"
+    ],
+    "a": 1,
+    "why": "Recapture is capped at the gain realised, so all 130,000 is ordinary."
+   },
+   {
+    "q": "Basis of inherited property is:",
+    "opts": [
+     "The decedent’s basis",
+     "Fair value at the date of death",
+     "The lower of the two",
+     "Original cost"
+    ],
+    "a": 1,
+    "why": "Basis steps up to fair value at the date of death."
+   },
+   {
+    "q": "The wash sale rule denies the loss if the security is repurchased within:",
+    "opts": [
+     "10 days",
+     "30 days",
+     "60 days",
+     "One year"
+    ],
+    "a": 1,
+    "why": "Repurchase of a substantially identical security within 30 days before or after."
+   },
+   {
+    "q": "Boot in a like-kind exchange:",
+    "opts": [
+     "Is fully deferred",
+     "Is recognised as gain up to the realised gain",
+     "Has no effect",
+     "Is treated as a gift"
+    ],
+    "a": 1,
+    "why": "Deferral does not cover boot, which is recognised up to the realised gain."
+   },
+   {
+    "q": "Property held more than one year is classified as:",
+    "opts": [
+     "Ordinary",
+     "Long-term capital",
+     "Depreciation recapture",
+     "Comprehensive income"
+    ],
+    "a": 1,
+    "why": "A holding period over one year means long-term capital."
+   },
+   {
+    "q": "Cost 600,000 and sale at 1,100,000 gives realised gain of:",
+    "opts": [
+     "400,000",
+     "500,000",
+     "600,000",
+     "1,100,000"
+    ],
+    "a": 1,
+    "why": "1,100,000 − 600,000 = SAR 500,000."
+   },
+   {
+    "q": "Capital losses above capital gains:",
+    "opts": [
+     "Are ignored",
+     "Are deducted against ordinary income up to an annual cap with the rest carried forward",
+     "Are fully deductible",
+     "Are deferred forever"
+    ],
+    "a": 1,
+    "why": "They offset ordinary income up to the annual cap and the excess carries forward."
+   }
+  ]
+ }
+}
