@@ -1,0 +1,1181 @@
+{
+ "topic": "t-01",
+ "questions": [
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما هدف التخطيط الضريبي المشروع؟",
+    "en": "What is the aim of legitimate tax planning?"
+   },
+   "o": [
+    {
+     "ar": "إخفاء الدخل",
+     "en": "Hiding income"
+    },
+    {
+     "ar": "ترتيب المعاملات ضمن القانون لتأجيل الضريبة أو تخفيضها مع الإفصاح الكامل",
+     "en": "Arranging transactions within the law to defer or reduce tax with full disclosure"
+    },
+    {
+     "ar": "عدم تقديم الإقرار",
+     "en": "Not filing returns"
+    },
+    {
+     "ar": "تزوير المستندات",
+     "en": "Falsifying documents"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفرق بين التخطيط والتهرب هو القانون والإفصاح: التخطيط يستخدم أحكامًا قائمة، والتهرب يخفي الوقائع.",
+    "en": "Planning and evasion differ by law and disclosure: planning uses existing provisions while evasion conceals facts."
+   },
+   "x": [
+    {
+     "ar": "الإخفاء تهرب.",
+     "en": "Concealment is evasion."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدم التقديم مخالفة.",
+     "en": "Non-filing is a breach."
+    },
+    {
+     "ar": "التزوير جريمة.",
+     "en": "Falsification is a crime."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما معنى «التأجيل الضريبي» كأداة تخطيط؟",
+    "en": "What does tax deferral mean as a planning tool?"
+   },
+   "o": [
+    {
+     "ar": "إلغاء الضريبة",
+     "en": "Eliminating tax"
+    },
+    {
+     "ar": "تأخير استحقاق الضريبة للاستفادة من القيمة الزمنية للنقود",
+     "en": "Postponing the tax due to benefit from the time value of money"
+    },
+    {
+     "ar": "زيادة الوعاء",
+     "en": "Increasing the base"
+    },
+    {
+     "ar": "تغيير الإقامة الضريبية بلا سبب",
+     "en": "Changing residence without reason"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المبلغ المؤجل يبقى في يد المكلف ويُستثمر، ولهذا قد يفيد التأجيل حتى لو كان المعدل النهائي مشابهًا.",
+    "en": "Deferred amounts stay with the taxpayer and can be invested, so deferral can help even if the eventual rate is similar."
+   },
+   "x": [
+    {
+     "ar": "الإلغاء غير ممكن عادة.",
+     "en": "Elimination is usually impossible."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "زيادة الوعاء عكس الهدف.",
+     "en": "A larger base defeats the aim."
+    },
+    {
+     "ar": "تغيير الإقامة له قواعد.",
+     "en": "Residence changes follow rules."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "كيف تؤثر مدة الحيازة في تخطيط بيع استثمار؟",
+    "en": "How does holding period affect investment sale planning?"
+   },
+   "o": [
+    {
+     "ar": "لا تؤثر",
+     "en": "It does not"
+    },
+    {
+     "ar": "الحيازة الطويلة قد تؤهل لمعدل تفضيلي، فتأخير البيع قليلًا قد يخفض الضريبة",
+     "en": "A longer holding period may qualify for a preferential rate, so slight delay can reduce tax"
+    },
+    {
+     "ar": "الحيازة القصيرة أفضل دائمًا",
+     "en": "Short holding is always better"
+    },
+    {
+     "ar": "تؤثر في الضريبة المحلية فقط",
+     "en": "It only affects local tax"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المدة تحدد طابع الربح، والتخطيط يقيّم الفائدة الضريبية مقابل مخاطر الانتظار وتغير القيمة.",
+    "en": "Holding period sets the gain’s character, and planning weighs tax benefit against the risk of waiting."
+   },
+   "x": [
+    {
+     "ar": "التأثير قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القصيرة ليست أفضل دائمًا.",
+     "en": "Short is not always better."
+    },
+    {
+     "ar": "الأثر أوسع من المحلي.",
+     "en": "The effect exceeds local tax."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما فائدة «حصاد الخسائر» (loss harvesting) في المحفظة؟",
+    "en": "What is the benefit of loss harvesting in a portfolio?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الدخل الخاضع",
+     "en": "Increasing taxable income"
+    },
+    {
+     "ar": "تثبيت خسائر لموازنة أرباح محققة مع مراعاة قواعد مثل منع البيع الوهمي",
+     "en": "Realizing losses to offset realized gains while respecting rules such as the wash sale rule"
+    },
+    {
+     "ar": "تجنب الضريبة نهائيًا",
+     "en": "Avoiding tax entirely"
+    },
+    {
+     "ar": "زيادة العمولة",
+     "en": "Increasing commission"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخسائر المحققة تعادل الأرباح، لكن قواعد مثل منع البيع الوهمي تحد من الاستخدام، فالتخطيط يلتزم بها.",
+    "en": "Realized losses offset gains, but rules like wash sales limit their use, and planning must respect them."
+   },
+   "x": [
+    {
+     "ar": "الزيادة عكس الهدف.",
+     "en": "Increase defeats the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التجنب الكامل غير ممكن.",
+     "en": "Full avoidance is impossible."
+    },
+    {
+     "ar": "العمولة تكلفة لا هدف.",
+     "en": "Commission is a cost, not a goal."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "كيف يؤثر توقيت الدخل والمصروف في التخطيط السنوي؟",
+    "en": "How does income and expense timing affect annual planning?"
+   },
+   "o": [
+    {
+     "ar": "لا يؤثر",
+     "en": "It has no effect"
+    },
+    {
+     "ar": "تسريع المصروفات وتأخير الدخل قد يخفض الوعاء في سنة معدلها أعلى",
+     "en": "Accelerating deductions and deferring income may lower the base in a higher-rate year"
+    },
+    {
+     "ar": "التأخير يزيد الضريبة دائمًا",
+     "en": "Deferral always increases tax"
+    },
+    {
+     "ar": "التوقيت يخص الشركات فقط",
+     "en": "Timing applies to companies only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التخطيط يوازن المعدلات بين السنوات: ما يُخصم في سنة مرتفعة المعدل أوفر من خصمه في سنة منخفضة.",
+    "en": "Planning balances rates across years: a deduction in a high-rate year is worth more than in a low-rate year."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التأخير يخفض عادة.",
+     "en": "Deferral usually reduces."
+    },
+    {
+     "ar": "التوقيت يخص الأفراد أيضًا.",
+     "en": "Timing applies to individuals too."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما مزايا المساهمة في حساب تقاعد مؤهل؟",
+    "en": "What are the advantages of contributing to a qualified retirement account?"
+   },
+   "o": [
+    {
+     "ar": "سيولة فورية",
+     "en": "Immediate liquidity"
+    },
+    {
+     "ar": "تأجيل ضريبي ونمو معفى أو مؤجل، مقابل قيود على السحب",
+     "en": "Tax deferral and tax-advantaged growth, in exchange for withdrawal restrictions"
+    },
+    {
+     "ar": "إعفاء دائم من كل ضريبة",
+     "en": "Permanent exemption from all tax"
+    },
+    {
+     "ar": "ضمان عائد مرتفع",
+     "en": "Guaranteed high return"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميزة ضريبية وليست ضمانًا استثماريًا، وتقابلها قيود على التوقيت والغرامات عند السحب المبكر.",
+    "en": "The advantage is tax-based, not investment assurance, offset by timing restrictions and early withdrawal penalties."
+   },
+   "x": [
+    {
+     "ar": "السيولة مقيدة.",
+     "en": "Liquidity is restricted."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإعفاء الدائم غير صحيح.",
+     "en": "Permanent exemption is wrong."
+    },
+    {
+     "ar": "العائد غير مضمون.",
+     "en": "Return is not guaranteed."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما دور «خطة التوزيع» (distribution planning) في التخطيط المالي؟",
+    "en": "What role does distribution planning play?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الاستثمار",
+     "en": "Increasing investment"
+    },
+    {
+     "ar": "ترتيب توقيت ومصادر السحب في التقاعد لتقليل الضريبة وإطالة عمر الأصول",
+     "en": "Sequencing the timing and sources of retirement withdrawals to reduce tax and extend asset life"
+    },
+    {
+     "ar": "تجنب الميزانية",
+     "en": "Avoiding budgeting"
+    },
+    {
+     "ar": "شراء تأمين فقط",
+     "en": "Buying insurance only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مصدر السحب وتوقيته يحددان الضريبة واستدامة الأصول، فترتيب السحب جزء من التخطيط لا تفصيل لاحق.",
+    "en": "Withdrawal source and timing drive tax and asset sustainability, making sequencing part of the plan rather than an afterthought."
+   },
+   "x": [
+    {
+     "ar": "الاستثمار مرحلة سابقة.",
+     "en": "Investment is an earlier stage."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الميزانية أساس.",
+     "en": "Budgeting is foundational."
+    },
+    {
+     "ar": "التأمين مكوّن واحد.",
+     "en": "Insurance is one component."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يغطيه التخطيط العقاري (estate planning)؟",
+    "en": "What should estate planning cover?"
+   },
+   "o": [
+    {
+     "ar": "الوصية فقط",
+     "en": "A will only"
+    },
+    {
+     "ar": "توزيع الأصول والوصاية والضرائب والسيولة ووثائق التوكيل والتنسيق مع الأهداف",
+     "en": "Asset transfer, guardianship, taxes, liquidity, powers of attorney and alignment with goals"
+    },
+    {
+     "ar": "الاستثمار فقط",
+     "en": "Investments only"
+    },
+    {
+     "ar": "التأمين فقط",
+     "en": "Insurance only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التخطيط العقاري أوسع من الوصية: يضمن انتقال الأصول بكفاءة وتوفر السيولة وتغطية الحالات الطارئة.",
+    "en": "Estate planning exceeds a will: it ensures efficient transfer, liquidity and coverage of incapacity."
+   },
+   "x": [
+    {
+     "ar": "الوصية جزء.",
+     "en": "A will is one part."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستثمار جزء.",
+     "en": "Investments are one part."
+    },
+    {
+     "ar": "التأمين جزء.",
+     "en": "Insurance is one part."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الذي يحدد ملاءمة استثمار لمكلف معين؟",
+    "en": "What determines whether an investment suits a taxpayer?"
+   },
+   "o": [
+    {
+     "ar": "العائد الأعلى فقط",
+     "en": "Highest return only"
+    },
+    {
+     "ar": "الأفق الزمني وتحمل المخاطر والسيولة والوضع الضريبي والاحتياجات المستقبلية",
+     "en": "Time horizon, risk tolerance, liquidity, tax position and future needs"
+    },
+    {
+     "ar": "شعبية الاستثمار",
+     "en": "Popularity"
+    },
+    {
+     "ar": "عمولة الوسيط",
+     "en": "Broker commission"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملاءمة تقاطع بين خصائص الاستثمار وحالة الشخص، فالعائد الأعلى بلا قدرة على تحمل تقلبه ليس مناسبًا.",
+    "en": "Suitability intersects investment features with personal circumstances; the highest return is unsuitable without tolerance for its swings."
+   },
+   "x": [
+    {
+     "ar": "العائد وحده لا يكفي.",
+     "en": "Return alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشعبية ليست معيارًا.",
+     "en": "Popularity is not a test."
+    },
+    {
+     "ar": "العمولة ليست معيارًا.",
+     "en": "Commission is not a test."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الأثر الضريبي للتبرع بالأصول بدل النقد للجهات المؤهلة؟",
+    "en": "What is the tax effect of donating appreciated assets rather than cash?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "قد يجنب الربح غير المحقق مع الاستفادة من الخصم، ضمن قيود وإثبات",
+     "en": "It may avoid the unrealized gain while allowing a deduction, within limits and substantiation"
+    },
+    {
+     "ar": "يزيد الضريبة دائمًا",
+     "en": "It always increases tax"
+    },
+    {
+     "ar": "يلغي الخصم",
+     "en": "It cancels the deduction"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التبرع بالأصل المتزايد قيمته يحوّل ربحًا غير محقق إلى منفعة خيرية، مع قيود على النسبة والتقييم والإثبات.",
+    "en": "Donating appreciated property converts unrealized gain into charitable benefit, subject to percentage, valuation and substantiation limits."
+   },
+   "x": [
+    {
+     "ar": "الفرق قائم.",
+     "en": "There is a difference."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يزيد الضريبة عادة.",
+     "en": "It usually does not increase tax."
+    },
+    {
+     "ar": "الخصم يبقى بقيود.",
+     "en": "The deduction remains with limits."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الذي يجعل التخطيط الضريبي عديم الفائدة عمليًا؟",
+    "en": "What makes a tax plan practically ineffective?"
+   },
+   "o": [
+    {
+     "ar": "أن يكون موثقًا",
+     "en": "Being documented"
+    },
+    {
+     "ar": "أن يخالف الغرض التجاري أو يعتمد على شكل بلا جوهر فيُطعن فيه",
+     "en": "Contradicting business purpose or relying on form without substance, inviting challenge"
+    },
+    {
+     "ar": "أن يكون مبنيًا على القانون",
+     "en": "Being based on law"
+    },
+    {
+     "ar": "أن يُراجع سنويًا",
+     "en": "Being reviewed annually"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة التي لا جوهر اقتصادي لها معرضة للإبطال، فالتخطيط المتين يقوم على سبب حقيقي وتوثيق ومتابعة.",
+    "en": "A plan without economic substance risks being disregarded, so robust planning rests on real purpose, documentation and monitoring."
+   },
+   "x": [
+    {
+     "ar": "التوثيق يقوي الخطة.",
+     "en": "Documentation strengthens it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الالتزام القانوني أساس.",
+     "en": "Legal basis is essential."
+    },
+    {
+     "ar": "المراجعة تحمي الخطة.",
+     "en": "Review protects it."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "كيف يؤثر الزواج أو الطلاق في التخطيط الضريبي؟",
+    "en": "How do marriage or divorce affect tax planning?"
+   },
+   "o": [
+    {
+     "ar": "لا تؤثر",
+     "en": "They do not"
+    },
+    {
+     "ar": "تتغير حالة الإقرار والأوعية والحدود والخصومات، فيُعاد ترتيب الخطة",
+     "en": "Filing status, brackets, limits and deductions change, requiring the plan to be rearranged"
+    },
+    {
+     "ar": "تؤثر في الضريبة العقارية فقط",
+     "en": "They affect property tax only"
+    },
+    {
+     "ar": "تؤثر في الشركات فقط",
+     "en": "They affect companies only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحالة والحدود تحدد الضريبة، فتغيّرها يستلزم إعادة تقييم الخصومات والتوقيت والتوزيع بين الزوجين.",
+    "en": "Status and thresholds drive tax, so a change requires revisiting deductions, timing and allocation between spouses."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأثر أوسع من عقاري.",
+     "en": "The effect is broader."
+    },
+    {
+     "ar": "الأفراد متأثرون أيضًا.",
+     "en": "Individuals are affected too."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما أهمية الاحتفاظ بسجلات مصروفات قابلة للخصم؟",
+    "en": "Why keep records of deductible expenses?"
+   },
+   "o": [
+    {
+     "ar": "لأغراض تسويقية",
+     "en": "For marketing"
+    },
+    {
+     "ar": "لإثبات الخصم عند الفحص، فغياب الدليل قد يلغي المنفعة الضريبية",
+     "en": "To support the deduction on examination, since missing evidence can void the tax benefit"
+    },
+    {
+     "ar": "لتقليل عدد المستندات",
+     "en": "To reduce documents"
+    },
+    {
+     "ar": "لا أهمية لها",
+     "en": "They are irrelevant"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم حق مشروط بالإثبات، والسجل المنظم يحمي الخطة من الرفض ويقلل تكلفة الفحص.",
+    "en": "A deduction is conditional on evidence; organized records protect the plan from disallowance and reduce examination cost."
+   },
+   "x": [
+    {
+     "ar": "التسويق غير ذي صلة.",
+     "en": "Marketing is unrelated."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السجلات تزيد لا تقل.",
+     "en": "Records add, not reduce."
+    },
+    {
+     "ar": "الأهمية جوهرية.",
+     "en": "They matter."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما معنى «الملاذ الضريبي» (tax shelter) ومتى يصبح مشكلة؟",
+    "en": "What is a tax shelter and when does it become a problem?"
+   },
+   "o": [
+    {
+     "ar": "أي استثمار مؤجل الضريبة",
+     "en": "Any tax-deferred investment"
+    },
+    {
+     "ar": "ترتيب يخفض الضريبة بلا سبب اقتصادي حقيقي، فيصبح مشكلة عند غياب الجوهر أو التضليل",
+     "en": "An arrangement reducing tax without real economic purpose, becoming a problem when substance is absent or disclosure misleading"
+    },
+    {
+     "ar": "حساب تقاعد",
+     "en": "A retirement account"
+    },
+    {
+     "ar": "تأجيل بيع سهم",
+     "en": "Deferring a share sale"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الملاذ المشروع يستند إلى حكم قانوني ونشاط حقيقي، ويصبح مشكلة عند غياب الجوهر أو الإفصاح الناقص.",
+    "en": "A legitimate shelter rests on a legal provision and real activity; it becomes problematic without substance or adequate disclosure."
+   },
+   "x": [
+    {
+     "ar": "التأجيل العادي ليس ملاذًا.",
+     "en": "Ordinary deferral is not a shelter."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حساب التقاعد مؤهل.",
+     "en": "A retirement account is qualified."
+    },
+    {
+     "ar": "التأجيل قرار مشروع.",
+     "en": "Deferral is legitimate."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يغطيه تحليل التدفق النقدي الشخصي؟",
+    "en": "What should a personal cash flow analysis cover?"
+   },
+   "o": [
+    {
+     "ar": "الدخل فقط",
+     "en": "Income only"
+    },
+    {
+     "ar": "الدخل والمصروفات الثابتة والمتغيرة والالتزامات والمدخرات والطوارئ",
+     "en": "Income, fixed and variable expenses, obligations, savings and emergency reserves"
+    },
+    {
+     "ar": "الاستثمار فقط",
+     "en": "Investments only"
+    },
+    {
+     "ar": "الضرائب فقط",
+     "en": "Taxes only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التخطيط يبدأ بمعرفة ما يدخل وما يخرج وما يجب سداده، وبغير ذلك لا يمكن ترتيب الأهداف أو الضريبة.",
+    "en": "Planning starts with knowing inflows, outflows and obligations; without it, goals and tax cannot be sequenced."
+   },
+   "x": [
+    {
+     "ar": "الدخل وحده ناقص.",
+     "en": "Income alone is incomplete."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستثمار جزء.",
+     "en": "Investment is a part."
+    },
+    {
+     "ar": "الضرائب جزء.",
+     "en": "Taxes are a part."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "كيف تُستخدم خسائر الأعمال في التخطيط؟",
+    "en": "How are business losses used in planning?"
+   },
+   "o": [
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "قد تُخصم من أنواع دخل معينة بحدود وتُرحّل، وتخضع لقواعد مثل المخاطر والخسارة الزائدة",
+     "en": "May offset certain income types within limits and carry forward, subject to at-risk and excess loss rules"
+    },
+    {
+     "ar": "تُخصم من أي دخل بلا حد",
+     "en": "Offset any income without limit"
+    },
+    {
+     "ar": "تُحوّل إلى ائتمان دائم",
+     "en": "Convert to a permanent credit"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخسارة النشطة تخفض الدخل بحدود قانونية، وطبقات المخاطر والتصنيف تحد من المبلغ المسموح في السنة.",
+    "en": "An active loss reduces income within statutory limits, with at-risk and classification layers capping the annual amount."
+   },
+   "x": [
+    {
+     "ar": "الإهمال يفوت منفعة.",
+     "en": "Ignoring forgoes benefit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصم المطلق غير صحيح.",
+     "en": "Unlimited offset is wrong."
+    },
+    {
+     "ar": "التحويل إلى ائتمان غير صحيح.",
+     "en": "Conversion to credit is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الذي يجعل من مصلحة المكلف مراجعة خطة الضريبة سنويًا؟",
+    "en": "Why should a taxpayer review the tax plan annually?"
+   },
+   "o": [
+    {
+     "ar": "لتغيير المحاسب",
+     "en": "To change accountant"
+    },
+    {
+     "ar": "لأن القانون والدخل والأسرة والأهداف تتغير، فتتغير الوعاء والحدود والفرص",
+     "en": "Because law, income, family and goals change, altering the base, limits and opportunities"
+    },
+    {
+     "ar": "لتقليل التوثيق",
+     "en": "To reduce documentation"
+    },
+    {
+     "ar": "لا حاجة للمراجعة",
+     "en": "No review is needed"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة الجيدة تتحرك مع الوقائع؛ ما كان أمثل قبل سنة قد يصبح غير مناسب إذا تغير الدخل أو القانون.",
+    "en": "A good plan moves with facts; what was optimal a year ago may no longer fit if income or law changed."
+   },
+   "x": [
+    {
+     "ar": "المحاسب ليس الغرض.",
+     "en": "The accountant is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوثيق يجب أن يبقى.",
+     "en": "Documentation should remain."
+    },
+    {
+     "ar": "المراجعة ضرورية.",
+     "en": "Review is necessary."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما أثر تحويل دخل إلى شخص آخر بأسعار سوقية في التخطيط الأسري؟",
+    "en": "What is the effect of shifting income to a family member at arm’s length prices?"
+   },
+   "o": [
+    {
+     "ar": "ممنوع دائمًا",
+     "en": "Always prohibited"
+    },
+    {
+     "ar": "قد يخفض الضريبة الكلية إذا كان معدل الطرف الآخر أقل، بشرط حقيقة العمل وسعر السوق",
+     "en": "May reduce total tax where the other party’s rate is lower, provided genuine work and market pricing"
+    },
+    {
+     "ar": "يزيد الضريبة دائمًا",
+     "en": "Always increases tax"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "توزيع الدخل على معدلات أقل مشروع عند وجود عمل حقيقي وأجر سوقي، وإلا كان تحويلًا شكليًا مكشوفًا.",
+    "en": "Allocating income to lower rates is legitimate with real work and market pay; otherwise it is a sham transfer."
+   },
+   "x": [
+    {
+     "ar": "المنع المطلق غير دقيق.",
+     "en": "A total ban is inaccurate."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "قد يخفض لا يزيد.",
+     "en": "It may reduce, not increase."
+    },
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما دور التخطيط التأميني في الخطة المالية؟",
+    "en": "What is insurance planning’s role in a financial plan?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الاستثمار",
+     "en": "Increasing investment"
+    },
+    {
+     "ar": "حماية الخطة من خسائر كبيرة غير محتملة كالوفاة والعجز والمسؤولية",
+     "en": "Protecting the plan against large improbable losses such as death, disability and liability"
+    },
+    {
+     "ar": "تجنب الضريبة",
+     "en": "Avoiding tax"
+    },
+    {
+     "ar": "تقليل الدخل",
+     "en": "Reducing income"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأمين ينقل المخاطر الكارثية منخفضة الاحتمال التي قد تهدم الخطة، وليس أداة استثمار أو توفير ضريبي أساسًا.",
+    "en": "Insurance transfers low-probability catastrophic risk that could destroy the plan; it is not primarily an investment or tax tool."
+   },
+   "x": [
+    {
+     "ar": "الاستثمار غرض آخر.",
+     "en": "Investment is a different aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التجنب الضريبي ليس غرضه.",
+     "en": "Tax avoidance is not its purpose."
+    },
+    {
+     "ar": "تقليل الدخل ليس غرضًا.",
+     "en": "Reducing income is not the aim."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المخطط عند تعارض هدف العميل مع موقفه الضريبي؟",
+    "en": "What should a planner do when a client’s goal conflicts with their tax position?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذ الهدف بلا تنبيه",
+     "en": "Execute without warning"
+    },
+    {
+     "ar": "شرح الأثر الضريبي والخيارات وتوثيق قرار العميل",
+     "en": "Explain the tax effect and options and document the client’s decision"
+    },
+    {
+     "ar": "رفض العميل",
+     "en": "Reject the client"
+    },
+    {
+     "ar": "تغيير الوقائع بلا إبلاغ",
+     "en": "Change facts without telling"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القرار للعميل بعد علم، والمخطط مسؤول عن الإفصاح والتوثيق لا عن فرض اختيار أو إخفاء تكلفة.",
+    "en": "The informed client decides; the planner is responsible for disclosure and documentation, not imposing a choice or hiding cost."
+   },
+   "x": [
+    {
+     "ar": "التنفيذ بلا تنبيه إخلال.",
+     "en": "Silent execution is a breach."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرفض ليس الحل.",
+     "en": "Rejection is not the answer."
+    },
+    {
+     "ar": "تغيير الوقائع خداع.",
+     "en": "Changing facts is deception."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الذي يحدد جدوى تحويل جزء من الدخل إلى دخل مؤجل؟",
+    "en": "What determines whether deferring part of income is worthwhile?"
+   },
+   "o": [
+    {
+     "ar": "شهرة الأداة",
+     "en": "The tool’s popularity"
+    },
+    {
+     "ar": "مقارنة معدل الضريبة الحالي بالمعدل المتوقع عند الاستلام مع السيولة المطلوبة",
+     "en": "Comparing the current rate with the expected rate at receipt and the liquidity needed"
+    },
+    {
+     "ar": "عمر المكلف فقط",
+     "en": "The taxpayer’s age only"
+    },
+    {
+     "ar": "عدد الحسابات",
+     "en": "The number of accounts"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأجيل يفيد إذا كان المعدل المستقبلي أقل أو إذا كان النقد المؤجل سينمو، ويضر إذا احتاج المكلف سيولة أو ارتفع معدله لاحقًا.",
+    "en": "Deferral helps if the future rate is lower or deferred cash grows, and hurts if liquidity is needed or the rate rises."
+   },
+   "x": [
+    {
+     "ar": "الشهرة ليست معيارًا.",
+     "en": "Popularity is not a test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العمر عامل واحد.",
+     "en": "Age is one factor."
+    },
+    {
+     "ar": "عدد الحسابات غير ذي صلة.",
+     "en": "Account count is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
