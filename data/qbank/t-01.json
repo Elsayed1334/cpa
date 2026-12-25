@@ -1176,6 +1176,62 @@
    "lv": 2,
    "df": "medium",
    "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الذي يجعل التخطيط الضريبي متينًا لا مجرد فكرة؟",
+    "en": "What makes tax planning robust rather than just an idea?"
+   },
+   "o": [
+    {
+     "ar": "أن يكون معقدًا",
+     "en": "Being complex"
+    },
+    {
+     "ar": "أن يستند إلى حكم قانوني قائم ويُوثق ويُتابع أثره مع تغير الوقائع",
+     "en": "Relying on an existing legal provision, documented and monitored as facts change"
+    },
+    {
+     "ar": "أن يكون سريًا",
+     "en": "Being secret"
+    },
+    {
+     "ar": "أن يطبقه طرف آخر فقط",
+     "en": "Being implemented by someone else"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المتانة من الأساس القانوني والتوثيق والمتابعة، لا من التعقيد أو السرية، لأن أي تغير في الوقائع قد يقلب النتيجة.",
+    "en": "Robustness comes from legal basis, documentation and monitoring, not complexity or secrecy, since changing facts can reverse the result."
+   },
+   "x": [
+    {
+     "ar": "التعقيد يزيد المخاطر.",
+     "en": "Complexity raises risk."
+    },
+    {
+     "ar": "السرية ليست حماية.",
+     "en": "Secrecy is not protection."
+    },
+    {
+     "ar": "التطرف بالتفويض لا يضمن.",
+     "en": "Delegation alone does not ensure."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
   }
  ]
 }

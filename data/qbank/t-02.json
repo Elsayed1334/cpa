@@ -1,0 +1,1237 @@
+{
+ "topic": "t-02",
+ "questions": [
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الفرق الأساسي في الامتثال بين الشركة المساهمة والشراكة؟",
+    "en": "What is the core compliance difference between a C corporation and a partnership?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الشركة تقدم إقرارًا ضريبيًا وتدفع الضريبة، والشراكة تقدم إقرارًا معلوماتيًا ويدفع الشركاء",
+     "en": "The corporation files a tax return and pays tax; the partnership files information and partners pay"
+    },
+    {
+     "ar": "الشراكة تدفع الضريبة",
+     "en": "The partnership pays tax"
+    },
+    {
+     "ar": "الشركة لا تقدم إقرارًا",
+     "en": "The corporation files nothing"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المسؤولية الضريبية تحدد الالتزام: الشركة كيان خاضع يقدم ويدفع، والشراكة تمرر البنود لأصحابها.",
+    "en": "Tax liability defines obligations: the corporation is a taxpayer that files and pays, while the partnership passes items through."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشراكة لا تدفع عادة.",
+     "en": "The partnership usually pays nothing."
+    },
+    {
+     "ar": "الإقرار المعلوماتي مطلوب.",
+     "en": "An information return is required."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه الإقرار المعلوماتي للشراكة؟",
+    "en": "What must a partnership information return include?"
+   },
+   "o": [
+    {
+     "ar": "الأرباح الإجمالية فقط",
+     "en": "Total profit only"
+    },
+    {
+     "ar": "دخل الشراكة والخصومات والبنود المنفصلة وحصة كل شريك ومعلومات المطابقة",
+     "en": "Partnership income, deductions, separately stated items, each partner’s share and reconciliation data"
+    },
+    {
+     "ar": "أسماء العملاء",
+     "en": "Customer names"
+    },
+    {
+     "ar": "خطة التسويق",
+     "en": "The marketing plan"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشركاء يحتاجون تفاصيل البنود ليطبقوا قواعدهم الخاصة، والمطابقة تضمن اتساق الإقرار مع الأرصدة الدفترية.",
+    "en": "Partners need item detail to apply their own rules, and reconciliation ensures the return agrees with book balances."
+   },
+   "x": [
+    {
+     "ar": "الأرباح وحدها ناقصة.",
+     "en": "Profit alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأسماء غير مطلوبة.",
+     "en": "Names are not required."
+    },
+    {
+     "ar": "التسويق غير ذي صلة.",
+     "en": "Marketing is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة التوزيعات في الشراكة ضريبيًا؟",
+    "en": "How are partnership distributions treated for tax?"
+   },
+   "o": [
+    {
+     "ar": "دخل خاضع للشريك",
+     "en": "Taxable income to the partner"
+    },
+    {
+     "ar": "ليست حدثًا خاضعًا عادة، وتخفض أساس الشريك، وتُعترف عند تجاوز الأساس",
+     "en": "Generally not taxable, reduce partner basis and are recognized when basis is exceeded"
+    },
+    {
+     "ar": "تُهمل تمامًا",
+     "en": "Fully ignored"
+    },
+    {
+     "ar": "تُضاعف الضريبة",
+     "en": "Double taxed"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشريك خُضع بحصته عند تحقق الدخل، فالتوزيع سحب لا حدث ضريبي جديد إلا بمقدار تجاوز الأساس.",
+    "en": "The partner was taxed on the share when earned, so distribution is a withdrawal rather than a new tax event beyond basis."
+   },
+   "x": [
+    {
+     "ar": "الازدواج غير موجود هنا.",
+     "en": "Double tax does not apply."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوزيع مؤثر في الأساس.",
+     "en": "Distribution affects basis."
+    },
+    {
+     "ar": "المضاعفة غير صحيحة.",
+     "en": "Doubling is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يُحتسب في الدخل الخاضع للشركة المساهمة؟",
+    "en": "What is included in a C corporation’s taxable income?"
+   },
+   "o": [
+    {
+     "ar": "التوزيعات المدفوعة",
+     "en": "Dividends paid"
+    },
+    {
+     "ar": "الإيراد ناقص الخصومات المسموحة، دون خصم التوزيعات للمساهمين",
+     "en": "Revenue less allowable deductions, without deducting shareholder dividends"
+    },
+    {
+     "ar": "رأس المال المدفوع",
+     "en": "Paid-in capital"
+    },
+    {
+     "ar": "القروض المقبوضة",
+     "en": "Loans received"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيعات توزيع ربح بعد الضريبة لا مصروفًا، ورأس المال والقروض ليست دخلًا بل تمويلًا.",
+    "en": "Dividends distribute after-tax profit rather than being an expense, while capital and loans are financing not income."
+   },
+   "x": [
+    {
+     "ar": "التوزيعات غير قابلة للخصم.",
+     "en": "Dividends are not deductible."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "رأس المال ليس دخلًا.",
+     "en": "Capital is not income."
+    },
+    {
+     "ar": "القروض ليست دخلًا.",
+     "en": "Loans are not income."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة المدفوعات المضمونة للشريك في الإقرار؟",
+    "en": "How are guaranteed payments to a partner treated on the return?"
+   },
+   "o": [
+    {
+     "ar": "توزيع ربح",
+     "en": "A profit distribution"
+    },
+    {
+     "ar": "خصم للشراكة ودخل عادي للشريك يُبلغ في إقراره",
+     "en": "A partnership deduction and ordinary income reported by the partner"
+    },
+    {
+     "ar": "قرض",
+     "en": "A loan"
+    },
+    {
+     "ar": "مساهمة رأسمالية",
+     "en": "A capital contribution"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدفعة مقابل خدمة أو رأس مال لا مشاركة في الربح، فتُخصم لدى الشراكة وتُخضع عاديًا للشريك.",
+    "en": "Payment for service or capital rather than profit sharing is deducted by the partnership and ordinary income to the partner."
+   },
+   "x": [
+    {
+     "ar": "التوزيع يعتمد على الربح.",
+     "en": "Distribution depends on profit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست قرضًا.",
+     "en": "It is not a loan."
+    },
+    {
+     "ar": "ليست مساهمة.",
+     "en": "It is not a contribution."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يحدد حصة الشريك في دخل الشراكة عند عدم وجود اتفاق؟",
+    "en": "What determines a partner’s share of partnership income absent an agreement?"
+   },
+   "o": [
+    {
+     "ar": "عدد السنوات",
+     "en": "Years of service"
+    },
+    {
+     "ar": "حصته في الأرباح بحسب اتفاق الشراكة، أو القواعد الافتراضية عند غيابه",
+     "en": "The profit share per the partnership agreement, or default rules where absent"
+    },
+    {
+     "ar": "قرار المحاسب",
+     "en": "The accountant’s decision"
+    },
+    {
+     "ar": "حجم المساهمة النقدية فقط",
+     "en": "Cash contribution only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاتفاق هو الأساس لأنه يعبر عن ترتيب الشركاء، وغيابه يُحال إلى قواعد افتراضية تحفظ الإنصاف.",
+    "en": "The agreement governs as it expresses the partners’ arrangement, with default rules applying in its absence."
+   },
+   "x": [
+    {
+     "ar": "السنوات غير ذات صلة.",
+     "en": "Years are irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المحاسب ينفذ لا يقرر.",
+     "en": "The accountant implements."
+    },
+    {
+     "ar": "المساهمة النقدية ليست الأساس الوحيد.",
+     "en": "Cash is not the only basis."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما مطلوب من الشركة الشفافة (S corporation) تجاه المساهم العامل؟",
+    "en": "What is required of an S corporation toward a working shareholder?"
+   },
+   "o": [
+    {
+     "ar": "توزيعات فقط",
+     "en": "Distributions only"
+    },
+    {
+     "ar": "دفع أجر معقول وتقديم مستندات الأجر والضريبة ذات الصلة",
+     "en": "Pay reasonable compensation and file the related payroll and tax documents"
+    },
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "أسهم إضافية",
+     "en": "Additional shares"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأجر مقابل الخدمة الفعلية مطلب امتثال، وإغفاله تحويل للدخل إلى توزيعات لتجنب ضرائب العمل.",
+    "en": "Pay for actual service is a compliance requirement; omitting it recharacterizes income as distributions to avoid payroll tax."
+   },
+   "x": [
+    {
+     "ar": "التوزيع وحده لا يكفي.",
+     "en": "Distribution alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الامتثال مطلوب.",
+     "en": "Compliance is required."
+    },
+    {
+     "ar": "الأسهم ليست بديلًا.",
+     "en": "Shares are no substitute."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة الخسارة في شركة شفافة عند نقص أساس المساهم؟",
+    "en": "How is an S corporation loss treated where shareholder basis is insufficient?"
+   },
+   "o": [
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُعلق وتُرحّل لاستخدامها عند توفر أساس لاحق",
+     "en": "Suspended and carried forward for use when basis becomes available"
+    },
+    {
+     "ar": "تُحوّل إلى ائتمان",
+     "en": "Converted to a credit"
+    },
+    {
+     "ar": "تُخصم من الشركة",
+     "en": "Deducted by the corporation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "لا يجوز أن تتجاوز الخسارة الاستثمار الفعلي، فتُعلق وتُستخدم عند زيادة الأساس بدخل أو مساهمة.",
+    "en": "A loss cannot exceed actual investment, so it is suspended and used as basis increases through income or contribution."
+   },
+   "x": [
+    {
+     "ar": "الإهمال يفوت منفعة.",
+     "en": "Ignoring forgoes benefit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التحويل إلى ائتمان غير صحيح.",
+     "en": "Credit conversion is wrong."
+    },
+    {
+     "ar": "الشركة لا تتحمل الخسارة.",
+     "en": "The entity does not bear it."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة التوزيعات في شركة مساهمة تتجاوز أرباحها المتراكمة؟",
+    "en": "How is a C corporation distribution exceeding accumulated earnings treated?"
+   },
+   "o": [
+    {
+     "ar": "توزيع أرباح كامل",
+     "en": "Entirely a dividend"
+    },
+    {
+     "ar": "توزيع أرباح بحد الأرباح المتراكمة، والباقي إعادة رأس مال ثم ربح من الأسهم",
+     "en": "Dividend to the extent of earnings, then return of capital, then share gain"
+    },
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُسجل مصروفًا",
+     "en": "Recorded as expense"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصنيف يتبع المصدر: أرباح متراكمة ثم رأس مال ثم ربح بيع، ولكل منها معاملة ضريبية مختلفة.",
+    "en": "Classification follows source: earnings, then capital, then sale gain, each with different tax treatment."
+   },
+   "x": [
+    {
+     "ar": "التوزيع الكامل يخالف التصنيف.",
+     "en": "Full dividend treatment misclassifies."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال يخالف الاكتمال.",
+     "en": "Ignoring breaks completeness."
+    },
+    {
+     "ar": "التوزيع ليس مصروفًا.",
+     "en": "It is not an expense."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يجعل مطابقة الإقرار الضريبي بالقوائم المالية ضرورية؟",
+    "en": "Why reconcile the tax return to the financial statements?"
+   },
+   "o": [
+    {
+     "ar": "لتزيين التقرير",
+     "en": "To improve presentation"
+    },
+    {
+     "ar": "لكشف الفروق بين المحاسبة والضريبة وإثبات اكتمال البنود وصحة الإقرار",
+     "en": "To identify book-tax differences and evidence completeness and accuracy of the return"
+    },
+    {
+     "ar": "لتقليل الضريبة",
+     "en": "To reduce tax"
+    },
+    {
+     "ar": "لإلغاء التدقيق",
+     "en": "To avoid audit"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المطابقة تكشف بندًا ناقصًا أو خطأً في التصنيف، وهي دليل على جودة الإعداد لا وسيلة لتخفيض الضريبة.",
+    "en": "Reconciliation exposes missing items or misclassification and evidences preparation quality rather than reducing tax."
+   },
+   "x": [
+    {
+     "ar": "العرض ليس الغرض.",
+     "en": "Presentation is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التخفيض ليس الغرض.",
+     "en": "Reduction is not the aim."
+    },
+    {
+     "ar": "التدقيق لا يُلغى.",
+     "en": "Audit is not avoided."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الأثر الضريبي لشراء أصل ثم استخدامه شخصيًا في شركة؟",
+    "en": "What is the tax effect of a business asset used personally?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "يُحدد الاستخدام الشخصي ويُستبعد من الخصم ما يخصه، وقد ينشأ دخل للمستخدم",
+     "en": "Personal use is identified and its share of deductions disallowed, potentially creating income to the user"
+    },
+    {
+     "ar": "يُخصم بالكامل",
+     "en": "Fully deductible"
+    },
+    {
+     "ar": "يُحوّل إلى أصل شخصي معفى",
+     "en": "Becomes an exempt personal asset"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم مرتبط بالاستخدام في النشاط، والاستخدام الشخصي يوجب التخصيص وقد يُنشئ منفعة خاضعة للمستخدم.",
+    "en": "Deduction follows business use; personal use requires allocation and may create taxable benefit to the user."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصم الكامل غير صحيح.",
+     "en": "Full deduction is wrong."
+    },
+    {
+     "ar": "التحويل إلى معفى غير صحيح.",
+     "en": "Exemption is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة تحويل ملكية حصة شريك لشخص آخر؟",
+    "en": "How is a transfer of a partnership interest to another person treated?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر ضريبي",
+     "en": "No tax effect"
+    },
+    {
+     "ar": "قد يُعترف بربح أو خسارة للشريك المحوّل بحسب المقابل، مع آثار على الأساس والتوزيعات",
+     "en": "The transferring partner may recognize gain or loss based on consideration, affecting basis and allocations"
+    },
+    {
+     "ar": "يُلغى العقد",
+     "en": "The contract is void"
+    },
+    {
+     "ar": "تنتقل المسؤولية للشريك الجديد وحده",
+     "en": "Liability passes only to the new partner"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نقل الحصة تصرف في حق مالي، فيُقاس أثره بالمقابل، ويُعاد ترتيب الأساس بين الشراكة والشريك الجديد.",
+    "en": "Transferring an interest disposes of a financial right, measured by consideration, with basis reallocation between partnership and new partner."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء غير صحيح.",
+     "en": "Voiding is wrong."
+    },
+    {
+     "ar": "المسؤولية لا تنتقل كاملة تلقائيًا.",
+     "en": "Liability does not pass entirely automatically."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المكلف عند اكتشاف خطأ في إقرار سابق للشركة؟",
+    "en": "What should be done on discovering an error in a prior corporate return?"
+   },
+   "o": [
+    {
+     "ar": "تجاهله",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "تقييم الأثر وتقديم إقرار معدل وسداد الفرق مع مراعاة الغرامات والفوائد",
+     "en": "Assess the effect, file an amended return and pay the difference with penalties and interest as applicable"
+    },
+    {
+     "ar": "حذف السجلات",
+     "en": "Delete records"
+    },
+    {
+     "ar": "تعديل الأرقام في الإقرار القادم فقط",
+     "en": "Adjust only in the next return"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصحيح الطوعي يقلل الغرامات ويحفظ الموقف، والتعديل الضمني في إقرار لاحق لا يصحح السنة السابقة.",
+    "en": "Voluntary correction reduces penalties and preserves position; an implicit later adjustment does not correct the prior year."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يضاعف المخالفة.",
+     "en": "Ignoring compounds the breach."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحذف انتهاك.",
+     "en": "Deleting is a breach."
+    },
+    {
+     "ar": "التعديل الضمني غير كافٍ.",
+     "en": "Implicit adjustment is insufficient."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة الخسائر المرحّلة للشركة المساهمة؟",
+    "en": "How are corporate loss carryforwards treated?"
+   },
+   "o": [
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُخصم من الأرباح المستقبلية بحدود وقواعد، وقد تتأثر بتغير الملكية",
+     "en": "Deducted against future profits within limits and rules, and may be affected by ownership change"
+    },
+    {
+     "ar": "تُحوّل إلى خصم فوري",
+     "en": "Converted to immediate deduction"
+    },
+    {
+     "ar": "تُسجل في حقوق الملكية",
+     "en": "Recorded in equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الترحيل يخفف الأثر الضريبي للخسارة لكنه مقيّد بحدود، وتغيير الملكية قد يقلصه لمنع تداول الخسائر.",
+    "en": "Carryforward relieves the tax effect of loss but is limited, and ownership change may restrict it to prevent loss trading."
+   },
+   "x": [
+    {
+     "ar": "الإهمال يفوت منفعة.",
+     "en": "Ignoring forgoes benefit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصم الفوري غير صحيح.",
+     "en": "Immediate deduction is wrong."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الهدف من الاحتفاظ بسجلات مطابقة لأحكام الاحتفاظ الضريبي؟",
+    "en": "Why keep records meeting tax retention rules?"
+   },
+   "o": [
+    {
+     "ar": "لتحسين الصورة",
+     "en": "To improve image"
+    },
+    {
+     "ar": "لتوفير الدليل عند الفحص ودعم الإقرارات والبنود المعلنة",
+     "en": "To provide evidence on examination and support returns and disclosed items"
+    },
+    {
+     "ar": "لتقليل عدد الفواتير",
+     "en": "To reduce invoices"
+    },
+    {
+     "ar": "لا هدف",
+     "en": "No purpose"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإقرار بلا دليل مهدد بالرفض، والاحتفاظ المنظم يحفظ حق المنشأة ويقلل تكلفة النزاع.",
+    "en": "An unsupported return risks disallowance, while organized retention preserves the entity’s rights and lowers dispute cost."
+   },
+   "x": [
+    {
+     "ar": "الصورة ليست الغرض.",
+     "en": "Image is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقليل الفواتير غير صحيح.",
+     "en": "Reducing invoices is wrong."
+    },
+    {
+     "ar": "الهدف قائم.",
+     "en": "There is a purpose."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة مساهمات الشراكة العينية عند التأسيس؟",
+    "en": "How are noncash contributions to a partnership at formation treated?"
+   },
+   "o": [
+    {
+     "ar": "يُعترف بالربح دائمًا",
+     "en": "Gain is always recognized"
+    },
+    {
+     "ar": "قد يُؤجل الاعتراف بالربح مع تحديد أساس الشريك بحسب الأساس المنقول",
+     "en": "Gain may be deferred with the partner’s basis set by reference to the transferred basis"
+    },
+    {
+     "ar": "لا تُسجل",
+     "en": "Not recorded"
+    },
+    {
+     "ar": "تُسجل خسارة",
+     "en": "A loss is recorded"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأسيس ليس بيعًا، فتُرحّل المصلحة المستمرة ويُبنى الأساس على المنقول، مع قواعد للالتزامات والتوزيعات.",
+    "en": "Formation is not a sale; continuing interest is carried over with transferred basis, subject to liability and distribution rules."
+   },
+   "x": [
+    {
+     "ar": "الاعتراف الفوري يخالف التأجيل.",
+     "en": "Immediate recognition ignores deferral."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التسجيل مطلوب.",
+     "en": "Recording is required."
+    },
+    {
+     "ar": "الخسارة ليست القاعدة.",
+     "en": "A loss is not the rule."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يحدد اختيار السنة المالية للكيان؟",
+    "en": "What determines an entity’s tax year?"
+   },
+   "o": [
+    {
+     "ar": "رغبة المالك بلا قيود",
+     "en": "Owner preference without limits"
+    },
+    {
+     "ar": "قواعد ضريبية تحدد السنوات المسموحة بحسب نوع الكيان والشركاء",
+     "en": "Tax rules defining permitted years by entity type and owners"
+    },
+    {
+     "ar": "تاريخ التأسيس دائمًا",
+     "en": "Incorporation date always"
+    },
+    {
+     "ar": "اختيار المدقق",
+     "en": "The auditor’s choice"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السنة المالية تؤثر في توقيت الدخل والضريبة، فتُقيد القواعد الاختيار لمنع تأجيل الضريبة بلا سبب.",
+    "en": "The tax year affects income and tax timing, so rules constrain choice to prevent unjustified deferral."
+   },
+   "x": [
+    {
+     "ar": "الاختيار الحر غير صحيح.",
+     "en": "Free choice is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تاريخ التأسيس ليس المعيار.",
+     "en": "Incorporation date is not the test."
+    },
+    {
+     "ar": "المدقق لا يختار.",
+     "en": "The auditor does not choose."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما أثر ضريبة العمل على تخطيط أجر المالك العامل؟",
+    "en": "How do payroll taxes affect owner compensation planning?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "الأجر يخضع لضرائب العمل بخلاف التوزيع، فيوازن التخطيط بين خصم الأجر وتكلفة الضريبة",
+     "en": "Wages bear payroll taxes unlike distributions, so planning balances the wage deduction against payroll tax cost"
+    },
+    {
+     "ar": "الأجر لا يخضع لضرائب العمل",
+     "en": "Wages bear no payroll tax"
+    },
+    {
+     "ar": "التوزيع يخضع لضرائب العمل",
+     "en": "Distributions bear payroll tax"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأجر مصروف قابل للخصم لكنه يحمل ضرائب عمل، والتوزيع ليس مصروفًا ولا يحملها، والاختيار يوازن بين الأثرين.",
+    "en": "Wages are deductible but carry payroll tax; distributions are neither deductible nor subject to it, so the choice weighs both effects."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأجر يخضع.",
+     "en": "Wages are subject."
+    },
+    {
+     "ar": "التوزيع لا يخضع عادة.",
+     "en": "Distributions usually are not."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يجعل التبرعات والهدايا التجارية قابلة للخصم؟",
+    "en": "What makes business gifts and donations deductible?"
+   },
+   "o": [
+    {
+     "ar": "أي مبلغ",
+     "en": "Any amount"
+    },
+    {
+     "ar": "ارتباطها بالنشاط واحترام حدود المبلغ والتوثيق، وأن تكون لجهة مؤهلة في حالة التبرعات",
+     "en": "Business connection within amount limits and substantiation, and a qualified recipient for donations"
+    },
+    {
+     "ar": "أن تكون نقدية فقط",
+     "en": "Cash only"
+    },
+    {
+     "ar": "أن تكون للعملاء فقط",
+     "en": "To customers only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم مشروط بالنشاط والحدود والإثبات، وتجاوزها يحولها إلى مصروف غير مقبول ضريبيًا.",
+    "en": "Deduction requires business purpose, limits and support; exceeding them makes the expense non-deductible."
+   },
+   "x": [
+    {
+     "ar": "الإطلاق غير صحيح.",
+     "en": "Unlimited is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النقد ليس شرطًا دائمًا.",
+     "en": "Cash is not always required."
+    },
+    {
+     "ar": "العملاء ليسوا الفئة الوحيدة.",
+     "en": "Customers are not the only class."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة الديون المعدومة للشركة ضريبيًا؟",
+    "en": "How are bad debts treated for tax?"
+   },
+   "o": [
+    {
+     "ar": "تُخصم بلا شروط",
+     "en": "Deductible without conditions"
+    },
+    {
+     "ar": "تُخصم عند إثبات عدم القابلية للتحصيل بحسب طريقة الشركة الضريبية وبعد استنفاد المحاولات",
+     "en": "Deductible on establishing worthlessness under the entity’s method after reasonable collection efforts"
+    },
+    {
+     "ar": "لا تُخصم أبدًا",
+     "en": "Never deductible"
+    },
+    {
+     "ar": "تُحوّل إلى خسارة رأسمالية دائمًا",
+     "en": "Always capital loss"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم يحتاج إثبات اليأس من التحصيل، والمخصص المحاسبي لا يكفي وحده لأن الضريبة تطلب دليلًا على عدم القابلية.",
+    "en": "Deduction requires evidence of worthlessness; an accounting allowance alone is insufficient since tax demands proof."
+   },
+   "x": [
+    {
+     "ar": "الشروط موجودة.",
+     "en": "Conditions exist."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصم ممكن.",
+     "en": "Deduction is possible."
+    },
+    {
+     "ar": "التحويل الدائم غير دقيق.",
+     "en": "Always-capital is inaccurate."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المحاسب عند وجود معاملة بين أطراف ذات علاقة بأسعار غير سوقية؟",
+    "en": "What should be done where related-party transactions are not at arm’s length?"
+   },
+   "o": [
+    {
+     "ar": "تجاهلها",
+     "en": "Ignore them"
+    },
+    {
+     "ar": "تعديلها إلى سعر السوق للإفصاح والامتثال وإثبات المبرر الاقتصادي",
+     "en": "Adjust to arm’s length pricing for disclosure and compliance with economic justification"
+    },
+    {
+     "ar": "إخفاؤها",
+     "en": "Conceal them"
+    },
+    {
+     "ar": "تضاعف المبلغ",
+     "en": "Double the amount"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأسعار بين الأطراف المرتبطة قد تنقل الربح، فتُعدل إلى أساس السوق وتُوثق المبررات لمنع تآكل الوعاء.",
+    "en": "Related-party pricing can shift profit, so it is adjusted to market basis with documented justification to prevent base erosion."
+   },
+   "x": [
+    {
+     "ar": "التجاهل مخالفة.",
+     "en": "Ignoring is a breach."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإخفاء مخالفة.",
+     "en": "Concealment is a breach."
+    },
+    {
+     "ar": "المضاعفة غير صحيحة.",
+     "en": "Doubling is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما أهمية توثيق سياسة المحاسبة الضريبية للكيان؟",
+    "en": "Why document an entity’s tax accounting policy?"
+   },
+   "o": [
+    {
+     "ar": "لزيادة الأوراق",
+     "en": "To add paperwork"
+    },
+    {
+     "ar": "لاتساق المعالجة بين السنوات وسهولة الإفصاح والدفاع عند الفحص",
+     "en": "For consistent treatment across years and easier disclosure and defense on examination"
+    },
+    {
+     "ar": "لتقليل الضريبة",
+     "en": "To reduce tax"
+    },
+    {
+     "ar": "لإلغاء المراجعة",
+     "en": "To avoid review"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاتساق يمنع تغير المعالجة بلا سبب ويجعل الموقف قابلًا للدفاع، وهو ما يهم عند الفحص والتقادم.",
+    "en": "Consistency prevents unexplained method changes and makes positions defensible, which matters on examination."
+   },
+   "x": [
+    {
+     "ar": "الأوراق ليست غرضًا.",
+     "en": "Paperwork is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التخفيض ليس غرضًا.",
+     "en": "Reduction is not the aim."
+    },
+    {
+     "ar": "المراجعة لا تُلغى.",
+     "en": "Review is not avoided."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
