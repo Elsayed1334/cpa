@@ -1,0 +1,567 @@
+{
+ "topic": "b-02",
+ "questions": [
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما أساس القيمة الحالية الصافية في قرار الاستثمار؟",
+    "en": "What is the basis of net present value in an investment decision?"
+   },
+   "o": [
+    {
+     "ar": "التدفقات غير المخصومة",
+     "en": "Undiscounted cash flows"
+    },
+    {
+     "ar": "القيمة الحالية للتدفقات النقدية المستقبلية مطروحًا منها التكلفة الأولية",
+     "en": "Present value of future cash flows less initial cost"
+    },
+    {
+     "ar": "الربح المحاسبي",
+     "en": "Accounting profit"
+    },
+    {
+     "ar": "سعر السهم",
+     "en": "Share price"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة الحالية الصافية تُظهر زيادة الثروة المتوقعة بعد خصم التدفقات بمعدل يعكس المخاطر، وتقبل المشروع إن كانت موجبة.",
+    "en": "NPV shows the expected increase in wealth after discounting at a risk-based rate, and the project is accepted when positive."
+   },
+   "x": [
+    {
+     "ar": "التدفقات غير المخصومة تتجاهل قيمة الزمن.",
+     "en": "Undiscounted flows ignore time value."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الربح المحاسبي ليس نقدًا.",
+     "en": "Accounting profit is not cash."
+    },
+    {
+     "ar": "سعر السهم ليس مقياس المشروع.",
+     "en": "Share price does not measure the project."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه معدل العائد الداخلي؟",
+    "en": "What does internal rate of return mean?"
+   },
+   "o": [
+    {
+     "ar": "معدل الخصم الذي تجعل عنده القيمة الحالية الصافية صفرًا",
+     "en": "The discount rate making net present value zero"
+    },
+    {
+     "ar": "متوسط الربح السنوي",
+     "en": "Average annual profit"
+    },
+    {
+     "ar": "تكلفة الدين",
+     "en": "Cost of debt"
+    },
+    {
+     "ar": "نسبة التوزيعات",
+     "en": "Payout ratio"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "معدل العائد الداخلي هو معدل الخصم الذي يتساوى عنده حاضر التدفقات مع التكلفة، ويقبل المشروع إذا تجاوز تكلفة رأس المال.",
+    "en": "IRR is the discount rate equating the present value of flows with cost; the project is accepted if it exceeds the cost of capital."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المتوسط لا يعكس التوقيت.",
+     "en": "An average ignores timing."
+    },
+    {
+     "ar": "تكلفة الدين عنصر واحد.",
+     "en": "Debt cost is one input."
+    },
+    {
+     "ar": "نسبة التوزيعات مختلفة.",
+     "en": "Payout is different."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه تحليل الحساسية؟",
+    "en": "What does sensitivity analysis show?"
+   },
+   "o": [
+    {
+     "ar": "النتيجة الوحيدة المتوقعة",
+     "en": "The single expected result"
+    },
+    {
+     "ar": "أثر تغير متغير واحد على النتيجة مع بقاء الباقي ثابتًا",
+     "en": "The effect of changing one variable while others stay fixed"
+    },
+    {
+     "ar": "متوسط التدفقات",
+     "en": "Average cash flows"
+    },
+    {
+     "ar": "تكلفة رأس المال",
+     "en": "Cost of capital"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تحليل الحساسية يحدد المتغيرات الأكثر تأثيرًا، فيوجّه تركيز الإدارة والمراجعة إلى المخاطر الكبرى.",
+    "en": "Sensitivity analysis identifies the most influential variables, directing management and audit attention to key risks."
+   },
+   "x": [
+    {
+     "ar": "النتيجة الوحيدة ليست تحليلًا.",
+     "en": "A single result is not analysis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المتوسط لا يقيس الحساسية.",
+     "en": "An average does not measure sensitivity."
+    },
+    {
+     "ar": "تكلفة رأس المال مدخل لا نتيجة.",
+     "en": "Cost of capital is an input."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "كيف تُعالج التكلفة الغارقة في قرارات الاستثمار؟",
+    "en": "How are sunk costs handled in investment decisions?"
+   },
+   "o": [
+    {
+     "ar": "تُضاف للتكلفة الأولية",
+     "en": "Added to the initial cost"
+    },
+    {
+     "ar": "تُستبعد لأنها لا تتغير بالقرار",
+     "en": "Excluded as they do not change with the decision"
+    },
+    {
+     "ar": "تُخصم من التدفقات",
+     "en": "Deducted from cash flows"
+    },
+    {
+     "ar": "تُوزع على السنوات",
+     "en": "Spread over the years"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التكلفة الغارقة نشأت بالفعل ولا تتأثر بالقرار، فإدخالها يضلل المقارنة بين البدائل.",
+    "en": "A sunk cost is already incurred and unaffected by the decision, so including it distorts comparison of alternatives."
+   },
+   "x": [
+    {
+     "ar": "الإضافة تبالغ في التكلفة.",
+     "en": "Adding overstates cost."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصم يشوه التدفقات.",
+     "en": "Deducting distorts flows."
+    },
+    {
+     "ar": "التوزيع لا يعالج الغرق.",
+     "en": "Spreading does not address it."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما أساس التقييم بأسلوب التدفقات النقدية المخصومة؟",
+    "en": "What underlies a discounted cash flow valuation?"
+   },
+   "o": [
+    {
+     "ar": "الأرباح المحاسبية التاريخية",
+     "en": "Historical accounting earnings"
+    },
+    {
+     "ar": "التدفقات النقدية الحرة المتوقعة مخصومة بمعدل يعكس المخاطر",
+     "en": "Expected free cash flows discounted at a risk-based rate"
+    },
+    {
+     "ar": "القيمة الدفترية",
+     "en": "Book value"
+    },
+    {
+     "ar": "سعر الشراء السابق",
+     "en": "Prior purchase price"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم الجوهري يقوم على التدفقات المستقبلية والمخاطر، لا على الأرقام التاريخية أو الدفترية.",
+    "en": "Intrinsic valuation rests on future cash flows and risk rather than historical or book figures."
+   },
+   "x": [
+    {
+     "ar": "التاريخي لا يعكس المستقبل.",
+     "en": "History does not reflect the future."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القيمة الدفترية ليست قيمة سوقية.",
+     "en": "Book value is not market value."
+    },
+    {
+     "ar": "سعر الشراء ليس قيمة.",
+     "en": "Purchase price is not value."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما معنى «التكلفة البديلة» في تحليل القرار؟",
+    "en": "What is opportunity cost in decision analysis?"
+   },
+   "o": [
+    {
+     "ar": "التكلفة المدفوعة سابقًا",
+     "en": "A cost already paid"
+    },
+    {
+     "ar": "المنفعة المتنازل عنها من أفضل بديل لم يُختر",
+     "en": "The benefit foregone from the best alternative not chosen"
+    },
+    {
+     "ar": "تكلفة الضريبة",
+     "en": "Tax cost"
+    },
+    {
+     "ar": "تكلفة الاستهلاك",
+     "en": "Depreciation cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التكلفة البديلة لا تظهر في الدفاتر لكنها تدخل القرار، لأن اختيار بديل يعني التنازل عن منفعة الآخر.",
+    "en": "Opportunity cost does not appear in the ledger but belongs in the decision, since choosing one option forgoes another’s benefit."
+   },
+   "x": [
+    {
+     "ar": "المدفوع سابقًا تكلفة غارقة.",
+     "en": "Already paid is sunk cost."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضريبة عنصر منفصل.",
+     "en": "Tax is separate."
+    },
+    {
+     "ar": "الاستهلاك تخصيص.",
+     "en": "Depreciation is allocation."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما مضمون نقطة التعادل في تحليل التكلفة والحجم والربح؟",
+    "en": "What does the breakeven point represent in cost-volume-profit analysis?"
+   },
+   "o": [
+    {
+     "ar": "أعلى ربح",
+     "en": "Maximum profit"
+    },
+    {
+     "ar": "مستوى النشاط الذي يتساوى عنده إجمالي الإيراد مع إجمالي التكلفة",
+     "en": "The activity level where total revenue equals total cost"
+    },
+    {
+     "ar": "تكلفة ثابتة",
+     "en": "A fixed cost"
+    },
+    {
+     "ar": "هامش أمان",
+     "en": "A margin of safety"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نقطة التعادل تحدد الحد الأدنى للنشاط الذي يغطي التكاليف الثابتة والمتغيرة، وكل وحدة بعدها تسهم في الربح.",
+    "en": "Breakeven marks the activity needed to cover fixed and variable costs, with each additional unit contributing profit."
+   },
+   "x": [
+    {
+     "ar": "الربح الأقصى عند نقطة أخرى.",
+     "en": "Maximum profit lies elsewhere."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التكلفة الثابتة مدخل.",
+     "en": "Fixed cost is an input."
+    },
+    {
+     "ar": "هامش الأمان يقاس بعد التعادل.",
+     "en": "Margin of safety follows breakeven."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "ex": true,
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "مشروع تكلفته ٥٠٠,٠٠٠ ويولد ٢٠٠,٠٠٠ سنويًا لأربع سنوات. بمعدل خصم ١٠٪ (معامل القيمة الحالية ٣.١٧٠) ما القيمة الحالية الصافية؟",
+    "en": "A project costs 500,000 and generates 200,000 a year for four years. At a 10% discount rate (annuity factor 3.170), what is net present value?"
+   },
+   "o": [
+    {
+     "ar": "١٣٤,٠٠٠",
+     "en": "134,000"
+    },
+    {
+     "ar": "٦٣٤,٠٠٠",
+     "en": "634,000"
+    },
+    {
+     "ar": "٣٠٠,٠٠٠",
+     "en": "300,000"
+    },
+    {
+     "ar": "٢٠٠,٠٠٠",
+     "en": "200,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "القيمة الحالية = ٢٠٠,٠٠٠ × ٣.١٧٠ = ٦٣٤,٠٠٠، ناقص التكلفة ٥٠٠,٠٠٠ = ١٣٤,٠٠٠ موجبة، فالمشروع مقبول.",
+    "en": "Present value = 200,000 × 3.170 = 634,000, less 500,000 cost, giving a positive 134,000, so the project is accepted."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٦٣٤,٠٠٠ هي القيمة الحالية قبل خصم التكلفة.",
+     "en": "634,000 is the present value before cost."
+    },
+    {
+     "ar": "٣٠٠,٠٠٠ يضرب خطأً.",
+     "en": "300,000 multiplies incorrectly."
+    },
+    {
+     "ar": "٢٠٠,٠٠٠ تدفق سنة واحدة.",
+     "en": "200,000 is a single year."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "ex": true,
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "سعر بيع الوحدة ٥٠، التكلفة المتغيرة ٣٠، التكاليف الثابتة ٢٤٠,٠٠٠. ما الكمية اللازمة لتحقيق ربح ٦٠,٠٠٠؟",
+    "en": "Unit price is 50, variable cost 30 and fixed costs 240,000. What volume produces a 60,000 profit?"
+   },
+   "o": [
+    {
+     "ar": "١٢,٠٠٠ وحدة",
+     "en": "12,000 units"
+    },
+    {
+     "ar": "١٥,٠٠٠ وحدة",
+     "en": "15,000 units"
+    },
+    {
+     "ar": "٩,٠٠٠ وحدة",
+     "en": "9,000 units"
+    },
+    {
+     "ar": "٦,٠٠٠ وحدة",
+     "en": "6,000 units"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "هامش المساهمة = ٥٠ − ٣٠ = ٢٠. الكمية = (٢٤٠,٠٠٠ + ٦٠,٠٠٠) ÷ ٢٠ = ١٥,٠٠٠ وحدة.",
+    "en": "Contribution margin = 50 − 30 = 20; volume = (240,000 + 60,000) ÷ 20 = 15,000 units."
+   },
+   "x": [
+    {
+     "ar": "١٢,٠٠٠ هي نقطة التعادل بلا ربح.",
+     "en": "12,000 is breakeven with no profit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٩,٠٠٠ لا تغطي التكاليف الثابتة.",
+     "en": "9,000 does not cover fixed costs."
+    },
+    {
+     "ar": "٦,٠٠٠ أقل من التعادل.",
+     "en": "6,000 is below breakeven."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-02",
+   "d": {
+    "ar": "التقييم والتنبؤ وتحليل القرار",
+    "en": "Valuation, forecasting and decision analysis"
+   },
+   "q": {
+    "ar": "ما أثر زيادة نسبة الخصم على القيمة الحالية لمشروع ثابت التدفقات؟",
+    "en": "What is the effect of a higher discount rate on a project’s present value?"
+   },
+   "o": [
+    {
+     "ar": "ترفع القيمة",
+     "en": "Increases value"
+    },
+    {
+     "ar": "تخفض القيمة",
+     "en": "Decreases value"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "تصفر القيمة",
+     "en": "Sets value to zero"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعدل الأعلى يعكس مخاطر أكبر ويخصم التدفقات بقوة أكبر، فتنخفض القيمة الحالية ويرتفع خطر رفض المشروع.",
+    "en": "A higher rate reflects greater risk and discounts flows more heavily, lowering present value and raising rejection risk."
+   },
+   "x": [
+    {
+     "ar": "الرفع عكس العلاقة.",
+     "en": "Increasing reverses the relation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا أثر خطأ.",
+     "en": "No effect is wrong."
+    },
+    {
+     "ar": "التصفير يخص معدلًا محددًا.",
+     "en": "Zeroing needs a specific rate."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}

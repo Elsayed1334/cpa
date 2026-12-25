@@ -1,0 +1,511 @@
+{
+ "topic": "b-01",
+ "questions": [
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الذي يقيسه معدل الدوران؟",
+    "en": "What does a turnover ratio measure?"
+   },
+   "o": [
+    {
+     "ar": "الربحية",
+     "en": "Profitability"
+    },
+    {
+     "ar": "كفاءة استخدام الأصل في توليد المبيعات",
+     "en": "Efficiency in using an asset to generate sales"
+    },
+    {
+     "ar": "السيولة الفورية",
+     "en": "Immediate liquidity"
+    },
+    {
+     "ar": "الرفع المالي",
+     "en": "Financial leverage"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "معدل الدوران يقيس عدد مرات تحويل الأصل إلى مبيعات، فيعبّر عن كفاءة التشغيل لا عن الربح أو السيولة.",
+    "en": "Turnover measures how many times an asset converts into sales, reflecting operating efficiency rather than profit or liquidity."
+   },
+   "x": [
+    {
+     "ar": "الربحية تخص الهوامش.",
+     "en": "Profitability belongs to margins."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السيولة الفورية تخص النسبة الجارية.",
+     "en": "Immediate liquidity fits the current ratio."
+    },
+    {
+     "ar": "الرفع المالي يخص الديون.",
+     "en": "Leverage concerns debt."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما دلالة ارتفاع نسبة النقد إلى المبيعات مقارنة بالقطاع؟",
+    "en": "What does a cash-to-sales ratio above the industry suggest?"
+   },
+   "o": [
+    {
+     "ar": "كفاءة عالية دائمًا",
+     "en": "Always high efficiency"
+    },
+    {
+     "ar": "احتمال ضعف التحصيل أو وجود مبيعات وهمية أو نقد غير مستخدم",
+     "en": "Possible collection weakness, fictitious sales or idle cash"
+    },
+    {
+     "ar": "زيادة المخزون",
+     "en": "Higher inventory"
+    },
+    {
+     "ar": "انخفاض الديون",
+     "en": "Lower debt"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "ارتفاع النقد النسبي قد يعني عدم إعادة استثماره أو مشكلة في الاعتراف بالإيراد، فيُفسر مع مؤشرات التحصيل.",
+    "en": "Relatively high cash may mean idle funds or revenue recognition problems, so it is read alongside collection measures."
+   },
+   "x": [
+    {
+     "ar": "الكفاءة العالية ليست التفسير الوحيد.",
+     "en": "Efficiency is not the only reading."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المخزون مؤشر آخر.",
+     "en": "Inventory is a different measure."
+    },
+    {
+     "ar": "الديون لا تُستنتج من النسبة.",
+     "en": "Debt is not implied."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الفرق بين التحليل الأفقي والرأسي؟",
+    "en": "What distinguishes horizontal from vertical analysis?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الأفقي يقارن السنوات، والرأسي يقارن كل بند إلى أساس داخل نفس السنة",
+     "en": "Horizontal compares years; vertical compares each line to a base within the same year"
+    },
+    {
+     "ar": "الرأسي يقارن السنوات",
+     "en": "Vertical compares years"
+    },
+    {
+     "ar": "الأفقي يخص الميزانية فقط",
+     "en": "Horizontal applies only to the balance sheet"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأفقي يقيس التغير عبر الزمن، والرأسي يقيس البنية النسبية في سنة واحدة كنسبة من الإيرادات أو الأصول.",
+    "en": "Horizontal measures change over time, while vertical measures relative structure in one year as a share of revenue or assets."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is real."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العكس خطأ.",
+     "en": "The reverse is wrong."
+    },
+    {
+     "ar": "الأفقي يشمل القوائم كلها.",
+     "en": "Horizontal covers all statements."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الذي يجعل نسبة السيولة الجارية مضللة؟",
+    "en": "What can make the current ratio misleading?"
+   },
+   "o": [
+    {
+     "ar": "ارتفاع النقد",
+     "en": "High cash"
+    },
+    {
+     "ar": "مخزون بطيء الحركة ومدينون غير قابلين للتحصيل ضمن الأصول المتداولة",
+     "en": "Slow-moving inventory and uncollectible receivables inside current assets"
+    },
+    {
+     "ar": "زيادة حقوق الملكية",
+     "en": "Higher equity"
+    },
+    {
+     "ar": "طول عمر الأصول الثابتة",
+     "en": "Long-lived fixed assets"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النسبة تعتمد على جودة الأصول المتداولة، فمخزون راكد أو مدينون متعثرون يجعلان النسبة متفائلة بلا سيولة حقيقية.",
+    "en": "The ratio depends on current asset quality, so stale inventory or doubtful receivables make it optimistic without real liquidity."
+   },
+   "x": [
+    {
+     "ar": "النقد يدعم السيولة.",
+     "en": "Cash supports liquidity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حقوق الملكية لا تدخل النسبة.",
+     "en": "Equity is not in the ratio."
+    },
+    {
+     "ar": "الأصول الثابتة خارج النسبة.",
+     "en": "Fixed assets are outside the ratio."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما مضمون تحليل دوبونت؟",
+    "en": "What does the DuPont analysis decompose?"
+   },
+   "o": [
+    {
+     "ar": "السيولة",
+     "en": "Liquidity"
+    },
+    {
+     "ar": "العائد على حقوق الملكية إلى هامش الربح ودوران الأصول والرفع المالي",
+     "en": "Return on equity into profit margin, asset turnover and financial leverage"
+    },
+    {
+     "ar": "المخزون",
+     "en": "Inventory"
+    },
+    {
+     "ar": "الضرائب",
+     "en": "Taxes"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "دوبونت يفكك العائد على حقوق الملكية إلى ثلاثة مكونات تُظهر مصدر الأداء: الربحية أو الكفاءة أو الرفع.",
+    "en": "DuPont splits return on equity into margin, turnover and leverage, showing whether performance comes from profitability, efficiency or leverage."
+   },
+   "x": [
+    {
+     "ar": "السيولة ليست محور التحليل.",
+     "en": "Liquidity is not the focus."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المخزون عنصر جزئي.",
+     "en": "Inventory is a partial element."
+    },
+    {
+     "ar": "الضرائب لا تُفكك هنا.",
+     "en": "Taxes are not decomposed here."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الذي يشمله التدفق النقدي الحر؟",
+    "en": "What does free cash flow include?"
+   },
+   "o": [
+    {
+     "ar": "كل التدفقات التشغيلية",
+     "en": "All operating cash flow"
+    },
+    {
+     "ar": "التدفق التشغيلي ناقص النفقات الرأسمالية",
+     "en": "Operating cash flow less capital expenditures"
+    },
+    {
+     "ar": "صافي الدخل زائد الإهلاك",
+     "en": "Net income plus depreciation"
+    },
+    {
+     "ar": "الأنشطة التمويلية",
+     "en": "Financing activities"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التدفق الحر هو ما يتبقى بعد تمويل رأس المال اللازم للنشاط، فيقيس القدرة على السداد والتوزيع والاستثمار.",
+    "en": "Free cash flow is what remains after funding capital needs, measuring capacity to service debt, distribute and invest."
+   },
+   "x": [
+    {
+     "ar": "التشغيلي قبل الرأسمالي أوسع من الحر.",
+     "en": "Operating flow before capex is broader."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "صافي الدخل زائد الإهلاك تقدير غير دقيق.",
+     "en": "Net income plus depreciation is an approximation."
+    },
+    {
+     "ar": "التمويلي خارج الحساب.",
+     "en": "Financing is excluded."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما مؤشر جودة الأرباح؟",
+    "en": "What indicates earnings quality?"
+   },
+   "o": [
+    {
+     "ar": "ارتفاع صافي الدخل وحده",
+     "en": "High net income alone"
+    },
+    {
+     "ar": "تحول الأرباح إلى نقد تشغيلي واستدامة مصادرها",
+     "en": "Conversion of earnings into operating cash and sustainability of their sources"
+    },
+    {
+     "ar": "كثرة البنود غير المتكررة",
+     "en": "Many nonrecurring items"
+    },
+    {
+     "ar": "زيادة التوزيعات",
+     "en": "Higher dividends"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "جودة الأرباح تُقاس بقدرتها على التكرار والتحول إلى نقد، لا برقم الربح وحده.",
+    "en": "Earnings quality reflects sustainability and conversion into cash rather than the profit figure alone."
+   },
+   "x": [
+    {
+     "ar": "الرقم وحده لا يكفي.",
+     "en": "The figure alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "البنود غير المتكررة تخفض الجودة.",
+     "en": "Nonrecurring items reduce quality."
+    },
+    {
+     "ar": "التوزيعات ليست مقياسًا للجودة.",
+     "en": "Dividends do not measure quality."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "ex": true,
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "مبيعات ٢,٠٠٠,٠٠٠، متوسط الأصول ٨٠٠,٠٠٠، متوسط حقوق الملكية ٤٠٠,٠٠٠، صافي الدخل ١٢٠,٠٠٠. ما العائد على حقوق الملكية بطريقة دوبونت؟",
+    "en": "Sales 2,000,000, average assets 800,000, average equity 400,000 and net income 120,000. What is return on equity by DuPont?"
+   },
+   "o": [
+    {
+     "ar": "٣٠٪",
+     "en": "30%"
+    },
+    {
+     "ar": "٢٤٪",
+     "en": "24%"
+    },
+    {
+     "ar": "١٥٪",
+     "en": "15%"
+    },
+    {
+     "ar": "٦٠٪",
+     "en": "60%"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الهامش = ١٢٠,٠٠٠ ÷ ٢,٠٠٠,٠٠٠ = ٦٪، والدوران = ٢,٠٠٠,٠٠٠ ÷ ٨٠٠,٠٠٠ = ٢.٥، والرفع = ٨٠٠,٠٠٠ ÷ ٤٠٠,٠٠٠ = ٢، فالعائد = ٦٪ × ٢.٥ × ٢ = ٣٠٪.",
+    "en": "Margin 6% × turnover 2.5 × leverage 2 = 30% return on equity."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٢٤٪ يخطئ أحد المكونات.",
+     "en": "24% misstates a component."
+    },
+    {
+     "ar": "١٥٪ يهمل الرفع.",
+     "en": "15% omits leverage."
+    },
+    {
+     "ar": "٦٠٪ يضاعف.",
+     "en": "60% doubles."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "ex": true,
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "أصول متداولة ٦٠٠,٠٠٠ (منها مخزون ٢٥٠,٠٠٠ ومدينون ١٥٠,٠٠٠)، التزامات متداولة ٤٠٠,٠٠٠، مبيعات ٣,٠٠٠,٠٠٠. ما نسبة السيولة السريعة ودوران المخزون التقريبي؟",
+    "en": "Current assets 600,000 (including 250,000 inventory and 150,000 receivables), current liabilities 400,000 and sales 3,000,000. What are the quick ratio and approximate inventory turnover?"
+   },
+   "o": [
+    {
+     "ar": "٠.٨٨ و١٢ مرة",
+     "en": "0.88 and 12 times"
+    },
+    {
+     "ar": "١.٥ و١٢ مرة",
+     "en": "1.50 and 12 times"
+    },
+    {
+     "ar": "٠.٨٨ و٤ مرات",
+     "en": "0.88 and 4 times"
+    },
+    {
+     "ar": "١.٥ و٤ مرات",
+     "en": "1.50 and 4 times"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "السيولة السريعة = (٦٠٠,٠٠٠ − ٢٥٠,٠٠٠) ÷ ٤٠٠,٠٠٠ = ٠.٨٨. ودوران المخزون = ٣,٠٠٠,٠٠٠ ÷ ٢٥٠,٠٠٠ = ١٢ مرة (باستخدام المبيعات ومتوسط المخزون).",
+    "en": "Quick ratio = (600,000 − 250,000) ÷ 400,000 = 0.88; inventory turnover = 3,000,000 ÷ 250,000 = 12 times."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١.٥ هي النسبة الجارية لا السريعة.",
+     "en": "1.50 is the current ratio, not quick."
+    },
+    {
+     "ar": "٤ مرات لا تطابق المبيعات على المخزون.",
+     "en": "4 times does not match sales over inventory."
+    },
+    {
+     "ar": "١.٥ و٤ خطأ في الاثنين.",
+     "en": "1.50 and 4 are both wrong."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
