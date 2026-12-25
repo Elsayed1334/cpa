@@ -1,0 +1,1237 @@
+{
+ "topic": "b-01",
+ "questions": [
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ماذا يقيس مؤشر التداول (current ratio)؟",
+    "en": "What does the current ratio measure?"
+   },
+   "o": [
+    {
+     "ar": "الربحية",
+     "en": "Profitability"
+    },
+    {
+     "ar": "قدرة الأصول المتداولة على تغطية الالتزامات المتداولة",
+     "en": "Ability of current assets to cover current liabilities"
+    },
+    {
+     "ar": "الرفع المالي طويل الأجل",
+     "en": "Long-term leverage"
+    },
+    {
+     "ar": "كفاءة المخزون",
+     "en": "Inventory efficiency"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المؤشر يقيس السيولة قصيرة الأجل بمقارنة ما يمكن تحويله إلى نقد خلال دورة التشغيل بما يستحق خلالها.",
+    "en": "The ratio measures short-term liquidity by comparing resources convertible within the operating cycle with obligations due in it."
+   },
+   "x": [
+    {
+     "ar": "الربحية مؤشرات أخرى.",
+     "en": "Profitability uses other ratios."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الرفع يقاس بالديون طويلة الأجل.",
+     "en": "Leverage uses long-term debt."
+    },
+    {
+     "ar": "المخزون له مؤشر دوران.",
+     "en": "Inventory has turnover ratios."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "الأصول المتداولة 600,000 والمخزون 200,000 والالتزامات المتداولة 300,000. ما مؤشر السيولة السريعة (quick ratio)؟",
+    "en": "Current assets 600,000, inventory 200,000, current liabilities 300,000. What is the quick ratio?"
+   },
+   "o": [
+    {
+     "ar": "2.00",
+     "en": "2.00"
+    },
+    {
+     "ar": "1.33",
+     "en": "1.33"
+    },
+    {
+     "ar": "1.50",
+     "en": "1.50"
+    },
+    {
+     "ar": "0.67",
+     "en": "0.67"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السيولة السريعة = (600,000 − 200,000) ÷ 300,000 = 1.33، أي أن الأصول السريعة تغطي الالتزامات المتداولة ١.٣٣ مرة.",
+    "en": "Quick ratio = (600,000 − 200,000) ÷ 300,000 = 1.33, meaning quick assets cover current liabilities 1.33 times."
+   },
+   "x": [
+    {
+     "ar": "2.00 هو مؤشر التداول.",
+     "en": "2.00 is the current ratio."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "1.50 لا يتسق مع الحساب.",
+     "en": "1.50 does not follow."
+    },
+    {
+     "ar": "0.67 مقلوب النسبة.",
+     "en": "0.67 inverts the ratio."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الذي يكشفه ارتفاع فترة تحصيل المدينين (days sales outstanding)؟",
+    "en": "What does a rising days sales outstanding indicate?"
+   },
+   "o": [
+    {
+     "ar": "تحسن التحصيل",
+     "en": "Improved collection"
+    },
+    {
+     "ar": "تباطؤ التحصيل وزيادة رأس المال المحتجز في المدينين وخطر أعلى للديون المشكوك فيها",
+     "en": "Slower collection, more capital tied in receivables and higher doubtful debt risk"
+    },
+    {
+     "ar": "زيادة المبيعات النقدية",
+     "en": "Higher cash sales"
+    },
+    {
+     "ar": "انخفاض المخزون",
+     "en": "Lower inventory"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفترة تقيس متوسط الزمن حتى التحصيل، وارتفاعها يعني نقدًا محتجزًا ومخاطر تحصيل أعلى، لا مبيعات أفضل.",
+    "en": "The period measures average time to collect; rising means cash is tied up and collection risk grows, not better sales."
+   },
+   "x": [
+    {
+     "ar": "التحسن يخفض الفترة.",
+     "en": "Improvement lowers the period."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المبيعات النقدية لا تُنشئ مدينين.",
+     "en": "Cash sales create no receivables."
+    },
+    {
+     "ar": "المخزون مؤشر آخر.",
+     "en": "Inventory is a separate measure."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما مكونات تحليل دوبونت (DuPont) لعائد حقوق الملكية؟",
+    "en": "What are the components of the DuPont analysis of return on equity?"
+   },
+   "o": [
+    {
+     "ar": "السيولة والمخزون والديون",
+     "en": "Liquidity, inventory and debt"
+    },
+    {
+     "ar": "هامش الربح ودوران الأصول والرفع المالي",
+     "en": "Profit margin, asset turnover and financial leverage"
+    },
+    {
+     "ar": "الإيراد والتكلفة فقط",
+     "en": "Revenue and cost only"
+    },
+    {
+     "ar": "النقد والمدينون",
+     "en": "Cash and receivables"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحليل يفكك العائد إلى ربحية المبيعات وكفاءة استخدام الأصول ودرجة الرفع، فيوضح مصدر العائد وأي جزء يحمله.",
+    "en": "The analysis splits return into sales profitability, asset efficiency and leverage, showing where the return comes from."
+   },
+   "x": [
+    {
+     "ar": "السيولة ليست مكونًا.",
+     "en": "Liquidity is not a component."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإيراد والتكلفة جزء فقط.",
+     "en": "Revenue and cost are only part."
+    },
+    {
+     "ar": "النقد والمدينون بنود لا مكونات.",
+     "en": "Cash and receivables are items."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "شركة بربح صافٍ 90,000 وإجمالي أصول 600,000. ما العائد على الأصول؟",
+    "en": "Net income 90,000 on total assets of 600,000. What is return on assets?"
+   },
+   "o": [
+    {
+     "ar": "15%",
+     "en": "15%"
+    },
+    {
+     "ar": "6.7%",
+     "en": "6.7%"
+    },
+    {
+     "ar": "9%",
+     "en": "9%"
+    },
+    {
+     "ar": "18%",
+     "en": "18%"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "العائد = 90,000 ÷ 600,000 = 15%، ويقيس كفاءة استخدام الأصول في توليد الربح.",
+    "en": "Return = 90,000 ÷ 600,000 = 15%, measuring how efficiently assets generate profit."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "6.7% مقلوب النسبة.",
+     "en": "6.7% inverts the ratio."
+    },
+    {
+     "ar": "9% لا يتسق مع الحساب.",
+     "en": "9% does not follow."
+    },
+    {
+     "ar": "18% يضاعف خطأً.",
+     "en": "18% doubles wrongly."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما القيد المهم عند استخدام نسب الرفع المالي؟",
+    "en": "What is an important limitation when using leverage ratios?"
+   },
+   "o": [
+    {
+     "ar": "لا قيود",
+     "en": "None"
+    },
+    {
+     "ar": "أنها تعتمد على القيم الدفترية وقد لا تعكس القيم السوقية أو الالتزامات خارج الميزانية",
+     "en": "They rely on book values and may miss market values or off-balance-sheet obligations"
+    },
+    {
+     "ar": "أنها تقيس الربحية",
+     "en": "They measure profitability"
+    },
+    {
+     "ar": "أنها لا تحتاج مقارنة",
+     "en": "They need no comparison"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النسب مبنية على أرقام دفترية وتتجاهل ما لا يُسجل، فتُقرأ مع الإفصاحات والسياق لا كحكم نهائي.",
+    "en": "Ratios rest on book figures and ignore unrecorded items, so they are read with disclosures and context, not as a verdict."
+   },
+   "x": [
+    {
+     "ar": "القيود موجودة.",
+     "en": "Limitations exist."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الربحية مؤشرات أخرى.",
+     "en": "Profitability is separate."
+    },
+    {
+     "ar": "المقارنة ضرورية.",
+     "en": "Comparison is essential."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الفرق بين التحليل الأفقي والرأسي؟",
+    "en": "What distinguishes horizontal from vertical analysis?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الأفقي يقارن البند عبر الفترات، والرأسي يعرض كل بند كنسبة من رقم أساس في نفس الفترة",
+     "en": "Horizontal compares an item across periods; vertical shows each item as a percentage of a base within the same period"
+    },
+    {
+     "ar": "الرأسي يقارن الشركات",
+     "en": "Vertical compares companies"
+    },
+    {
+     "ar": "الأفقي يقيس السيولة",
+     "en": "Horizontal measures liquidity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأفقي يتابع التغير الزمني، والرأسي يوضح البنية النسبية للقائمة، ويستخدمان معًا لتفسير الأداء.",
+    "en": "Horizontal tracks change over time while vertical shows structural composition; together they explain performance."
+   },
+   "x": [
+    {
+     "ar": "الفرق في الاتجاه.",
+     "en": "The difference is direction."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مقارنة الشركات تحتاج تحليلًا نسبيًا مشابهًا.",
+     "en": "Peer comparison uses similar ratios."
+    },
+    {
+     "ar": "السيولة مؤشرات خاصة.",
+     "en": "Liquidity uses specific ratios."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الذي يفسر ارتفاع هامش الربح الإجمالي مع ثبات المبيعات؟",
+    "en": "What explains a higher gross margin with flat sales?"
+   },
+   "o": [
+    {
+     "ar": "زيادة المصروفات الإدارية",
+     "en": "Higher administrative costs"
+    },
+    {
+     "ar": "انخفاض تكلفة المبيعات أو تحسن مزيج المنتجات أو رفع الأسعار",
+     "en": "Lower cost of sales, better product mix or higher prices"
+    },
+    {
+     "ar": "زيادة الاقتراض",
+     "en": "More borrowing"
+    },
+    {
+     "ar": "زيادة رأس المال",
+     "en": "Higher capital"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الهامش الإجمالي يقيس الفرق بين المبيعات وتكلفتها، فتحسنه مع ثبات المبيعات يعني تكلفة أقل أو سعرًا أعلى أو مزيجًا أفضل.",
+    "en": "Gross margin measures sales less cost, so improvement at flat sales means lower cost, higher price or a richer mix."
+   },
+   "x": [
+    {
+     "ar": "المصروفات الإدارية تحت الهامش الإجمالي.",
+     "en": "Administrative costs sit below gross margin."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاقتراض لا يغير الهامش.",
+     "en": "Borrowing does not change margin."
+    },
+    {
+     "ar": "رأس المال لا يغيّر الهامش.",
+     "en": "Capital does not change margin."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الذي يقيسه مؤشر تغطية الفوائد (times interest earned)؟",
+    "en": "What does the times interest earned ratio measure?"
+   },
+   "o": [
+    {
+     "ar": "السيولة الفورية",
+     "en": "Immediate liquidity"
+    },
+    {
+     "ar": "قدرة الأرباح قبل الفوائد والضرائب على تغطية مصروف الفائدة",
+     "en": "Ability of earnings before interest and tax to cover interest expense"
+    },
+    {
+     "ar": "كفاءة المخزون",
+     "en": "Inventory efficiency"
+    },
+    {
+     "ar": "ربحية السهم",
+     "en": "Earnings per share"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المؤشر يقيس هامش الأمان أمام الدائنين: كم مرة تغطي الأرباح التشغيلية عبء الفائدة قبل أن تصبح غير قادرة على السداد.",
+    "en": "It measures the cushion for lenders: how many times operating earnings cover interest before service becomes strained."
+   },
+   "x": [
+    {
+     "ar": "السيولة بمؤشرات أخرى.",
+     "en": "Liquidity uses other ratios."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المخزون بمؤشر دوران.",
+     "en": "Inventory uses turnover."
+    },
+    {
+     "ar": "ربحية السهم مؤشر منفصل.",
+     "en": "EPS is separate."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "لماذا يُنتقد مؤشر EBITDA كمقياس للأداء؟",
+    "en": "Why is EBITDA criticized as a performance measure?"
+   },
+   "o": [
+    {
+     "ar": "لأنه يشمل الضرائب",
+     "en": "Because it includes taxes"
+    },
+    {
+     "ar": "لأنه يتجاهل تكلفة رأس المال والفوائد والضرائب والاستثمار الرأسمالي، فقد يخفي احتياجات النقد",
+     "en": "It ignores capital cost, interest, taxes and capital investment, potentially hiding cash needs"
+    },
+    {
+     "ar": "لأنه لا يُحسب من القوائم",
+     "en": "Because it is not derived from statements"
+    },
+    {
+     "ar": "لأنه لا يقاس بالنقد",
+     "en": "Because it is not cash-based"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "EBITDA مقياس تشغيلي مفيد لكنه ليس تدفقًا نقديًا ولا يعكس تكلفة الأصول والتمويل، فلا يُستخدم وحده لتقييم القدرة على السداد.",
+    "en": "EBITDA is a useful operating measure but is neither cash flow nor a reflection of asset and financing costs, so it cannot stand alone for debt service."
+   },
+   "x": [
+    {
+     "ar": "الضرائب مستبعدة منه.",
+     "en": "Taxes are excluded."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "يُحسب من قائمة الدخل.",
+     "en": "It comes from the income statement."
+    },
+    {
+     "ar": "ليس تدفقًا نقديًا بحكم التعريف.",
+     "en": "It is not cash flow by definition."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما معنى «جودة الأرباح» في التحليل؟",
+    "en": "What does earnings quality mean in analysis?"
+   },
+   "o": [
+    {
+     "ar": "حجم الربح",
+     "en": "The size of profit"
+    },
+    {
+     "ar": "مدى استدامة الأرباح واستنادها إلى عمليات متكررة وتدفق نقدي متسق",
+     "en": "The sustainability of profit and its grounding in recurring operations and consistent cash flow"
+    },
+    {
+     "ar": "عدد البنود المحاسبية",
+     "en": "The number of accounting items"
+    },
+    {
+     "ar": "نسبة الضريبة",
+     "en": "The tax rate"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "جودة الأرباح تخص مصدرها واستمراريتها ومطابقتها للنقد، فربح كبير من بند غير متكرر أو بلا نقد قد يكون منخفض الجودة.",
+    "en": "Earnings quality concerns source, sustainability and cash correspondence; a large profit from a one-off or without cash may be low quality."
+   },
+   "x": [
+    {
+     "ar": "الحجم ليس جودة.",
+     "en": "Size is not quality."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد البنود ليس معيارًا.",
+     "en": "Item count is not a test."
+    },
+    {
+     "ar": "نسبة الضريبة مؤشر ضيق.",
+     "en": "The tax rate is a narrow indicator."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الفرق بين الربح المحاسبي والتدفق النقدي التشغيلي؟",
+    "en": "How does accounting profit differ from operating cash flow?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الربح يشمل استحقاقات وتقديرات غير نقدية، والتدفق يعكس النقد الفعلي من العمليات",
+     "en": "Profit includes accruals and non-cash estimates, while cash flow reflects actual cash from operations"
+    },
+    {
+     "ar": "التدفق يشمل التمويل",
+     "en": "Cash flow includes financing"
+    },
+    {
+     "ar": "الربح يقاس بالنقد فقط",
+     "en": "Profit is measured only in cash"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفارق هو أساس تحليل الجودة: ربح بلا تدفق نقدي قد يعني مدينين متضخمين أو بنودًا غير نقدية كبيرة.",
+    "en": "The gap is the core of quality analysis: profit without cash flow may signal inflated receivables or large non-cash items."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التشغيلي يستبعد التمويل.",
+     "en": "Operating excludes financing."
+    },
+    {
+     "ar": "الربح على أساس الاستحقاق.",
+     "en": "Profit is accrual-based."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "كيف يُحسب التدفق النقدي الحر (free cash flow) تقريبًا؟",
+    "en": "How is free cash flow approximated?"
+   },
+   "o": [
+    {
+     "ar": "صافي الدخل + المبيعات",
+     "en": "Net income plus sales"
+    },
+    {
+     "ar": "التدفق النقدي التشغيلي ناقص النفقات الرأسمالية",
+     "en": "Operating cash flow less capital expenditures"
+    },
+    {
+     "ar": "الأصول ناقص الالتزامات",
+     "en": "Assets less liabilities"
+    },
+    {
+     "ar": "الإيراد ناقص المصروف",
+     "en": "Revenue less expense"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التدفق الحر هو ما يتبقى بعد تمويل رأس المال العامل والاستثمار الرأسمالي، وهو المتاح للسداد والتوزيع.",
+    "en": "Free cash flow is what remains after funding working capital and capital investment, available for debt service and distributions."
+   },
+   "x": [
+    {
+     "ar": "جمع المبيعات لا معنى له.",
+     "en": "Adding sales is meaningless."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأصول ناقص الالتزامات صافي أصول.",
+     "en": "Assets less liabilities is net assets."
+    },
+    {
+     "ar": "الإيراد ناقص المصروف ربح.",
+     "en": "Revenue less expense is profit."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الذي يفسر انخفاض دوران المخزون؟",
+    "en": "What explains a lower inventory turnover?"
+   },
+   "o": [
+    {
+     "ar": "زيادة المبيعات",
+     "en": "Higher sales"
+    },
+    {
+     "ar": "تكدس مخزون بطيء الحركة أو ضعف الطلب أو تحوط مفرط بالشراء",
+     "en": "Slow-moving stock build-up, weak demand or overbuying"
+    },
+    {
+     "ar": "انخفاض تكلفة المبيعات",
+     "en": "Lower cost of sales"
+    },
+    {
+     "ar": "زيادة النقد",
+     "en": "Higher cash"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدوران يقيس سرعة بيع المخزون، وانخفاضه يعني رأس مال محتجزًا ومخاطر تقادم وتقييم بالزيادة.",
+    "en": "Turnover measures how fast stock sells; a decline means capital tied up and risk of obsolescence and overstatement."
+   },
+   "x": [
+    {
+     "ar": "زيادة المبيعات ترفع الدوران.",
+     "en": "Higher sales raise turnover."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "انخفاض التكلفة يرفع الدوران.",
+     "en": "Lower cost raises turnover."
+    },
+    {
+     "ar": "النقد لا يؤثر مباشرة.",
+     "en": "Cash does not drive it."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "لماذا تُقارن النسب بمعايير القطاع؟",
+    "en": "Why compare ratios with industry benchmarks?"
+   },
+   "o": [
+    {
+     "ar": "لأن الأرقام المطلقة كافية",
+     "en": "Because absolute figures suffice"
+    },
+    {
+     "ar": "لأن طبيعة النشاط تحدد المستويات الطبيعية، فالمقارنة تعطي معنى للرقم",
+     "en": "Because business nature sets normal levels, so comparison gives the number meaning"
+    },
+    {
+     "ar": "لأن القطاع يحدد الأسعار",
+     "en": "Because the industry sets prices"
+    },
+    {
+     "ar": "لأن النسب متطابقة",
+     "en": "Because ratios are identical"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نسبة 1.2 قد تكون قوية في قطاع وضعيفة في آخر، فالمعيار القطاعي هو ما يحول الرقم إلى حكم.",
+    "en": "A 1.2 ratio may be strong in one sector and weak in another; the benchmark turns the number into a judgment."
+   },
+   "x": [
+    {
+     "ar": "الأرقام المطلقة لا تكفي.",
+     "en": "Absolute figures are insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأسعار تخص السوق.",
+     "en": "Prices are market-driven."
+    },
+    {
+     "ar": "النسب تختلف بين القطاعات.",
+     "en": "Ratios differ across sectors."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما أثر إعادة شراء الأسهم على ربحية السهم عند ثبات الأرباح؟",
+    "en": "What is the effect of a buyback on EPS with unchanged earnings?"
+   },
+   "o": [
+    {
+     "ar": "تنخفض",
+     "en": "It falls"
+    },
+    {
+     "ar": "ترتفع لأن الأرباح تُقسم على عدد أسهم أقل",
+     "en": "It rises because earnings are spread over fewer shares"
+    },
+    {
+     "ar": "لا تتغير",
+     "en": "It is unchanged"
+    },
+    {
+     "ar": "تصبح سالبة",
+     "en": "It turns negative"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشراء يخفض عدد الأسهم القائمة، فيرتفع نصيب السهم من الربح حسابيًا دون تحسن تشغيلي بالضرورة.",
+    "en": "The buyback reduces shares outstanding, raising per-share earnings arithmetically without necessarily improving operations."
+   },
+   "x": [
+    {
+     "ar": "الاتجاه معاكس.",
+     "en": "The direction is reversed."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التغير حسابي.",
+     "en": "The change is arithmetic."
+    },
+    {
+     "ar": "السالبة نادرة.",
+     "en": "Negative is rare."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الذي يوضحه تحليل هامش المساهمة (contribution margin)؟",
+    "en": "What does contribution margin analysis show?"
+   },
+   "o": [
+    {
+     "ar": "الربح الصافي النهائي",
+     "en": "Final net profit"
+    },
+    {
+     "ar": "ما يتبقى من الإيراد بعد التكاليف المتغيرة لتغطية التكاليف الثابتة",
+     "en": "What remains from revenue after variable costs to cover fixed costs"
+    },
+    {
+     "ar": "السيولة",
+     "en": "Liquidity"
+    },
+    {
+     "ar": "الرفع المالي",
+     "en": "Leverage"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "هامش المساهمة يفصل التكاليف المتغيرة عن الثابتة، فيحدد نقطة التعادل وأثر تغير الحجم على الربح.",
+    "en": "Contribution margin separates variable from fixed costs, defining breakeven and how volume changes affect profit."
+   },
+   "x": [
+    {
+     "ar": "الربح النهائي بعد الثابتة.",
+     "en": "Net profit comes after fixed costs."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السيولة مؤشر آخر.",
+     "en": "Liquidity is separate."
+    },
+    {
+     "ar": "الرفع مؤشر آخر.",
+     "en": "Leverage is separate."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "تكاليف ثابتة 200,000 وهامش مساهمة 40% من المبيعات. ما مبيعات التعادل؟",
+    "en": "Fixed costs 200,000 and a 40% contribution margin. What are breakeven sales?"
+   },
+   "o": [
+    {
+     "ar": "400,000",
+     "en": "400,000"
+    },
+    {
+     "ar": "500,000",
+     "en": "500,000"
+    },
+    {
+     "ar": "80,000",
+     "en": "80,000"
+    },
+    {
+     "ar": "250,000",
+     "en": "250,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مبيعات التعادل = 200,000 ÷ 40% = 500,000، وعندها يغطي هامش المساهمة التكاليف الثابتة بالكامل.",
+    "en": "Breakeven sales = 200,000 ÷ 40% = 500,000, where contribution exactly covers fixed costs."
+   },
+   "x": [
+    {
+     "ar": "400,000 يستخدم 50% خطأً.",
+     "en": "400,000 assumes 50%."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "80,000 ضرب لا قسمة.",
+     "en": "80,000 multiplies instead of dividing."
+    },
+    {
+     "ar": "250,000 لا يتسق مع الحساب.",
+     "en": "250,000 does not follow."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الذي يخفيه متوسط النسب عند تحليل شركة متعددة القطاعات؟",
+    "en": "What can averages hide in a multi-segment company?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "اختلاف الأداء بين القطاعات، فقد يغطي قطاع قوي ضعف قطاع آخر",
+     "en": "Differences in segment performance, where a strong segment masks a weak one"
+    },
+    {
+     "ar": "الضرائب فقط",
+     "en": "Only taxes"
+    },
+    {
+     "ar": "عدد الموظفين",
+     "en": "Employee count"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المتوسط يخفي التباين، فيجب تحليل القطاعات منفصلة لأن لكل قطاع اقتصاديات ومخاطر مختلفة.",
+    "en": "Averages conceal dispersion, so segments must be analyzed separately since each has distinct economics and risk."
+   },
+   "x": [
+    {
+     "ar": "الإخفاء وارد.",
+     "en": "Concealment is real."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضرائب جزء صغير.",
+     "en": "Taxes are a small part."
+    },
+    {
+     "ar": "الموظفون ليسوا محور التحليل.",
+     "en": "Headcount is not the focus."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما معنى أن تكون القيمة الدفترية للسهم أعلى من قيمته السوقية؟",
+    "en": "What does book value per share above market value suggest?"
+   },
+   "o": [
+    {
+     "ar": "أن السوق يبالغ في التقييم دائمًا",
+     "en": "The market always overvalues"
+    },
+    {
+     "ar": "أن السوق يسعّر الأصول بأقل من قيمتها الدفترية أو يتوقع ضعف الأرباح المستقبلية",
+     "en": "The market prices assets below book or expects weaker future earnings"
+    },
+    {
+     "ar": "أن الشركة معفاة من الضريبة",
+     "en": "The company is tax exempt"
+    },
+    {
+     "ar": "أن السيولة عالية",
+     "en": "Liquidity is high"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة السوقية تعكس توقعات السوق، وانخفاضها عن الدفترية قد يعني أصولًا مبالغًا فيها أو توقعات أرباح ضعيفة.",
+    "en": "Market value reflects expectations; falling below book may indicate overstated assets or weak earnings prospects."
+   },
+   "x": [
+    {
+     "ar": "المبالغة ليست القاعدة.",
+     "en": "Overvaluation is not the rule."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإعفاء غير ذي صلة.",
+     "en": "Tax exemption is irrelevant."
+    },
+    {
+     "ar": "السيولة مؤشر منفصل.",
+     "en": "Liquidity is separate."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "ما الذي يجعل مقارنة النسب بين شركتين غير سليمة؟",
+    "en": "What makes ratio comparison between two companies invalid?"
+   },
+   "o": [
+    {
+     "ar": "اختلاف حجم الشركتين فقط",
+     "en": "Different size only"
+    },
+    {
+     "ar": "اختلاف السياسات المحاسبية أو نهاية السنة أو طبيعة النشاط أو المعالجات الاختيارية",
+     "en": "Different accounting policies, year ends, business nature or elective treatments"
+    },
+    {
+     "ar": "اختلاف عدد المساهمين",
+     "en": "Different shareholder counts"
+    },
+    {
+     "ar": "اختلاف مكان المقر",
+     "en": "Different headquarters"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النسب تفقد معناها إذا اختلف أساس القياس، فيجب تعديل الأرقام أو قراءة السياسات قبل المقارنة.",
+    "en": "Ratios lose meaning when the measurement basis differs, so figures are adjusted or policies read before comparing."
+   },
+   "x": [
+    {
+     "ar": "الحجم يُعالج بالنسب.",
+     "en": "Size is handled by ratios."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد المساهمين غير ذي صلة.",
+     "en": "Shareholder count is irrelevant."
+    },
+    {
+     "ar": "المقر غير ذي صلة.",
+     "en": "Headquarters is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-01",
+   "d": {
+    "ar": "تحليل القوائم المالية ومؤشرات الأداء",
+    "en": "Financial statement analysis and performance measures"
+   },
+   "q": {
+    "ar": "أي مما يلي يزيد خطر سوء تفسير النسب المالية؟",
+    "en": "Which increases the risk of misinterpreting ratios?"
+   },
+   "o": [
+    {
+     "ar": "استخدام متوسطات سنوية",
+     "en": "Using annual averages"
+    },
+    {
+     "ar": "الاعتماد على نهاية سنة واحدة مع موسمية قوية أو أرصدة استثنائية",
+     "en": "Relying on a single year-end with strong seasonality or unusual balances"
+    },
+    {
+     "ar": "مقارنة عدة سنوات",
+     "en": "Comparing several years"
+    },
+    {
+     "ar": "قراءة الإفصاحات",
+     "en": "Reading disclosures"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "رصيد نهاية السنة قد لا يمثل الوضع المعتاد، فالموسمية أو حدث استثنائي يشوه النسبة ويضلل المقارنة.",
+    "en": "A year-end balance may not reflect the normal position; seasonality or a one-off event distorts the ratio and misleads comparison."
+   },
+   "x": [
+    {
+     "ar": "المتوسطات تحسن الدقة.",
+     "en": "Averages improve accuracy."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدة سنوات أفضل.",
+     "en": "Multiple years are better."
+    },
+    {
+     "ar": "الإفصاحات توضح.",
+     "en": "Disclosures clarify."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
