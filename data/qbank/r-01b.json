@@ -1,0 +1,567 @@
+{
+ "topic": "r-01",
+ "questions": [
+  {
+   "p": 3,
+   "s": "r-01",
+   "d": {
+    "ar": "أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة",
+    "en": "Tax practice ethics and representing clients before the tax authority"
+   },
+   "q": {
+    "ar": "ما المطلوب من الممارس قبل التوقيع على إقرار ضريبي؟",
+    "en": "What must a practitioner do before signing a tax return?"
+   },
+   "o": [
+    {
+     "ar": "التأكد من أن المعلومات معقولة وأن هناك أساسًا معقولًا للمواقف",
+     "en": "Confirm the information is reasonable and positions have a reasonable basis"
+    },
+    {
+     "ar": "توقيع الإقرار دون مراجعة",
+     "en": "Sign without review"
+    },
+    {
+     "ar": "الاعتماد على تقديرات العميل دون سؤال",
+     "en": "Rely on client estimates without inquiry"
+    },
+    {
+     "ar": "تفويض التوقيع للعميل",
+     "en": "Delegate signing to the client"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الممارس يتحمل مسؤولية العناية الواجبة، فلا يوقّع على إقرار يحتوي موقفًا بلا أساس معقول أو معلومات غير مدعومة.",
+    "en": "A practitioner owes due diligence, so signing a return with unsupported positions or unverified information is not permissible."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوقيع دون مراجعة يخالف العناية.",
+     "en": "Signing without review breaches diligence."
+    },
+    {
+     "ar": "الاعتماد الأعمى يخالف المسؤولية.",
+     "en": "Blind reliance breaches responsibility."
+    },
+    {
+     "ar": "التوقيع واجب شخصي.",
+     "en": "Signing is personal."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-01",
+   "d": {
+    "ar": "أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة",
+    "en": "Tax practice ethics and representing clients before the tax authority"
+   },
+   "q": {
+    "ar": "كيف تُعالج حالة تعارض المصالح بين عميلين في نفس الممارسة؟",
+    "en": "How is a conflict of interest between two clients handled?"
+   },
+   "o": [
+    {
+     "ar": "يُستمر بلا إفصاح",
+     "en": "Proceed without disclosure"
+    },
+    {
+     "ar": "إفصاح مكتوب وموافقة الطرفين أو الانسحاب",
+     "en": "Written disclosure and consent of both parties, or withdrawal"
+    },
+    {
+     "ar": "يُختار العميل الأكبر",
+     "en": "Choose the larger client"
+    },
+    {
+     "ar": "يُحال الأمر للمصلحة",
+     "en": "Refer to the tax authority"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعارض لا يمنع الخدمة تلقائيًا، لكنه يمنعها دون إفصاح وموافقة مكتوبة من الأطراف المعنية.",
+    "en": "A conflict does not automatically bar service, but it bars service without written disclosure and the parties’ consent."
+   },
+   "x": [
+    {
+     "ar": "الاستمرار بلا إفصاح يخالف الأمانة.",
+     "en": "Proceeding without disclosure breaches integrity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حجم العميل ليس معيارًا.",
+     "en": "Client size is not the test."
+    },
+    {
+     "ar": "الإحالة للمصلحة غير مطلوبة.",
+     "en": "Referral to the authority is not required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-01",
+   "d": {
+    "ar": "أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة",
+    "en": "Tax practice ethics and representing clients before the tax authority"
+   },
+   "q": {
+    "ar": "ما حدود السرية المهنية عند طلب المصلحة لمستندات العميل؟",
+    "en": "What are the limits of confidentiality when the authority requests client documents?"
+   },
+   "o": [
+    {
+     "ar": "السرية مطلقة",
+     "en": "Confidentiality is absolute"
+    },
+    {
+     "ar": "الإفصاح المطلوب نظامًا مسموح، وما زاد عليه يحتاج تفويضًا من العميل",
+     "en": "Disclosure required by law is permitted; anything beyond needs client authorization"
+    },
+    {
+     "ar": "يُفصح عن كل شيء دائمًا",
+     "en": "Always disclose everything"
+    },
+    {
+     "ar": "يُرفض كل طلب",
+     "en": "Refuse every request"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السرية تحمي العميل، لكنها لا تعصمه من الإفصاح الذي يفرضه النظام، والتوسع فيه يحتاج تفويضًا.",
+    "en": "Confidentiality protects the client but does not override disclosure compelled by law; wider disclosure needs authorization."
+   },
+   "x": [
+    {
+     "ar": "المطلق يخالف النظام.",
+     "en": "Absolute privilege ignores the law."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح الكامل يخالف السرية.",
+     "en": "Full disclosure breaches confidentiality."
+    },
+    {
+     "ar": "الرفض الكامل يخالف النظام.",
+     "en": "Blanket refusal ignores the law."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-01",
+   "d": {
+    "ar": "أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة",
+    "en": "Tax practice ethics and representing clients before the tax authority"
+   },
+   "q": {
+    "ar": "ما معالجة الخطأ في إقرار سابق اكتشفه الممارس؟",
+    "en": "How is an error found in a previously filed return handled?"
+   },
+   "o": [
+    {
+     "ar": "يُترك دون إبلاغ",
+     "en": "Leave it unreported"
+    },
+    {
+     "ar": "إبلاغ العميل فورًا ومناقشة التصحيح المطلوب",
+     "en": "Promptly inform the client and discuss the needed correction"
+    },
+    {
+     "ar": "التصحيح دون إبلاغ العميل",
+     "en": "Correct it without telling the client"
+    },
+    {
+     "ar": "إبلاغ المصلحة مباشرة دون العميل",
+     "en": "Notify the authority directly without the client"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الممارس يُبلغ العميل بالخطأ ليقرر التصحيح، ولا يتصرف مع المصلحة نيابة عنه دون تفويض.",
+    "en": "The practitioner informs the client so correction can be decided, and does not deal with the authority on the client’s behalf without authorization."
+   },
+   "x": [
+    {
+     "ar": "الكتمان يخالف الأمانة.",
+     "en": "Concealment breaches integrity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التصحيح السري يتجاوز قرار العميل.",
+     "en": "Silent correction overrides the client’s decision."
+    },
+    {
+     "ar": "الإبلاغ المباشر يتجاوز التفويض.",
+     "en": "Direct notification exceeds authorization."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-01",
+   "d": {
+    "ar": "أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة",
+    "en": "Tax practice ethics and representing clients before the tax authority"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الأجر المشروط بنتيجة الإقرار مشكلة؟",
+    "en": "What makes a contingent fee based on a return position problematic?"
+   },
+   "o": [
+    {
+     "ar": "يخلق حافزًا لتقديم مواقف عدوانية",
+     "en": "It creates an incentive for aggressive positions"
+    },
+    {
+     "ar": "يزيد تكلفة العميل",
+     "en": "It raises the client’s cost"
+    },
+    {
+     "ar": "يخفض عدد الساعات",
+     "en": "It reduces hours"
+    },
+    {
+     "ar": "لا مشكلة فيه",
+     "en": "There is no issue"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الأجر المرتبط بالنتيجة في مواقف الإقرار يشجع على المخاطرة بمواقف ضعيفة، ولذلك يقيّده النظام.",
+    "en": "Result-based fees on return positions encourage aggressive risk-taking, which is why the rules restrict them."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التكلفة ليست المشكلة الجوهرية.",
+     "en": "Cost is not the core issue."
+    },
+    {
+     "ar": "الساعات ليست المشكلة.",
+     "en": "Hours are not the issue."
+    },
+    {
+     "ar": "لا مشكلة فيه خطأ.",
+     "en": "No-issue is wrong."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-01",
+   "d": {
+    "ar": "أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة",
+    "en": "Tax practice ethics and representing clients before the tax authority"
+   },
+   "q": {
+    "ar": "ما المطلوب عند تقديم مذكرة أو رأي مكتوب للعميل؟",
+    "en": "What is required when giving written advice to a client?"
+   },
+   "o": [
+    {
+     "ar": "الاعتماد على معلومات غير مؤكدة دون تنبيه",
+     "en": "Rely on unverified information without warning"
+    },
+    {
+     "ar": "الاعتماد على وقائع ومعلومات معقولة مع بيان الافتراضات والقيود",
+     "en": "Rely on reasonable facts and information, stating assumptions and limits"
+    },
+    {
+     "ar": "الاكتفاء بالرأي الشفهي",
+     "en": "Give only oral advice"
+    },
+    {
+     "ar": "تضمين ضمان بالنتيجة",
+     "en": "Guarantee the outcome"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الرأي المكتوب يجب أن يبني على وقائع معقولة ويبيّن الافتراضات والقيود، ولا يجوز ضمان نتيجة ضريبية.",
+    "en": "Written advice must rest on reasonable facts, state assumptions and limits, and cannot guarantee a tax outcome."
+   },
+   "x": [
+    {
+     "ar": "الوقائع غير المؤكدة دون تنبيه خطأ.",
+     "en": "Unverified facts without warning are wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشفهي وحده غير كافٍ للرأي المكتوب.",
+     "en": "Oral only does not satisfy written advice."
+    },
+    {
+     "ar": "الضمان بالنتيجة ممنوع.",
+     "en": "Guaranteeing the outcome is barred."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-01",
+   "d": {
+    "ar": "أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة",
+    "en": "Tax practice ethics and representing clients before the tax authority"
+   },
+   "q": {
+    "ar": "ما موقف الممارس عند طلب العميل خصمًا يعلم أنه غير مؤيد؟",
+    "en": "What is the practitioner’s position when a client asks for a deduction known to be unsupported?"
+   },
+   "o": [
+    {
+     "ar": "التنفيذ لأنه قرار العميل",
+     "en": "Implement it as the client’s decision"
+    },
+    {
+     "ar": "الرفض وشرح الأساس النظامي وبدائل صحيحة إن وجدت",
+     "en": "Refuse, explain the legal basis and offer valid alternatives if any"
+    },
+    {
+     "ar": "التنفيذ مع تحذير شفهي",
+     "en": "Implement with an oral warning"
+    },
+    {
+     "ar": "الانسحاب بلا تفسير",
+     "en": "Withdraw without explanation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الممارس لا يقدم موقفًا يعلم أنه غير مؤيد، ويشرح السبب ويقترح بدائل مشروعة.",
+    "en": "A practitioner does not advance a position known to be unsupported, and explains why while offering legitimate alternatives."
+   },
+   "x": [
+    {
+     "ar": "قرار العميل لا يبرر المخالفة.",
+     "en": "Client choice does not justify noncompliance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التحذير الشفهي لا يكفي.",
+     "en": "An oral warning is insufficient."
+    },
+    {
+     "ar": "الانسحاب الصامت أقل من المطلوب.",
+     "en": "Silent withdrawal falls short."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-01",
+   "ex": true,
+   "d": {
+    "ar": "أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة",
+    "en": "Tax practice ethics and representing clients before the tax authority"
+   },
+   "q": {
+    "ar": "عميل طلب خصم ١٠٠,٠٠٠ دون مستند، ووعد الممارس بأجر إضافي ٢٠٪ من الوفر الضريبي إن نجح. الوفر الضريبي بمعدل ٢٠٪. ما القرار الصحيح؟",
+    "en": "A client asks for a 100,000 deduction with no support and offers an extra fee of 20% of the tax saved if it succeeds, with a 20% tax rate. What is the correct course?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذ الخصم وقبول الأجر",
+     "en": "Take the deduction and accept the fee"
+    },
+    {
+     "ar": "رفض الخصم ورفض الأجر المشروط، وشرح البدائل النظامية",
+     "en": "Refuse the deduction and the contingent fee, and explain legitimate alternatives"
+    },
+    {
+     "ar": "تنفيذ الخصم مع رفض الأجر",
+     "en": "Take the deduction but refuse the fee"
+    },
+    {
+     "ar": "رفض الأجر فقط وقبول الخصم",
+     "en": "Refuse only the fee and accept the deduction"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم غير المؤيد ممنوع، والأجر المشروط بموقف الإقرار مقيّد؛ فالقرار الصحيح رفض الاثنين معًا وشرح البدائل، والوفر المقترح ٢٠,٠٠٠ (١٠٠,٠٠٠ × ٢٠٪) لا يبرر المخالفة.",
+    "en": "An unsupported deduction is barred and contingent fees on return positions are restricted, so both are refused while legitimate alternatives are explained; the proposed 20,000 saving (100,000 × 20%) does not justify noncompliance."
+   },
+   "x": [
+    {
+     "ar": "التنفيذ وقبول الأجر يخالف القواعد مرتين.",
+     "en": "Taking both breaches the rules twice."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصم مع رفض الأجر يظل مخالفًا.",
+     "en": "Deduction with no fee is still noncompliant."
+    },
+    {
+     "ar": "رفض الأجر وحده لا يكفي.",
+     "en": "Refusing only the fee is not enough."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-01",
+   "ex": true,
+   "d": {
+    "ar": "أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة",
+    "en": "Tax practice ethics and representing clients before the tax authority"
+   },
+   "q": {
+    "ar": "ممارس يقدم خدمات لشركتين متنافستين في نفس القطاع، وطلب كل منهما استخدام بيانات تكلفة سرية للأخرى في تحليل الضريبة. ما الإجراء الصحيح؟",
+    "en": "A practitioner serves two competing companies in the same sector, and each asks to use the other’s confidential cost data in the tax analysis. What is the correct action?"
+   },
+   "o": [
+    {
+     "ar": "استخدام البيانات لأنها تفيد التحليل",
+     "en": "Use the data as it improves the analysis"
+    },
+    {
+     "ar": "الرفض، وعدم استخدام بيانات طرف لصالح الآخر، والإفصاح عن التعارض وطلب الموافقة أو الانسحاب",
+     "en": "Refuse, keep each party’s data from the other, disclose the conflict and obtain consent or withdraw"
+    },
+    {
+     "ar": "استخدام البيانات دون تسمية المصدر",
+     "en": "Use the data without naming the source"
+    },
+    {
+     "ar": "إبلاغ كل عميل ببيانات الآخر",
+     "en": "Tell each client the other’s data"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السرية تمنع استخدام بيانات عميل لصالح آخر ولو دون تسمية، والتعارض الجوهري يوجب الإفصاح والموافقة أو الانسحاب.",
+    "en": "Confidentiality bars using one client’s data for another even unnamed, and a material conflict requires disclosure and consent or withdrawal."
+   },
+   "x": [
+    {
+     "ar": "الاستخدام يخالف السرية.",
+     "en": "Use breaches confidentiality."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إخفاء المصدر لا يبيح الاستخدام.",
+     "en": "Hiding the source does not permit use."
+    },
+    {
+     "ar": "الإبلاغ المتبادل يخالف السرية.",
+     "en": "Mutual disclosure breaches confidentiality."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-01",
+   "d": {
+    "ar": "أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة",
+    "en": "Tax practice ethics and representing clients before the tax authority"
+   },
+   "q": {
+    "ar": "ما مضمون تفويض التمثيل أمام المصلحة؟",
+    "en": "What does a power of attorney for representation cover?"
+   },
+   "o": [
+    {
+     "ar": "كل شؤون العميل المالية",
+     "en": "All of the client’s financial affairs"
+    },
+    {
+     "ar": "الحدود المذكورة في التفويض فقط: الإقرارات أو السنوات أو الإجراءات المحددة",
+     "en": "Only the limits stated: specified returns, years or acts"
+    },
+    {
+     "ar": "التوقيع على الإقرارات دائمًا",
+     "en": "Always signing returns"
+    },
+    {
+     "ar": "إلزام العميل بأي تسوية",
+     "en": "Binding the client to any settlement"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التفويض محدود بما ينص عليه، ولا يمتد لتوقيع الإقرارات أو قبول التسويات إلا بنص صريح.",
+    "en": "Authority is limited to what the document states and does not extend to signing returns or accepting settlements without express terms."
+   },
+   "x": [
+    {
+     "ar": "التفويض الشامل غير صحيح.",
+     "en": "Blanket authority is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوقيع يحتاج نصًا صريحًا.",
+     "en": "Signing needs express terms."
+    },
+    {
+     "ar": "إلزام العميل بالتسوية يتجاوز التفويض.",
+     "en": "Binding settlements exceeds authority."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}

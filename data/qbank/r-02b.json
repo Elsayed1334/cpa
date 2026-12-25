@@ -1,0 +1,567 @@
+{
+ "topic": "r-02",
+ "questions": [
+  {
+   "p": 3,
+   "s": "r-02",
+   "d": {
+    "ar": "العقود والوكالة والمسؤولية",
+    "en": "Contracts, agency and liability"
+   },
+   "q": {
+    "ar": "ما الذي يجعل العرض قابلًا للقبول؟",
+    "en": "What makes an offer capable of acceptance?"
+   },
+   "o": [
+    {
+     "ar": "أن يكون واضحًا ومحددًا وينقل نية الالتزام",
+     "en": "It is definite and communicates an intent to be bound"
+    },
+    {
+     "ar": "أن يكون مكتوبًا دائمًا",
+     "en": "It is always in writing"
+    },
+    {
+     "ar": "أن يوافق عليه طرف ثالث",
+     "en": "A third party approves it"
+    },
+    {
+     "ar": "أن يُسجل رسميًا",
+     "en": "It is officially registered"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "العرض يلزم أن يكون محددًا بما يكفي وينقل نية الالتزام، والكتابة شرط إثبات في حالات معينة لا شرط تكوين دائم.",
+    "en": "An offer must be sufficiently definite and show intent to be bound; writing is an evidentiary requirement in some cases rather than a universal element."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الكتابة ليست شرطًا دائمًا.",
+     "en": "Writing is not always required."
+    },
+    {
+     "ar": "موافقة طرف ثالث غير مطلوبة.",
+     "en": "Third-party approval is not required."
+    },
+    {
+     "ar": "التسجيل غير مطلوب للتكوين.",
+     "en": "Registration is not needed to form a contract."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-02",
+   "d": {
+    "ar": "العقود والوكالة والمسؤولية",
+    "en": "Contracts, agency and liability"
+   },
+   "q": {
+    "ar": "ما أثر القبول المعدل للعرض في قانون البيع؟",
+    "en": "What is the effect of a qualified acceptance under sales law?"
+   },
+   "o": [
+    {
+     "ar": "قبول ملزم",
+     "en": "A binding acceptance"
+    },
+    {
+     "ar": "عرض مضاد يعيد التفاوض",
+     "en": "A counteroffer that restarts negotiation"
+    },
+    {
+     "ar": "بطلان مطلق",
+     "en": "Absolute nullity"
+    },
+    {
+     "ar": "تنفيذ إجباري",
+     "en": "Specific performance"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القبول المشروط أو المعدل يعمل كعرض مضاد يقبل أو يرفض، ولا ينشئ عقدًا بذاته.",
+    "en": "A conditional or qualified acceptance operates as a counteroffer to be accepted or rejected and creates no contract by itself."
+   },
+   "x": [
+    {
+     "ar": "الملزمية غير متحققة.",
+     "en": "Binding effect is absent."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "البطلان المطلق مبالغة.",
+     "en": "Absolute nullity overstates."
+    },
+    {
+     "ar": "التنفيذ الإجباري جزاء لا تكوين.",
+     "en": "Specific performance is a remedy, not formation."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-02",
+   "d": {
+    "ar": "العقود والوكالة والمسؤولية",
+    "en": "Contracts, agency and liability"
+   },
+   "q": {
+    "ar": "ما شرط سريان شرط منع التقادم (Statute of Frauds) على بيع البضائع؟",
+    "en": "When does the writing requirement apply to a sale of goods?"
+   },
+   "o": [
+    {
+     "ar": "كل بيوع البضائع",
+     "en": "Every sale of goods"
+    },
+    {
+     "ar": "عند تجاوز قيمة معينة يحددها القانون، مع استثناءات للبضائع المخصصة والمقبول بها",
+     "en": "Above a statutory value threshold, with exceptions for specially manufactured or accepted goods"
+    },
+    {
+     "ar": "عند البيع الدولي فقط",
+     "en": "Only international sales"
+    },
+    {
+     "ar": "عند الشراء الآجل فقط",
+     "en": "Only credit purchases"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "شرط الكتابة يخص البيوع التي تتجاوز حدًا قانونيًا، وله استثناءات كالبضائع المصنعة خصيصًا أو المسلّمة والمقبولة.",
+    "en": "The writing requirement covers sales above a statutory threshold, with exceptions such as specially manufactured or delivered-and-accepted goods."
+   },
+   "x": [
+    {
+     "ar": "ليس كل بيع.",
+     "en": "Not every sale."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدولي ليس الشرط.",
+     "en": "International is not the test."
+    },
+    {
+     "ar": "الآجل ليس الشرط.",
+     "en": "Credit is not the test."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-02",
+   "d": {
+    "ar": "العقود والوكالة والمسؤولية",
+    "en": "Contracts, agency and liability"
+   },
+   "q": {
+    "ar": "ما الفرق بين الوكالة الفعلية والوكالة الظاهرة؟",
+    "en": "What distinguishes actual authority from apparent authority?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الفعلية تنشأ من الاتفاق، والظاهرة من سلوك الأصل الذي يخلق انطباعًا معقولًا لدى الغير",
+     "en": "Actual authority arises from agreement; apparent authority from the principal’s conduct creating a reasonable impression"
+    },
+    {
+     "ar": "الظاهرة أوسع دائمًا",
+     "en": "Apparent is always broader"
+    },
+    {
+     "ar": "الفعلية تخص الأموال فقط",
+     "en": "Actual applies to money only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الوكالة الفعلية نتاج الاتفاق بين الأصل والوكيل، والظاهرة نتاج سلوك الأصل الذي يجعل الغير يتصرف بثقة معقولة.",
+    "en": "Actual authority flows from the principal-agent agreement, while apparent authority flows from the principal’s conduct that reasonably leads a third party to rely."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is real."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوسع الدائم غير صحيح.",
+     "en": "Always broader is wrong."
+    },
+    {
+     "ar": "الأموال ليست حدًا.",
+     "en": "Money is not the limit."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-02",
+   "d": {
+    "ar": "العقود والوكالة والمسؤولية",
+    "en": "Contracts, agency and liability"
+   },
+   "q": {
+    "ar": "متى يكون الأصل مسؤولًا عن تصرفات الوكيل؟",
+    "en": "When is a principal liable for the agent’s acts?"
+   },
+   "o": [
+    {
+     "ar": "عندما يتصرف الوكيل داخل حدود سلطته أو ضمن السلطة الظاهرة",
+     "en": "When the agent acts within authority or apparent authority"
+    },
+    {
+     "ar": "أبدًا",
+     "en": "Never"
+    },
+    {
+     "ar": "عندما يطلب الوكيل ذلك",
+     "en": "When the agent asks"
+    },
+    {
+     "ar": "عندما تكون الوكالة مكتوبة",
+     "en": "Only when the agency is written"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "مسؤولية الأصل تجاه الغير تقوم على السلطة، فعلية أو ظاهرة، لا على شكل الوكالة أو رغبة الوكيل.",
+    "en": "The principal’s liability to third parties rests on authority, actual or apparent, not on the form of the agency or the agent’s wishes."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النفي المطلق خطأ.",
+     "en": "A blanket denial is wrong."
+    },
+    {
+     "ar": "طلب الوكيل ليس معيارًا.",
+     "en": "The agent’s request is not the test."
+    },
+    {
+     "ar": "الكتابة ليست شرطًا دائمًا.",
+     "en": "Writing is not always required."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-02",
+   "d": {
+    "ar": "العقود والوكالة والمسؤولية",
+    "en": "Contracts, agency and liability"
+   },
+   "q": {
+    "ar": "ما الذي يبرئ المسؤولية في دعوى إهمال مهني؟",
+    "en": "What defeats liability in a professional negligence claim?"
+   },
+   "o": [
+    {
+     "ar": "حسن النية فقط",
+     "en": "Good faith alone"
+    },
+    {
+     "ar": "إثبات العناية الواجبة المعتادة في المهنة أو عدم وجود سبب مباشر للضرر",
+     "en": "Showing the ordinary professional standard of care or the absence of proximate cause"
+    },
+    {
+     "ar": "غياب العقد المكتوب",
+     "en": "The absence of a written contract"
+    },
+    {
+     "ar": "رضا العميل الشفهي",
+     "en": "The client’s oral satisfaction"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المسؤولية المهنية تُقاس بمعيار العناية السائد وبالسبب المباشر، ولا يكفي حسن النية وحده.",
+    "en": "Professional liability turns on the prevailing standard of care and proximate cause; good faith alone is not a defense."
+   },
+   "x": [
+    {
+     "ar": "حسن النية لا يكفي.",
+     "en": "Good faith alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غياب الكتابة لا يبرئ.",
+     "en": "No writing does not excuse."
+    },
+    {
+     "ar": "الرضا الشفهي لا ينفي الإهمال.",
+     "en": "Oral satisfaction does not negate negligence."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-02",
+   "d": {
+    "ar": "العقود والوكالة والمسؤولية",
+    "en": "Contracts, agency and liability"
+   },
+   "q": {
+    "ar": "ما التعويض المعتاد عند إخلال البائع بالتزامه في بيع بضائع؟",
+    "en": "What is the usual remedy when a seller breaches a goods contract?"
+   },
+   "o": [
+    {
+     "ar": "التعويض عن الفرق بين سعر السوق وسعر العقد مع المصروفات التابعة",
+     "en": "Cover: the difference between market price and contract price plus incidental costs"
+    },
+    {
+     "ar": "ضعف قيمة العقد دائمًا",
+     "en": "Always double the contract value"
+    },
+    {
+     "ar": "لا تعويض",
+     "en": "No damages"
+    },
+    {
+     "ar": "إلغاء الشركة",
+     "en": "Dissolution of the company"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "المشتري يحصل على فرق السعر عند الشراء البديل أو الفرق بين سعر السوق وسعر العقد، بما يضعه في موضع التنفيذ.",
+    "en": "The buyer recovers the cover difference or the market-contract price difference, placing it in the position performance would have."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضعف جزاء غير معتاد.",
+     "en": "Doubling is not the standard measure."
+    },
+    {
+     "ar": "نفي التعويض خطأ.",
+     "en": "No damages is wrong."
+    },
+    {
+     "ar": "الإلغاء لا علاقة له.",
+     "en": "Dissolution is unrelated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-02",
+   "ex": true,
+   "d": {
+    "ar": "العقود والوكالة والمسؤولية",
+    "en": "Contracts, agency and liability"
+   },
+   "q": {
+    "ar": "تعاقد وكيل بسلطة فعلية محددة بحد ٥٠,٠٠٠ على شراء بمبلغ ٨٠,٠٠٠ من طرف يعلم بالحد. الأصل رفض التصرف. ما النتيجة؟",
+    "en": "An agent with actual authority capped at 50,000 buys goods for 80,000 from a party aware of the cap. The principal refuses the transaction. What is the outcome?"
+   },
+   "o": [
+    {
+     "ar": "الأصل ملزم بالكامل",
+     "en": "The principal is fully bound"
+    },
+    {
+     "ar": "الأصل غير ملزم لأن الوكيل تجاوز سلطته والغير كان عالمًا، والوكيل مسؤول تجاه الغير",
+     "en": "The principal is not bound because the agent exceeded authority and the third party knew; the agent is liable to the third party"
+    },
+    {
+     "ar": "البيع باطل بلا أي مسؤولية",
+     "en": "The sale is void with no liability"
+    },
+    {
+     "ar": "الأصل ملزم بالحد ٥٠,٠٠٠ فقط",
+     "en": "The principal is bound up to 50,000 only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "علم الغير بتجاوز السلطة يمنع قيام السلطة الظاهرة، فلا يُلزم الأصل، ويبقى الوكيل مسؤولًا تجاه الغير عن تجاوزه.",
+    "en": "The third party’s knowledge of the excess defeats apparent authority, so the principal is not bound while the agent remains liable for exceeding authority."
+   },
+   "x": [
+    {
+     "ar": "الإلزام الكامل يتجاهل تجاوز السلطة.",
+     "en": "Full binding ignores the excess."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "البطلان بلا مسؤولية يتجاهل مسؤولية الوكيل.",
+     "en": "Void with no liability ignores the agent’s exposure."
+    },
+    {
+     "ar": "الإلزام الجزئي لا أساس له.",
+     "en": "Partial binding has no basis."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-02",
+   "ex": true,
+   "d": {
+    "ar": "العقود والوكالة والمسؤولية",
+    "en": "Contracts, agency and liability"
+   },
+   "q": {
+    "ar": "باع مورد بضاعة بـ١٢٠,٠٠٠ بينما سعر السوق ١٣٥,٠٠٠، فرفض التسليم. اشترى المشتري بديلًا بـ١٤٠,٠٠٠ وأنفق ٥,٠٠٠ مصروفات. ما التعويض؟",
+    "en": "A supplier refuses delivery on a 120,000 contract while market price is 135,000. The buyer covers at 140,000 and spends 5,000 in costs. What are the damages?"
+   },
+   "o": [
+    {
+     "ar": "٢٠,٠٠٠",
+     "en": "20,000"
+    },
+    {
+     "ar": "٢٥,٠٠٠",
+     "en": "25,000"
+    },
+    {
+     "ar": "١٥,٠٠٠",
+     "en": "15,000"
+    },
+    {
+     "ar": "٥,٠٠٠",
+     "en": "5,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التغطية تقاس بفرق الشراء البديل عن سعر العقد: ١٤٠,٠٠٠ − ١٢٠,٠٠٠ = ٢٠,٠٠٠، مضافًا إليها المصروفات ٥,٠٠٠ = ٢٥,٠٠٠.",
+    "en": "Cover damages equal the replacement cost less contract price: 140,000 − 120,000 = 20,000, plus 5,000 costs, totaling 25,000."
+   },
+   "x": [
+    {
+     "ar": "٢٠,٠٠٠ يهمل المصروفات.",
+     "en": "20,000 omits the costs."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١٥,٠٠٠ يستخدم سعر السوق لا التغطية الفعلية.",
+     "en": "15,000 uses market price rather than actual cover."
+    },
+    {
+     "ar": "٥,٠٠٠ يقتصر على المصروفات.",
+     "en": "5,000 counts only the costs."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-02",
+   "d": {
+    "ar": "العقود والوكالة والمسؤولية",
+    "en": "Contracts, agency and liability"
+   },
+   "q": {
+    "ar": "ما مضمون ضمان الصلاحية للغرض المحدد؟",
+    "en": "What does the implied warranty of fitness for a particular purpose cover?"
+   },
+   "o": [
+    {
+     "ar": "أن البائع يعلم الغرض الخاص ويعتمد المشتري على خبرته فيختار البضاعة المناسبة",
+     "en": "The seller knows the buyer’s particular purpose, the buyer relies on the seller’s skill, and suitable goods are supplied"
+    },
+    {
+     "ar": "أن البضاعة جديدة",
+     "en": "The goods are new"
+    },
+    {
+     "ar": "أن السعر عادل",
+     "en": "The price is fair"
+    },
+    {
+     "ar": "أن التغليف جميل",
+     "en": "Packaging is attractive"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الضمان ينشأ حين يعلم البائع الغرض الخاص ويعتمد المشتري على خبرته، فتصبح البضاعة غير المطابقة لذلك الغرض إخلالًا.",
+    "en": "The warranty arises when the seller knows the particular purpose and the buyer relies on the seller’s skill, making goods unfit for that purpose a breach."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الجدة ليست مضمونًا هنا.",
+     "en": "Newness is not this warranty."
+    },
+    {
+     "ar": "عدالة السعر لا علاقة.",
+     "en": "Fair price is unrelated."
+    },
+    {
+     "ar": "التغليف لا علاقة.",
+     "en": "Packaging is unrelated."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
