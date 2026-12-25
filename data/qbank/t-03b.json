@@ -1,0 +1,511 @@
+{
+ "topic": "t-03",
+ "questions": [
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما المعيار الأساسي لاختيار شكل الكيان؟",
+    "en": "What is the primary criterion for choosing an entity form?"
+   },
+   "o": [
+    {
+     "ar": "سهولة الاسم",
+     "en": "Naming ease"
+    },
+    {
+     "ar": "الموازنة بين المسؤولية والضريبة والتكلفة الإدارية وجمع التمويل",
+     "en": "Balancing liability, tax, administrative cost and access to capital"
+    },
+    {
+     "ar": "عدد المؤسسين فقط",
+     "en": "Founder count only"
+    },
+    {
+     "ar": "بلد التأسيس فقط",
+     "en": "Country of formation only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اختيار الكيان يوازن عوامل متعددة، ولا يوجد شكل أفضل دائمًا؛ القرار يتبع أهداف المالكين ومخاطرهم.",
+    "en": "Entity choice balances multiple factors, and no form is universally best; the decision follows owners’ goals and risks."
+   },
+   "x": [
+    {
+     "ar": "الاسم غير ذي صلة.",
+     "en": "Naming is irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد المؤسسين عامل واحد.",
+     "en": "Founder count is one factor."
+    },
+    {
+     "ar": "البلد عامل واحد.",
+     "en": "Jurisdiction is one factor."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما أثر اختيار كيان شفاف على الخسائر التشغيلية الأولى؟",
+    "en": "What is the effect of a pass-through structure on early operating losses?"
+   },
+   "o": [
+    {
+     "ar": "تبقى داخل الكيان",
+     "en": "They stay in the entity"
+    },
+    {
+     "ar": "تنتقل للمالكين وفق قيود الخسارة والمخاطرة",
+     "en": "They pass to owners subject to loss and basis limits"
+    },
+    {
+     "ar": "تُلغى",
+     "en": "They are eliminated"
+    },
+    {
+     "ar": "تصبح رأسمالية دائمًا",
+     "en": "They always become capital"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشفافية تسمح باستخدام الخسائر في إقرار المالك، لكنها مقيدة بحدود الأساس والمخاطرة وقواعد الخسارة.",
+    "en": "Pass-through status lets owners use losses on their returns, limited by basis, at-risk and loss rules."
+   },
+   "x": [
+    {
+     "ar": "البقاء داخل الكيان يخص الشركة المساهمة.",
+     "en": "Retention fits a C corporation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء خطأ.",
+     "en": "Elimination is wrong."
+    },
+    {
+     "ar": "الرأسمالية الدائمة خطأ.",
+     "en": "Always capital is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما معالجة تحويل أصل إلى كيان مقابل حصة ملكية؟",
+    "en": "How is transferring property to an entity for an ownership interest treated?"
+   },
+   "o": [
+    {
+     "ar": "بيع كامل بالربح",
+     "en": "A full sale with gain"
+    },
+    {
+     "ar": "لا يُعترف بالربح عادة إذا كان التحويل مؤهلًا وكان المقابل حصصًا",
+     "en": "Generally no gain when the transfer qualifies and the consideration is an equity interest"
+    },
+    {
+     "ar": "خسارة دائمًا",
+     "en": "Always a loss"
+    },
+    {
+     "ar": "دخل عادي",
+     "en": "Ordinary income"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحويل المؤهل مقابل حصة لا يحقق ربحًا لأن الملكية مستمرة، مع تعديل الأساس بما يفترضه الكيان من التزامات.",
+    "en": "A qualifying contribution for an interest realizes no gain as ownership continues, with basis adjusted for liabilities assumed."
+   },
+   "x": [
+    {
+     "ar": "البيع الكامل يخالف الترحيل.",
+     "en": "Full sale contradicts carryover."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخسارة الدائمة خطأ.",
+     "en": "Always a loss is wrong."
+    },
+    {
+     "ar": "الدخل العادي خطأ.",
+     "en": "Ordinary income is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يرفع خطر إعادة تصنيف الديون إلى حقوق ملكية؟",
+    "en": "What raises the risk of debt being reclassified as equity?"
+   },
+   "o": [
+    {
+     "ar": "وجود سعر فائدة سوقي",
+     "en": "A market interest rate"
+    },
+    {
+     "ar": "نسبة دين عالية مقارنة بالملكية وغياب جدول سداد وشروط تشبه الملكية",
+     "en": "High debt relative to equity, no repayment schedule and equity-like terms"
+    },
+    {
+     "ar": "تاريخ استحقاق محدد",
+     "en": "A fixed maturity"
+    },
+    {
+     "ar": "ضمانات كافية",
+     "en": "Adequate collateral"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الديون التي تفتقر لسمات الدين الحقيقية كالسداد والفائدة والاستحقاق تُعاد تصنيفها ملكية، فيتغير الأثر الضريبي.",
+    "en": "Debt lacking genuine debt features such as repayment, interest and maturity is reclassified as equity, changing the tax effect."
+   },
+   "x": [
+    {
+     "ar": "سعر السوق يدعم وصف الدين.",
+     "en": "A market rate supports debt."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستحقاق يدعم وصف الدين.",
+     "en": "Maturity supports debt."
+    },
+    {
+     "ar": "الضمانات تدعم وصف الدين.",
+     "en": "Collateral supports debt."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما معالجة التبادل المؤهل للأصول في تخطيط المعاملات؟",
+    "en": "How is a qualifying asset exchange handled in transaction planning?"
+   },
+   "o": [
+    {
+     "ar": "اعتراف كامل بالربح",
+     "en": "Full gain recognition"
+    },
+    {
+     "ar": "ترحيل الربح ونقل الأساس مع الاعتراف بقدر النقد المستلم",
+     "en": "Gain deferred with carryover basis, recognizing gain to the extent of boot"
+    },
+    {
+     "ar": "إلغاء المعاملة",
+     "en": "Voiding the transaction"
+    },
+    {
+     "ar": "معالجة كتوزيع أرباح",
+     "en": "Treatment as a dividend"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التبادل المؤهل يسمح بترحيل الأساس والربح، والنقد المستلم يقطع الترحيل بقدره.",
+    "en": "A qualifying exchange allows carryover of basis and gain, with boot cutting off deferral to its extent."
+   },
+   "x": [
+    {
+     "ar": "الاعتراف الكامل يخالف الترحيل.",
+     "en": "Full recognition contradicts deferral."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء خطأ.",
+     "en": "Voiding is wrong."
+    },
+    {
+     "ar": "التوزيع وصف غير صحيح.",
+     "en": "A dividend mischaracterizes it."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه التخطيط قبل البيع بأصول مقسمة إلى مكونات؟",
+    "en": "What does planning an asset sale through component allocation involve?"
+   },
+   "o": [
+    {
+     "ar": "تقسيم تعسفي للسعر",
+     "en": "Arbitrary price splitting"
+    },
+    {
+     "ar": "تخصيص السعر على المكونات بما يعكس قيمتها السوقية لتحقيق المعالجة الضريبية الصحيحة",
+     "en": "Allocating price to components consistent with fair value to obtain correct tax treatment"
+    },
+    {
+     "ar": "إخفاء المكونات",
+     "en": "Hiding components"
+    },
+    {
+     "ar": "بيع المكونات بلا عقد",
+     "en": "Selling components without a contract"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تخصيص السعر يجب أن يستند إلى قيم سوقية مدعومة، وإلا أُعيد تخصيصه من المصلحة وقد يُعاد تصنيف المعاملة.",
+    "en": "Allocation must rest on supported fair values, otherwise the authority may reallocate and recharacterize the transaction."
+   },
+   "x": [
+    {
+     "ar": "التعسف يعرض التخصيص للتعديل.",
+     "en": "Arbitrary splitting invites adjustment."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإخفاء مخالفة.",
+     "en": "Hiding is a violation."
+    },
+    {
+     "ar": "غياب العقد يضعف الإثبات.",
+     "en": "No contract weakens support."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "ما معالجة بيع حصة في شراكة تحتفظ بأصول غير محققة؟",
+    "en": "How is a sale of a partnership interest with unrealized assets treated?"
+   },
+   "o": [
+    {
+     "ar": "ربح رأسمالي فقط دائمًا",
+     "en": "Always purely capital"
+    },
+    {
+     "ar": "قد يُعالج جزء منه كدخل عادي بحسب الأصول غير المحققة كالمخزون",
+     "en": "Part may be ordinary income based on unrealized assets such as inventory"
+    },
+    {
+     "ar": "لا ربح",
+     "en": "No gain"
+    },
+    {
+     "ar": "دخل عادي كامل",
+     "en": "Fully ordinary income"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قواعد الحصة الساخنة تمنع تحويل دخل عادي متراكم في أصول الشراكة إلى ربح رأسمالي ببيع الحصة.",
+    "en": "Hot asset rules prevent converting ordinary income embedded in partnership assets into capital gain by selling the interest."
+   },
+   "x": [
+    {
+     "ar": "الرأسمالي الدائم يتجاهل القواعد.",
+     "en": "Always capital ignores the rules."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "نفي الربح خطأ.",
+     "en": "No gain is wrong."
+    },
+    {
+     "ar": "الدخل العادي الكامل مبالغة.",
+     "en": "Fully ordinary overstates."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "ex": true,
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "مالك يخطط لبيع أصل أساسه ٥٠,٠٠٠ وقيمته السوقية ٢٠٠,٠٠٠. بمعدل ربح رأسمالي ٢٠٪ ومعدل دخل عادي ٣٧٪، ما الوفر من معالجة ٤٠,٠٠٠ كربح رأسمالي بدل عادي؟",
+    "en": "An owner sells an asset with a 50,000 basis for 200,000. At a 20% capital gain rate and a 37% ordinary rate, what is the saving from treating 40,000 as capital rather than ordinary?"
+   },
+   "o": [
+    {
+     "ar": "٦,٨٠٠",
+     "en": "6,800"
+    },
+    {
+     "ar": "١٤,٨٠٠",
+     "en": "14,800"
+    },
+    {
+     "ar": "٨,٠٠٠",
+     "en": "8,000"
+    },
+    {
+     "ar": "صفر",
+     "en": "Zero"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الفرق في المعدل = ٣٧٪ − ٢٠٪ = ١٧٪، والوفر = ٤٠,٠٠٠ × ١٧٪ = ٦,٨٠٠.",
+    "en": "The rate difference is 37% − 20% = 17%, so the saving on 40,000 is 6,800."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١٤,٨٠٠ يطبق المعدل العادي كاملًا.",
+     "en": "14,800 applies the full ordinary rate."
+    },
+    {
+     "ar": "٨,٠٠٠ يستخدم ٢٠٪ فقط.",
+     "en": "8,000 uses the capital rate only."
+    },
+    {
+     "ar": "الصفر يتجاهل فرق المعدل.",
+     "en": "Zero ignores the rate gap."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-03",
+   "ex": true,
+   "d": {
+    "ar": "تخطيط الكيان ومعاملات الملكية",
+    "en": "Entity planning and property transaction planning"
+   },
+   "q": {
+    "ar": "شركة مساهمة تحقق ٣٠٠,٠٠٠ سنويًا وتوزع ٤٠٪. بمعدل شركة ٢١٪ ومعدل مساهم ٢٠٪، ما الضريبة السنوية الإجمالية على الموزع؟",
+    "en": "A C corporation earns 300,000 a year and distributes 40%. With a 21% corporate rate and a 20% shareholder rate, what is the total annual tax on the distributed portion?"
+   },
+   "o": [
+    {
+     "ar": "٤٤,١٦٠",
+     "en": "44,160"
+    },
+    {
+     "ar": "٢٥,٢٠٠",
+     "en": "25,200"
+    },
+    {
+     "ar": "١٨,٩٦٠",
+     "en": "18,960"
+    },
+    {
+     "ar": "٦٣,٠٠٠",
+     "en": "63,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "ضريبة الشركة = ٣٠٠,٠٠٠ × ٢١٪ = ٦٣,٠٠٠. الموزع = (٣٠٠,٠٠٠ − ٦٣,٠٠٠) × ٤٠٪ = ٩٤,٨٠٠، وضريبة المساهم = ٩٤,٨٠٠ × ٢٠٪ = ١٨,٩٦٠. حصة الجزء الموزع من ضريبة الشركة = ٦٣,٠٠٠ × ٤٠٪ = ٢٥,٢٠٠. الإجمالي على الموزع = ٢٥,٢٠٠ + ١٨,٩٦٠ = ٤٤,١٦٠.",
+    "en": "Corporate tax = 300,000 × 21% = 63,000; distributed = (300,000 − 63,000) × 40% = 94,800 with shareholder tax 18,960. The corporate tax on the distributed share is 63,000 × 40% = 25,200, so the total is 44,160."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٢٥,٢٠٠ هي طبقة الشركة فقط.",
+     "en": "25,200 is the corporate layer only."
+    },
+    {
+     "ar": "١٨,٩٦٠ هي طبقة المساهم فقط.",
+     "en": "18,960 is the shareholder layer only."
+    },
+    {
+     "ar": "٦٣,٠٠٠ هي ضريبة الشركة كلها.",
+     "en": "63,000 is the whole corporate tax."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}

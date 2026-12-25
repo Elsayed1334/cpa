@@ -1,0 +1,567 @@
+{
+ "topic": "t-02",
+ "questions": [
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يجب على الشراكة تقديمه سنويًا؟",
+    "en": "What must a partnership file annually?"
+   },
+   "o": [
+    {
+     "ar": "إقرار ضريبة دخل ككيان خاضع",
+     "en": "An income tax return as a taxable entity"
+    },
+    {
+     "ar": "إقرار معلوماتي يوزع البنود على الشركاء",
+     "en": "An information return allocating items to partners"
+    },
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "إقرار ضريبة مبيعات فقط",
+     "en": "A sales tax return only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشراكة لا تدفع الضريبة لكنها تُبلغ عن الدخل والبنود لكل شريك ليُدرجها في إقراره.",
+    "en": "The partnership pays no entity-level tax but reports income and items to each partner for inclusion in their returns."
+   },
+   "x": [
+    {
+     "ar": "الشراكة ليست خاضعة ككيان.",
+     "en": "The partnership is not a taxable entity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقديم لا شيء خطأ.",
+     "en": "Filing nothing is wrong."
+    },
+    {
+     "ar": "ضريبة المبيعات ليست المطلوب.",
+     "en": "Sales tax is not the requirement."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة الدفعات المقدمة للشركة خلال السنة؟",
+    "en": "How are a corporation’s estimated tax payments treated during the year?"
+   },
+   "o": [
+    {
+     "ar": "مصروف",
+     "en": "An expense"
+    },
+    {
+     "ar": "دفعات مقدمة تُخصم من الضريبة المستحقة عند الإقرار",
+     "en": "Prepayments credited against the tax due on filing"
+    },
+    {
+     "ar": "إيراد",
+     "en": "Revenue"
+    },
+    {
+     "ar": "توزيع أرباح",
+     "en": "A dividend"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدفعات المقدمة تُقاصّ الضريبة النهائية، ونقصها يعرض الشركة لغرامات نقص الدفع.",
+    "en": "Estimated payments offset the final tax, and shortfalls expose the corporation to underpayment penalties."
+   },
+   "x": [
+    {
+     "ar": "ليست مصروفًا.",
+     "en": "They are not an expense."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست إيرادًا.",
+     "en": "They are not revenue."
+    },
+    {
+     "ar": "ليست توزيعًا.",
+     "en": "They are not a distribution."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يحدد توقيت الإقرار للشركة الشفافة؟",
+    "en": "What drives an S corporation’s filing deadline?"
+   },
+   "o": [
+    {
+     "ar": "تاريخ التأسيس",
+     "en": "Incorporation date"
+    },
+    {
+     "ar": "نهاية سنتها الضريبية المحددة بنظام السنة",
+     "en": "The end of its tax year as constrained by the tax year rules"
+    },
+    {
+     "ar": "تاريخ توزيع الأرباح",
+     "en": "Dividend date"
+    },
+    {
+     "ar": "طلب المساهمين",
+     "en": "Shareholder request"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السنة الضريبية تحدد نهاية الفترة وتاريخ الاستحقاق، وهي مقيّدة بقواعد السنة للأطراف الشفافة.",
+    "en": "The tax year sets the period end and due date, and it is constrained by the pass-through tax year rules."
+   },
+   "x": [
+    {
+     "ar": "التأسيس لا يحدد النهاية.",
+     "en": "Incorporation does not set year end."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوزيع لا علاقة له.",
+     "en": "Dividends are unrelated."
+    },
+    {
+     "ar": "طلب المساهمين لا يغيّر الموعد.",
+     "en": "Shareholder request does not move the date."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما مضمون قواعد الاستقطاع والدفع للمدفوعات لأطراف أخرى؟",
+    "en": "What do withholding and reporting rules for payments to other parties require?"
+   },
+   "o": [
+    {
+     "ar": "لا التزام",
+     "en": "No obligation"
+    },
+    {
+     "ar": "الاستقطاع عند وجوبه وتقديم الإقرارات في مواعيدها",
+     "en": "Withholding when required and filing the related returns on time"
+    },
+    {
+     "ar": "الاستقطاع اختياري دائمًا",
+     "en": "Withholding is always optional"
+    },
+    {
+     "ar": "الإبلاغ عند الطلب فقط",
+     "en": "Reporting only on request"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستقطاع التزام نظامي على الدافع، ويترتب على إهماله مسؤولية مباشرة عن الضريبة والغرامات.",
+    "en": "Withholding is a statutory duty on the payer, and failure creates direct liability for the tax and penalties."
+   },
+   "x": [
+    {
+     "ar": "غياب الالتزام خطأ.",
+     "en": "No obligation is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاختيار الدائم خطأ.",
+     "en": "Always optional is wrong."
+    },
+    {
+     "ar": "الطلب ليس شرطًا.",
+     "en": "A request is not the trigger."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "كيف تُعالج التوزيعات للشركاء التي تجاوزت أساسهم؟",
+    "en": "How are distributions exceeding a partner’s basis treated?"
+   },
+   "o": [
+    {
+     "ar": "دائمًا دخل عادي",
+     "en": "Always ordinary income"
+    },
+    {
+     "ar": "ربح رأسمالي أو دخل عند تجاوز الأساس، مع اعتبار ترتيب التخصيص",
+     "en": "Gain, generally capital, once basis is exceeded, following the allocation order"
+    },
+    {
+     "ar": "معفاة دائمًا",
+     "en": "Always exempt"
+    },
+    {
+     "ar": "خصم للشراكة",
+     "en": "A partnership deduction"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع في حدود الأساس لا يُعترف به، وما زاد ينتج ربحًا بحسب طبيعة الأصل، ويُعالج قبل توزيعات نقدية إضافية.",
+    "en": "A distribution within basis is unrecognized, and the excess produces gain according to asset character."
+   },
+   "x": [
+    {
+     "ar": "الدخل العادي الدائم خطأ.",
+     "en": "Always ordinary income is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإعفاء الدائم خطأ.",
+     "en": "Always exempt is wrong."
+    },
+    {
+     "ar": "الخصم للشراكة خطأ.",
+     "en": "A partnership deduction is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يترتب على تفويت موعد الإقرار مع وجود ضريبة مستحقة؟",
+    "en": "What follows from missing a filing deadline with tax due?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "غرامة تأخير مع فوائد على الضريبة غير المدفوعة",
+     "en": "Late-filing penalties with interest on unpaid tax"
+    },
+    {
+     "ar": "إلغاء الكيان",
+     "en": "Entity termination"
+    },
+    {
+     "ar": "إعفاء تلقائي",
+     "en": "Automatic waiver"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأخير يستوجب غرامة وفوائد تُحسب على المبلغ غير المدفوع، ويتراكم الأثر مع طول التأخير.",
+    "en": "Late filing triggers penalties and interest on the unpaid amount, growing with the delay."
+   },
+   "x": [
+    {
+     "ar": "غياب الأثر خطأ.",
+     "en": "No consequence is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء ليس نتيجة تلقائية.",
+     "en": "Termination is not automatic."
+    },
+    {
+     "ar": "الإعفاء التلقائي غير صحيح.",
+     "en": "Automatic waiver is wrong."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة تغيير طريقة المحاسبة الضريبية؟",
+    "en": "How is a change in tax accounting method handled?"
+   },
+   "o": [
+    {
+     "ar": "يُطبق فورًا بلا إجراء",
+     "en": "Applied immediately with no procedure"
+    },
+    {
+     "ar": "يتطلب موافقة أو إجراءً نظاميًا مع تعديل انتقالي",
+     "en": "Requires approval or a prescribed procedure with a transition adjustment"
+    },
+    {
+     "ar": "ممنوع دائمًا",
+     "en": "Always prohibited"
+    },
+    {
+     "ar": "يُطبق بأثر رجعي كامل بلا إفصاح",
+     "en": "Applied fully retrospectively without disclosure"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تغيير الطريقة يؤثر على توقيت الدخل والخصومات، فيخضع لإجراء نظامي وتعديل انتقالي يمنع الازدواج أو الإغفال.",
+    "en": "A method change alters income and deduction timing, so it follows a prescribed procedure and transition adjustment."
+   },
+   "x": [
+    {
+     "ar": "التطبيق الفوري بلا إجراء خطأ.",
+     "en": "Immediate application is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المنع الدائم خطأ.",
+     "en": "A blanket ban is wrong."
+    },
+    {
+     "ar": "الرجعي الكامل بلا إفصاح خطأ.",
+     "en": "Full retrospection without disclosure is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "ex": true,
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "شركة دخلها الخاضع ٦٠٠,٠٠٠ بمعدل ٢١٪، ودفعت مقدمًا ٩٠,٠٠٠. ما الرصيد المستحق؟",
+    "en": "A corporation has 600,000 taxable income at 21% and paid 90,000 in estimated tax. What is the balance due?"
+   },
+   "o": [
+    {
+     "ar": "٣٦,٠٠٠",
+     "en": "36,000"
+    },
+    {
+     "ar": "١٢٦,٠٠٠",
+     "en": "126,000"
+    },
+    {
+     "ar": "٩٠,٠٠٠",
+     "en": "90,000"
+    },
+    {
+     "ar": "٥١,٠٠٠",
+     "en": "51,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الضريبة = ٦٠٠,٠٠٠ × ٢١٪ = ١٢٦,٠٠٠، ناقص المقدم ٩٠,٠٠٠ = ٣٦,٠٠٠ مستحقة.",
+    "en": "Tax = 600,000 × 21% = 126,000, less 90,000 paid, leaving 36,000 due."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١٢٦,٠٠٠ هي الضريبة قبل المقدم.",
+     "en": "126,000 is the tax before credits."
+    },
+    {
+     "ar": "٩٠,٠٠٠ هو المقدم.",
+     "en": "90,000 is the prepayment."
+    },
+    {
+     "ar": "٥١,٠٠٠ لا يتسق مع الحساب.",
+     "en": "51,000 does not follow."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "ex": true,
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "شراكة: دخل عادي ٣٠٠,٠٠٠، خسارة رأسمالية ٢٠,٠٠٠، مساهمة خيرية ١٠,٠٠٠. شريك بنسبة ٢٥٪ وأساسه ٤٠,٠٠٠. ما نصيبه من الدخل العادي؟",
+    "en": "A partnership has 300,000 ordinary income, a 20,000 capital loss and 10,000 charitable contributions. A 25% partner has a 40,000 basis. What is the partner’s share of ordinary income?"
+   },
+   "o": [
+    {
+     "ar": "٧٥,٠٠٠",
+     "en": "75,000"
+    },
+    {
+     "ar": "٦٧,٥٠٠",
+     "en": "67,500"
+    },
+    {
+     "ar": "٧٢,٥٠٠",
+     "en": "72,500"
+    },
+    {
+     "ar": "٨٠,٠٠٠",
+     "en": "80,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "البنود تُخصص بنسبة الملكية قبل أي مقاصة: الدخل العادي ٣٠٠,٠٠٠ × ٢٥٪ = ٧٥,٠٠٠، والخسارة الرأسمالية ٥,٠٠٠، والمساهمة ٢,٥٠٠ تُعرض منفصلة ولا تُخصم من الدخل العادي.",
+    "en": "Items are allocated by ownership before any netting: 300,000 × 25% = 75,000 ordinary income, with the 5,000 capital loss and 2,500 contribution reported separately."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٦٧,٥٠٠ يخصم المساهمة من الدخل العادي.",
+     "en": "67,500 nets the contribution."
+    },
+    {
+     "ar": "٧٢,٥٠٠ يخصم الخسارة الرأسمالية.",
+     "en": "72,500 nets the capital loss."
+    },
+    {
+     "ar": "٨٠,٠٠٠ يتجاهل النسبة.",
+     "en": "80,000 ignores the percentage."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-02",
+   "d": {
+    "ar": "امتثال ضريبة الشركات والشراكات",
+    "en": "Entity tax compliance for corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما مضمون إفصاح الشركة عن المعاملات مع الأطراف ذات العلاقة في الإقرار؟",
+    "en": "What disclosure do related-party transactions require in the return?"
+   },
+   "o": [
+    {
+     "ar": "لا إفصاح",
+     "en": "No disclosure"
+    },
+    {
+     "ar": "الإفصاح عن المعاملات الجوهرية وطبيعتها بما يمنع تحويل الأرباح",
+     "en": "Disclosure of material transactions and their nature to prevent profit shifting"
+    },
+    {
+     "ar": "الإفصاح عن الأسماء فقط",
+     "en": "Names only"
+    },
+    {
+     "ar": "الإفصاح بعد التدقيق",
+     "en": "Disclosure after audit"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإفصاح يسمح بتقييم شروط المعاملة، لأن الأسعار غير السوقية قد تنقل الدخل بين الأطراف.",
+    "en": "Disclosure allows assessment of terms, since non-arm’s-length pricing can shift income between parties."
+   },
+   "x": [
+    {
+     "ar": "غياب الإفصاح يخالف المتطلب.",
+     "en": "No disclosure breaches the requirement."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأسماء وحدها ناقصة.",
+     "en": "Names alone are insufficient."
+    },
+    {
+     "ar": "التأخير بعد التدقيق خطأ.",
+     "en": "Post-audit timing is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}

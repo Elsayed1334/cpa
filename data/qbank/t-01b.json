@@ -1,0 +1,567 @@
+{
+ "topic": "t-01",
+ "questions": [
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الهدف من التخطيط الضريبي المشروع؟",
+    "en": "What is the aim of legitimate tax planning?"
+   },
+   "o": [
+    {
+     "ar": "إخفاء الدخل",
+     "en": "Hiding income"
+    },
+    {
+     "ar": "ترتيب المعاملات بشكل نظامي لتقليل الضريبة مع الإفصاح الصحيح",
+     "en": "Arranging transactions lawfully to reduce tax with proper disclosure"
+    },
+    {
+     "ar": "تأخير الإقرار دون سبب",
+     "en": "Delaying filing without cause"
+    },
+    {
+     "ar": "تغيير الجنسية دائمًا",
+     "en": "Always changing residence"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التخطيط المشروع يستخدم أحكام النظام في توقيت الدخل والخصومات دون إخفاء أو تحريف.",
+    "en": "Legitimate planning uses statutory timing of income and deductions without concealment or misstatement."
+   },
+   "x": [
+    {
+     "ar": "الإخفاء تهرب لا تخطيط.",
+     "en": "Concealment is evasion, not planning."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التأخير بلا سبب مخالفة.",
+     "en": "Baseless delay is a violation."
+    },
+    {
+     "ar": "تغيير الإقامة ليس هدفًا دائمًا.",
+     "en": "Changing residence is not always the aim."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما أثر تأجيل الاعتراف بالدخل على القيمة الزمنية للنقود؟",
+    "en": "What is the effect of deferring income recognition on the time value of money?"
+   },
+   "o": [
+    {
+     "ar": "يزيد الضريبة الحالية",
+     "en": "Increases current tax"
+    },
+    {
+     "ar": "يؤجل الضريبة ويزيد قيمتها الحالية للممول",
+     "en": "Defers tax and increases the taxpayer’s present value benefit"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "يلغي الضريبة",
+     "en": "Eliminates the tax"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تأجيل الدخل يؤجل الضريبة فيسمح باستخدام النقد مدة أطول، مع بقاء الضريبة مستحقة عند التحقق.",
+    "en": "Deferring income postpones the tax, letting the taxpayer use cash longer while the tax remains due on realization."
+   },
+   "x": [
+    {
+     "ar": "التأجيل لا يرفع الضريبة الحالية.",
+     "en": "Deferral does not raise current tax."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأثر موجود.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "الإلغاء غير صحيح.",
+     "en": "Elimination is wrong."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الذي يحققه الادخار في حساب معفى أو مؤجل الضريبة؟",
+    "en": "What does saving in a tax-advantaged account achieve?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الدخل الخاضع",
+     "en": "Higher taxable income"
+    },
+    {
+     "ar": "نموًا بلا ضريبة سنوية أو بضريبة مؤجلة حتى السحب",
+     "en": "Growth free of annual tax or taxed only on withdrawal"
+    },
+    {
+     "ar": "إلغاء الالتزام بالإفصاح",
+     "en": "Removing disclosure duties"
+    },
+    {
+     "ar": "ضمان عائد",
+     "en": "Guaranteed returns"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميزة الضريبية في الحساب المؤهل تسمح بتراكم النمو دون ضريبة سنوية، لكن السحب يخضع لقواعد النظام.",
+    "en": "The benefit is tax-free accumulation within the qualified account, with withdrawals governed by statutory rules."
+   },
+   "x": [
+    {
+     "ar": "الدخل الخاضع لا يزيد.",
+     "en": "Taxable income does not rise."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح يبقى.",
+     "en": "Disclosure remains."
+    },
+    {
+     "ar": "العائد غير مضمون.",
+     "en": "Returns are not guaranteed."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما معالجة الخسائر الرأسمالية في التخطيط السنوي؟",
+    "en": "How are capital losses managed in annual planning?"
+   },
+   "o": [
+    {
+     "ar": "تُخصم كاملة من الراتب",
+     "en": "Fully deducted from salary"
+    },
+    {
+     "ar": "تُقاصّ مع الأرباح الرأسمالية، ويُستخدم الحد السنوي المسموح من الدخل العادي ويُرحّل الباقي",
+     "en": "Netted against capital gains, with the allowed annual ordinary deduction and carryforward"
+    },
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُضاف للأساس",
+     "en": "Added to basis"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التخطيط يشمل تحقيق أرباح رأسمالية لمقاصة الخسائر، واستخدام الخصم السنوي المحدود، وترحيل ما زاد.",
+    "en": "Planning includes realizing gains to absorb losses, using the limited annual deduction and carrying the balance forward."
+   },
+   "x": [
+    {
+     "ar": "الخصم الكامل من الراتب مخالف.",
+     "en": "Full salary offset is not allowed."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال يهدر المنفعة.",
+     "en": "Ignoring wastes the benefit."
+    },
+    {
+     "ar": "الإضافة للأساس خطأ.",
+     "en": "Adding to basis is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما مضمون التخطيط للهدايا والتحويلات بين أفراد الأسرة؟",
+    "en": "What does planning for gifts and family transfers involve?"
+   },
+   "o": [
+    {
+     "ar": "لا قواعد",
+     "en": "No rules"
+    },
+    {
+     "ar": "مراعاة حدود الإعفاء السنوي وقواعد نقل الملكية والأساس المستلم",
+     "en": "Considering annual exclusion limits, ownership transfer rules and the recipient’s basis"
+    },
+    {
+     "ar": "تحويل الملكية دون تغيير الأساس",
+     "en": "Transferring ownership without changing basis"
+    },
+    {
+     "ar": "إلغاء الإقرار",
+     "en": "Removing the filing"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الهدايا تنقل الملكية وتحمل أساسًا مرحّلًا عادة، وقد تستدعي إقرارًا إذا تجاوزت الحدود النظامية.",
+    "en": "Gifts transfer ownership with a carryover basis and may require a return when exceeding statutory limits."
+   },
+   "x": [
+    {
+     "ar": "القواعد موجودة.",
+     "en": "Rules exist."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأساس يتأثر.",
+     "en": "Basis is affected."
+    },
+    {
+     "ar": "الإقرار لا يُلغى.",
+     "en": "Filing is not removed."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه التخطيط على أساس التوقيت بين السنوات؟",
+    "en": "What does year-end timing planning mean?"
+   },
+   "o": [
+    {
+     "ar": "تأجيل كل المصروفات",
+     "en": "Deferring all expenses"
+    },
+    {
+     "ar": "تقديم الخصومات وتأجيل الدخل عند أثر صافٍ إيجابي وبما لا يخالف النظام",
+     "en": "Accelerating deductions and deferring income when the net effect is favorable and lawful"
+    },
+    {
+     "ar": "دفع الضريبة مقدمًا",
+     "en": "Prepaying tax"
+    },
+    {
+     "ar": "إلغاء الخصومات",
+     "en": "Cancelling deductions"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوقيت يحرك الوعاء بين السنوات، ويجب أن يكون له أساس نظامي وأثر صافٍ محسوب، لا مجرد تأجيل أعمى.",
+    "en": "Timing shifts the tax base between years and needs a legal basis and a computed net benefit rather than blind deferral."
+   },
+   "x": [
+    {
+     "ar": "تأجيل الكل بلا حساب خطأ.",
+     "en": "Blind deferral is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدفع المقدم ليس الغرض.",
+     "en": "Prepayment is not the aim."
+    },
+    {
+     "ar": "إلغاء الخصومات يضر.",
+     "en": "Cancelling deductions hurts."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما الذي يميز الدخل النشط عن السلبي في التخطيط؟",
+    "en": "What distinguishes active from passive income in planning?"
+   },
+   "o": [
+    {
+     "ar": "الحجم",
+     "en": "Size"
+    },
+    {
+     "ar": "درجة مشاركة الممول في توليد الدخل وأثر ذلك على الخسائر والحدود",
+     "en": "The taxpayer’s involvement in generating income and its effect on loss limits"
+    },
+    {
+     "ar": "نوع العملة",
+     "en": "Currency"
+    },
+    {
+     "ar": "بلد المصدر",
+     "en": "Source country"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المشاركة الفعلية تحدد تصنيف الدخل، وقواعد الخسائر السلبية تمنع خصمها من الدخل النشط.",
+    "en": "Material participation drives classification, and passive loss rules bar offsetting active income."
+   },
+   "x": [
+    {
+     "ar": "الحجم ليس المعيار.",
+     "en": "Size is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العملة غير ذات صلة.",
+     "en": "Currency is irrelevant."
+    },
+    {
+     "ar": "بلد المصدر عامل آخر.",
+     "en": "Source country is a different factor."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "ex": true,
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "فرد في شريحة ٣٠٪: يمكنه تأجيل ٥٠,٠٠٠ دخلًا لسنة تالية يتوقع فيها شريحة ٢٠٪. وبفائدة ١٠٪، ما الوفر الحالي التقريبي؟",
+    "en": "An individual in the 30% bracket can defer 50,000 of income to a year expected at 20%, with a 10% discount rate. What is the approximate present-value saving?"
+   },
+   "o": [
+    {
+     "ar": "٥,٩٠٩",
+     "en": "5,909"
+    },
+    {
+     "ar": "٥,٠٠٠",
+     "en": "5,000"
+    },
+    {
+     "ar": "١٥,٠٠٠",
+     "en": "15,000"
+    },
+    {
+     "ar": "صفر",
+     "en": "Zero"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الضريبة الحالية = ٥٠,٠٠٠ × ٣٠٪ = ١٥,٠٠٠. الضريبة المؤجلة = ٥٠,٠٠٠ × ٢٠٪ = ١٠,٠٠٠، وقيمتها الحالية = ١٠,٠٠٠ ÷ ١.١ = ٩,٠٩١. الوفر = ١٥,٠٠٠ − ٩,٠٩١ = ٥,٩٠٩.",
+    "en": "Current tax = 50,000 × 30% = 15,000. Deferred tax = 50,000 × 20% = 10,000 with present value 10,000 ÷ 1.1 = 9,091, so the saving is 15,000 − 9,091 = 5,909."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٥,٠٠٠ يهمل الفرق بين الشريحتين.",
+     "en": "5,000 ignores the bracket difference."
+    },
+    {
+     "ar": "١٥,٠٠٠ هو الضريبة الحالية.",
+     "en": "15,000 is the current tax."
+    },
+    {
+     "ar": "الصفر يتجاهل الوفر.",
+     "en": "Zero ignores the saving."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "ex": true,
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "زوجان يخططان لتوزيع استثماراتهما: دخل استثماري متوقع ٤٠,٠٠٠، ونفقات استثمارية مؤهلة ١٢,٠٠٠. بأي ترتيب يحققان أكبر منفعة؟",
+    "en": "A couple plans investments with 40,000 expected investment income and 12,000 of deductible investment expenses. What approach yields the greatest benefit?"
+   },
+   "o": [
+    {
+     "ar": "تجميع النفقات في سنة بلا دخل",
+     "en": "Bunch expenses into a year with no income"
+    },
+    {
+     "ar": "مقابلة النفقات المؤهلة بالدخل في نفس السنة مع مراعاة حدود الخصم",
+     "en": "Matching eligible expenses against income in the same year within deduction limits"
+    },
+    {
+     "ar": "تأجيل الدخل عشر سنوات",
+     "en": "Deferring income ten years"
+    },
+    {
+     "ar": "إلغاء الاستثمار",
+     "en": "Cancelling the investment"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم بلا دخل قد يضيع أو يُقيّد، فالمقابلة في نفس السنة مع مراعاة الحدود تحقق أكبر منفعة.",
+    "en": "Expenses without income may be lost or limited, so matching within the same year and limits maximizes benefit."
+   },
+   "x": [
+    {
+     "ar": "التجميع في سنة بلا دخل يهدر الخصم.",
+     "en": "Bunching into an income-free year wastes it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التأجيل الطويل يخالف التخطيط.",
+     "en": "Long deferral contradicts planning."
+    },
+    {
+     "ar": "الإلغاء ليس تخطيطًا.",
+     "en": "Cancelling is not planning."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 6,
+   "s": "t-01",
+   "d": {
+    "ar": "تخطيط ضريبة الفرد والتخطيط المالي الشخصي",
+    "en": "Individual tax planning and personal financial planning"
+   },
+   "q": {
+    "ar": "ما دور التخطيط العقاري في ضريبة الفرد؟",
+    "en": "What role does estate planning play in individual tax?"
+   },
+   "o": [
+    {
+     "ar": "لا دور",
+     "en": "No role"
+    },
+    {
+     "ar": "تنظيم نقل الأصول لتقليل الضريبة على الورثة وتحقيق أهداف التوزيع",
+     "en": "Structuring asset transfers to reduce tax on heirs while meeting distribution goals"
+    },
+    {
+     "ar": "زيادة الضريبة",
+     "en": "Increasing tax"
+    },
+    {
+     "ar": "إلغاء الوصية",
+     "en": "Removing the will"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التخطيط العقاري يوازن بين أهداف التوزيع والكفاءة الضريبية، ويشمل أدوات كالثقة والهدايا والتأمين.",
+    "en": "Estate planning balances distribution goals with tax efficiency using tools such as trusts, gifts and insurance."
+   },
+   "x": [
+    {
+     "ar": "الدور موجود.",
+     "en": "A role exists."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "زيادة الضريبة عكس الهدف.",
+     "en": "Higher tax is the opposite aim."
+    },
+    {
+     "ar": "الوصية أداة أساسية.",
+     "en": "A will is a core tool."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
