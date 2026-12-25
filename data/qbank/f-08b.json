@@ -1,0 +1,567 @@
+{
+ "topic": "f-08",
+ "questions": [
+  {
+   "p": 2,
+   "s": "f-08",
+   "d": {
+    "ar": "محاسبة الجهات الحكومية",
+    "en": "State and local government accounting"
+   },
+   "q": {
+    "ar": "ما الأساس المحاسبي الأساسي المستخدم في الصندوق الحكومي؟",
+    "en": "What measurement focus and basis is used in governmental funds?"
+   },
+   "o": [
+    {
+     "ar": "الأساس الاستحقاق الكامل",
+     "en": "Full accrual"
+    },
+    {
+     "ar": "الأساس المعدل: التدفقات المالية الجارية بقياس الاستحقاق المعدل",
+     "en": "Modified accrual: current financial resources with modified accrual basis"
+    },
+    {
+     "ar": "الأساس النقدي فقط",
+     "en": "Cash basis only"
+    },
+    {
+     "ar": "أساس الالتزام",
+     "en": "Commitment basis"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الصناديق الحكومية تقيس الموارد المالية الجارية وتستخدم الاستحقاق المعدل، أما القوائم الحكومية الكاملة فتستخدم الاستحقاق.",
+    "en": "Governmental funds measure current financial resources on a modified accrual basis, while government-wide statements use full accrual."
+   },
+   "x": [
+    {
+     "ar": "الاستحقاق الكامل يخص القوائم الكاملة.",
+     "en": "Full accrual belongs to government-wide statements."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النقدي فقط لا يطابق المعيار.",
+     "en": "Cash only does not match the standard."
+    },
+    {
+     "ar": "أساس الالتزام لا وجود له هنا.",
+     "en": "Commitment basis is not used."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-08",
+   "d": {
+    "ar": "محاسبة الجهات الحكومية",
+    "en": "State and local government accounting"
+   },
+   "q": {
+    "ar": "ما الغرض من صندوق الخدمات الداخلية؟",
+    "en": "What is the purpose of an internal service fund?"
+   },
+   "o": [
+    {
+     "ar": "خدمة المواطنين مجانًا",
+     "en": "Serving citizens for free"
+    },
+    {
+     "ar": "تقديم خدمات لأقسام أخرى على أساس السداد بالتكلفة",
+     "en": "Providing services to other departments on a cost-reimbursement basis"
+    },
+    {
+     "ar": "إدارة الدين العام",
+     "en": "Managing public debt"
+    },
+    {
+     "ar": "تحصيل الضرائب",
+     "en": "Collecting taxes"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "صندوق الخدمات الداخلية يخدم إدارات الحكومة نفسها بمقابل، ويُعرض عادة ضمن الصناديق الاستثمارية.",
+    "en": "An internal service fund serves other government departments for a charge and is typically reported among proprietary funds."
+   },
+   "x": [
+    {
+     "ar": "الخدمة المجانية تخص الصناديق الحكومية.",
+     "en": "Free service fits governmental funds."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدين العام يخص صندوق خدمة الدين.",
+     "en": "Debt belongs to a debt service fund."
+    },
+    {
+     "ar": "الضرائب تخص الصندوق العام.",
+     "en": "Taxes belong to the general fund."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-08",
+   "d": {
+    "ar": "محاسبة الجهات الحكومية",
+    "en": "State and local government accounting"
+   },
+   "q": {
+    "ar": "كيف يُعرض صندوق الأمانة (Trust fund) في القوائم؟",
+    "en": "How is a trust fund presented in the statements?"
+   },
+   "o": [
+    {
+     "ar": "ضمن الصناديق الحكومية دائمًا",
+     "en": "Always among governmental funds"
+    },
+    {
+     "ar": "حسب طبيعة موارده: حكومي أو استثماري أو أمانة",
+     "en": "By the nature of its resources: governmental, proprietary or fiduciary"
+    },
+    {
+     "ar": "لا يُعرض",
+     "en": "Not presented"
+    },
+    {
+     "ar": "في الأصول فقط",
+     "en": "In assets only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصنيف يتبع طبيعة الموارد والقياس، وصناديق الأمانة تُعرض منفصلة في القوائم المالية للصناديق الاستئمانية.",
+    "en": "Classification follows the nature of the resources and measurement focus, with fiduciary funds reported separately."
+   },
+   "x": [
+    {
+     "ar": "التصنيف الدائم يخالف الطبيعة.",
+     "en": "Blanket classification ignores nature."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدم العرض خطأ.",
+     "en": "Non-presentation is wrong."
+    },
+    {
+     "ar": "الأصول وحدها ناقصة.",
+     "en": "Assets alone are incomplete."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-08",
+   "d": {
+    "ar": "محاسبة الجهات الحكومية",
+    "en": "State and local government accounting"
+   },
+   "q": {
+    "ar": "ما معالجة إيرادات الضرائب في الصندوق الحكومي؟",
+    "en": "How are tax revenues treated in a governmental fund?"
+   },
+   "o": [
+    {
+     "ar": "تُعترف عند الاستحقاق دائمًا",
+     "en": "Always recognized on accrual"
+    },
+    {
+     "ar": "تُعترف عند القابلية للقياس والتوافر",
+     "en": "Recognized when measurable and available"
+    },
+    {
+     "ar": "عند التحصيل النقدي فقط",
+     "en": "Only when collected in cash"
+    },
+    {
+     "ar": "لا تُعترف",
+     "en": "Not recognized"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "معيار الاستحقاق المعدل يشترط القابلية للقياس وتوافر المورد خلال فترة محددة لسداد التزامات السنة.",
+    "en": "Modified accrual requires the revenue to be measurable and available within the defined period to finance current obligations."
+   },
+   "x": [
+    {
+     "ar": "الاستحقاق الكامل يخص القوائم الكاملة.",
+     "en": "Full accrual applies government-wide."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التحصيل النقدي أضيق من المعيار.",
+     "en": "Cash collection is narrower."
+    },
+    {
+     "ar": "عدم الاعتراف خطأ.",
+     "en": "Non-recognition is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-08",
+   "d": {
+    "ar": "محاسبة الجهات الحكومية",
+    "en": "State and local government accounting"
+   },
+   "q": {
+    "ar": "ما الفرق بين الميزانية المعتمدة والميزانية النهائية؟",
+    "en": "What is the difference between the original and final budget?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "النهائية تشمل التعديلات المعتمدة خلال السنة",
+     "en": "The final budget includes amendments approved during the year"
+    },
+    {
+     "ar": "المعتمدة تشمل التعديلات",
+     "en": "The original includes amendments"
+    },
+    {
+     "ar": "النهائية تُعد بعد نهاية السنة",
+     "en": "The final budget is prepared after year end"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الميزانية النهائية = المعتمدة + التعديلات المعتمدة، ويُفصح عن الفرق في مطابقة الميزانية.",
+    "en": "The final budget equals the original plus approved amendments, with the difference disclosed in the budget-to-actual reconciliation."
+   },
+   "x": [
+    {
+     "ar": "الفرق موجود عند التعديل.",
+     "en": "A difference exists when amended."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العكس خطأ.",
+     "en": "The reverse is wrong."
+    },
+    {
+     "ar": "الإعداد بعد نهاية السنة خطأ.",
+     "en": "Post-year-end preparation is wrong."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-08",
+   "d": {
+    "ar": "محاسبة الجهات الحكومية",
+    "en": "State and local government accounting"
+   },
+   "q": {
+    "ar": "ما بند «التحويلات الداخلية» بين الصناديق؟",
+    "en": "What is an interfund transfer?"
+   },
+   "o": [
+    {
+     "ar": "إيراد في الصندوق المستلم",
+     "en": "Revenue in the receiving fund"
+    },
+    {
+     "ar": "تدفق موارد بين صناديق لا يُعترف به كإيراد أو مصروف",
+     "en": "A flow of resources between funds that is not revenue or expense"
+    },
+    {
+     "ar": "دين طويل الأجل",
+     "en": "Long-term debt"
+    },
+    {
+     "ar": "استثمار",
+     "en": "An investment"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحويلات الداخلية تعيد توزيع الموارد داخل الحكومة نفسها، فتُعرض كبنود أخرى لتمويل الاستخدامات لا كإيراد.",
+    "en": "Interfund transfers redistribute resources within the same government, presented as other financing sources or uses rather than revenue."
+   },
+   "x": [
+    {
+     "ar": "الإيراد يخص المعاملات الخارجية.",
+     "en": "Revenue covers external transactions."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدين لا علاقة له.",
+     "en": "Debt is unrelated."
+    },
+    {
+     "ar": "الاستثمار لا علاقة له.",
+     "en": "Investment is unrelated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-08",
+   "d": {
+    "ar": "محاسبة الجهات الحكومية",
+    "en": "State and local government accounting"
+   },
+   "q": {
+    "ar": "أين تُعرض الأصول الرأسمالية في القوائم الحكومية الكاملة؟",
+    "en": "Where are capital assets presented in the government-wide statements?"
+   },
+   "o": [
+    {
+     "ar": "تُصرف فورًا",
+     "en": "Expensed immediately"
+    },
+    {
+     "ar": "كأصول رأسمالية تُستهلك على عمرها الإنتاجي",
+     "en": "As capital assets depreciated over their useful lives"
+    },
+    {
+     "ar": "في حقوق الملكية",
+     "en": "In equity"
+    },
+    {
+     "ar": "لا تُعرض",
+     "en": "Not presented"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القوائم الحكومية الكاملة تستخدم الاستحقاق، فتُرسمل الأصول الرأسمالية وتُستهلك، بينما تُصرف في الصناديق الحكومية.",
+    "en": "Government-wide statements use accrual, so capital assets are capitalized and depreciated, while governmental funds expense them."
+   },
+   "x": [
+    {
+     "ar": "الصرف الفوري يخص الصناديق الحكومية.",
+     "en": "Immediate expensing applies to governmental funds."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    },
+    {
+     "ar": "عدم العرض خطأ.",
+     "en": "Non-presentation is wrong."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-08",
+   "ex": true,
+   "d": {
+    "ar": "محاسبة الجهات الحكومية",
+    "en": "State and local government accounting"
+   },
+   "q": {
+    "ar": "بدأت حكومة سنة مالية بفوائض صندوق ٣٠٠,٠٠٠، وحققت إيرادات ١,٢٠٠,٠٠٠، ومصروفات ١,١٠٠,٠٠٠، وحوّلت ٨٠,٠٠٠ إلى صندوق آخر، واستلمت ٥٠,٠٠٠ تحويلًا من صندوق عام. ما رصيد الصندوق النهائي؟",
+    "en": "A government starts the year with a 300,000 fund balance, earns 1,200,000 revenue, incurs 1,100,000 expenditures, transfers 80,000 out and receives a 50,000 transfer in. What is the ending fund balance?"
+   },
+   "o": [
+    {
+     "ar": "٣٧٠,٠٠٠",
+     "en": "370,000"
+    },
+    {
+     "ar": "٢٧٠,٠٠٠",
+     "en": "270,000"
+    },
+    {
+     "ar": "٤٥٠,٠٠٠",
+     "en": "450,000"
+    },
+    {
+     "ar": "٤٠٠,٠٠٠",
+     "en": "400,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "٣٠٠,٠٠٠ + ١,٢٠٠,٠٠٠ − ١,١٠٠,٠٠٠ − ٨٠,٠٠٠ + ٥٠,٠٠٠ = ٣٧٠,٠٠٠. التحويلات الداخلية تعدل الرصيد ولا تُعرض كإيراد أو مصروف.",
+    "en": "300,000 + 1,200,000 − 1,100,000 − 80,000 + 50,000 = 370,000; interfund transfers adjust the balance rather than revenue or expenditure."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٢٧٠,٠٠٠ يتجاهل التحويل الوارد.",
+     "en": "270,000 omits the transfer in."
+    },
+    {
+     "ar": "٤٥٠,٠٠٠ يتجاهل التحويل الصادر.",
+     "en": "450,000 omits the transfer out."
+    },
+    {
+     "ar": "٤٠٠,٠٠٠ يتجاهل التحويلين.",
+     "en": "400,000 omits both transfers."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-08",
+   "ex": true,
+   "d": {
+    "ar": "محاسبة الجهات الحكومية",
+    "en": "State and local government accounting"
+   },
+   "q": {
+    "ar": "أصدرت حكومة سندات بقيمة ١,٠٠٠,٠٠٠ بعلاوة ٤٠,٠٠٠ لبناء مدرسة. ما المعالجة في الصندوق الرأسمالي وفي القوائم الحكومية الكاملة؟",
+    "en": "A government issues 1,000,000 of bonds at a 40,000 premium to build a school. How is this treated in the capital projects fund versus the government-wide statements?"
+   },
+   "o": [
+    {
+     "ar": "إيراد في الصندوق الرأسمالي والتزام في القوائم الكاملة",
+     "en": "Revenue in the capital projects fund and a liability government-wide"
+    },
+    {
+     "ar": "مصدر تمويل آخر في الصندوق الرأسمالي والتزام في القوائم الكاملة",
+     "en": "Another financing source in the capital projects fund and a liability government-wide"
+    },
+    {
+     "ar": "إيراد في كليهما",
+     "en": "Revenue in both"
+    },
+    {
+     "ar": "التزام في كليهما",
+     "en": "A liability in both"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "حينما تُصدر السندات تُعرض حصيلتها في الصندوق الرأسمالي كمصدر تمويل آخر لا إيراد، وفي القوائم الكاملة تُعترف التزامًا بعلاوة أو خصم.",
+    "en": "In the capital projects fund the proceeds are another financing source rather than revenue, while government-wide they are recognized as a liability with premium or discount."
+   },
+   "x": [
+    {
+     "ar": "الإيراد في الصندوق خطأ.",
+     "en": "Revenue in the fund is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإيراد في كليهما خطأ.",
+     "en": "Revenue in both is wrong."
+    },
+    {
+     "ar": "الالتزام في كليهما يتجاهل عرض الصندوق.",
+     "en": "Liability in both ignores fund presentation."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-08",
+   "d": {
+    "ar": "محاسبة الجهات الحكومية",
+    "en": "State and local government accounting"
+   },
+   "q": {
+    "ar": "ما الغرض من مطابقة الميزانية مع النتائج الفعلية؟",
+    "en": "What is the purpose of the budget-to-actual comparison?"
+   },
+   "o": [
+    {
+     "ar": "حساب الضريبة",
+     "en": "Computing tax"
+    },
+    {
+     "ar": "إظهار الالتزام بالميزانية والانحرافات بصيغة موحدة",
+     "en": "Showing budget compliance and variances in a consistent format"
+    },
+    {
+     "ar": "تحديد الشهرة",
+     "en": "Determining goodwill"
+    },
+    {
+     "ar": "تقييم الأصول",
+     "en": "Valuing assets"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المطابقة متطلب عرض للصناديق العامة، وتُعد على أساس الميزانية لا على أساس القوائم فقط.",
+    "en": "The comparison is a presentation requirement for the general fund and major special revenue funds, prepared on the budgetary basis."
+   },
+   "x": [
+    {
+     "ar": "الضريبة ليست الغرض.",
+     "en": "Tax is not the purpose."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشهرة غير ذات صلة.",
+     "en": "Goodwill is unrelated."
+    },
+    {
+     "ar": "التقييم غير ذي صلة.",
+     "en": "Valuation is unrelated."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
