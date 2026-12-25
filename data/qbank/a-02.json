@@ -1,208 +1,1237 @@
 {
  "topic": "a-02",
  "questions": [
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "أي عنصر يُعد الأساس في نظام إدارة الجودة لأي وظيفة تدقيق داخلي؟",
-         "en": "Which element is foundational to a quality management system for an internal audit function?"},
-   "o": [{"ar": "زيادة عدد المدققين في الفريق", "en": "Increasing the number of auditors on the team"},
-         {"ar": "تقييم المخاطر الذي يحدد كيف تُدار جودة المهمة والوظيفة", "en": "A risk assessment that determines how engagement and function quality are managed"},
-         {"ar": "شراء برنامج مراجعة جاهز", "en": "Buying off-the-shelf audit software"},
-         {"ar": "الاعتماد على مراجعة خارجية سنوية", "en": "Relying on an annual external review"}],
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "أي عنصر يُعد الأساس في نظام إدارة الجودة لأي وظيفة تدقيق داخلي؟",
+    "en": "Which element is foundational to a quality management system for an internal audit function?"
+   },
+   "o": [
+    {
+     "ar": "زيادة عدد المدققين في الفريق",
+     "en": "Increasing the number of auditors on the team"
+    },
+    {
+     "ar": "تقييم المخاطر الذي يحدد كيف تُدار جودة المهمة والوظيفة",
+     "en": "A risk assessment that determines how engagement and function quality are managed"
+    },
+    {
+     "ar": "شراء برنامج مراجعة جاهز",
+     "en": "Buying off-the-shelf audit software"
+    },
+    {
+     "ar": "الاعتماد على مراجعة خارجية سنوية",
+     "en": "Relying on an annual external review"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "نظام إدارة الجودة يُبنى على تقييم مخاطر يحدد ما قد يفسد جودة العمل، ثم تُصمم الاستجابات بحسب ذلك الخطر. الأدوات وحدها ليست نظامًا.",
-         "en": "A quality management system is built on a risk assessment of what could compromise quality, with responses designed for those risks. Tools alone are not a system."},
-   "x": [{"ar": "العدد ليس مؤشرًا على الجودة.", "en": "Headcount is not a quality indicator."},
-         {"ar": "البرنامج أداة تنفيذ لا أساس نظام.", "en": "Software is a delivery tool, not the system’s foundation."},
-         {"ar": "المراجعة الخارجية عنصر تأكيد دوري لا أساس.", "en": "An external review is a periodic assurance element, not the base."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "قبل قبول مهمة تدقيق جديدة، أهم سؤال يجب أن يجيب عليه المدقق:",
-         "en": "Before accepting a new audit engagement, the most important question for the auditor is:"},
-   "o": [{"ar": "هل الميزانية تكفي؟", "en": "Is the budget sufficient?"},
-         {"ar": "هل يمكن أداء المهمة بكفاءة وموضوعية ضمن الموارد والمخاطر المحددة؟", "en": "Can the engagement be performed competently and objectively within the defined resources and risks?"},
-         {"ar": "هل المدير يحب النتيجة المتوقعة؟", "en": "Will the manager like the expected result?"},
-         {"ar": "هل يمكن إنجازها بأقل وقت؟", "en": "Can it be done in the least time?"}],
+   "w": {
+    "ar": "نظام إدارة الجودة يُبنى على تقييم مخاطر يحدد ما قد يفسد جودة العمل، ثم تُصمم الاستجابات بحسب ذلك الخطر. الأدوات وحدها ليست نظامًا.",
+    "en": "A quality management system is built on a risk assessment of what could compromise quality, with responses designed for those risks. Tools alone are not a system."
+   },
+   "x": [
+    {
+     "ar": "العدد ليس مؤشرًا على الجودة.",
+     "en": "Headcount is not a quality indicator."
+    },
+    {
+     "ar": "البرنامج أداة تنفيذ لا أساس نظام.",
+     "en": "Software is a delivery tool, not the system’s foundation."
+    },
+    {
+     "ar": "المراجعة الخارجية عنصر تأكيد دوري لا أساس.",
+     "en": "An external review is a periodic assurance element, not the base."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "قبل قبول مهمة تدقيق جديدة، أهم سؤال يجب أن يجيب عليه المدقق:",
+    "en": "Before accepting a new audit engagement, the most important question for the auditor is:"
+   },
+   "o": [
+    {
+     "ar": "هل الميزانية تكفي؟",
+     "en": "Is the budget sufficient?"
+    },
+    {
+     "ar": "هل يمكن أداء المهمة بكفاءة وموضوعية ضمن الموارد والمخاطر المحددة؟",
+     "en": "Can the engagement be performed competently and objectively within the defined resources and risks?"
+    },
+    {
+     "ar": "هل المدير يحب النتيجة المتوقعة؟",
+     "en": "Will the manager like the expected result?"
+    },
+    {
+     "ar": "هل يمكن إنجازها بأقل وقت؟",
+     "en": "Can it be done in the least time?"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "قبول المهمة يقوم على تقييم القدرة والموارد والموضوعية والمخاطر. القبول بلا هذه العناصر يخلق التزامًا لا يمكن الوفاء به مهنيًا.",
-         "en": "Acceptance rests on assessing capability, resources, objectivity and risk. Accepting without these creates a commitment that cannot be met professionally."},
-   "x": [{"ar": "الميزانية نتيجة تقدير العمل لا سبب قبوله.", "en": "The budget follows scoping, it does not justify acceptance."},
-         {"ar": "إرضاء المدير ليس معيارًا مهنيًا.", "en": "Pleasing a manager is not a professional criterion."},
-         {"ar": "السرعة على حساب النطاق تُنتج تأكيدًا ضعيفًا.", "en": "Speed at the expense of scope produces weak assurance."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "خطاب الارتباط في مهمة تدقيق داخلي يجب أن يتضمن أساسًا:",
-         "en": "An internal audit engagement letter should primarily include:"},
-   "o": [{"ar": "أسماء كل موظفي الإدارة", "en": "The names of all management staff"},
-         {"ar": "الهدف والنطاق والمسؤوليات والقيود والتوقيت والتواصل", "en": "Objectives, scope, responsibilities, limitations, timing and communication"},
-         {"ar": "توقعات المكافآت", "en": "Bonus expectations"},
-         {"ar": "قائمة بكل المخالفات السابقة", "en": "A list of all prior findings"}],
+   "w": {
+    "ar": "قبول المهمة يقوم على تقييم القدرة والموارد والموضوعية والمخاطر. القبول بلا هذه العناصر يخلق التزامًا لا يمكن الوفاء به مهنيًا.",
+    "en": "Acceptance rests on assessing capability, resources, objectivity and risk. Accepting without these creates a commitment that cannot be met professionally."
+   },
+   "x": [
+    {
+     "ar": "الميزانية نتيجة تقدير العمل لا سبب قبوله.",
+     "en": "The budget follows scoping, it does not justify acceptance."
+    },
+    {
+     "ar": "إرضاء المدير ليس معيارًا مهنيًا.",
+     "en": "Pleasing a manager is not a professional criterion."
+    },
+    {
+     "ar": "السرعة على حساب النطاق تُنتج تأكيدًا ضعيفًا.",
+     "en": "Speed at the expense of scope produces weak assurance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "خطاب الارتباط في مهمة تدقيق داخلي يجب أن يتضمن أساسًا:",
+    "en": "An internal audit engagement letter should primarily include:"
+   },
+   "o": [
+    {
+     "ar": "أسماء كل موظفي الإدارة",
+     "en": "The names of all management staff"
+    },
+    {
+     "ar": "الهدف والنطاق والمسؤوليات والقيود والتوقيت والتواصل",
+     "en": "Objectives, scope, responsibilities, limitations, timing and communication"
+    },
+    {
+     "ar": "توقعات المكافآت",
+     "en": "Bonus expectations"
+    },
+    {
+     "ar": "قائمة بكل المخالفات السابقة",
+     "en": "A list of all prior findings"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "خطاب الارتباط يوثق الاتفاق على الهدف والنطاق والمسؤوليات والقيود والتوقيت والتواصل، وهو مرجع عند أي خلاف لاحق.",
-         "en": "The engagement letter documents agreement on objectives, scope, responsibilities, limitations, timing and communication, and is the reference in any later dispute."},
-   "x": [{"ar": "أسماء الأفراد ليست جوهر الاتفاق.", "en": "Staff names are not the substance of the agreement."},
-         {"ar": "المكافآت ليست بندًا في خطاب الارتباط المهني.", "en": "Bonuses do not belong in a professional engagement letter."},
-         {"ar": "المخالفات السابقة نتيجة عمل لا شرط ارتباط.", "en": "Prior findings are an output, not a term of engagement."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "ما الفرق بين معايير الأداء ومعايير السمات في معايير التدقيق الداخلي؟",
-         "en": "What distinguishes performance standards from attribute standards in internal audit standards?"},
-   "o": [{"ar": "لا فرق بينهما", "en": "There is no difference"},
-         {"ar": "السمات تتعلق بالوظيفة والمدقق، والأداء يتعلق بطبيعة عمل المهمة وتنفيذها", "en": "Attribute standards address the function and the auditor, while performance standards address the nature and conduct of the engagement"},
-         {"ar": "السمات للتقنية والأداء للمالية", "en": "Attribute for technology and performance for finance"},
-         {"ar": "السمات إلزامية والأداء اختياري", "en": "Attribute standards are mandatory and performance standards optional"}],
+   "w": {
+    "ar": "خطاب الارتباط يوثق الاتفاق على الهدف والنطاق والمسؤوليات والقيود والتوقيت والتواصل، وهو مرجع عند أي خلاف لاحق.",
+    "en": "The engagement letter documents agreement on objectives, scope, responsibilities, limitations, timing and communication, and is the reference in any later dispute."
+   },
+   "x": [
+    {
+     "ar": "أسماء الأفراد ليست جوهر الاتفاق.",
+     "en": "Staff names are not the substance of the agreement."
+    },
+    {
+     "ar": "المكافآت ليست بندًا في خطاب الارتباط المهني.",
+     "en": "Bonuses do not belong in a professional engagement letter."
+    },
+    {
+     "ar": "المخالفات السابقة نتيجة عمل لا شرط ارتباط.",
+     "en": "Prior findings are an output, not a term of engagement."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "ما الفرق بين معايير الأداء ومعايير السمات في معايير التدقيق الداخلي؟",
+    "en": "What distinguishes performance standards from attribute standards in internal audit standards?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق بينهما",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "السمات تتعلق بالوظيفة والمدقق، والأداء يتعلق بطبيعة عمل المهمة وتنفيذها",
+     "en": "Attribute standards address the function and the auditor, while performance standards address the nature and conduct of the engagement"
+    },
+    {
+     "ar": "السمات للتقنية والأداء للمالية",
+     "en": "Attribute for technology and performance for finance"
+    },
+    {
+     "ar": "السمات إلزامية والأداء اختياري",
+     "en": "Attribute standards are mandatory and performance standards optional"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "معايير السمات تحكم الوظيفة والمدقق (الغرض والصلاحية والاستقلالية والكفاءة والجودة)، ومعايير الأداء تحكم إدارة المهمة وتخطيطها وتنفيذها وتقريرها. الاثنان إلزاميان.",
-         "en": "Attribute standards govern the function and the auditor (purpose, authority, independence, proficiency, quality), while performance standards govern engagement management, planning, execution and reporting. Both are mandatory."},
-   "x": [{"ar": "الفرق جوهري في الموضوع.", "en": "The distinction is substantive."},
-         {"ar": "التقسيم ليس بحسب التقنية والمالية.", "en": "The split is not technology versus finance."},
-         {"ar": "الاثنان إلزاميان.", "en": "Both sets are mandatory."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "عندما يُطلب من المدقق الداخلي أداء مهمة استشارية لنفس النشاط الذي يراجعه تأكيديًا، فإن الخطر الأساسي هو:",
-         "en": "When the internal auditor is asked to consult on the same activity it provides assurance over, the primary risk is:"},
-   "o": [{"ar": "زيادة الأتعاب", "en": "Higher fees"},
-         {"ar": "إعاقة الموضوعية لأن المدقق سيقيّم قرارات شارك فيها", "en": "An objectivity impairment, because the auditor would assess decisions it helped shape"},
-         {"ar": "نقص المستندات", "en": "Missing documentation"},
-         {"ar": "تأخر التقرير", "en": "A delayed report"}],
+   "w": {
+    "ar": "معايير السمات تحكم الوظيفة والمدقق (الغرض والصلاحية والاستقلالية والكفاءة والجودة)، ومعايير الأداء تحكم إدارة المهمة وتخطيطها وتنفيذها وتقريرها. الاثنان إلزاميان.",
+    "en": "Attribute standards govern the function and the auditor (purpose, authority, independence, proficiency, quality), while performance standards govern engagement management, planning, execution and reporting. Both are mandatory."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري في الموضوع.",
+     "en": "The distinction is substantive."
+    },
+    {
+     "ar": "التقسيم ليس بحسب التقنية والمالية.",
+     "en": "The split is not technology versus finance."
+    },
+    {
+     "ar": "الاثنان إلزاميان.",
+     "en": "Both sets are mandatory."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "عندما يُطلب من المدقق الداخلي أداء مهمة استشارية لنفس النشاط الذي يراجعه تأكيديًا، فإن الخطر الأساسي هو:",
+    "en": "When the internal auditor is asked to consult on the same activity it provides assurance over, the primary risk is:"
+   },
+   "o": [
+    {
+     "ar": "زيادة الأتعاب",
+     "en": "Higher fees"
+    },
+    {
+     "ar": "إعاقة الموضوعية لأن المدقق سيقيّم قرارات شارك فيها",
+     "en": "An objectivity impairment, because the auditor would assess decisions it helped shape"
+    },
+    {
+     "ar": "نقص المستندات",
+     "en": "Missing documentation"
+    },
+    {
+     "ar": "تأخر التقرير",
+     "en": "A delayed report"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الاستشارة تنقل المدقق من مراقب إلى مشارك. الحل: تحديد الأدوار كتابةً، أو الفصل بين الفريقين، أو الإفصاح عن الإعاقة وإدارتها.",
-         "en": "Consulting moves the auditor from observer to participant. The remedy is to define roles in writing, separate the teams, or disclose and manage the impairment."},
-   "x": [{"ar": "الأتعاب ليست الخطر المهني.", "en": "Fees are not the professional risk."},
-         {"ar": "المستندات مسألة إجرائية.", "en": "Documentation is procedural."},
-         {"ar": "التأخير مسألة تنظيمية.", "en": "Delay is a scheduling matter."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "أي إجراء يندرج تحت مراقبة الجودة وليس تحت تنفيذ المهمة؟",
-         "en": "Which activity is a quality monitoring activity rather than engagement delivery?"},
-   "o": [{"ar": "جمع الأدلة الميدانية", "en": "Gathering field evidence"},
-         {"ar": "مراجعة ملفات مختارة بعد انتهاء المهام للتأكد من الالتزام بالمنهجية", "en": "Reviewing selected completed files to confirm methodology compliance"},
-         {"ar": "كتابة التقرير", "en": "Writing the report"},
-         {"ar": "مقابلة الإدارة", "en": "Interviewing management"}],
+   "w": {
+    "ar": "الاستشارة تنقل المدقق من مراقب إلى مشارك. الحل: تحديد الأدوار كتابةً، أو الفصل بين الفريقين، أو الإفصاح عن الإعاقة وإدارتها.",
+    "en": "Consulting moves the auditor from observer to participant. The remedy is to define roles in writing, separate the teams, or disclose and manage the impairment."
+   },
+   "x": [
+    {
+     "ar": "الأتعاب ليست الخطر المهني.",
+     "en": "Fees are not the professional risk."
+    },
+    {
+     "ar": "المستندات مسألة إجرائية.",
+     "en": "Documentation is procedural."
+    },
+    {
+     "ar": "التأخير مسألة تنظيمية.",
+     "en": "Delay is a scheduling matter."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "أي إجراء يندرج تحت مراقبة الجودة وليس تحت تنفيذ المهمة؟",
+    "en": "Which activity is a quality monitoring activity rather than engagement delivery?"
+   },
+   "o": [
+    {
+     "ar": "جمع الأدلة الميدانية",
+     "en": "Gathering field evidence"
+    },
+    {
+     "ar": "مراجعة ملفات مختارة بعد انتهاء المهام للتأكد من الالتزام بالمنهجية",
+     "en": "Reviewing selected completed files to confirm methodology compliance"
+    },
+    {
+     "ar": "كتابة التقرير",
+     "en": "Writing the report"
+    },
+    {
+     "ar": "مقابلة الإدارة",
+     "en": "Interviewing management"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المراقبة تقيس الجودة بعد التنفيذ أو بشكل دوري، وتُنتج تحسينًا في المنهجية والتدريب. جمع الأدلة والكتابة والمقابلة كلها تنفيذ.",
-         "en": "Monitoring measures quality after the fact or periodically and drives methodology and training improvement. Evidence gathering, writing and interviewing are delivery."},
-   "x": [{"ar": "جمع الأدلة تنفيذ مباشر.", "en": "Evidence gathering is direct delivery."},
-         {"ar": "الكتابة جزء من التنفيذ.", "en": "Writing is part of delivery."},
-         {"ar": "المقابلة إجراء ميداني.", "en": "Interviewing is a field procedure."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "أي مما يلي يبرر رفض مهمة تدقيق داخلية؟",
-         "en": "Which of the following justifies declining an internal audit engagement?"},
-   "o": [{"ar": "صعوبة الحصول على البيانات", "en": "Difficulty obtaining data"},
-         {"ar": "قيود على النطاق تمنع الوصول إلى أدلة جوهرية لازمة لاستنتاج مهني", "en": "Scope limitations preventing access to essential evidence needed for a professional conclusion"},
-         {"ar": "كثرة الاجتماعات", "en": "Too many meetings"},
-         {"ar": "قِصَر المدة المتاحة", "en": "A short timeframe"}],
+   "w": {
+    "ar": "المراقبة تقيس الجودة بعد التنفيذ أو بشكل دوري، وتُنتج تحسينًا في المنهجية والتدريب. جمع الأدلة والكتابة والمقابلة كلها تنفيذ.",
+    "en": "Monitoring measures quality after the fact or periodically and drives methodology and training improvement. Evidence gathering, writing and interviewing are delivery."
+   },
+   "x": [
+    {
+     "ar": "جمع الأدلة تنفيذ مباشر.",
+     "en": "Evidence gathering is direct delivery."
+    },
+    {
+     "ar": "الكتابة جزء من التنفيذ.",
+     "en": "Writing is part of delivery."
+    },
+    {
+     "ar": "المقابلة إجراء ميداني.",
+     "en": "Interviewing is a field procedure."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "أي مما يلي يبرر رفض مهمة تدقيق داخلية؟",
+    "en": "Which of the following justifies declining an internal audit engagement?"
+   },
+   "o": [
+    {
+     "ar": "صعوبة الحصول على البيانات",
+     "en": "Difficulty obtaining data"
+    },
+    {
+     "ar": "قيود على النطاق تمنع الوصول إلى أدلة جوهرية لازمة لاستنتاج مهني",
+     "en": "Scope limitations preventing access to essential evidence needed for a professional conclusion"
+    },
+    {
+     "ar": "كثرة الاجتماعات",
+     "en": "Too many meetings"
+    },
+    {
+     "ar": "قِصَر المدة المتاحة",
+     "en": "A short timeframe"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "قيود النطاق التي تمنع الوصول إلى الدليل تُفقد التأكيد معناه. تُدار أولًا بالتفاوض والتصعيد، وإن بقيت تُوثَّق وتُبلَّغ، وقد تُرفض المهمة.",
-         "en": "Scope limits that block access to evidence remove the meaning of assurance. They are first managed by negotiation and escalation, then documented and reported, and may lead to declining."},
-   "x": [{"ar": "صعوبة البيانات تُحل بالإجراءات لا بالرفض.", "en": "Data difficulty is handled by procedures, not refusal."},
-         {"ar": "الاجتماعات مسألة تنظيم.", "en": "Meetings are a scheduling matter."},
-         {"ar": "قصر المدة يُدار بتعديل النطاق أو الموارد.", "en": "A short timeframe is managed by scope or resourcing."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "الغرض من مراجعة الجودة للمهمة (engagement quality review) قبل إصدار التقرير هو:",
-         "en": "The purpose of an engagement quality review before issuing the report is to:"},
-   "o": [{"ar": "توقيع التقرير بدلًا من المدقق", "en": "Sign the report in place of the auditor"},
-         {"ar": "تقييم موضوعي مستقل للحكم المهني والأدلة قبل الإصدار", "en": "Provide an independent objective evaluation of professional judgement and evidence before issue"},
-         {"ar": "تقليل عدد الملاحظات", "en": "Reduce the number of findings"},
-         {"ar": "تسريع الإصدار", "en": "Speed up issuance"}],
+   "w": {
+    "ar": "قيود النطاق التي تمنع الوصول إلى الدليل تُفقد التأكيد معناه. تُدار أولًا بالتفاوض والتصعيد، وإن بقيت تُوثَّق وتُبلَّغ، وقد تُرفض المهمة.",
+    "en": "Scope limits that block access to evidence remove the meaning of assurance. They are first managed by negotiation and escalation, then documented and reported, and may lead to declining."
+   },
+   "x": [
+    {
+     "ar": "صعوبة البيانات تُحل بالإجراءات لا بالرفض.",
+     "en": "Data difficulty is handled by procedures, not refusal."
+    },
+    {
+     "ar": "الاجتماعات مسألة تنظيم.",
+     "en": "Meetings are a scheduling matter."
+    },
+    {
+     "ar": "قصر المدة يُدار بتعديل النطاق أو الموارد.",
+     "en": "A short timeframe is managed by scope or resourcing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "الغرض من مراجعة الجودة للمهمة (engagement quality review) قبل إصدار التقرير هو:",
+    "en": "The purpose of an engagement quality review before issuing the report is to:"
+   },
+   "o": [
+    {
+     "ar": "توقيع التقرير بدلًا من المدقق",
+     "en": "Sign the report in place of the auditor"
+    },
+    {
+     "ar": "تقييم موضوعي مستقل للحكم المهني والأدلة قبل الإصدار",
+     "en": "Provide an independent objective evaluation of professional judgement and evidence before issue"
+    },
+    {
+     "ar": "تقليل عدد الملاحظات",
+     "en": "Reduce the number of findings"
+    },
+    {
+     "ar": "تسريع الإصدار",
+     "en": "Speed up issuance"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المراجعة النوعية تحقق في كفاية الأدلة وسلامة الحكم قبل الإصدار، ولا تنقل المسؤولية عن التقرير.",
-         "en": "The quality review tests the sufficiency of evidence and soundness of judgement before issue, and does not transfer responsibility for the report."},
-   "x": [{"ar": "التوقيع يبقى على المدقق المسؤول.", "en": "Signing remains with the responsible auditor."},
-         {"ar": "تقليل الملاحظات ليس هدفًا.", "en": "Reducing findings is not the objective."},
-         {"ar": "التسريع قد يكون عكس المقصود.", "en": "Speed may be the opposite of the intent."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "عند التنسيق مع المدقق الخارجي، الهدف المهني للمدقق الداخلي هو:",
-         "en": "When coordinating with the external auditor, the internal auditor’s professional objective is to:"},
-   "o": [{"ar": "تنفيذ ما يطلبه المدقق الخارجي حرفيًا", "en": "Do exactly what the external auditor asks"},
-         {"ar": "تبادل المعلومات المفيدة وتفادي الازدواج مع الحفاظ على استقلالية الوظيفة", "en": "Share useful information and avoid duplication while preserving the function’s independence"},
-         {"ar": "إخفاء التقارير الداخلية", "en": "Withhold internal reports"},
-         {"ar": "استخدام عمل الخارجي بدلًا من خطته", "en": "Replace its own plan with the external auditor’s work"}],
+   "w": {
+    "ar": "المراجعة النوعية تحقق في كفاية الأدلة وسلامة الحكم قبل الإصدار، ولا تنقل المسؤولية عن التقرير.",
+    "en": "The quality review tests the sufficiency of evidence and soundness of judgement before issue, and does not transfer responsibility for the report."
+   },
+   "x": [
+    {
+     "ar": "التوقيع يبقى على المدقق المسؤول.",
+     "en": "Signing remains with the responsible auditor."
+    },
+    {
+     "ar": "تقليل الملاحظات ليس هدفًا.",
+     "en": "Reducing findings is not the objective."
+    },
+    {
+     "ar": "التسريع قد يكون عكس المقصود.",
+     "en": "Speed may be the opposite of the intent."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "عند التنسيق مع المدقق الخارجي، الهدف المهني للمدقق الداخلي هو:",
+    "en": "When coordinating with the external auditor, the internal auditor’s professional objective is to:"
+   },
+   "o": [
+    {
+     "ar": "تنفيذ ما يطلبه المدقق الخارجي حرفيًا",
+     "en": "Do exactly what the external auditor asks"
+    },
+    {
+     "ar": "تبادل المعلومات المفيدة وتفادي الازدواج مع الحفاظ على استقلالية الوظيفة",
+     "en": "Share useful information and avoid duplication while preserving the function’s independence"
+    },
+    {
+     "ar": "إخفاء التقارير الداخلية",
+     "en": "Withhold internal reports"
+    },
+    {
+     "ar": "استخدام عمل الخارجي بدلًا من خطته",
+     "en": "Replace its own plan with the external auditor’s work"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التنسيق يشمل تبادل الخطط والملاحظات وتفادي الازدواج، مع بقاء الوظيفة تابعة للجنة المراجعة لا للمدقق الخارجي.",
-         "en": "Coordination covers sharing plans and findings and avoiding duplication, while the function remains accountable to the audit committee rather than the external auditor."},
-   "x": [{"ar": "التبعية للخارجي تُلغي استقلالية الوظيفة.", "en": "Following the external auditor removes the function’s independence."},
-         {"ar": "الإخفاء يخالف الشفافية الداخلية.", "en": "Withholding breaches internal transparency."},
-         {"ar": "الخطة تبقى مسؤولية المدقق الداخلي.", "en": "The plan remains the internal auditor’s responsibility."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "أي مما يلي لا يُعد من مكونات نظام إدارة الجودة في وظيفة التدقيق الداخلي؟",
-         "en": "Which is not a component of an internal audit quality management system?"},
-   "o": [{"ar": "تقييم المخاطر وتخطيط الجودة", "en": "Risk assessment and quality planning"},
-         {"ar": "إدارة الموارد الكفؤة", "en": "Competent resource management"},
-         {"ar": "مقارنة الأتعاب بالسوق", "en": "Benchmarking fees against the market"},
-         {"ar": "المراقبة والتحسين المستمر", "en": "Monitoring and continual improvement"}],
+   "w": {
+    "ar": "التنسيق يشمل تبادل الخطط والملاحظات وتفادي الازدواج، مع بقاء الوظيفة تابعة للجنة المراجعة لا للمدقق الخارجي.",
+    "en": "Coordination covers sharing plans and findings and avoiding duplication, while the function remains accountable to the audit committee rather than the external auditor."
+   },
+   "x": [
+    {
+     "ar": "التبعية للخارجي تُلغي استقلالية الوظيفة.",
+     "en": "Following the external auditor removes the function’s independence."
+    },
+    {
+     "ar": "الإخفاء يخالف الشفافية الداخلية.",
+     "en": "Withholding breaches internal transparency."
+    },
+    {
+     "ar": "الخطة تبقى مسؤولية المدقق الداخلي.",
+     "en": "The plan remains the internal auditor’s responsibility."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "أي مما يلي لا يُعد من مكونات نظام إدارة الجودة في وظيفة التدقيق الداخلي؟",
+    "en": "Which is not a component of an internal audit quality management system?"
+   },
+   "o": [
+    {
+     "ar": "تقييم المخاطر وتخطيط الجودة",
+     "en": "Risk assessment and quality planning"
+    },
+    {
+     "ar": "إدارة الموارد الكفؤة",
+     "en": "Competent resource management"
+    },
+    {
+     "ar": "مقارنة الأتعاب بالسوق",
+     "en": "Benchmarking fees against the market"
+    },
+    {
+     "ar": "المراقبة والتحسين المستمر",
+     "en": "Monitoring and continual improvement"
+    }
+   ],
    "a": 2,
-   "w": {"ar": "نظام الجودة يغطي المخاطر والحوكمة والموارد والأداء والمعلومات والمراقبة. مقارنة الأتعاب بالسوق مسألة إدارية لا مكون جودة.",
-         "en": "A quality system covers risk, governance, resources, performance, information and monitoring. Fee benchmarking is a commercial matter, not a quality component."},
-   "x": [{"ar": "تقييم المخاطر أساس النظام.", "en": "Risk assessment is the system’s base."},
-         {"ar": "الموارد الكفؤة مكون أساسي.", "en": "Competent resources are a core component."},
-         {"ar": "المراقبة والتحسين مكون أساسي.", "en": "Monitoring and improvement are core components."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "استلام طلب من طرف خارجي للحصول على تقرير داخلي سري. الإجراء المهني:",
-         "en": "A request arrives from an outside party for a confidential internal report. The professional step is to:"},
-   "o": [{"ar": "الإرسال مباشرة لأن التقرير مكتمل", "en": "Send it directly because the report is complete"},
-         {"ar": "تحويل الطلب إلى الإدارة المصرح لها أو القانوني لتقييم الإفصاح", "en": "Refer the request to authorised management or legal counsel to assess disclosure"},
-         {"ar": "الإرسال بعد حذف أسماء", "en": "Send it after removing names"},
-         {"ar": "رفض الرد نهائيًا بلا إحالة", "en": "Refuse to respond without referral"}],
+   "w": {
+    "ar": "نظام الجودة يغطي المخاطر والحوكمة والموارد والأداء والمعلومات والمراقبة. مقارنة الأتعاب بالسوق مسألة إدارية لا مكون جودة.",
+    "en": "A quality system covers risk, governance, resources, performance, information and monitoring. Fee benchmarking is a commercial matter, not a quality component."
+   },
+   "x": [
+    {
+     "ar": "تقييم المخاطر أساس النظام.",
+     "en": "Risk assessment is the system’s base."
+    },
+    {
+     "ar": "الموارد الكفؤة مكون أساسي.",
+     "en": "Competent resources are a core component."
+    },
+    {
+     "ar": "المراقبة والتحسين مكون أساسي.",
+     "en": "Monitoring and improvement are core components."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "استلام طلب من طرف خارجي للحصول على تقرير داخلي سري. الإجراء المهني:",
+    "en": "A request arrives from an outside party for a confidential internal report. The professional step is to:"
+   },
+   "o": [
+    {
+     "ar": "الإرسال مباشرة لأن التقرير مكتمل",
+     "en": "Send it directly because the report is complete"
+    },
+    {
+     "ar": "تحويل الطلب إلى الإدارة المصرح لها أو القانوني لتقييم الإفصاح",
+     "en": "Refer the request to authorised management or legal counsel to assess disclosure"
+    },
+    {
+     "ar": "الإرسال بعد حذف أسماء",
+     "en": "Send it after removing names"
+    },
+    {
+     "ar": "رفض الرد نهائيًا بلا إحالة",
+     "en": "Refuse to respond without referral"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "القرار في الإفصاح للغير يعود للمنشأة لا للمدقق؛ والمطلوب إحالة الطلب إلى الجهة المصرح لها مع توضيح السرية.",
-         "en": "The decision to disclose to outsiders belongs to the entity, not the auditor; the request is referred to the authorised party with the confidentiality position explained."},
-   "x": [{"ar": "الإرسال يخالف السرية.", "en": "Sending breaches confidentiality."},
-         {"ar": "إخفاء الأسماء لا يجعل التقرير غير سري.", "en": "Removing names does not make the report non-confidential."},
-         {"ar": "الرفض بلا إحالة يمنع المنشأة من قرارها.", "en": "Refusing without referral removes the entity’s decision."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-02",
-   "d": {"ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق", "en": "Quality management, engagement acceptance and auditing standards"},
-   "q": {"ar": "أي مما يلي يدل على ضعف في إدارة الجودة داخل وظيفة التدقيق؟",
-         "en": "Which indicates weak quality management in an internal audit function?"},
-   "o": [{"ar": "اعتماد منهجية موثقة ومحدثة", "en": "Using a documented and current methodology"},
-         {"ar": "وجود ملفات مراجعة بلا توقيع مراجع أعلى ولا توثيق للإشراف", "en": "Working papers with no reviewer sign-off and no documented supervision"},
-         {"ar": "تدريب سنوي موثق", "en": "Documented annual training"},
-         {"ar": "مؤشرات أداء تُراجع دوريًا", "en": "Performance measures reviewed periodically"}],
+   "w": {
+    "ar": "القرار في الإفصاح للغير يعود للمنشأة لا للمدقق؛ والمطلوب إحالة الطلب إلى الجهة المصرح لها مع توضيح السرية.",
+    "en": "The decision to disclose to outsiders belongs to the entity, not the auditor; the request is referred to the authorised party with the confidentiality position explained."
+   },
+   "x": [
+    {
+     "ar": "الإرسال يخالف السرية.",
+     "en": "Sending breaches confidentiality."
+    },
+    {
+     "ar": "إخفاء الأسماء لا يجعل التقرير غير سري.",
+     "en": "Removing names does not make the report non-confidential."
+    },
+    {
+     "ar": "الرفض بلا إحالة يمنع المنشأة من قرارها.",
+     "en": "Refusing without referral removes the entity’s decision."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "أي مما يلي يدل على ضعف في إدارة الجودة داخل وظيفة التدقيق؟",
+    "en": "Which indicates weak quality management in an internal audit function?"
+   },
+   "o": [
+    {
+     "ar": "اعتماد منهجية موثقة ومحدثة",
+     "en": "Using a documented and current methodology"
+    },
+    {
+     "ar": "وجود ملفات مراجعة بلا توقيع مراجع أعلى ولا توثيق للإشراف",
+     "en": "Working papers with no reviewer sign-off and no documented supervision"
+    },
+    {
+     "ar": "تدريب سنوي موثق",
+     "en": "Documented annual training"
+    },
+    {
+     "ar": "مؤشرات أداء تُراجع دوريًا",
+     "en": "Performance measures reviewed periodically"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "غياب الإشراف الموثق يعني أن الجودة غير مضمونة ولا يمكن إثباتها. المنهجية والتدريب والمؤشرات علامات إيجابية.",
-         "en": "Absent documented supervision, quality is neither assured nor demonstrable. Methodology, training and measures are positive signs."},
-   "x": [{"ar": "المنهجية الموثقة علامة قوة.", "en": "Documented methodology is a strength."},
-         {"ar": "التدريب الموثق علامة قوة.", "en": "Documented training is a strength."},
-         {"ar": "مراجعة المؤشرات علامة قوة.", "en": "Reviewed measures are a strength."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"}
+   "w": {
+    "ar": "غياب الإشراف الموثق يعني أن الجودة غير مضمونة ولا يمكن إثباتها. المنهجية والتدريب والمؤشرات علامات إيجابية.",
+    "en": "Absent documented supervision, quality is neither assured nor demonstrable. Methodology, training and measures are positive signs."
+   },
+   "x": [
+    {
+     "ar": "المنهجية الموثقة علامة قوة.",
+     "en": "Documented methodology is a strength."
+    },
+    {
+     "ar": "التدريب الموثق علامة قوة.",
+     "en": "Documented training is a strength."
+    },
+    {
+     "ar": "مراجعة المؤشرات علامة قوة.",
+     "en": "Reviewed measures are a strength."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مؤشرًا على أن نظام إدارة الجودة يعمل فعليًا؟",
+    "en": "Which indicates a quality management system is actually operating?"
+   },
+   "o": [
+    {
+     "ar": "وجود دليل جودة مطبوع",
+     "en": "A printed quality manual exists"
+    },
+    {
+     "ar": "مراجعة دورية للملفات تُنتج إجراءات تصحيحية موثقة ومنفذة",
+     "en": "Periodic file reviews produce documented corrective actions that are implemented"
+    },
+    {
+     "ar": "عدد كبير من السياسات",
+     "en": "A large number of policies"
+    },
+    {
+     "ar": "شهادة معلقة على الحائط",
+     "en": "A certificate on the wall"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النظام يُقاس بالدورة الكاملة: مراجعة ← ملاحظة ← إجراء تصحيحي ← تحقق من الأثر. الوثائق وحدها لا تُثبت التشغيل.",
+    "en": "The system is measured by the full cycle: review, finding, corrective action, verification of effect. Documents alone prove nothing."
+   },
+   "x": [
+    {
+     "ar": "الدليل تصميم لا تشغيل.",
+     "en": "A manual is design, not operation."
+    },
+    {
+     "ar": "عدد السياسات ليس مؤشرًا.",
+     "en": "Policy count is not an indicator."
+    },
+    {
+     "ar": "الشهادة لا تُثبت التشغيل اليومي.",
+     "en": "A certificate does not prove daily operation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "عند استخدام عمل مدقق آخر أو خبير، مسؤولية الاستنتاج النهائي تقع على:",
+    "en": "When using the work of another auditor or expert, responsibility for the final conclusion rests with:"
+   },
+   "o": [
+    {
+     "ar": "الخبير",
+     "en": "The expert"
+    },
+    {
+     "ar": "المدقق المسؤول عن المهمة",
+     "en": "The auditor responsible for the engagement"
+    },
+    {
+     "ar": "الإدارة",
+     "en": "Management"
+    },
+    {
+     "ar": "لجنة المراجعة",
+     "en": "The audit committee"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستعانة بعمل الغير لا تنقل المسؤولية المهنية عن الاستنتاج؛ المدقق يجب أن يقيّم كفاية العمل وملاءمته.",
+    "en": "Using another’s work does not transfer professional responsibility for the conclusion; the auditor must assess the work’s sufficiency and relevance."
+   },
+   "x": [
+    {
+     "ar": "الخبير مسؤول عن عمله فقط.",
+     "en": "The expert is responsible only for its work."
+    },
+    {
+     "ar": "الإدارة مسؤولة عن الموضوع لا عن التأكيد.",
+     "en": "Management owns the subject matter, not the assurance."
+    },
+    {
+     "ar": "اللجنة تتلقى التأكيد ولا تصنعه.",
+     "en": "The committee receives assurance, it does not produce it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "أي مما يلي يجب أن يُوثَّق عند رفض مهمة؟",
+    "en": "What must be documented when declining an engagement?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "سبب الرفض والجهة التي أُبلغت والقرار المتخذ",
+     "en": "The reason for declining, who was informed and the decision taken"
+    },
+    {
+     "ar": "أسماء المنافسين",
+     "en": "Competitors’ names"
+    },
+    {
+     "ar": "تفاصيل الميزانية فقط",
+     "en": "Budget details only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "توثيق الرفض يحمي المدقق ويُظهر أن القرار مهني لا شخصي، ويسمح بالمراجعة إذا تغيّرت الظروف.",
+    "en": "Documenting the refusal protects the auditor, shows the decision was professional, and allows review if circumstances change."
+   },
+   "x": [
+    {
+     "ar": "الصمت لا يُثبت شيئًا.",
+     "en": "Silence proves nothing."
+    },
+    {
+     "ar": "المنافسون خارج الموضوع.",
+     "en": "Competitors are irrelevant."
+    },
+    {
+     "ar": "الميزانية ليست سبب الرفض المهني.",
+     "en": "Budget is not the professional reason."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد تهديدًا لكفاءة الفريق في مهمة عالية التعقيد؟",
+    "en": "Which threatens team competence on a highly complex engagement?"
+   },
+   "o": [
+    {
+     "ar": "وجود مراجع أعلى في الفريق",
+     "en": "A senior reviewer in the team"
+    },
+    {
+     "ar": "إسناد المهمة لفريق بلا خبرة في موضوعها بلا دعم خبير",
+     "en": "Assigning the work to a team with no experience of the subject and no expert support"
+    },
+    {
+     "ar": "استخدام أدوات تحليل البيانات",
+     "en": "Using data analytics tools"
+    },
+    {
+     "ar": "تخصيص وقت كافٍ",
+     "en": "Allowing sufficient time"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاءة شرط قبول المهمة. غياب الخبرة بلا دعم يعني أن التأكيد مبني على فهم ناقص.",
+    "en": "Competence is a condition of acceptance. Missing experience without support means assurance rests on incomplete understanding."
+   },
+   "x": [
+    {
+     "ar": "المراجع الأعلى يدعم الكفاءة.",
+     "en": "A senior reviewer supports competence."
+    },
+    {
+     "ar": "الأدوات تدعم لا تعوّض.",
+     "en": "Tools support, they do not replace."
+    },
+    {
+     "ar": "الوقت الكافي يقلل الخطر.",
+     "en": "Enough time reduces risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "ما الغرض من تقييم المخاطر في نظام إدارة الجودة؟",
+    "en": "What is the purpose of risk assessment in a quality management system?"
+   },
+   "o": [
+    {
+     "ar": "إثبات الالتزام الشكلي",
+     "en": "Formal compliance"
+    },
+    {
+     "ar": "تحديد ما قد يضعف جودة العمل وتصميم استجابات مناسبة له",
+     "en": "Identify what could weaken work quality and design fitting responses"
+    },
+    {
+     "ar": "تقليل عدد المهام",
+     "en": "Reduce the number of engagements"
+    },
+    {
+     "ar": "زيادة عدد السياسات",
+     "en": "Increase policies"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تقييم المخاطر يوجّه تصميم الضوابط إلى حيث يمكن أن تفشل الجودة، فيمنع الشكلية ويجعل النظام عمليًا.",
+    "en": "Risk assessment directs control design to where quality could fail, preventing formalism and making the system practical."
+   },
+   "x": [
+    {
+     "ar": "الشكلية ليست غرضًا.",
+     "en": "Formalism is not the aim."
+    },
+    {
+     "ar": "تقليل المهام ليس جودة.",
+     "en": "Fewer engagements is not quality."
+    },
+    {
+     "ar": "كثرة السياسات قد تُضعف التركيز.",
+     "en": "More policies can dilute focus."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد استجابة صحيحة عند اكتشاف خطأ في عمل سابق صدر به تقرير؟",
+    "en": "What is the right response on discovering an error in previously reported work?"
+   },
+   "o": [
+    {
+     "ar": "تجاهله لأنه صدر",
+     "en": "Ignore it because it was issued"
+    },
+    {
+     "ar": "تقييم أثره وإبلاغ الجهات المعنية وإصدار تصحيح موثق",
+     "en": "Assess the effect, inform the relevant parties and issue a documented correction"
+    },
+    {
+     "ar": "حذف الملف",
+     "en": "Delete the file"
+    },
+    {
+     "ar": "إصلاحه بصمت",
+     "en": "Fix it silently"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأمانة المهنية تقتضي الإفصاح عن أثر الخطأ وتصحيح السجل، لأن القرارات بُنيت على التقرير السابق.",
+    "en": "Professional integrity requires disclosing the error’s effect and correcting the record, because decisions were made on the earlier report."
+   },
+   "x": [
+    {
+     "ar": "الإصدار لا يُنهي المسؤولية.",
+     "en": "Issuance does not end responsibility."
+    },
+    {
+     "ar": "الحذف انتهاك للتوثيق.",
+     "en": "Deletion breaches documentation."
+    },
+    {
+     "ar": "الإصلاح الصامت يُخفي الأثر.",
+     "en": "Silent correction hides the effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "أي مما يلي لا يُعد معيارًا مهنيًا ملزمًا للمدقق الداخلي؟",
+    "en": "Which is not a binding professional standard for the internal auditor?"
+   },
+   "o": [
+    {
+     "ar": "الاستقلالية والموضوعية",
+     "en": "Independence and objectivity"
+    },
+    {
+     "ar": "الكفاءة والعناية المهنية",
+     "en": "Proficiency and due professional care"
+    },
+    {
+     "ar": "تعظيم أرباح المنشأة",
+     "en": "Maximising the entity’s profit"
+    },
+    {
+     "ar": "إدارة المهمة والتواصل",
+     "en": "Engagement management and communication"
+    }
+   ],
+   "a": 2,
+   "w": {
+    "ar": "تعظيم الربح هدف إداري لا معيار تدقيق؛ والمعايير تحكم السلوك المهني لا النتيجة التجارية.",
+    "en": "Profit maximisation is a management aim, not an audit standard; standards govern professional conduct, not commercial results."
+   },
+   "x": [
+    {
+     "ar": "الاستقلالية معيار أساسي.",
+     "en": "Independence is core."
+    },
+    {
+     "ar": "الكفاءة معيار أساسي.",
+     "en": "Proficiency is core."
+    },
+    {
+     "ar": "إدارة المهمة معيار أساسي.",
+     "en": "Engagement management is core."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "عند التعارض بين طلب الإدارة وتطبيق معيار مهني، الأولوية:",
+    "en": "Where a management request conflicts with applying a professional standard, priority goes to:"
+   },
+   "o": [
+    {
+     "ar": "طلب الإدارة",
+     "en": "The management request"
+    },
+    {
+     "ar": "المعيار المهني، مع إبلاغ الإدارة بأثر طلبها",
+     "en": "The professional standard, with management informed of the request’s effect"
+    },
+    {
+     "ar": "رأي الأغلبية",
+     "en": "The majority view"
+    },
+    {
+     "ar": "ما يوفّر الوقت",
+     "en": "Whichever saves time"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعايير هي أساس الثقة في العمل. مخالفتها تُفقد التقرير قيمته، والبديل هو الإبلاغ والتصعيد لا التنازل.",
+    "en": "Standards are the basis of trust in the work. Breaching them removes the report’s value; the alternative is disclosure and escalation, not concession."
+   },
+   "x": [
+    {
+     "ar": "طلب الإدارة لا يعلو على المعيار.",
+     "en": "A request does not override a standard."
+    },
+    {
+     "ar": "الأغلبية ليست معيارًا.",
+     "en": "Majority is not a standard."
+    },
+    {
+     "ar": "الوقت ليس معيارًا مهنيًا.",
+     "en": "Time is not a professional criterion."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "الغرض من تقييم الأداء السنوي لوظيفة التدقيق الداخلي هو:",
+    "en": "The purpose of an annual performance assessment of the internal audit function is to:"
+   },
+   "o": [
+    {
+     "ar": "توزيع المكافآت فقط",
+     "en": "Allocate bonuses only"
+    },
+    {
+     "ar": "قياس مدى تحقيق خطة التدقيق وإضافة القيمة وتحديد مجالات التحسين",
+     "en": "Measure delivery against the audit plan and value added, and identify improvement areas"
+    },
+    {
+     "ar": "مقارنة الأتعاب بالسوق",
+     "en": "Benchmark fees"
+    },
+    {
+     "ar": "زيادة عدد التقارير",
+     "en": "Increase reports"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم يقيس الإنجاز والقيمة المضافة والجودة، ويُنتج خطة تحسين قابلة للتنفيذ، لا مجرد مكافآت.",
+    "en": "The assessment measures delivery, value added and quality and produces an actionable improvement plan, not just rewards."
+   },
+   "x": [
+    {
+     "ar": "المكافآت جزء محتمل لا الغرض.",
+     "en": "Rewards are a possible element, not the purpose."
+    },
+    {
+     "ar": "الأتعاب ليست مقياسًا للأداء المهني.",
+     "en": "Fees do not measure professional performance."
+    },
+    {
+     "ar": "عدد التقارير ليس مؤشر قيمة.",
+     "en": "Report count is not a value indicator."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-02",
+   "d": {
+    "ar": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+    "en": "Quality management, engagement acceptance and auditing standards"
+   },
+   "q": {
+    "ar": "أي مما يلي يوضح الفرق بين ضمان الجودة وتحسين الجودة؟",
+    "en": "Which shows the difference between quality assurance and quality improvement?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الضمان يتحقق من الالتزام بالمعايير، والتحسين يعالج الأسباب ويطوّر المنهجية",
+     "en": "Assurance confirms standards compliance, while improvement addresses causes and develops the methodology"
+    },
+    {
+     "ar": "الضمان للتقنية والتحسين للمالية",
+     "en": "Assurance for technology, improvement for finance"
+    },
+    {
+     "ar": "الضمان سنوي والتحسين يومي",
+     "en": "Assurance annual, improvement daily"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضمان يقيس الالتزام، والتحسين يغيّر ما ينتج عدم الالتزام. الأول رقابة والثاني تطوير.",
+    "en": "Assurance measures compliance; improvement changes what produces non-compliance. One is control, the other development."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The distinction is substantive."
+    },
+    {
+     "ar": "التقسيم ليس بحسب الوظيفة.",
+     "en": "The split is not by function."
+    },
+    {
+     "ar": "التكرار ليس معيار التقسيم.",
+     "en": "Frequency is not the criterion."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }

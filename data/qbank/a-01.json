@@ -1,208 +1,1237 @@
 {
  "topic": "a-01",
  "questions": [
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "أي مبدأ من مبادئ السلوك المهني يمنع المدقق الداخلي من استخدام معلومات حصل عليها لتحقيق منفعة شخصية؟",
-         "en": "Which ethical principle prevents an internal auditor from using information obtained at work for personal benefit?"},
-   "o": [{"ar": "الكفاءة", "en": "Competency"},
-         {"ar": "السرية", "en": "Confidentiality"},
-         {"ar": "الاستقلالية", "en": "Independence"},
-         {"ar": "العناية المهنية", "en": "Due professional care"}],
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مبدأ من مبادئ السلوك المهني يمنع المدقق الداخلي من استخدام معلومات حصل عليها لتحقيق منفعة شخصية؟",
+    "en": "Which ethical principle prevents an internal auditor from using information obtained at work for personal benefit?"
+   },
+   "o": [
+    {
+     "ar": "الكفاءة",
+     "en": "Competency"
+    },
+    {
+     "ar": "السرية",
+     "en": "Confidentiality"
+    },
+    {
+     "ar": "الاستقلالية",
+     "en": "Independence"
+    },
+    {
+     "ar": "العناية المهنية",
+     "en": "Due professional care"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "السرية تحمي المعلومات من الاستخدام غير المصرح به، وتشمل عدم استغلالها لمنفعة شخصية أو لضرر الغير.",
-         "en": "Confidentiality protects information from unauthorised use, including exploiting it for personal benefit or to harm others."},
-   "x": [{"ar": "الكفاءة تتعلق بالمعرفة والمهارة.", "en": "Competency concerns knowledge and skill."},
-         {"ar": "الاستقلالية تتعلق بالموضوعية في الحكم لا بملكية المعلومة.", "en": "Independence concerns objectivity of judgement, not ownership of information."},
-         {"ar": "العناية تتعلق بجودة الأداء لا بالاستخدام.", "en": "Due care concerns the quality of performance, not use."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "الفرق الجوهري بين الاستقلالية في الواقع والاستقلالية في المظهر أن الثانية تعني:",
-         "en": "The key difference between independence in fact and independence in appearance is that appearance means:"},
-   "o": [{"ar": "أن المدقق لا يملك أسهمًا في المنشأة", "en": "The auditor holds no shares in the entity"},
-         {"ar": "أن طرفًا خارجيًا عاقلًا لا يجد سببًا للشك في موضوعية المدقق", "en": "A reasonable outside party would not doubt the auditor’s objectivity"},
-         {"ar": "أن المدقق يعمل بدوام كامل", "en": "The auditor works full time"},
-         {"ar": "أن المدقق لا يقبل هدايا نقدية فقط", "en": "The auditor accepts no cash gifts"}],
+   "w": {
+    "ar": "السرية تحمي المعلومات من الاستخدام غير المصرح به، وتشمل عدم استغلالها لمنفعة شخصية أو لضرر الغير.",
+    "en": "Confidentiality protects information from unauthorised use, including exploiting it for personal benefit or to harm others."
+   },
+   "x": [
+    {
+     "ar": "الكفاءة تتعلق بالمعرفة والمهارة.",
+     "en": "Competency concerns knowledge and skill."
+    },
+    {
+     "ar": "الاستقلالية تتعلق بالموضوعية في الحكم لا بملكية المعلومة.",
+     "en": "Independence concerns objectivity of judgement, not ownership of information."
+    },
+    {
+     "ar": "العناية تتعلق بجودة الأداء لا بالاستخدام.",
+     "en": "Due care concerns the quality of performance, not use."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "الفرق الجوهري بين الاستقلالية في الواقع والاستقلالية في المظهر أن الثانية تعني:",
+    "en": "The key difference between independence in fact and independence in appearance is that appearance means:"
+   },
+   "o": [
+    {
+     "ar": "أن المدقق لا يملك أسهمًا في المنشأة",
+     "en": "The auditor holds no shares in the entity"
+    },
+    {
+     "ar": "أن طرفًا خارجيًا عاقلًا لا يجد سببًا للشك في موضوعية المدقق",
+     "en": "A reasonable outside party would not doubt the auditor’s objectivity"
+    },
+    {
+     "ar": "أن المدقق يعمل بدوام كامل",
+     "en": "The auditor works full time"
+    },
+    {
+     "ar": "أن المدقق لا يقبل هدايا نقدية فقط",
+     "en": "The auditor accepts no cash gifts"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الاستقلالية في الواقع حالة ذهنية، وفي المظهر حكم الطرف الخارجي على الوقائع. كلتاهما مطلوبة، والاختبار هو اختبار مدرك لا اختبار نية.",
-         "en": "Independence in fact is a state of mind, while in appearance it is the outside party’s assessment of the facts. Both are required, and the test is one of perception, not intention."},
-   "x": [{"ar": "امتلاك أسهم صورة واحدة من صور الإعاقة لا تعريف المبدأ.", "en": "Share ownership is one impairment example, not the principle."},
-         {"ar": "العمل بدوام كامل شرط تعاقدي لا اختبار استقلالية.", "en": "Full-time work is a contractual matter, not an independence test."},
-         {"ar": "الهدايا كلها موضع تقييم، لا النقدية وحدها.", "en": "All gifts are assessed, not only cash."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "كُلّف مدقق داخلي بتصميم ضوابط رقابة داخلية لقسم ثم بتقييمها في السنة التالية. أي عبارة تصف الخطر المهني بدقة؟",
-         "en": "An internal auditor is asked to design a department’s internal controls and then to assess them the following year. Which statement describes the professional risk most accurately?"},
-   "o": [{"ar": "لا خطر لأن التقييم في سنة لاحقة", "en": "No risk, because the assessment happens a year later"},
-         {"ar": "خطر إعاقة الموضوعية لأن المدقق سيقيس عمله بنفسه", "en": "An objectivity impairment risk, because the auditor will assess their own work"},
-         {"ar": "خطر الكفاءة فقط", "en": "A competency risk only"},
-         {"ar": "خطر على السرية فقط", "en": "A confidentiality risk only"}],
+   "w": {
+    "ar": "الاستقلالية في الواقع حالة ذهنية، وفي المظهر حكم الطرف الخارجي على الوقائع. كلتاهما مطلوبة، والاختبار هو اختبار مدرك لا اختبار نية.",
+    "en": "Independence in fact is a state of mind, while in appearance it is the outside party’s assessment of the facts. Both are required, and the test is one of perception, not intention."
+   },
+   "x": [
+    {
+     "ar": "امتلاك أسهم صورة واحدة من صور الإعاقة لا تعريف المبدأ.",
+     "en": "Share ownership is one impairment example, not the principle."
+    },
+    {
+     "ar": "العمل بدوام كامل شرط تعاقدي لا اختبار استقلالية.",
+     "en": "Full-time work is a contractual matter, not an independence test."
+    },
+    {
+     "ar": "الهدايا كلها موضع تقييم، لا النقدية وحدها.",
+     "en": "All gifts are assessed, not only cash."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "كُلّف مدقق داخلي بتصميم ضوابط رقابة داخلية لقسم ثم بتقييمها في السنة التالية. أي عبارة تصف الخطر المهني بدقة؟",
+    "en": "An internal auditor is asked to design a department’s internal controls and then to assess them the following year. Which statement describes the professional risk most accurately?"
+   },
+   "o": [
+    {
+     "ar": "لا خطر لأن التقييم في سنة لاحقة",
+     "en": "No risk, because the assessment happens a year later"
+    },
+    {
+     "ar": "خطر إعاقة الموضوعية لأن المدقق سيقيس عمله بنفسه",
+     "en": "An objectivity impairment risk, because the auditor will assess their own work"
+    },
+    {
+     "ar": "خطر الكفاءة فقط",
+     "en": "A competency risk only"
+    },
+    {
+     "ar": "خطر على السرية فقط",
+     "en": "A confidentiality risk only"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "تصميم الضابط ثم تأكيده ذاتيًا إعاقة للموضوعية. الحل: إسناد أحد الدورين لطرف آخر أو الإفصاح عن الإعاقة وإدارتها.",
-         "en": "Designing a control and then providing assurance on it is a self-review impairment of objectivity. The fix is to assign one of the roles elsewhere, or to disclose and manage the impairment."},
-   "x": [{"ar": "الفاصل الزمني لا يزيل الإعاقة.", "en": "The time gap does not remove the impairment."},
-         {"ar": "المشكلة في الدور لا في المهارة.", "en": "The problem is the role, not the skill."},
-         {"ar": "السرية ليست محل السؤال.", "en": "Confidentiality is not at issue."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "عرض مورد على المدقق تذاكر سفر لحضور مؤتمر مهني. ما المعالجة الصحيحة؟",
-         "en": "A vendor offers the auditor travel tickets to attend a professional conference. What is the correct treatment?"},
-   "o": [{"ar": "قبولها لأن قيمتها صغيرة", "en": "Accept, because the value is small"},
-         {"ar": "رفضها أو الإفصاح عنها للجهة المختصة قبل القبول بحسب سياسة المنشأة", "en": "Decline, or disclose to the appropriate authority before accepting, per entity policy"},
-         {"ar": "قبولها إذا كانت مرتبطة بالعمل", "en": "Accept if it relates to work"},
-         {"ar": "قبولها وتحويل قيمتها لميزانية التدريب", "en": "Accept and transfer the value to the training budget"}],
+   "w": {
+    "ar": "تصميم الضابط ثم تأكيده ذاتيًا إعاقة للموضوعية. الحل: إسناد أحد الدورين لطرف آخر أو الإفصاح عن الإعاقة وإدارتها.",
+    "en": "Designing a control and then providing assurance on it is a self-review impairment of objectivity. The fix is to assign one of the roles elsewhere, or to disclose and manage the impairment."
+   },
+   "x": [
+    {
+     "ar": "الفاصل الزمني لا يزيل الإعاقة.",
+     "en": "The time gap does not remove the impairment."
+    },
+    {
+     "ar": "المشكلة في الدور لا في المهارة.",
+     "en": "The problem is the role, not the skill."
+    },
+    {
+     "ar": "السرية ليست محل السؤال.",
+     "en": "Confidentiality is not at issue."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "عرض مورد على المدقق تذاكر سفر لحضور مؤتمر مهني. ما المعالجة الصحيحة؟",
+    "en": "A vendor offers the auditor travel tickets to attend a professional conference. What is the correct treatment?"
+   },
+   "o": [
+    {
+     "ar": "قبولها لأن قيمتها صغيرة",
+     "en": "Accept, because the value is small"
+    },
+    {
+     "ar": "رفضها أو الإفصاح عنها للجهة المختصة قبل القبول بحسب سياسة المنشأة",
+     "en": "Decline, or disclose to the appropriate authority before accepting, per entity policy"
+    },
+    {
+     "ar": "قبولها إذا كانت مرتبطة بالعمل",
+     "en": "Accept if it relates to work"
+    },
+    {
+     "ar": "قبولها وتحويل قيمتها لميزانية التدريب",
+     "en": "Accept and transfer the value to the training budget"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الهدية من طرف تتعامل معه المنشأة تُختبر بمعيار المدرك الخارجي وبسياسة المنشأة، لا بقيمة الهدية وحدها. الإفصاح المسبق هو المسار الآمن.",
-         "en": "A gift from a party dealing with the entity is tested by the outside perception and by entity policy, not by value alone. Advance disclosure is the safe route."},
-   "x": [{"ar": "القيمة الصغيرة لا تحمي من الشك في المظهر.", "en": "Small value does not remove a perception concern."},
-         {"ar": "الصلة بالعمل لا تحوّل الهدية إلى استحقاق.", "en": "A work connection does not convert a gift into an entitlement."},
-         {"ar": "التحويل لا يزيل المنفعة ولا الشك.", "en": "Transferring value removes neither the benefit nor the doubt."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "أي مما يلي يوصف بأنه إعاقة للاستقلالية أو الموضوعية؟",
-         "en": "Which of the following is an impairment of independence or objectivity?"},
-   "o": [{"ar": "إبداء رأي مخالف للإدارة في تقرير", "en": "Expressing a view contrary to management in a report"},
-         {"ar": "مراجعة عمل صمّمه المدقق نفسه في العام الماضي", "en": "Reviewing work the auditor designed last year"},
-         {"ar": "حضور اجتماعات لجنة المراجعة", "en": "Attending audit committee meetings"},
-         {"ar": "طلب مستندات إضافية من الإدارة", "en": "Requesting additional documents from management"}],
+   "w": {
+    "ar": "الهدية من طرف تتعامل معه المنشأة تُختبر بمعيار المدرك الخارجي وبسياسة المنشأة، لا بقيمة الهدية وحدها. الإفصاح المسبق هو المسار الآمن.",
+    "en": "A gift from a party dealing with the entity is tested by the outside perception and by entity policy, not by value alone. Advance disclosure is the safe route."
+   },
+   "x": [
+    {
+     "ar": "القيمة الصغيرة لا تحمي من الشك في المظهر.",
+     "en": "Small value does not remove a perception concern."
+    },
+    {
+     "ar": "الصلة بالعمل لا تحوّل الهدية إلى استحقاق.",
+     "en": "A work connection does not convert a gift into an entitlement."
+    },
+    {
+     "ar": "التحويل لا يزيل المنفعة ولا الشك.",
+     "en": "Transferring value removes neither the benefit nor the doubt."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي يوصف بأنه إعاقة للاستقلالية أو الموضوعية؟",
+    "en": "Which of the following is an impairment of independence or objectivity?"
+   },
+   "o": [
+    {
+     "ar": "إبداء رأي مخالف للإدارة في تقرير",
+     "en": "Expressing a view contrary to management in a report"
+    },
+    {
+     "ar": "مراجعة عمل صمّمه المدقق نفسه في العام الماضي",
+     "en": "Reviewing work the auditor designed last year"
+    },
+    {
+     "ar": "حضور اجتماعات لجنة المراجعة",
+     "en": "Attending audit committee meetings"
+    },
+    {
+     "ar": "طلب مستندات إضافية من الإدارة",
+     "en": "Requesting additional documents from management"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "مراجعة عمل المدقق نفسه إعاقة ذاتية واضحة. أما الرأي المخالف وطلب المستندات وحضور الاجتماعات فمن جوهر العمل ولا يعيقان الموضوعية.",
-         "en": "Reviewing one’s own work is a clear self-review impairment. A contrary view, requesting documents and attending meetings are core to the work and do not impair objectivity."},
-   "x": [{"ar": "الرأي المخالف دليل موضوعية لا إعاقة.", "en": "A contrary view is evidence of objectivity, not impairment."},
-         {"ar": "حضور الاجتماعات حق مهني.", "en": "Attending meetings is a professional right."},
-         {"ar": "طلب المستندات إجراء عادي.", "en": "Requesting documents is routine."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "المدقق الداخلي الذي يعمل في منشأة يملك فيها قريب من الدرجة الأولى شركة موردة رئيسية يجب أن:",
-         "en": "An internal auditor whose first-degree relative owns a major supplier to the entity should:"},
-   "o": [{"ar": "يستمر بلا إجراء لأنه لا يملك أسهمًا", "en": "Continue with no action because the auditor holds no shares"},
-         {"ar": "يفصح عن العلاقة للجهة المختصة لتقييم الإعاقة وتحديد المسار", "en": "Disclose the relationship to the appropriate authority to assess impairment and decide the route"},
-         {"ar": "يستقيل فورًا", "en": "Resign immediately"},
-         {"ar": "يفوض مراجعًا خارجيًا على حسابه", "en": "Appoint an external auditor at personal cost"}],
+   "w": {
+    "ar": "مراجعة عمل المدقق نفسه إعاقة ذاتية واضحة. أما الرأي المخالف وطلب المستندات وحضور الاجتماعات فمن جوهر العمل ولا يعيقان الموضوعية.",
+    "en": "Reviewing one’s own work is a clear self-review impairment. A contrary view, requesting documents and attending meetings are core to the work and do not impair objectivity."
+   },
+   "x": [
+    {
+     "ar": "الرأي المخالف دليل موضوعية لا إعاقة.",
+     "en": "A contrary view is evidence of objectivity, not impairment."
+    },
+    {
+     "ar": "حضور الاجتماعات حق مهني.",
+     "en": "Attending meetings is a professional right."
+    },
+    {
+     "ar": "طلب المستندات إجراء عادي.",
+     "en": "Requesting documents is routine."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "المدقق الداخلي الذي يعمل في منشأة يملك فيها قريب من الدرجة الأولى شركة موردة رئيسية يجب أن:",
+    "en": "An internal auditor whose first-degree relative owns a major supplier to the entity should:"
+   },
+   "o": [
+    {
+     "ar": "يستمر بلا إجراء لأنه لا يملك أسهمًا",
+     "en": "Continue with no action because the auditor holds no shares"
+    },
+    {
+     "ar": "يفصح عن العلاقة للجهة المختصة لتقييم الإعاقة وتحديد المسار",
+     "en": "Disclose the relationship to the appropriate authority to assess impairment and decide the route"
+    },
+    {
+     "ar": "يستقيل فورًا",
+     "en": "Resign immediately"
+    },
+    {
+     "ar": "يفوض مراجعًا خارجيًا على حسابه",
+     "en": "Appoint an external auditor at personal cost"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "العلاقة العائلية مع طرف متعامل قد تُعيق الموضوعية في المهام المتصلة بالمورد. القرار يبدأ بالإفصاح، وقد ينتهي باستبعاد المدقق من تلك المهام.",
-         "en": "A close family tie to a counterparty may impair objectivity in engagements touching that supplier. The process starts with disclosure and may end with removing the auditor from those engagements."},
-   "x": [{"ar": "غياب الملكية المباشرة لا يعني غياب الإعاقة.", "en": "No direct ownership does not mean no impairment."},
-         {"ar": "الاستقالة الفورية رد فعل لا إجراء.", "en": "Immediate resignation is a reaction, not a process."},
-         {"ar": "تكليف خارجي على حساب المدقق ليس حلا مؤسسيًا.", "en": "A self-funded external reviewer is not an institutional remedy."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "أي عبارة تصف «العناية المهنية الواجبة» بدقة؟",
-         "en": "Which statement best describes due professional care?"},
-   "o": [{"ar": "أداء كل إجراء ممكن بلا حدود", "en": "Performing every possible procedure without limit"},
-         {"ar": "بذل الجهد الذي يبذله مدقق حصيف في الظروف نفسها", "en": "Applying the effort a prudent auditor would apply in the same circumstances"},
-         {"ar": "ضمان عدم وجود أخطاء", "en": "Guaranteeing the absence of error"},
-         {"ar": "تنفيذ ما تطلبه الإدارة حرفيًا", "en": "Doing exactly what management asks"}],
+   "w": {
+    "ar": "العلاقة العائلية مع طرف متعامل قد تُعيق الموضوعية في المهام المتصلة بالمورد. القرار يبدأ بالإفصاح، وقد ينتهي باستبعاد المدقق من تلك المهام.",
+    "en": "A close family tie to a counterparty may impair objectivity in engagements touching that supplier. The process starts with disclosure and may end with removing the auditor from those engagements."
+   },
+   "x": [
+    {
+     "ar": "غياب الملكية المباشرة لا يعني غياب الإعاقة.",
+     "en": "No direct ownership does not mean no impairment."
+    },
+    {
+     "ar": "الاستقالة الفورية رد فعل لا إجراء.",
+     "en": "Immediate resignation is a reaction, not a process."
+    },
+    {
+     "ar": "تكليف خارجي على حساب المدقق ليس حلا مؤسسيًا.",
+     "en": "A self-funded external reviewer is not an institutional remedy."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي عبارة تصف «العناية المهنية الواجبة» بدقة؟",
+    "en": "Which statement best describes due professional care?"
+   },
+   "o": [
+    {
+     "ar": "أداء كل إجراء ممكن بلا حدود",
+     "en": "Performing every possible procedure without limit"
+    },
+    {
+     "ar": "بذل الجهد الذي يبذله مدقق حصيف في الظروف نفسها",
+     "en": "Applying the effort a prudent auditor would apply in the same circumstances"
+    },
+    {
+     "ar": "ضمان عدم وجود أخطاء",
+     "en": "Guaranteeing the absence of error"
+    },
+    {
+     "ar": "تنفيذ ما تطلبه الإدارة حرفيًا",
+     "en": "Doing exactly what management asks"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "العناية معيار سلوك مهني: ما يفعله المدقق الحصيف في الظروف المشابهة، ولا تعني ضمانًا مطلقًا ولا تنفيذًا حرفيًا لطلبات الإدارة.",
-         "en": "Due care is a standard of professional conduct: what a prudent auditor would do in similar circumstances. It is neither an absolute guarantee nor literal compliance with management requests."},
-   "x": [{"ar": "بلا حدود يعني بلا معيار للأهمية.", "en": "Without limit means without a materiality standard."},
-         {"ar": "الضمان المطلق غير ممكن في التأكيد.", "en": "Absolute assurance is not attainable."},
-         {"ar": "التبعية لطلبات الإدارة تناقض الموضوعية.", "en": "Following management requests conflicts with objectivity."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "أي إجراء يعالج إعاقة موضوعية قائمة على أفضل وجه؟",
-         "en": "Which action best addresses an existing objectivity impairment?"},
-   "o": [{"ar": "تجاهلها إذا كان المدقق واثقًا من نفسه", "en": "Ignore it if the auditor is confident"},
-         {"ar": "الإفصاح عنها وإعادة توزيع المهام أو الإشراف المستقل", "en": "Disclose it and reassign the work or add independent oversight"},
-         {"ar": "تأجيل المهمة سنة", "en": "Postpone the engagement for a year"},
-         {"ar": "إخفاؤها عن لجنة المراجعة", "en": "Conceal it from the audit committee"}],
+   "w": {
+    "ar": "العناية معيار سلوك مهني: ما يفعله المدقق الحصيف في الظروف المشابهة، ولا تعني ضمانًا مطلقًا ولا تنفيذًا حرفيًا لطلبات الإدارة.",
+    "en": "Due care is a standard of professional conduct: what a prudent auditor would do in similar circumstances. It is neither an absolute guarantee nor literal compliance with management requests."
+   },
+   "x": [
+    {
+     "ar": "بلا حدود يعني بلا معيار للأهمية.",
+     "en": "Without limit means without a materiality standard."
+    },
+    {
+     "ar": "الضمان المطلق غير ممكن في التأكيد.",
+     "en": "Absolute assurance is not attainable."
+    },
+    {
+     "ar": "التبعية لطلبات الإدارة تناقض الموضوعية.",
+     "en": "Following management requests conflicts with objectivity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي إجراء يعالج إعاقة موضوعية قائمة على أفضل وجه؟",
+    "en": "Which action best addresses an existing objectivity impairment?"
+   },
+   "o": [
+    {
+     "ar": "تجاهلها إذا كان المدقق واثقًا من نفسه",
+     "en": "Ignore it if the auditor is confident"
+    },
+    {
+     "ar": "الإفصاح عنها وإعادة توزيع المهام أو الإشراف المستقل",
+     "en": "Disclose it and reassign the work or add independent oversight"
+    },
+    {
+     "ar": "تأجيل المهمة سنة",
+     "en": "Postpone the engagement for a year"
+    },
+    {
+     "ar": "إخفاؤها عن لجنة المراجعة",
+     "en": "Conceal it from the audit committee"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الإعاقة تُدار بالإفصاح والضوابط التنظيمية: إعادة توزيع المهام أو إشراف مستقل، لا بالثقة الشخصية ولا بالإخفاء.",
-         "en": "An impairment is managed by disclosure and organisational safeguards, such as reassignment or independent oversight, not by confidence or concealment."},
-   "x": [{"ar": "الثقة الشخصية ليست ضابطًا.", "en": "Personal confidence is not a safeguard."},
-         {"ar": "التأجيل لا يعالج السبب.", "en": "Postponement does not address the cause."},
-         {"ar": "الإخفاء يخالف الشفافية والمساءلة.", "en": "Concealment breaches transparency and accountability."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "المدقق اكتشف مخالفة قانونية كبيرة أثناء المهمة. ما التصرف المتوافق مع المسؤولية المهنية؟",
-         "en": "The auditor finds a significant legal violation during an engagement. What action is consistent with professional responsibility?"},
-   "o": [{"ar": "إبلاغ الجهات الخارجية مباشرة في كل الأحوال", "en": "Report directly to external authorities in every case"},
-         {"ar": "إبلاغ الإدارة ولجنة المراجعة عبر القنوات المحددة ثم التصعيد عند عدم المعالجة", "en": "Report to management and the audit committee through defined channels, then escalate if unaddressed"},
-         {"ar": "تجاهلها لأنها خارج نطاق المهمة", "en": "Ignore it as outside the engagement scope"},
-         {"ar": "تسجيلها في ورقة عمل بلا إبلاغ", "en": "Note it in the working papers without reporting"}],
+   "w": {
+    "ar": "الإعاقة تُدار بالإفصاح والضوابط التنظيمية: إعادة توزيع المهام أو إشراف مستقل، لا بالثقة الشخصية ولا بالإخفاء.",
+    "en": "An impairment is managed by disclosure and organisational safeguards, such as reassignment or independent oversight, not by confidence or concealment."
+   },
+   "x": [
+    {
+     "ar": "الثقة الشخصية ليست ضابطًا.",
+     "en": "Personal confidence is not a safeguard."
+    },
+    {
+     "ar": "التأجيل لا يعالج السبب.",
+     "en": "Postponement does not address the cause."
+    },
+    {
+     "ar": "الإخفاء يخالف الشفافية والمساءلة.",
+     "en": "Concealment breaches transparency and accountability."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "المدقق اكتشف مخالفة قانونية كبيرة أثناء المهمة. ما التصرف المتوافق مع المسؤولية المهنية؟",
+    "en": "The auditor finds a significant legal violation during an engagement. What action is consistent with professional responsibility?"
+   },
+   "o": [
+    {
+     "ar": "إبلاغ الجهات الخارجية مباشرة في كل الأحوال",
+     "en": "Report directly to external authorities in every case"
+    },
+    {
+     "ar": "إبلاغ الإدارة ولجنة المراجعة عبر القنوات المحددة ثم التصعيد عند عدم المعالجة",
+     "en": "Report to management and the audit committee through defined channels, then escalate if unaddressed"
+    },
+    {
+     "ar": "تجاهلها لأنها خارج نطاق المهمة",
+     "en": "Ignore it as outside the engagement scope"
+    },
+    {
+     "ar": "تسجيلها في ورقة عمل بلا إبلاغ",
+     "en": "Note it in the working papers without reporting"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المسار المهني: إبلاغ الإدارة ولجنة المراجعة بحسب سياسة المنشأة، ثم التصعيد عبر القنوات المحددة عند عدم المعالجة. الإبلاغ الخارجي يخضع للقانون والسياسة.",
-         "en": "The professional route is to report to management and the audit committee under entity policy, then escalate through defined channels where it is not addressed. External reporting follows law and policy."},
-   "x": [{"ar": "الإبلاغ الخارجي المباشر قد يخالف القانون والسياسة.", "en": "Direct external reporting may breach law and policy."},
-         {"ar": "المخالفة الجوهرية لا تُهمل بحجة النطاق.", "en": "A significant violation is not ignored on scope grounds."},
-         {"ar": "التوثيق بلا إبلاغ لا يعالج المخالفة.", "en": "Documentation without reporting does not address the matter."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "أي مما يلي ليس من مسؤوليات المدقق الداخلي تجاه المهنة؟",
-         "en": "Which is not a responsibility of the internal auditor toward the profession?"},
-   "o": [{"ar": "الالتزام بمعايير المهنة", "en": "Complying with professional standards"},
-         {"ar": "التطوير المهني المستمر", "en": "Continuing professional development"},
-         {"ar": "تحقيق أهداف الإدارة مهما كانت", "en": "Achieving management’s objectives whatever they are"},
-         {"ar": "الإسهام في سمعة المهنة", "en": "Contributing to the profession’s reputation"}],
+   "w": {
+    "ar": "المسار المهني: إبلاغ الإدارة ولجنة المراجعة بحسب سياسة المنشأة، ثم التصعيد عبر القنوات المحددة عند عدم المعالجة. الإبلاغ الخارجي يخضع للقانون والسياسة.",
+    "en": "The professional route is to report to management and the audit committee under entity policy, then escalate through defined channels where it is not addressed. External reporting follows law and policy."
+   },
+   "x": [
+    {
+     "ar": "الإبلاغ الخارجي المباشر قد يخالف القانون والسياسة.",
+     "en": "Direct external reporting may breach law and policy."
+    },
+    {
+     "ar": "المخالفة الجوهرية لا تُهمل بحجة النطاق.",
+     "en": "A significant violation is not ignored on scope grounds."
+    },
+    {
+     "ar": "التوثيق بلا إبلاغ لا يعالج المخالفة.",
+     "en": "Documentation without reporting does not address the matter."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي ليس من مسؤوليات المدقق الداخلي تجاه المهنة؟",
+    "en": "Which is not a responsibility of the internal auditor toward the profession?"
+   },
+   "o": [
+    {
+     "ar": "الالتزام بمعايير المهنة",
+     "en": "Complying with professional standards"
+    },
+    {
+     "ar": "التطوير المهني المستمر",
+     "en": "Continuing professional development"
+    },
+    {
+     "ar": "تحقيق أهداف الإدارة مهما كانت",
+     "en": "Achieving management’s objectives whatever they are"
+    },
+    {
+     "ar": "الإسهام في سمعة المهنة",
+     "en": "Contributing to the profession’s reputation"
+    }
+   ],
    "a": 2,
-   "w": {"ar": "المدقق يخدم المنشأة عبر تقييم موضوعي، لا بتحقيق أهداف الإدارة بأي وسيلة. هذا التصور يحوّل المدقق إلى منفذ ويُلغي وظيفته.",
-         "en": "The auditor serves the entity through objective assessment, not by achieving management objectives by any means. That view turns the auditor into an executor and eliminates the function."},
-   "x": [{"ar": "الالتزام بالمعايير مسؤولية أساسية.", "en": "Standards compliance is a core duty."},
-         {"ar": "التطوير المستمر شرط كفاءة.", "en": "Continuing development is a condition of competence."},
-         {"ar": "الإسهام في السمعة جزء من المهنية.", "en": "Contributing to reputation is part of professionalism."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "مدقق داخلي طُلب منه تعديل تقرير لإزالة ملاحظة صحيحة أثقلت على مدير. التصرف الصحيح:",
-         "en": "An internal auditor is asked to amend a report to remove a valid finding that embarrasses a manager. The correct action is:"},
-   "o": [{"ar": "تعديل التقرير حفاظًا على العلاقة", "en": "Amend the report to preserve the relationship"},
-         {"ar": "الرفض والاحتفاظ بالملاحظة الموثقة مع إتاحة حق الرد للإدارة", "en": "Refuse and keep the documented finding, while giving management its right of reply"},
-         {"ar": "حذف الملاحظة وإضافتها في تقرير لاحق", "en": "Delete it and add it to a later report"},
-         {"ar": "إبلاغ المدير بأن الملاحظة ستُحذف مقابل تعهد شفهي", "en": "Promise the manager it will be removed in return for a verbal commitment"}],
+   "w": {
+    "ar": "المدقق يخدم المنشأة عبر تقييم موضوعي، لا بتحقيق أهداف الإدارة بأي وسيلة. هذا التصور يحوّل المدقق إلى منفذ ويُلغي وظيفته.",
+    "en": "The auditor serves the entity through objective assessment, not by achieving management objectives by any means. That view turns the auditor into an executor and eliminates the function."
+   },
+   "x": [
+    {
+     "ar": "الالتزام بالمعايير مسؤولية أساسية.",
+     "en": "Standards compliance is a core duty."
+    },
+    {
+     "ar": "التطوير المستمر شرط كفاءة.",
+     "en": "Continuing development is a condition of competence."
+    },
+    {
+     "ar": "الإسهام في السمعة جزء من المهنية.",
+     "en": "Contributing to reputation is part of professionalism."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "مدقق داخلي طُلب منه تعديل تقرير لإزالة ملاحظة صحيحة أثقلت على مدير. التصرف الصحيح:",
+    "en": "An internal auditor is asked to amend a report to remove a valid finding that embarrasses a manager. The correct action is:"
+   },
+   "o": [
+    {
+     "ar": "تعديل التقرير حفاظًا على العلاقة",
+     "en": "Amend the report to preserve the relationship"
+    },
+    {
+     "ar": "الرفض والاحتفاظ بالملاحظة الموثقة مع إتاحة حق الرد للإدارة",
+     "en": "Refuse and keep the documented finding, while giving management its right of reply"
+    },
+    {
+     "ar": "حذف الملاحظة وإضافتها في تقرير لاحق",
+     "en": "Delete it and add it to a later report"
+    },
+    {
+     "ar": "إبلاغ المدير بأن الملاحظة ستُحذف مقابل تعهد شفهي",
+     "en": "Promise the manager it will be removed in return for a verbal commitment"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التقرير أداة تأكيد لا أداة إرضاء. الصيغة المهنية: الحفاظ على الملاحظة مع إتاحة رد الإدارة، والتصعيد عند الضغط.",
-         "en": "A report is an assurance instrument, not a way to please. The professional form is to keep the finding, allow management’s response, and escalate under pressure."},
-   "x": [{"ar": "التعديل يُفقد التقرير مصداقيته.", "en": "Amendment destroys the report’s credibility."},
-         {"ar": "التأجيل إلى تقرير لاحق يُخفي معلومة جوهرية.", "en": "Deferral hides material information."},
-         {"ar": "التعهد الشفهي ليس ضابطًا موثقًا.", "en": "A verbal commitment is not a documented control."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-01",
-   "d": {"ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق", "en": "Ethics, independence and the auditor’s responsibilities"},
-   "q": {"ar": "أي مما يلي يقوّي الموضوعية على المستوى التنظيمي؟",
-         "en": "Which of the following strengthens objectivity at the organisational level?"},
-   "o": [{"ar": "تبعية إدارية لمدير مالي قوي", "en": "Administrative reporting to a strong finance director"},
-         {"ar": "تبعية وظيفية للجنة المراجعة وتبعية إدارية للتنفيذي الأعلى", "en": "Functional reporting to the audit committee with administrative reporting to the chief executive"},
-         {"ar": "مكافأة المدقق على حجم التوفير المحقق", "en": "Rewarding the auditor on savings achieved"},
-         {"ar": "دمج وظيفة المدقق مع الرقابة الداخلية", "en": "Combining the audit function with internal control"}],
+   "w": {
+    "ar": "التقرير أداة تأكيد لا أداة إرضاء. الصيغة المهنية: الحفاظ على الملاحظة مع إتاحة رد الإدارة، والتصعيد عند الضغط.",
+    "en": "A report is an assurance instrument, not a way to please. The professional form is to keep the finding, allow management’s response, and escalate under pressure."
+   },
+   "x": [
+    {
+     "ar": "التعديل يُفقد التقرير مصداقيته.",
+     "en": "Amendment destroys the report’s credibility."
+    },
+    {
+     "ar": "التأجيل إلى تقرير لاحق يُخفي معلومة جوهرية.",
+     "en": "Deferral hides material information."
+    },
+    {
+     "ar": "التعهد الشفهي ليس ضابطًا موثقًا.",
+     "en": "A verbal commitment is not a documented control."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي يقوّي الموضوعية على المستوى التنظيمي؟",
+    "en": "Which of the following strengthens objectivity at the organisational level?"
+   },
+   "o": [
+    {
+     "ar": "تبعية إدارية لمدير مالي قوي",
+     "en": "Administrative reporting to a strong finance director"
+    },
+    {
+     "ar": "تبعية وظيفية للجنة المراجعة وتبعية إدارية للتنفيذي الأعلى",
+     "en": "Functional reporting to the audit committee with administrative reporting to the chief executive"
+    },
+    {
+     "ar": "مكافأة المدقق على حجم التوفير المحقق",
+     "en": "Rewarding the auditor on savings achieved"
+    },
+    {
+     "ar": "دمج وظيفة المدقق مع الرقابة الداخلية",
+     "en": "Combining the audit function with internal control"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التبعية المزدوجة — وظيفيًا للجنة المراجعة وإداريًا للتنفيذي الأعلى — تحمي الاستقلالية التنظيمية وتقلل ضغط الإدارة التنفيذية.",
-         "en": "Dual reporting, functionally to the audit committee and administratively to the chief executive, protects organisational independence and reduces executive pressure."},
-   "x": [{"ar": "التبعية للمالي تضع المدقق تحت موضوع تقييمه.", "en": "Reporting to finance places the auditor under the area being assessed."},
-         {"ar": "المكافأة على التوفير تُنشئ تضارب مصالح.", "en": "Savings-based reward creates a conflict."},
-         {"ar": "الدمج يلغي الفصل بين التأكيد والتنفيذ.", "en": "Combining removes the separation of assurance and execution."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"}
+   "w": {
+    "ar": "التبعية المزدوجة — وظيفيًا للجنة المراجعة وإداريًا للتنفيذي الأعلى — تحمي الاستقلالية التنظيمية وتقلل ضغط الإدارة التنفيذية.",
+    "en": "Dual reporting, functionally to the audit committee and administratively to the chief executive, protects organisational independence and reduces executive pressure."
+   },
+   "x": [
+    {
+     "ar": "التبعية للمالي تضع المدقق تحت موضوع تقييمه.",
+     "en": "Reporting to finance places the auditor under the area being assessed."
+    },
+    {
+     "ar": "المكافأة على التوفير تُنشئ تضارب مصالح.",
+     "en": "Savings-based reward creates a conflict."
+    },
+    {
+     "ar": "الدمج يلغي الفصل بين التأكيد والتنفيذ.",
+     "en": "Combining removes the separation of assurance and execution."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي يمثل تضارب مصالح يجب الإفصاح عنه؟",
+    "en": "Which represents a conflict of interest requiring disclosure?"
+   },
+   "o": [
+    {
+     "ar": "أن يكون للمدقق صديق في إدارة أخرى داخل المنشأة",
+     "en": "The auditor has a friend in another department"
+    },
+    {
+     "ar": "أن يملك المدقق مصلحة مالية في مورّد تتعامل معه المنشأة",
+     "en": "The auditor holds a financial interest in a supplier the entity deals with"
+    },
+    {
+     "ar": "أن يكون المدقق عضوًا في جمعية مهنية",
+     "en": "The auditor belongs to a professional association"
+    },
+    {
+     "ar": "أن يسكن المدقق قريبًا من مقر العمل",
+     "en": "The auditor lives near the office"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المصلحة المالية في طرف متعامل تُنشئ منفعة قد تؤثر في الحكم، وتُفصح عنها وتُدار بالاستبعاد عادةً.",
+    "en": "A financial interest in a counterparty creates a benefit that can affect judgement, and is disclosed and usually removed."
+   },
+   "x": [
+    {
+     "ar": "الصداقة في إدارة أخرى ليست تضاربًا ماليًا بذاتها.",
+     "en": "A friendship elsewhere is not inherently a financial conflict."
+    },
+    {
+     "ar": "العضوية المهنية ممارسة معتادة.",
+     "en": "Professional membership is ordinary."
+    },
+    {
+     "ar": "مكان السكن غير ذي أثر.",
+     "en": "Residence is irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد انتهاكًا للسرية؟",
+    "en": "Which breaches confidentiality?"
+   },
+   "o": [
+    {
+     "ar": "مناقشة ملاحظة عامة بلا أسماء في تدريب داخلي",
+     "en": "Discussing an anonymised finding in internal training"
+    },
+    {
+     "ar": "مشاركة بيانات عميل مع طرف خارجي بلا إذن أو التزام قانوني",
+     "en": "Sharing client data with an outsider without permission or legal duty"
+    },
+    {
+     "ar": "تسليم ملف العمل لمراجع الجودة الداخلي",
+     "en": "Giving the file to the internal quality reviewer"
+    },
+    {
+     "ar": "الاحتفاظ بالسجلات وفق سياسة الاحتفاظ",
+     "en": "Retaining records under the retention policy"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإفصاح للغير بلا إذن أو سند قانوني هو الانتهاك الجوهري للسرية، أما المراجعة الداخلية والتدريب المجهول فمسموحان.",
+    "en": "Disclosure to an outsider without permission or legal basis is the core breach, while internal review and anonymised training are permitted."
+   },
+   "x": [
+    {
+     "ar": "التدريب المجهول مسموح.",
+     "en": "Anonymised training is allowed."
+    },
+    {
+     "ar": "مراجع الجودة داخل نطاق السرية.",
+     "en": "The quality reviewer is inside the circle."
+    },
+    {
+     "ar": "الاحتفاظ وفق السياسة واجب.",
+     "en": "Retention under policy is required."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي يقوّي الموضوعية في الحكم المهني؟",
+    "en": "Which strengthens objectivity in professional judgement?"
+   },
+   "o": [
+    {
+     "ar": "الاعتماد على رأي الأغلبية في الفريق بلا تحليل",
+     "en": "Relying on team majority view without analysis"
+    },
+    {
+     "ar": "الاستناد إلى معايير وأدلة قابلة للتحقق مع تسجيل الأساس",
+     "en": "Relying on standards and verifiable evidence with the basis recorded"
+    },
+    {
+     "ar": "تجنب النقاش مع الإدارة",
+     "en": "Avoiding discussion with management"
+    },
+    {
+     "ar": "تأجيل الحكم حتى نهاية السنة",
+     "en": "Deferring judgement to year end"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الموضوعية تُدعم بالأدلة القابلة للتحقق والمعايير المكتوبة وتوثيق الأساس، لا بالتوافق أو التجنب.",
+    "en": "Objectivity is supported by verifiable evidence, written standards and documented reasoning, not by consensus or avoidance."
+   },
+   "x": [
+    {
+     "ar": "الأغلبية ليست دليلًا.",
+     "en": "Majority is not evidence."
+    },
+    {
+     "ar": "النقاش يختبر الحكم.",
+     "en": "Discussion tests judgement."
+    },
+    {
+     "ar": "التأجيل لا يضيف موضوعية.",
+     "en": "Deferral adds no objectivity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "إذا طُلب من المدقق إخفاء ملاحظة جوهرية بأمر شفهي من مدير تنفيذي، فالمسار المهني:",
+    "en": "If a chief executive verbally instructs the auditor to suppress a material finding, the professional path is to:"
+   },
+   "o": [
+    {
+     "ar": "الطاعة لأن الأمر من الإدارة العليا",
+     "en": "Comply because the instruction comes from senior management"
+    },
+    {
+     "ar": "رفض الإخفاء والتصعيد إلى لجنة المراجعة وتوثيق الأمر",
+     "en": "Refuse, escalate to the audit committee and document the instruction"
+    },
+    {
+     "ar": "حذف الملاحظة وإضافتها في تقرير غير رسمي",
+     "en": "Remove it and put it in an informal note"
+    },
+    {
+     "ar": "تأجيل التقرير بلا إبلاغ",
+     "en": "Delay the report without telling anyone"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضغط التنفيذي لا يغيّر واجب الإبلاغ. الرفض والتصعيد والتوثيق يحمي المدقق والمنشأة معًا.",
+    "en": "Executive pressure does not change the reporting duty. Refusal, escalation and documentation protect both the auditor and the entity."
+   },
+   "x": [
+    {
+     "ar": "الطاعة تنتهك المسؤولية المهنية.",
+     "en": "Compliance breaches professional responsibility."
+    },
+    {
+     "ar": "التقرير غير الرسمي لا يحمي المعلومة.",
+     "en": "An informal note does not protect the information."
+    },
+    {
+     "ar": "التأجيل بلا إبلاغ إخفاء فعلي.",
+     "en": "Delay without notice is concealment in effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "ما معنى «الموضوعية» في السلوك المهني؟",
+    "en": "What does objectivity mean in professional conduct?"
+   },
+   "o": [
+    {
+     "ar": "عدم وجود أي علاقة بالمنشأة",
+     "en": "Having no relationship with the entity"
+    },
+    {
+     "ar": "حكم مهني غير متأثر بتحيز أو منفعة أو ضغط",
+     "en": "Judgement unaffected by bias, benefit or pressure"
+    },
+    {
+     "ar": "الاتفاق مع الإدارة على النتائج",
+     "en": "Agreeing findings with management"
+    },
+    {
+     "ar": "الحياد بين الأقسام",
+     "en": "Neutrality between departments"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الموضوعية حالة حكم لا حالة علاقة. قد توجد علاقات مشروعة، لكن يبقى الحكم غير متأثر بها.",
+    "en": "Objectivity is a state of judgement, not of relationships. Legitimate relationships may exist while judgement stays unaffected."
+   },
+   "x": [
+    {
+     "ar": "قطع العلاقات ليس شرطًا.",
+     "en": "Severing all relationships is not required."
+    },
+    {
+     "ar": "الاتفاق على النتائج يفسد الاستقلال.",
+     "en": "Agreeing findings corrupts independence."
+    },
+    {
+     "ar": "الحياد الإداري مفهوم آخر.",
+     "en": "Administrative neutrality is a different idea."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد إعاقة محتملة ناتجة عن علاقة عمل سابقة؟",
+    "en": "Which is a potential impairment arising from a prior employment relationship?"
+   },
+   "o": [
+    {
+     "ar": "عمل المدقق سابقًا في قسم آخر غير الذي يراجعه",
+     "en": "The auditor previously worked in a different department"
+    },
+    {
+     "ar": "انتقال المدقق من إدارة العمليات إلى التدقيق الداخلي قبل شهرين",
+     "en": "The auditor moved from operations into internal audit two months ago"
+    },
+    {
+     "ar": "عمل المدقق في منشأة أخرى قبل عشر سنوات",
+     "en": "The auditor worked elsewhere ten years ago"
+    },
+    {
+     "ar": "دراسة المدقق في جامعة أخرى",
+     "en": "The auditor studied at another university"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قرب الانتقال من الإدارة الخاضعة للتدقيق إلى التدقيق يُنشئ خطر مراجعة العمل السابق، ويُدار بفترة تبريد أو استبعاد.",
+    "en": "Recent movement from the audited area into internal audit creates a self-review risk, managed by a cooling-off period or removal."
+   },
+   "x": [
+    {
+     "ar": "قسم آخر غير مراجَع.",
+     "en": "A different department is not under review."
+    },
+    {
+     "ar": "الفاصل الزمني الطويل يقلل الإعاقة.",
+     "en": "A long gap reduces impairment."
+    },
+    {
+     "ar": "الدراسة ليست علاقة عمل.",
+     "en": "Study is not employment."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي يجب أن يظهر في تقرير المدقق عند وجود قيد على الاستقلالية؟",
+    "en": "What must appear in the auditor’s report where independence is impaired?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء، يُعالج داخليًا",
+     "en": "Nothing, it is handled internally"
+    },
+    {
+     "ar": "الإفصاح عن طبيعة الإعاقة وأثرها على المهمة",
+     "en": "Disclosure of the nature of the impairment and its effect on the engagement"
+    },
+    {
+     "ar": "اسم الطرف المتسبب فقط",
+     "en": "Only the name of the party involved"
+    },
+    {
+     "ar": "توصية بفصل الموظف",
+     "en": "A recommendation to dismiss the employee"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القارئ يحتاج معرفة أن الحكم قد تأثر وكيف، ليزن قيمة التأكيد. الإخفاء يخالف الشفافية.",
+    "en": "The reader needs to know that judgement may be affected and how, to weigh the assurance. Concealment breaches transparency."
+   },
+   "x": [
+    {
+     "ar": "المعالجة الداخلية لا تكفي.",
+     "en": "Internal handling is insufficient."
+    },
+    {
+     "ar": "الاسم وحده بلا أثر لا يفيد.",
+     "en": "A name without effect adds little."
+    },
+    {
+     "ar": "الفصل قرار إداري لا توصية تدقيق.",
+     "en": "Dismissal is a management decision."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي لا يُعد من واجبات المدقق تجاه المنشأة؟",
+    "en": "Which is not among the auditor’s duties to the entity?"
+   },
+   "o": [
+    {
+     "ar": "تقديم تأكيد موضوعي",
+     "en": "Providing objective assurance"
+    },
+    {
+     "ar": "تحقيق أهداف الإدارة التشغيلية بدلًا عنها",
+     "en": "Achieving management’s operational objectives on its behalf"
+    },
+    {
+     "ar": "الإبلاغ عن المخاطر الجوهرية",
+     "en": "Reporting material risks"
+    },
+    {
+     "ar": "الالتزام بالمعايير المهنية",
+     "en": "Complying with professional standards"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التنفيذ ليس من عمل المدقق؛ تحويله إلى منفذ يُلغي وظيفة التأكيد ويخلق إعاقة ذاتية.",
+    "en": "Execution is not the auditor’s work; converting it into an executor removes the assurance function and creates self-review."
+   },
+   "x": [
+    {
+     "ar": "التأكيد جوهر الوظيفة.",
+     "en": "Assurance is the core."
+    },
+    {
+     "ar": "الإبلاغ عن المخاطر واجب.",
+     "en": "Reporting risk is a duty."
+    },
+    {
+     "ar": "الالتزام بالمعايير واجب.",
+     "en": "Standards compliance is a duty."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "أي مما يلي يمثل الاستخدام الصحيح لمعلومات المنشأة بعد انتهاء مهمة المدقق؟",
+    "en": "Which is a proper use of entity information after the engagement ends?"
+   },
+   "o": [
+    {
+     "ar": "استخدامها في استشارات لاحقة بلا إذن",
+     "en": "Using it in later consulting without permission"
+    },
+    {
+     "ar": "الاحتفاظ بها بحسب سياسة الاحتفاظ وحمايتها وعدم استخدامها لمنفعة شخصية",
+     "en": "Retaining it under the retention policy, protecting it and not using it for personal benefit"
+    },
+    {
+     "ar": "نشرها كمثال تدريبي بأسماء",
+     "en": "Publishing it as a named training example"
+    },
+    {
+     "ar": "مشاركتها مع منشأة أخرى للاستفادة",
+     "en": "Sharing it with another entity to help them"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "واجب السرية يستمر بعد المهمة. الحفظ المنظم والحماية وعدم الاستخدام الشخصي هي المعيار.",
+    "en": "The confidentiality duty survives the engagement. Organised retention, protection and no personal use is the standard."
+   },
+   "x": [
+    {
+     "ar": "الاستشارات اللاحقة تحتاج إذنًا.",
+     "en": "Later consulting needs permission."
+    },
+    {
+     "ar": "النشر بالأسماء انتهاك.",
+     "en": "Named publication is a breach."
+    },
+    {
+     "ar": "المشاركة مع الغير انتهاك.",
+     "en": "Sharing with outsiders is a breach."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-01",
+   "d": {
+    "ar": "الأخلاقيات والاستقلالية ومسؤوليات المدقق",
+    "en": "Ethics, independence and the auditor’s responsibilities"
+   },
+   "q": {
+    "ar": "ما القيمة المهنية لتوثيق الإفصاح عن إعاقة محتملة حتى لو لم تُعالج؟",
+    "en": "What is the professional value of documenting a potential impairment even if it is not resolved?"
+   },
+   "o": [
+    {
+     "ar": "لا قيمة له",
+     "en": "None"
+    },
+    {
+     "ar": "يُثبت أن المدقق أدرك الخطر وأبلغ عنه، ويحمي الشفافية ويسمح بالمراجعة لاحقًا",
+     "en": "It shows the auditor recognised and reported the risk, protects transparency and allows later review"
+    },
+    {
+     "ar": "يُستخدم لتبرير الخطأ",
+     "en": "It is used to justify error"
+    },
+    {
+     "ar": "يُخفي المسؤولية",
+     "en": "It hides responsibility"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوثيق يُنشئ سجلًا للمعرفة والإبلاغ، وهو ما يُقاس عليه سلوك المدقق لاحقًا، ولا يبرئ من خطأ في الحكم.",
+    "en": "Documentation records knowledge and reporting, which is how conduct is later assessed, and it does not excuse a wrong judgement."
+   },
+   "x": [
+    {
+     "ar": "القيمة في الأثر الرقابي.",
+     "en": "The value is in the control trail."
+    },
+    {
+     "ar": "ليس تبريرًا.",
+     "en": "It is not a justification."
+    },
+    {
+     "ar": "لا يخفي المسؤولية.",
+     "en": "It does not hide responsibility."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }
