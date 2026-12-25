@@ -1,0 +1,511 @@
+{
+ "topic": "r-03",
+ "questions": [
+  {
+   "p": 3,
+   "s": "r-03",
+   "d": {
+    "ar": "كيانات الأعمال والأوراق المالية والإفلاس",
+    "en": "Business entities, securities and bankruptcy"
+   },
+   "q": {
+    "ar": "ما الذي يميز الشركة ذات المسؤولية المحدودة عن الشراكة العامة؟",
+    "en": "What distinguishes a limited liability company from a general partnership?"
+   },
+   "o": [
+    {
+     "ar": "المسؤولية المحدودة للأعضاء مع مرونة الإدارة",
+     "en": "Limited liability for members with flexible management"
+    },
+    {
+     "ar": "وجود أسهم قابلة للتداول دائمًا",
+     "en": "Always freely tradable shares"
+    },
+    {
+     "ar": "الضرائب المزدوجة الإلزامية",
+     "en": "Mandatory double taxation"
+    },
+    {
+     "ar": "عدم الحاجة إلى اتفاقية",
+     "en": "No operating agreement needed"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الشركة ذات المسؤولية المحدودة تمنح أعضاءها حماية المسؤولية مع مرونة تنظيمية، بخلاف الشراكة العامة التي يسأل فيها الشريك عن التزامات الشركة.",
+    "en": "An LLC gives members liability protection with organizational flexibility, unlike a general partnership where partners bear the firm’s obligations."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التداول الحر ليس سمة لازمة.",
+     "en": "Free tradability is not inherent."
+    },
+    {
+     "ar": "الضرائب المزدوجة تخص الشركات المساهمة.",
+     "en": "Double taxation fits corporations."
+    },
+    {
+     "ar": "الاتفاقية مهمة عمليًا.",
+     "en": "An operating agreement matters in practice."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-03",
+   "d": {
+    "ar": "كيانات الأعمال والأوراق المالية والإفلاس",
+    "en": "Business entities, securities and bankruptcy"
+   },
+   "q": {
+    "ar": "ما التزام المدير في الشركة المساهمة؟",
+    "en": "What duties does a corporate director owe?"
+   },
+   "o": [
+    {
+     "ar": "الربح دائمًا",
+     "en": "Always maximize profit"
+    },
+    {
+     "ar": "واجب العناية وواجب الإخلاص لمصلحة الشركة",
+     "en": "Duty of care and duty of loyalty to the corporation"
+    },
+    {
+     "ar": "الطاعة للمساهم الأكبر",
+     "en": "Obey the largest shareholder"
+    },
+    {
+     "ar": "السرية فقط",
+     "en": "Confidentiality only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المدير يلتزم بالعناية والإخلاص، ويحمي قاعدة قواعد الحماية من قرارات القرارات التي تعود عليه بمنفعة شخصية.",
+    "en": "A director owes care and loyalty, and the business judgment rule protects decisions taken in good faith without personal benefit."
+   },
+   "x": [
+    {
+     "ar": "تعظيم الربح ليس الواجب الوحيد.",
+     "en": "Profit maximization is not the only duty."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الطاعة للمساهم الأكبر تخل بالإخلاص.",
+     "en": "Obeying the largest holder breaches loyalty."
+    },
+    {
+     "ar": "السرية جزء لا كل.",
+     "en": "Confidentiality is part, not all."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-03",
+   "d": {
+    "ar": "كيانات الأعمال والأوراق المالية والإفلاس",
+    "en": "Business entities, securities and bankruptcy"
+   },
+   "q": {
+    "ar": "ما معنى «قاعدة حكم العمل» (Business judgment rule)؟",
+    "en": "What is the business judgment rule?"
+   },
+   "o": [
+    {
+     "ar": "افتراض أن قرار المدير صحيح إذا اتُخذ بحسن نية وعناية معقولة ودون منفعة شخصية",
+     "en": "A presumption that a director’s decision is sound if made in good faith, with reasonable care and without personal benefit"
+    },
+    {
+     "ar": "إعفاء كامل من المسؤولية",
+     "en": "A complete exemption from liability"
+    },
+    {
+     "ar": "قاعدة ضريبية",
+     "en": "A tax rule"
+    },
+    {
+     "ar": "شرط في عقد التأسيس",
+     "en": "A charter requirement"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "القاعدة تحمي قرارات العمل المشروعة، لكنها تسقط عند إثبات سوء النية أو الإهمال الجسيم أو تعارض المصالح.",
+    "en": "The rule protects legitimate business decisions but falls away on bad faith, gross negligence or conflict of interest."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإعفاء الكامل مبالغة.",
+     "en": "Complete exemption overstates."
+    },
+    {
+     "ar": "ليست قاعدة ضريبية.",
+     "en": "It is not a tax rule."
+    },
+    {
+     "ar": "ليست شرطًا في العقد.",
+     "en": "It is not a charter term."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-03",
+   "d": {
+    "ar": "كيانات الأعمال والأوراق المالية والإفلاس",
+    "en": "Business entities, securities and bankruptcy"
+   },
+   "q": {
+    "ar": "ما الذي يُعد عرضًا لأوراق مالية يستلزم التسجيل أو الإعفاء؟",
+    "en": "What constitutes an offer of securities requiring registration or an exemption?"
+   },
+   "o": [
+    {
+     "ar": "كل بيع خاص دائمًا",
+     "en": "Every private sale always"
+    },
+    {
+     "ar": "عرض أو بيع ورقة مالية للجمهور دون إعفاء نظامي",
+     "en": "An offer or sale of a security to the public without a statutory exemption"
+    },
+    {
+     "ar": "بيع أصل تشغيلي",
+     "en": "Sale of an operating asset"
+    },
+    {
+     "ar": "قرض بنكي",
+     "en": "A bank loan"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القانون يهدف لحماية الجمهور، فيلزم التسجيل أو الاستناد لإعفاء عند العرض أو البيع للجمهور.",
+    "en": "Investor protection drives registration or reliance on an exemption when securities are offered or sold to the public."
+   },
+   "x": [
+    {
+     "ar": "البيع الخاص قد يكون معفيًا.",
+     "en": "A private sale may be exempt."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأصل التشغيلي ليس ورقة مالية.",
+     "en": "An operating asset is not a security."
+    },
+    {
+     "ar": "القرض البنكي ليس عرضًا.",
+     "en": "A bank loan is not an offering."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-03",
+   "d": {
+    "ar": "كيانات الأعمال والأوراق المالية والإفلاس",
+    "en": "Business entities, securities and bankruptcy"
+   },
+   "q": {
+    "ar": "ما مضمون قاعدة «الاحتيال في السوق» في مسؤولية الأوراق المالية؟",
+    "en": "What does the fraud-on-the-market theory address?"
+   },
+   "o": [
+    {
+     "ar": "إثبات الاعتماد المباشر على تصريح كاذب",
+     "en": "Proving direct reliance on a false statement"
+    },
+    {
+     "ar": "افتراض اعتماد المستثمر على سعر السوق المتأثر بتصريح كاذب",
+     "en": "Presuming reliance on a market price affected by a false statement"
+    },
+    {
+     "ar": "إعفاء المصدر من المسؤولية",
+     "en": "Exempting the issuer from liability"
+    },
+    {
+     "ar": "تحديد سعر الطرح",
+     "en": "Setting the offering price"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القاعدة تسمح بافتراض الاعتماد في السوق الكفء، فلا يُطلب من كل مستثمر إثبات قراءته للتصريح.",
+    "en": "The theory presumes reliance in an efficient market so each investor need not prove reading the statement."
+   },
+   "x": [
+    {
+     "ar": "الاعتماد المباشر هو الأصل الذي تعالجه القاعدة.",
+     "en": "Direct reliance is what the theory relieves."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإعفاء عكس الغرض.",
+     "en": "Exemption is the opposite purpose."
+    },
+    {
+     "ar": "تحديد السعر لا علاقة.",
+     "en": "Pricing is unrelated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-03",
+   "d": {
+    "ar": "كيانات الأعمال والأوراق المالية والإفلاس",
+    "en": "Business entities, securities and bankruptcy"
+   },
+   "q": {
+    "ar": "ما ترتيب الأولوية المعتاد للمطالبات في الإفلاس؟",
+    "en": "What is the usual priority order of claims in bankruptcy?"
+   },
+   "o": [
+    {
+     "ar": "المساهمون ثم الدائنون المضمونون",
+     "en": "Shareholders then secured creditors"
+    },
+    {
+     "ar": "المضمونون ثم المصروفات الإدارية ثم غير المضمونين ثم المساهمين",
+     "en": "Secured creditors, administrative expenses, unsecured creditors, then shareholders"
+    },
+    {
+     "ar": "الجميع بالتساوي",
+     "en": "All equally"
+    },
+    {
+     "ar": "غير المضمونين أولًا",
+     "en": "Unsecured first"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الترتيب يحمي الضمانات ثم يغطي تكاليف إدارة الإفلاس ثم الدائنين العاديين، ويأتي حملة الأسهم أخيرًا.",
+    "en": "Priority protects secured claims, then costs of administering the estate, then general creditors, with shareholders last."
+   },
+   "x": [
+    {
+     "ar": "المساهمون ليسوا أولًا.",
+     "en": "Shareholders are not first."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التساوي يخالف الترتيب.",
+     "en": "Equality ignores priority."
+    },
+    {
+     "ar": "غير المضمونين ليسوا أولًا.",
+     "en": "Unsecured are not first."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-03",
+   "d": {
+    "ar": "كيانات الأعمال والأوراق المالية والإفلاس",
+    "en": "Business entities, securities and bankruptcy"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «التفضيل» (Preference) في الإفلاس؟",
+    "en": "What is a preference in bankruptcy?"
+   },
+   "o": [
+    {
+     "ar": "دفع لدائن في فترة ما قبل الإفلاس يمنحه أكثر مما يستحق، ويُسترد عادة",
+     "en": "A payment to a creditor shortly before filing giving it more than its share, generally recoverable"
+    },
+    {
+     "ar": "بيع أصل بسعر السوق",
+     "en": "An asset sale at market price"
+    },
+    {
+     "ar": "إصدار أسهم جديدة",
+     "en": "A new share issue"
+    },
+    {
+     "ar": "توزيع أرباح نظامي",
+     "en": "A lawful dividend"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "التفضيل يخل بمبدأ المساواة بين الدائنين، فيستطيع أمين الإفلاس استرداد ما دُفع في الفترة المشمولة.",
+    "en": "A preference upsets equal treatment of creditors, so the trustee may recover payments made in the reach-back period."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "بيع السوق معاملة عادية.",
+     "en": "A market sale is ordinary."
+    },
+    {
+     "ar": "إصدار الأسهم غير ذي صلة.",
+     "en": "A share issue is unrelated."
+    },
+    {
+     "ar": "التوزيع النظامي ليس تفضيلًا.",
+     "en": "A lawful dividend is not a preference."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-03",
+   "ex": true,
+   "d": {
+    "ar": "كيانات الأعمال والأوراق المالية والإفلاس",
+    "en": "Business entities, securities and bankruptcy"
+   },
+   "q": {
+    "ar": "شركة لديها أصول ٥٠٠,٠٠٠: مضمون ٣٠٠,٠٠٠ (قيمة الضمان ٢٨٠,٠٠٠)، مصروفات إدارية ٤٠,٠٠٠، دائنون عاديون ٢٥٠,٠٠٠. ما المبلغ المتاح للدائنين العاديين؟",
+    "en": "A firm has 500,000 of assets: a 300,000 secured claim backed by 280,000 of collateral, 40,000 administrative expenses and 250,000 of general unsecured claims. How much is available to general creditors?"
+   },
+   "o": [
+    {
+     "ar": "١٨٠,٠٠٠",
+     "en": "180,000"
+    },
+    {
+     "ar": "٢٢٠,٠٠٠",
+     "en": "220,000"
+    },
+    {
+     "ar": "٢٠٠,٠٠٠",
+     "en": "200,000"
+    },
+    {
+     "ar": "١٦٠,٠٠٠",
+     "en": "160,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "المضمون يأخذ ٢٨٠,٠٠٠ من الضمان ويبقى له ٢٠,٠٠٠ غير مضمون. المتاح = ٥٠٠,٠٠٠ − ٢٨٠,٠٠٠ = ٢٢٠,٠٠٠، تُخصم منه المصروفات الإدارية ٤٠,٠٠٠ = ١٨٠,٠٠٠ للدائنين العاديين ومنهم الجزء غير المضمون.",
+    "en": "The secured creditor takes 280,000 from collateral leaving 20,000 unsecured. Available = 500,000 − 280,000 = 220,000, less 40,000 administrative costs, giving 180,000 for general creditors including the shortfall."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٢٢٠,٠٠٠ يهمل المصروفات الإدارية.",
+     "en": "220,000 omits administrative costs."
+    },
+    {
+     "ar": "٢٠٠,٠٠٠ يخصم المضمون كاملًا ويضيف خطأً.",
+     "en": "200,000 deducts the full secured claim."
+    },
+    {
+     "ar": "١٦٠,٠٠٠ يخصم مرتين.",
+     "en": "160,000 double counts."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-03",
+   "ex": true,
+   "d": {
+    "ar": "كيانات الأعمال والأوراق المالية والإفلاس",
+    "en": "Business entities, securities and bankruptcy"
+   },
+   "q": {
+    "ar": "مدير اشترى أصلًا من الشركة بسعر أقل من السوق دون إفصاح، ثم رفضت الشركة إبطال البيع. ما النتيجة الأرجح؟",
+    "en": "A director bought an asset from the corporation below market without disclosure, and the corporation refuses to rescind. What is the most likely outcome?"
+   },
+   "o": [
+    {
+     "ar": "يُحمى القرار بحكم العمل",
+     "en": "The decision is protected by the business judgment rule"
+    },
+    {
+     "ar": "يُبطل التصرف أو يُلزم المدير برد الفرق، لأن المنفعة الشخصية تسقط الحماية",
+     "en": "The transaction is set aside or the director must account for the difference, since self-dealing removes the protection"
+    },
+    {
+     "ar": "لا مسؤولية لأن المدير مالك",
+     "en": "No liability as the director is an owner"
+    },
+    {
+     "ar": "يُحوّل النزاع إلى المساهمين",
+     "en": "The dispute passes to shareholders"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "قاعدة حكم العمل لا تحمي معاملة فيها منفعة شخصية دون إفصاح وموافقة، فتكون قابلة للإبطال أو للمحاسبة على الفرق.",
+    "en": "The business judgment rule does not shield a self-dealing transaction lacking disclosure and approval, so it is voidable or the profit is accounted for."
+   },
+   "x": [
+    {
+     "ar": "الحماية تسقط بالمنفعة الشخصية.",
+     "en": "Protection falls away with self-dealing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الملكية لا تعفي من الإخلاص.",
+     "en": "Ownership does not displace loyalty."
+    },
+    {
+     "ar": "التحويل للمساهمين لا يقرر المسؤولية.",
+     "en": "Passing to shareholders does not decide liability."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}

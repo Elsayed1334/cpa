@@ -1,0 +1,567 @@
+{
+ "topic": "r-04",
+ "questions": [
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما أساس الأصل المكتسب بالشراء؟",
+    "en": "What is the basis of a purchased asset?"
+   },
+   "o": [
+    {
+     "ar": "قيمته السوقية عند البيع",
+     "en": "Its market value at sale"
+    },
+    {
+     "ar": "تكلفته بما فيها المصروفات الرأسمالية اللازمة للحيازة",
+     "en": "Its cost including capital costs of acquisition"
+    },
+    {
+     "ar": "القيمة الاسمية",
+     "en": "Par value"
+    },
+    {
+     "ar": "القيمة الدفترية للبائع",
+     "en": "The seller’s book value"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأساس في الشراء هو التكلفة، وتشمل ما يلزم لحيازة الأصل ووضعه في حالة الاستخدام.",
+    "en": "Basis on purchase is cost, including amounts needed to acquire the asset and place it in service."
+   },
+   "x": [
+    {
+     "ar": "القيمة عند البيع تخص الحساب لاحقًا.",
+     "en": "Sale value matters later."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القيمة الاسمية لا تعبر عن التكلفة.",
+     "en": "Par does not reflect cost."
+    },
+    {
+     "ar": "قيمة البائع لا تنتقل.",
+     "en": "The seller’s book value does not carry over."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما معالجة التبادل غير الخاضع للضريبة لأصول تشغيلية؟",
+    "en": "How is a like-kind exchange of business property treated?"
+   },
+   "o": [
+    {
+     "ar": "يُعترف بالربح كاملًا",
+     "en": "Full gain recognized"
+    },
+    {
+     "ar": "يُرحّل الربح ويُنقل الأساس مع تعديل مقابل النقد المستلم",
+     "en": "Gain deferred and basis carried over, adjusted for boot received"
+    },
+    {
+     "ar": "يُلغى الأساس",
+     "en": "Basis eliminated"
+    },
+    {
+     "ar": "يُعامل كبيع نقدي",
+     "en": "Treated as a cash sale"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التبادل المؤهل يُرحّل الربح، ويُعترف بقدر النقد أو الأصول غير المشابهة المستلمة، ويُعدل الأساس بالقيمة العادلة للتبادل.",
+    "en": "A qualifying exchange defers gain, recognizing it to the extent of boot received, with basis adjusted by the exchange values."
+   },
+   "x": [
+    {
+     "ar": "الاعتراف الكامل يخالف الترحيل.",
+     "en": "Full recognition contradicts deferral."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إلغاء الأساس خطأ.",
+     "en": "Eliminating basis is wrong."
+    },
+    {
+     "ar": "البيع النقدي وصف غير دقيق.",
+     "en": "Cash sale mischaracterizes it."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما الفرق بين الأرباح الرأسمالية قصيرة الأجل وطويلة الأجل؟",
+    "en": "What distinguishes short-term from long-term capital gains?"
+   },
+   "o": [
+    {
+     "ar": "مدة الحيازة: قصيرة حتى سنة، وطويلة أكثر من سنة",
+     "en": "Holding period: short up to one year, long over one year"
+    },
+    {
+     "ar": "حجم المبلغ",
+     "en": "The amount"
+    },
+    {
+     "ar": "نوع الأصل",
+     "en": "The asset type"
+    },
+    {
+     "ar": "بلد الإصدار",
+     "en": "Country of issue"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "التصنيف يعتمد على مدة الحيازة، وتُعامل الأرباح الطويلة عادة بمعدلات تفضيلية، ويُقاصّ كل نوع مع خسائره من نفس النوع.",
+    "en": "Classification turns on holding period, with long-term gains usually taxed at preferential rates and netted against losses of the same character."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المبلغ لا يحدد التصنيف.",
+     "en": "Amount does not classify."
+    },
+    {
+     "ar": "نوع الأصل لا يحدد المدة.",
+     "en": "Asset type does not set the period."
+    },
+    {
+     "ar": "بلد الإصدار غير ذي صلة.",
+     "en": "Country of issue is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "كيف تُعالج الخسارة الرأسمالية الزائدة عن الأرباح الرأسمالية؟",
+    "en": "How is a capital loss exceeding capital gains treated?"
+   },
+   "o": [
+    {
+     "ar": "تُخصم كاملة من الدخل العادي",
+     "en": "Fully deducted against ordinary income"
+    },
+    {
+     "ar": "تُقاصّ مع الأرباح الرأسمالية، ويُسمح بخصم محدود من الدخل العادي مع ترحيل الباقي",
+     "en": "Netted against capital gains, with a limited ordinary deduction and carryforward of the remainder"
+    },
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُحوّل إلى خسارة تشغيلية",
+     "en": "Converted to an operating loss"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخسائر الرأسمالية مقيّدة لأنها تخص أصولًا استثمارية، فيُسمح بخصم سنوي محدود وترحيل غير المخصوم.",
+    "en": "Capital losses are restricted as they relate to investment assets, so only a limited annual ordinary deduction is allowed with carryforward."
+   },
+   "x": [
+    {
+     "ar": "الخصم الكامل يخالف التقييد.",
+     "en": "Full deduction ignores the limit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال يخالف المعالجة.",
+     "en": "Ignoring contradicts the rule."
+    },
+    {
+     "ar": "التحويل إلى تشغيلية خطأ.",
+     "en": "Converting to operating is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما أساس الأصل الموروث؟",
+    "en": "What is the basis of inherited property?"
+   },
+   "o": [
+    {
+     "ar": "أساس المورّث",
+     "en": "The decedent’s basis"
+    },
+    {
+     "ar": "القيمة العادلة في تاريخ الوفاة أو البديل النظامي",
+     "en": "Fair value at date of death or the statutory alternative"
+    },
+    {
+     "ar": "القيمة الاسمية",
+     "en": "Par value"
+    },
+    {
+     "ar": "صفر",
+     "en": "Zero"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأساس يُعاد تحديده عادة بالقيمة العادلة عند الوفاة، فيُمحى الربح المتراكم قبل الوفاة.",
+    "en": "Basis is generally reset to fair value at death, wiping out gain accrued during the decedent’s life."
+   },
+   "x": [
+    {
+     "ar": "نقل أساس المورّث يخالف القاعدة.",
+     "en": "Carryover from the decedent contradicts the rule."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القيمة الاسمية غير ذات صلة.",
+     "en": "Par is irrelevant."
+    },
+    {
+     "ar": "الصفر خطأ.",
+     "en": "Zero is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما معالجة الأصول المستخدمة في النشاط عند بيعها بخسارة؟",
+    "en": "How is a loss on business-use property sold treated?"
+   },
+   "o": [
+    {
+     "ar": "خسارة رأسمالية دائمًا",
+     "en": "Always a capital loss"
+    },
+    {
+     "ar": "خسارة عادية ضمن النشاط بحسب طبيعة الأصل والاستخدام",
+     "en": "An ordinary loss within the business depending on the asset’s nature and use"
+    },
+    {
+     "ar": "لا خسارة",
+     "en": "No loss"
+    },
+    {
+     "ar": "تُرسمل",
+     "en": "Capitalized"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأصول المستخدمة في النشاط تُعامل بحسب طبيعتها، والأصول القابلة للإهلاك تُنتج خسارة عادية عند التخلص منها.",
+    "en": "Business property follows its nature, and depreciable business assets generate ordinary loss on disposition."
+   },
+   "x": [
+    {
+     "ar": "التصنيف الرأسمالي الدائم يخالف الطبيعة.",
+     "en": "Blanket capital treatment ignores the asset’s nature."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "نفي الخسارة خطأ.",
+     "en": "Denying the loss is wrong."
+    },
+    {
+     "ar": "الرسملة غير ذات صلة.",
+     "en": "Capitalizing is unrelated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "كيف يُحسب الربح عند بيع أصل بالتقسيط؟",
+    "en": "How is gain computed on an installment sale?"
+   },
+   "o": [
+    {
+     "ar": "كله في سنة البيع",
+     "en": "All in the year of sale"
+    },
+    {
+     "ar": "نسبة من كل دفعة تعادل نسبة الربح الإجمالي إلى سعر البيع",
+     "en": "A portion of each payment equal to gross profit over selling price"
+    },
+    {
+     "ar": "في سنة استلام آخر دفعة",
+     "en": "In the year of the final payment"
+    },
+    {
+     "ar": "لا ربح",
+     "en": "No gain"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "طريقة التقسيط توزع الربح الإجمالي على الدفعات بنسبة الربح إلى سعر البيع، ما لم يُختر الاعتراف الكامل.",
+    "en": "The installment method spreads gross profit across payments in proportion to the gross profit ratio, unless full recognition is elected."
+   },
+   "x": [
+    {
+     "ar": "الاعتراف الكامل اختياري لا إلزامي.",
+     "en": "Full recognition is elective, not mandatory."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تأجيل الكل لآخر دفعة خطأ.",
+     "en": "All at the final payment is wrong."
+    },
+    {
+     "ar": "نفي الربح خطأ.",
+     "en": "No gain is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "ex": true,
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "أصل أساسه ٦٠,٠٠٠، استُهلك منه ٢٠,٠٠٠، وبِيع بـ٥٥,٠٠٠ مع مصروفات بيع ٣,٠٠٠. ما الربح/الخسارة المعترف بها؟",
+    "en": "An asset with a 60,000 basis and 20,000 of accumulated depreciation is sold for 55,000 with 3,000 of selling costs. What gain or loss is recognized?"
+   },
+   "o": [
+    {
+     "ar": "ربح ١٢,٠٠٠",
+     "en": "Gain 12,000"
+    },
+    {
+     "ar": "ربح ٨,٠٠٠",
+     "en": "Gain 8,000"
+    },
+    {
+     "ar": "خسارة ٨,٠٠٠",
+     "en": "Loss 8,000"
+    },
+    {
+     "ar": "ربح ١٥,٠٠٠",
+     "en": "Gain 15,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "صافي الحصيلة = ٥٥,٠٠٠ − ٣,٠٠٠ = ٥٢,٠٠٠، والأساس المعدل = ٦٠,٠٠٠ − ٢٠,٠٠٠ = ٤٠,٠٠٠، فالربح = ١٢,٠٠٠.",
+    "en": "Net proceeds = 55,000 − 3,000 = 52,000 against an adjusted basis of 60,000 − 20,000 = 40,000, giving a 12,000 gain."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٨,٠٠٠ يهمل الإهلاك أو المصروفات.",
+     "en": "8,000 omits depreciation or costs."
+    },
+    {
+     "ar": "خسارة ٨,٠٠٠ يعكس الاتجاه.",
+     "en": "Loss 8,000 reverses direction."
+    },
+    {
+     "ar": "١٥,٠٠٠ يستخدم التكلفة الأصلية بلا مصروفات.",
+     "en": "15,000 uses original cost and no costs."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "ex": true,
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "أرض أساسها ٨٠,٠٠٠ بيعت في تبادل مؤهل مقابل أرض قيمتها ١٠٠,٠٠٠ نقدًا ٢٠,٠٠٠. ما الربح المعترف به والأساس الجديد؟",
+    "en": "Land with an 80,000 basis is exchanged in a qualifying exchange for land worth 100,000 plus 20,000 cash. What gain is recognized and what is the new basis?"
+   },
+   "o": [
+    {
+     "ar": "ربح ٢٠,٠٠٠ وأساس ١٠٠,٠٠٠",
+     "en": "Gain 20,000 and basis 100,000"
+    },
+    {
+     "ar": "ربح ٢٠,٠٠٠ وأساس ٨٠,٠٠٠",
+     "en": "Gain 20,000 and basis 80,000"
+    },
+    {
+     "ar": "لا ربح وأساس ٨٠,٠٠٠",
+     "en": "No gain and basis 80,000"
+    },
+    {
+     "ar": "ربح ٤٠,٠٠٠ وأساس ٦٠,٠٠٠",
+     "en": "Gain 40,000 and basis 60,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الربح الكلي = (١٠٠,٠٠٠ + ٢٠,٠٠٠) − ٨٠,٠٠٠ = ٤٠,٠٠٠، ويُعترف بقدر النقد المستلم ٢٠,٠٠٠ فقط. الأساس الجديد = ٨٠,٠٠٠ + ٢٠,٠٠٠ (الربح المعترف) = ١٠٠,٠٠٠، أو ١٢٠,٠٠٠ − ٢٠,٠٠٠.",
+    "en": "Total gain = (100,000 + 20,000) − 80,000 = 40,000, recognized only to the 20,000 boot received. New basis = 80,000 + 20,000 recognized gain = 100,000, or 120,000 − 20,000."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "أساس ٨٠,٠٠٠ يهمل الربح المعترف.",
+     "en": "Basis 80,000 omits recognized gain."
+    },
+    {
+     "ar": "لا ربح يتجاهل النقد المستلم.",
+     "en": "No gain ignores the boot."
+    },
+    {
+     "ar": "٤٠,٠٠٠ يعترف بالربح كاملًا.",
+     "en": "40,000 recognizes the full gain."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما الذي يرفع أساس الأصل الاستثماري؟",
+    "en": "What increases the basis of an investment asset?"
+   },
+   "o": [
+    {
+     "ar": "توزيعات الأرباح النقدية",
+     "en": "Cash dividends"
+    },
+    {
+     "ar": "التكاليف الرأسمالية مثل عمولات الشراء والتحسينات الدائمة",
+     "en": "Capital costs such as purchase commissions and permanent improvements"
+    },
+    {
+     "ar": "الإهلاك",
+     "en": "Depreciation"
+    },
+    {
+     "ar": "خسائر القيمة",
+     "en": "Value declines"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التكاليف الرأسمالية تُضاف للأساس، أما الإهلاك فيخفضه والتوزيعات النقدية تُعترف كدخل لا تُضاف.",
+    "en": "Capital costs add to basis, while depreciation reduces it and cash dividends are income rather than basis additions."
+   },
+   "x": [
+    {
+     "ar": "التوزيعات النقدية دخل.",
+     "en": "Cash dividends are income."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهلاك يخفض الأساس.",
+     "en": "Depreciation reduces basis."
+    },
+    {
+     "ar": "خسائر القيمة لا ترفع الأساس.",
+     "en": "Value declines do not raise basis."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
