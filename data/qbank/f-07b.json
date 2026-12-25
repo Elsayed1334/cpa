@@ -1,0 +1,567 @@
+{
+ "topic": "f-07",
+ "questions": [
+  {
+   "p": 2,
+   "s": "f-07",
+   "d": {
+    "ar": "اندماج الأعمال والقوائم الموحدة",
+    "en": "Business combinations and consolidated statements"
+   },
+   "q": {
+    "ar": "كيف تُقاس الشهرة عند الاستحواذ؟",
+    "en": "How is goodwill measured in an acquisition?"
+   },
+   "o": [
+    {
+     "ar": "بالقيمة العادلة للمقابل مطروحًا منها صافي الأصول المحددة المكتسبة",
+     "en": "Fair value of consideration less net identifiable assets acquired"
+    },
+    {
+     "ar": "بالفرق بين سعر السهم والقيمة الاسمية",
+     "en": "The difference between share price and par"
+    },
+    {
+     "ar": "بتكلفة الاستثمار فقط",
+     "en": "Investment cost only"
+    },
+    {
+     "ar": "بمتوسط تقييمات السوق",
+     "en": "Average of market valuations"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الشهرة هي المتبقي بعد تخصيص المقابل على الأصول والالتزامات المحددة بالقيمة العادلة.",
+    "en": "Goodwill is the residual after allocating consideration to identifiable assets and liabilities at fair value."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "سعر السهم ليس أساس الشهرة.",
+     "en": "Share price is not the basis."
+    },
+    {
+     "ar": "التكلفة وحدها لا تخص الشهرة.",
+     "en": "Cost alone does not allocate."
+    },
+    {
+     "ar": "متوسط التقييمات غير معياري.",
+     "en": "Averages are not the standard."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-07",
+   "d": {
+    "ar": "اندماج الأعمال والقوائم الموحدة",
+    "en": "Business combinations and consolidated statements"
+   },
+   "q": {
+    "ar": "ما معالجة تكاليف الاستحواذ المهنية (رسوم المستشارين)؟",
+    "en": "How are acquisition-related professional fees treated?"
+   },
+   "o": [
+    {
+     "ar": "تُرسمل في الشهرة",
+     "en": "Capitalized into goodwill"
+    },
+    {
+     "ar": "تُصرف في الفترة",
+     "en": "Expensed as incurred"
+    },
+    {
+     "ar": "تُضاف إلى الأصول المحددة",
+     "en": "Added to identifiable assets"
+    },
+    {
+     "ar": "تُخصم من حقوق الملكية",
+     "en": "Charged to equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التكاليف غير المرتبطة مباشرة بإصدار الأدوات تُصرف لأنها لا تمثل قيمة مكتسبة.",
+    "en": "Costs not directly attributable to issuing instruments are expensed as they represent no acquired value."
+   },
+   "x": [
+    {
+     "ar": "الرسملة في الشهرة تبالغ.",
+     "en": "Capitalizing overstates."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأصول المحددة ليست المكان.",
+     "en": "Identifiable assets are not the place."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-07",
+   "d": {
+    "ar": "اندماج الأعمال والقوائم الموحدة",
+    "en": "Business combinations and consolidated statements"
+   },
+   "q": {
+    "ar": "ما معالجة حصة الأقلية في القوائم الموحدة؟",
+    "en": "How is non-controlling interest presented in consolidated statements?"
+   },
+   "o": [
+    {
+     "ar": "التزام",
+     "en": "A liability"
+    },
+    {
+     "ar": "بند منفصل داخل حقوق الملكية",
+     "en": "A separate component within equity"
+    },
+    {
+     "ar": "إيراد",
+     "en": "Revenue"
+    },
+    {
+     "ar": "يُستبعد تمامًا",
+     "en": "Excluded entirely"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "حصة الأقلية ملكية في المجموعة لا التزام، فتُعرض منفصلة داخل حقوق الملكية.",
+    "en": "Non-controlling interest is ownership in the group rather than an obligation, presented separately within equity."
+   },
+   "x": [
+    {
+     "ar": "الالتزام يعكس دينًا.",
+     "en": "A liability reflects debt."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإيراد خطأ.",
+     "en": "Revenue is wrong."
+    },
+    {
+     "ar": "الاستبعاد الكامل يخالف العرض.",
+     "en": "Full exclusion contradicts presentation."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-07",
+   "d": {
+    "ar": "اندماج الأعمال والقوائم الموحدة",
+    "en": "Business combinations and consolidated statements"
+   },
+   "q": {
+    "ar": "كيف تُعالج الأرباح غير المحققة من بيع داخل المجموعة بين الشركة الأم والتابعة؟",
+    "en": "How are unrealized profits on intra-group sales between parent and subsidiary treated?"
+   },
+   "o": [
+    {
+     "ar": "تُعترف كاملة",
+     "en": "Fully recognized"
+    },
+    {
+     "ar": "تُستبعد بالكامل في القوائم الموحدة",
+     "en": "Eliminated in full in consolidation"
+    },
+    {
+     "ar": "تُعترف بنصفها",
+     "en": "Half recognized"
+    },
+    {
+     "ar": "تُؤجل إلى ما بعد البيع للغير",
+     "en": "Deferred until sale to outsiders"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المجموعة وحدة اقتصادية، فالبيع الداخلي لا يحقق ربحًا خارجيًا ويُستبعد كاملًا حتى البيع للغير.",
+    "en": "The group is one economic entity, so an internal sale realizes no external profit and is eliminated in full until sold outside."
+   },
+   "x": [
+    {
+     "ar": "الاعتراف الكامل يبالغ.",
+     "en": "Full recognition overstates."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النصف اعتباطي.",
+     "en": "Half is arbitrary."
+    },
+    {
+     "ar": "التأجيل يصف النتيجة لا القيد.",
+     "en": "Deferral describes the effect, not the entry."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-07",
+   "d": {
+    "ar": "اندماج الأعمال والقوائم الموحدة",
+    "en": "Business combinations and consolidated statements"
+   },
+   "q": {
+    "ar": "ما الفرق بين الاندماج بشراء صفقة وبين الاستحواذ العكسي؟",
+    "en": "What distinguishes a reverse acquisition?"
+   },
+   "o": [
+    {
+     "ar": "المشتري المحاسبي هو الجهة التي تسيطر لا الجهة التي تصدر الأسهم",
+     "en": "The accounting acquirer is the party gaining control rather than the issuer"
+    },
+    {
+     "ar": "لا شهرة في الحالتين",
+     "en": "No goodwill in either case"
+    },
+    {
+     "ar": "المشتري دائمًا هو الأكبر",
+     "en": "The acquirer is always the larger party"
+    },
+    {
+     "ar": "الاندماج العكسي لا يتطلب توحيدًا",
+     "en": "A reverse acquisition needs no consolidation"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "تحديد المشتري يعتمد على السيطرة لا على من يصدر الأسهم، والاستحواذ العكسي حالة يصبح فيها المالك القانوني لا المشتري المحاسبي.",
+    "en": "Acquirer identification follows control rather than the share issuer; in a reverse acquisition the legal acquirer is not the accounting acquirer."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غياب الشهرة خطأ.",
+     "en": "No-goodwill is wrong."
+    },
+    {
+     "ar": "الحجم ليس معيارًا.",
+     "en": "Size is not the test."
+    },
+    {
+     "ar": "التوحيد مطلوب.",
+     "en": "Consolidation is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-07",
+   "d": {
+    "ar": "اندماج الأعمال والقوائم الموحدة",
+    "en": "Business combinations and consolidated statements"
+   },
+   "q": {
+    "ar": "ما الذي يتطلبه توحيد شركة تابعة تسيطر عليها الأم بنسبة أقل من ٥٠٪؟",
+    "en": "What does consolidating a subsidiary with less than 50% ownership require?"
+   },
+   "o": [
+    {
+     "ar": "لا توحيد",
+     "en": "No consolidation"
+    },
+    {
+     "ar": "إثبات السيطرة الفعلية ولو بأقل من نصف الأسهم",
+     "en": "Demonstrating de facto control even below half the shares"
+    },
+    {
+     "ar": "موافقة الأقلية",
+     "en": "Minority consent"
+    },
+    {
+     "ar": "تخفيف الأسهم",
+     "en": "Share dilution"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوحيد يتبع السيطرة، وقد تتحقق بأقل من ٥٠٪ عند تشتت الملكية، فيجب إثبات القدرة على توجيه الأنشطة.",
+    "en": "Consolidation follows control, which can exist below 50% with dispersed ownership, so the ability to direct activities must be demonstrated."
+   },
+   "x": [
+    {
+     "ar": "عدم التوحيد يخالف السيطرة.",
+     "en": "No consolidation contradicts control."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "موافقة الأقلية غير مطلوبة.",
+     "en": "Minority consent is not required."
+    },
+    {
+     "ar": "التخفيف موضوع آخر.",
+     "en": "Dilution is a different matter."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-07",
+   "d": {
+    "ar": "اندماج الأعمال والقوائم الموحدة",
+    "en": "Business combinations and consolidated statements"
+   },
+   "q": {
+    "ar": "ما المعالجة الصحيحة لأرباح السنة الحالية للشركة التابعة في التوحيد؟",
+    "en": "How is the current year profit of a subsidiary allocated in consolidation?"
+   },
+   "o": [
+    {
+     "ar": "كلها للأم",
+     "en": "All to the parent"
+    },
+    {
+     "ar": "تُخصص بين حاملي الأم وحصة الأقلية بحسب نسبة الملكية",
+     "en": "Split between the parent’s owners and non-controlling interest by ownership percentage"
+    },
+    {
+     "ar": "تُستبعد",
+     "en": "Eliminated"
+    },
+    {
+     "ar": "تُعالج كإيراد آخر",
+     "en": "Treated as other income"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النتيجة تُخصص على أساس الملكية في تاريخ التقرير بعد تعديلات التوحيد، ويُعرض نصيب الأقلية منفصلًا.",
+    "en": "Profit is allocated on ownership at the reporting date after consolidation adjustments, with the non-controlling share presented separately."
+   },
+   "x": [
+    {
+     "ar": "الحساب الكامل للأم يخالف الملكية.",
+     "en": "All-to-parent ignores ownership."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستبعاد خطأ.",
+     "en": "Elimination is wrong."
+    },
+    {
+     "ar": "الإيراد الآخر خطأ.",
+     "en": "Other income is wrong."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-07",
+   "ex": true,
+   "d": {
+    "ar": "اندماج الأعمال والقوائم الموحدة",
+    "en": "Business combinations and consolidated statements"
+   },
+   "q": {
+    "ar": "دفعت الأم ٢,٤٠٠,٠٠٠ مقابل ٨٠٪ من تابعة. القيمة العادلة لصافي الأصول المحددة ٢,٦٠٠,٠٠٠، وحصة الأقلية تُقاس بنصيبها من صافي الأصول. ما الشهرة؟",
+    "en": "A parent pays 2,400,000 for 80% of a subsidiary. Fair value of net identifiable assets is 2,600,000 and NCI is measured at its proportionate share. What is goodwill?"
+   },
+   "o": [
+    {
+     "ar": "٣٢٠,٠٠٠",
+     "en": "320,000"
+    },
+    {
+     "ar": "صفر",
+     "en": "Zero"
+    },
+    {
+     "ar": "٤٠٠,٠٠٠",
+     "en": "400,000"
+    },
+    {
+     "ar": "ربح بميزة شراء ٨٠,٠٠٠",
+     "en": "A bargain gain of 80,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "حصة الأقلية = ٢٠٪ × ٢,٦٠٠,٠٠٠ = ٥٢٠,٠٠٠. إجمالي المقابل المفترض = ٢,٤٠٠,٠٠٠ + ٥٢٠,٠٠٠ = ٢,٩٢٠,٠٠٠. الشهرة = ٢,٩٢٠,٠٠٠ − ٢,٦٠٠,٠٠٠ = ٣٢٠,٠٠٠.",
+    "en": "NCI = 20% × 2,600,000 = 520,000. Total implied consideration = 2,400,000 + 520,000 = 2,920,000, so goodwill is 2,920,000 − 2,600,000 = 320,000."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الصفر يتجاهل الفرق.",
+     "en": "Zero ignores the difference."
+    },
+    {
+     "ar": "٤٠٠,٠٠٠ يقارن بالحصة فقط دون الأقلية.",
+     "en": "400,000 compares only the parent’s share."
+    },
+    {
+     "ar": "ميزة الشراء تظهر لو زادت القيمة العادلة عن المقابل.",
+     "en": "A bargain gain requires fair value above consideration."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-07",
+   "ex": true,
+   "d": {
+    "ar": "اندماج الأعمال والقوائم الموحدة",
+    "en": "Business combinations and consolidated statements"
+   },
+   "q": {
+    "ar": "باعت الأم للتابعة (٨٠٪ مملوكة) مخزونًا بربح ١٠٠,٠٠٠، وما زال نصفه في مخزون التابعة نهاية السنة. وما أثر ذلك على حصة الأقلية في صافي الأصول؟",
+    "en": "A parent sold inventory to its 80%-owned subsidiary at a 100,000 profit, half of which remains in the subsidiary’s ending inventory. What is the effect on the non-controlling interest in net assets?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر، يُستبعد كامل الربح من نتائج الأم",
+     "en": "No effect; the full profit is eliminated from the parent’s results"
+    },
+    {
+     "ar": "تُخفض حصة الأقلية بـ١٠,٠٠٠",
+     "en": "NCI reduced by 10,000"
+    },
+    {
+     "ar": "تُخفض حصة الأقلية بـ٢٠,٠٠٠",
+     "en": "NCI reduced by 20,000"
+    },
+    {
+     "ar": "تُزاد حصة الأقلية بـ٥٠,٠٠٠",
+     "en": "NCI increased by 50,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الربح غير المحقق ٥٠,٠٠٠ (نصف ١٠٠,٠٠٠) يُستبعد من نتائج البائع وهي الأم، فكل التعديل يخص حاملي الأم ولا يمس حصة الأقلية.",
+    "en": "The unrealized profit of 50,000 (half of 100,000) is eliminated from the seller’s results, which is the parent, so the whole adjustment falls on the parent’s owners rather than NCI."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١٠,٠٠٠ يحمّل الأقلية جزءًا من ربح الأم.",
+     "en": "10,000 charges NCI with the parent’s profit."
+    },
+    {
+     "ar": "٢٠,٠٠٠ يطبق نسبة الملكية على ربح غير محقق للبائع الأم.",
+     "en": "20,000 applies ownership to a profit unrealized by the parent."
+    },
+    {
+     "ar": "٥٠,٠٠٠ زيادة في الاتجاه الخطأ.",
+     "en": "50,000 is in the wrong direction."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-07",
+   "d": {
+    "ar": "اندماج الأعمال والقوائم الموحدة",
+    "en": "Business combinations and consolidated statements"
+   },
+   "q": {
+    "ar": "ما الذي يحدث للشهرة عند التخلص من الشركة التابعة؟",
+    "en": "What happens to goodwill when the subsidiary is disposed of?"
+   },
+   "o": [
+    {
+     "ar": "تُنقل إلى المشتري منفصلة",
+     "en": "Transferred to the buyer separately"
+    },
+    {
+     "ar": "تُستبعد مع حساب ربح أو خسارة التخلص",
+     "en": "Derecognized in computing the gain or loss on disposal"
+    },
+    {
+     "ar": "تبقى في القوائم الموحدة",
+     "en": "Remains in the consolidated statements"
+    },
+    {
+     "ar": "تُحوّل إلى أصل غير ملموس",
+     "en": "Reclassified as an intangible"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشهرة مرتبطة بالوحدة المُقتناة، فتُستبعد عند فقدان السيطرة ويُحتسب الربح أو الخسارة على أساس صافي الأصول بما فيها الشهرة.",
+    "en": "Goodwill attaches to the acquired unit, so it is derecognized on losing control and the gain or loss is computed on net assets including goodwill."
+   },
+   "x": [
+    {
+     "ar": "لا تُنقل منفصلة.",
+     "en": "It is not transferred separately."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "البقاء بلا سيطرة خطأ.",
+     "en": "Retention without control is wrong."
+    },
+    {
+     "ar": "التحويل إلى أصل غير ملموس خطأ.",
+     "en": "Reclassifying is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}

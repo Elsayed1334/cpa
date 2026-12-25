@@ -41,16 +41,16 @@
      "en": "Payment is not the test."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الفاتورة ليست معيارًا.",
      "en": "Invoice is not the test."
     },
     {
      "ar": "نهاية السنة ليست البداية.",
      "en": "Year end is not the start."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -97,16 +97,16 @@
      "en": "Blanket capitalization overstates."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الشهرة غير ذات صلة.",
      "en": "Goodwill is unrelated."
     },
     {
      "ar": "حقوق الملكية ليست المكان.",
      "en": "Equity is not the place."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -153,16 +153,16 @@
      "en": "Current price is not residual."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "القيمة الدفترية ليست المتبقية.",
      "en": "Book value is not residual."
     },
     {
      "ar": "قيمة التأمين ليست المتبقية.",
      "en": "Insurance value is not residual."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -209,16 +209,16 @@
      "en": "Worker count is insufficient."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "سعر السوق ليس التكلفة.",
      "en": "Market price is not cost."
     },
     {
      "ar": "تاريخ البدء عنصر واحد.",
      "en": "Start date is one element."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -265,16 +265,16 @@
      "en": "Tax life is for tax."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "السعر ليس معيارًا.",
      "en": "Price is not the test."
     },
     {
      "ar": "رأي المورد متحيز.",
      "en": "Supplier view is biased."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -317,6 +317,10 @@
    },
    "x": [
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "حقوق الملكية تخص إعادة التقييم.",
      "en": "Equity fits revaluation."
     },
@@ -327,10 +331,6 @@
     {
      "ar": "الإضافة إلى التكلفة تبالغ.",
      "en": "Adding to cost overstates."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -377,16 +377,16 @@
      "en": "Rising profits support value."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "تغيير المدقق ليس مؤشرًا.",
      "en": "Auditor change is not an indicator."
     },
     {
      "ar": "زيادة رأس المال ليست مؤشرًا.",
      "en": "Capital increase is not an indicator."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -434,16 +434,16 @@
      "en": "90,000 ignores the change."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "٧٥,٠٠٠ لا يطرح القيمة المتبقية.",
      "en": "75,000 omits residual value."
     },
     {
      "ar": "٤٥,٠٠٠ يقسم خطأً.",
      "en": "45,000 divides incorrectly."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -495,16 +495,72 @@
      "en": "50,000 deducts selling costs first."
     },
     {
-     "ar": "٢٠,٠٠٠ لا يتسق مع الحساب.",
-     "en": "20,000 does not follow."
-    },
-    {
      "ar": "",
      "en": ""
+    },
+    {
+     "ar": "٢٠,٠٠٠ لا يتسق مع الحساب.",
+     "en": "20,000 does not follow."
     }
    ],
    "lv": 3,
    "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-04",
+   "d": {
+    "ar": "الأصول الثابتة والأصول غير الملموسة والاضمحلال",
+    "en": "Property, plant and equipment, intangibles and impairment"
+   },
+   "q": {
+    "ar": "عند بيع أصل ثابت بمبلغ يزيد على قيمته الدفترية، أين يُعرض الفرق؟",
+    "en": "When an asset is sold above carrying amount, where is the difference presented?"
+   },
+   "o": [
+    {
+     "ar": "في الإيرادات",
+     "en": "In revenue"
+    },
+    {
+     "ar": "كربح أو خسارة في نتيجة النشاط غير التشغيلي",
+     "en": "As a gain or loss in non-operating results"
+    },
+    {
+     "ar": "في حقوق الملكية مباشرة",
+     "en": "Directly in equity"
+    },
+    {
+     "ar": "في الشهرة",
+     "en": "In goodwill"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفرق نتيجة استبعاد أصل لا إيراد بيع، فيُعرض كربح أو خسارة ضمن النتيجة خارج الإيرادات التشغيلية.",
+    "en": "The difference results from derecognizing an asset rather than a sale of goods, presented as a gain or loss outside operating revenue."
+   },
+   "x": [
+    {
+     "ar": "الإيراد يخص البيع العادي.",
+     "en": "Revenue applies to ordinary sales."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    },
+    {
+     "ar": "الشهرة غير ذات صلة.",
+     "en": "Goodwill is unrelated."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
    "src": "qbank"
   }
  ]

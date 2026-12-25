@@ -1,0 +1,567 @@
+{
+ "topic": "f-06",
+ "questions": [
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما أثر إصدار أسهم مقابل نقد يزيد على القيمة الاسمية؟",
+    "en": "What is the effect of issuing shares for cash above par value?"
+   },
+   "o": [
+    {
+     "ar": "إيراد في قائمة الدخل",
+     "en": "Income in the income statement"
+    },
+    {
+     "ar": "زيادة رأس المال بالقيمة الاسمية وعلاوة إصدار في حقوق الملكية",
+     "en": "Increase share capital at par and issue premium within equity"
+    },
+    {
+     "ar": "التزام طويل الأجل",
+     "en": "A long-term liability"
+    },
+    {
+     "ar": "أصل غير ملموس",
+     "en": "An intangible asset"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "إصدار الأسهم معاملة مع المالكين لا إيراد، فيُقسم بين رأس المال والعلاوة داخل حقوق الملكية.",
+    "en": "A share issue is a transaction with owners rather than revenue, split between capital and premium inside equity."
+   },
+   "x": [
+    {
+     "ar": "الاعتراف كإيراد خطأ.",
+     "en": "Revenue recognition is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الالتزام يعكس دينًا لا ملكية.",
+     "en": "A liability reflects debt, not ownership."
+    },
+    {
+     "ar": "الأصل غير الملموس لا ينشأ عن إصدار أسهم.",
+     "en": "An intangible does not arise from issuing shares."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "كيف تُعالج أسهم الخزينة المشتراة؟",
+    "en": "How are treasury shares purchased treated?"
+   },
+   "o": [
+    {
+     "ar": "أصل",
+     "en": "An asset"
+    },
+    {
+     "ar": "تخفيض في حقوق الملكية دون اعتراف بربح أو خسارة",
+     "en": "A reduction of equity with no gain or loss recognized"
+    },
+    {
+     "ar": "مصروف",
+     "en": "An expense"
+    },
+    {
+     "ar": "إيراد مؤجل",
+     "en": "Deferred revenue"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "شراء أسهم الخزينة معاملة مع المالكين، فتُخصم من حقوق الملكية ولا تُعترف نتيجة.",
+    "en": "Buying treasury shares is an owner transaction, deducted from equity with no result recognized."
+   },
+   "x": [
+    {
+     "ar": "ليست أصلًا لأنها لا تنتج منفعة.",
+     "en": "Not an asset as it yields no benefit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست مصروفًا.",
+     "en": "Not an expense."
+    },
+    {
+     "ar": "لا إيراد مؤجل.",
+     "en": "No deferred revenue."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما الذي يزيد عدد الأسهم المرجح في ربحية السهم الأساسية؟",
+    "en": "What increases the weighted average shares in basic EPS?"
+   },
+   "o": [
+    {
+     "ar": "خيارات الأسهم الممنوحة",
+     "en": "Outstanding share options"
+    },
+    {
+     "ar": "إصدار أسهم مقابل نقد في منتصف السنة",
+     "en": "A share issue for cash mid-year"
+    },
+    {
+     "ar": "سندات قابلة للتحويل",
+     "en": "Convertible bonds"
+    },
+    {
+     "ar": "أسهم خزينة مشتراة",
+     "en": "Treasury shares purchased"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإصدار النقدي يزيد الأسهم فعليًا ويُرجح بفترة بقائها، أما الخيارات والتحويل فتخص الربحية المخففة.",
+    "en": "A cash issue actually increases shares, weighted for the period outstanding, while options and conversions belong to diluted EPS."
+   },
+   "x": [
+    {
+     "ar": "الخيارات تخص المخففة.",
+     "en": "Options belong to diluted."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التحويل يخص المخففة.",
+     "en": "Conversion belongs to diluted."
+    },
+    {
+     "ar": "أسهم الخزينة تخفض العدد.",
+     "en": "Treasury reduces the count."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما الذي ينشئ التزامًا ضريبيًا مؤجلًا؟",
+    "en": "What creates a deferred tax liability?"
+   },
+   "o": [
+    {
+     "ar": "خسائر ضريبية قابلة للترحيل",
+     "en": "Tax loss carryforwards"
+    },
+    {
+     "ar": "فروق مؤقتة خاضعة للضريبة تُدفع مستقبلًا",
+     "en": "Taxable temporary differences payable in future"
+    },
+    {
+     "ar": "دفع ضريبة مقدمة",
+     "en": "Prepaid tax"
+    },
+    {
+     "ar": "إعفاء دائم",
+     "en": "A permanent exemption"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفروق المؤقتة الخاضعة للضريبة تعني ضريبة مستقبلية أكبر، فتُعترف التزامًا مؤجلًا.",
+    "en": "Taxable temporary differences mean more future tax, recognized as a deferred tax liability."
+   },
+   "x": [
+    {
+     "ar": "الخسائر تنشئ أصلًا مؤجلًا.",
+     "en": "Losses create a deferred asset."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضريبة المقدمة أصل.",
+     "en": "Prepaid tax is an asset."
+    },
+    {
+     "ar": "الإعفاء الدائم لا ينشئ فرقًا مؤقتًا.",
+     "en": "A permanent exemption creates no temporary difference."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما شرط الاعتراف بأصل ضريبي مؤجل عن خسائر متراكمة؟",
+    "en": "What condition supports recognizing a deferred tax asset on tax losses?"
+   },
+   "o": [
+    {
+     "ar": "وجود الخسارة وحدها",
+     "en": "The loss alone"
+    },
+    {
+     "ar": "ترجيح تحقيق أرباح خاضعة مستقبلية كافية لاستخدام الخسارة",
+     "en": "Probable future taxable profits sufficient to use the loss"
+    },
+    {
+     "ar": "موافقة المساهمين",
+     "en": "Shareholder approval"
+    },
+    {
+     "ar": "انتهاء السنة المالية",
+     "en": "Fiscal year end"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأصل المؤجل لا يُعترف إلا بقدر ما يُرجح تحقيقه أرباحًا مستقبلية تُستخدم مقابلها الخسارة.",
+    "en": "The deferred asset is recognized only to the extent future taxable profits are probable to absorb the loss."
+   },
+   "x": [
+    {
+     "ar": "الخسارة وحدها لا تكفي.",
+     "en": "The loss alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "موافقة المساهمين غير ذات صلة.",
+     "en": "Shareholder approval is unrelated."
+    },
+    {
+     "ar": "نهاية السنة ليست شرطًا.",
+     "en": "Year end is not the test."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "كيف يُعالج التوزيع العيني للأرباح؟",
+    "en": "How is a property dividend treated?"
+   },
+   "o": [
+    {
+     "ar": "بالقيمة الاسمية",
+     "en": "At par"
+    },
+    {
+     "ar": "بالقيمة العادلة للأصل مع الاعتراف بالفرق في الدخل",
+     "en": "At the asset’s fair value with the difference in income"
+    },
+    {
+     "ar": "بلا قيد",
+     "en": "No entry"
+    },
+    {
+     "ar": "في حقوق الملكية فقط",
+     "en": "Equity only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع العيني يُقاس بالقيمة العادلة، ويُعترف بفرق إعادة القياس قبل توزيع الأرباح المحتجزة.",
+    "en": "A property dividend is measured at fair value, with the remeasurement difference recognized before charging retained earnings."
+   },
+   "x": [
+    {
+     "ar": "القيمة الاسمية لا تعكس القيمة.",
+     "en": "Par does not reflect value."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا قيد يخالف المعالجة.",
+     "en": "No entry contradicts the treatment."
+    },
+    {
+     "ar": "حقوق الملكية وحدها ناقصة.",
+     "en": "Equity alone is incomplete."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما أثر تقسيم السهم (سهمان مقابل سهم) على ربحية السهم؟",
+    "en": "What is the effect of a two-for-one share split on EPS?"
+   },
+   "o": [
+    {
+     "ar": "يُعاد احتساب الفترات السابقة كأن التقسيم كان قائمًا",
+     "en": "Prior periods are restated as if the split had always existed"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "يُطبق مستقبليًا فقط",
+     "en": "Applied prospectively only"
+    },
+    {
+     "ar": "يخفض ربحية السهم إلى الصفر",
+     "en": "Sets EPS to zero"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "التقسيم لا يغير الموارد ولا الحقوق النسبية، فتُعاد صياغة الأسهم للمقارنة على أساس ما بعد التقسيم.",
+    "en": "A split changes neither resources nor relative rights, so shares are restated for comparability on a post-split basis."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا أثر خطأ.",
+     "en": "No effect is wrong."
+    },
+    {
+     "ar": "المستقبلي فقط يخالف المقارنة.",
+     "en": "Prospective-only breaks comparability."
+    },
+    {
+     "ar": "الصفر غير منطقي.",
+     "en": "Zero is meaningless."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "ex": true,
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "صافي الدخل ١,٥٠٠,٠٠٠، توزيعات أرباح ممتازة مطلوبة ٢٠٠,٠٠٠، متوسط الأسهم العادية ٦٥٠,٠٠٠ (بعد تعديل التقسيم). ما ربحية السهم الأساسية؟",
+    "en": "Net income is 1,500,000, required preferred dividends are 200,000 and weighted average common shares are 650,000 after a split. What is basic EPS?"
+   },
+   "o": [
+    {
+     "ar": "٢.٣١",
+     "en": "2.31"
+    },
+    {
+     "ar": "٢.٠٠",
+     "en": "2.00"
+    },
+    {
+     "ar": "٢.٦٢",
+     "en": "2.62"
+    },
+    {
+     "ar": "١.٥٠",
+     "en": "1.50"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البسط = ١,٥٠٠,٠٠٠ − ٢٠٠,٠٠٠ = ١,٣٠٠,٠٠٠، والمقام ٦٥٠,٠٠٠، فربحية السهم = ١,٣٠٠,٠٠٠ ÷ ٦٥٠,٠٠٠ = ٢.٠٠.",
+    "en": "Numerator = 1,500,000 − 200,000 = 1,300,000 over 650,000 shares, giving 2.00 per share."
+   },
+   "x": [
+    {
+     "ar": "٢.٣١ يخصم ٢٠٠,٠٠٠ من القاسم لا البسط.",
+     "en": "2.31 deducts from the denominator."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٢.٦٢ يحذف التوزيعات الممتازة.",
+     "en": "2.62 omits preferred dividends."
+    },
+    {
+     "ar": "١.٥٠ يقسم خطأً.",
+     "en": "1.50 divides incorrectly."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "ex": true,
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "أصل تكلفته ٦٠٠,٠٠٠ وقيمته الدفترية الضريبية ٤٥٠,٠٠٠، ومعدل الضريبة ٢٥٪. في السنة التالية ستُعكس نصف الفروق فقط لعدم توقع أرباح كافية. ما صافي الالتزام/الأصل المؤجل المعترف به؟",
+    "en": "An asset costs 600,000 with a tax basis of 450,000 and a 25% tax rate. Next year only half the difference is expected to reverse given insufficient profit forecasts. What net deferred tax is recognized?"
+   },
+   "o": [
+    {
+     "ar": "التزام ٣٧,٥٠٠",
+     "en": "Liability 37,500"
+    },
+    {
+     "ar": "التزام ١٨,٧٥٠",
+     "en": "Liability 18,750"
+    },
+    {
+     "ar": "التزام ١٠٥,٠٠٠",
+     "en": "Liability 105,000"
+    },
+    {
+     "ar": "أصل ١٨,٧٥٠",
+     "en": "Asset 18,750"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الفرق المؤقت = ٦٠٠,٠٠٠ − ٤٥٠,٠٠٠ = ١٥٠,٠٠٠، ويُعترف بالالتزام بقدر ما سيُعكس. لكن الفرق المؤقت الخاضع للضريبة لا يخضع لحد كفاية الأرباح المستقبلية (هذا الحد يخص الأصول المؤجلة)، فيُعترف بكامل الالتزام ١٥٠,٠٠٠ × ٢٥٪ = ٣٧,٥٠٠.",
+    "en": "The temporary difference is 150,000 and is recognized to the extent it will reverse; however, the sufficiency-of-future-profit limitation applies to deferred tax assets rather than liabilities, so the full liability of 150,000 × 25% = 37,500 is recognized."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١٨,٧٥٠ يطبق حد الأرباح على الالتزام.",
+     "en": "18,750 applies the profit test to a liability."
+    },
+    {
+     "ar": "١٠٥,٠٠٠ يستخدم رصيدًا خاطئًا.",
+     "en": "105,000 uses the wrong base."
+    },
+    {
+     "ar": "أصل ١٨,٧٥٠ يعكس الاتجاه.",
+     "en": "Asset 18,750 reverses direction."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "أين تُعرض التغيرات في حقوق الملكية غير الناتجة عن المالكين؟",
+    "en": "Where are changes in equity not arising from owners presented?"
+   },
+   "o": [
+    {
+     "ar": "في قائمة الدخل فقط",
+     "en": "In the income statement only"
+    },
+    {
+     "ar": "في قائمة الدخل الشامل وفي قائمة التغيرات في حقوق الملكية",
+     "en": "In the statement of comprehensive income and in the statement of changes in equity"
+    },
+    {
+     "ar": "في الإفصاح فقط",
+     "en": "In disclosure only"
+    },
+    {
+     "ar": "في الأصول",
+     "en": "In assets"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "بنود الدخل الشامل الأخرى تعبر قائمة الدخل الشامل وتُظهَر أيضًا في قائمة التغيرات في حقوق الملكية.",
+    "en": "Other comprehensive income items flow through the statement of comprehensive income and are also shown in the statement of changes in equity."
+   },
+   "x": [
+    {
+     "ar": "قائمة الدخل وحدها تستبعد الدخل الشامل.",
+     "en": "Income statement alone excludes OCI."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح وحده لا يكفي.",
+     "en": "Disclosure alone is insufficient."
+    },
+    {
+     "ar": "الأصول ليست المكان.",
+     "en": "Assets are not the place."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}

@@ -5,8 +5,8 @@
    "p": 2,
    "s": "f-05",
    "d": {
-    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
-    "en": "Liabilities, provisions and subsequent events"
+    "ar": "الالتزامات والسندات والإيجارات",
+    "en": "Liabilities, bonds and leases"
    },
    "q": {
     "ar": "ما شرط الاعتراف بالمخصص؟",
@@ -61,8 +61,8 @@
    "p": 2,
    "s": "f-05",
    "d": {
-    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
-    "en": "Liabilities, provisions and subsequent events"
+    "ar": "الالتزامات والسندات والإيجارات",
+    "en": "Liabilities, bonds and leases"
    },
    "q": {
     "ar": "كيف يُقاس المخصص عند الاعتراف؟",
@@ -117,8 +117,8 @@
    "p": 2,
    "s": "f-05",
    "d": {
-    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
-    "en": "Liabilities, provisions and subsequent events"
+    "ar": "الالتزامات والسندات والإيجارات",
+    "en": "Liabilities, bonds and leases"
    },
    "q": {
     "ar": "متى يُعترف بالتعويض من طرف ثالث عن مخصص؟",
@@ -173,8 +173,8 @@
    "p": 2,
    "s": "f-05",
    "d": {
-    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
-    "en": "Liabilities, provisions and subsequent events"
+    "ar": "الالتزامات والسندات والإيجارات",
+    "en": "Liabilities, bonds and leases"
    },
    "q": {
     "ar": "ما معالجة إعادة هيكلة أعلنتها الإدارة قبل تاريخ التقرير دون التزام فعلي؟",
@@ -229,8 +229,8 @@
    "p": 2,
    "s": "f-05",
    "d": {
-    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
-    "en": "Liabilities, provisions and subsequent events"
+    "ar": "الالتزامات والسندات والإيجارات",
+    "en": "Liabilities, bonds and leases"
    },
    "q": {
     "ar": "ما الذي يميز الحدث اللاحق المعدل من غير المعدل؟",
@@ -285,8 +285,8 @@
    "p": 2,
    "s": "f-05",
    "d": {
-    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
-    "en": "Liabilities, provisions and subsequent events"
+    "ar": "الالتزامات والسندات والإيجارات",
+    "en": "Liabilities, bonds and leases"
    },
    "q": {
     "ar": "ما إجراء المدقق عند اكتشاف حدث لاحق جوهري غير معدل قبل إصدار التقرير؟",
@@ -341,8 +341,8 @@
    "p": 2,
    "s": "f-05",
    "d": {
-    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
-    "en": "Liabilities, provisions and subsequent events"
+    "ar": "الالتزامات والسندات والإيجارات",
+    "en": "Liabilities, bonds and leases"
    },
    "q": {
     "ar": "ما الذي يرفع خطر المخصصات المفرطة؟",
@@ -398,8 +398,8 @@
    "s": "f-05",
    "ex": true,
    "d": {
-    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
-    "en": "Liabilities, provisions and subsequent events"
+    "ar": "الالتزامات والسندات والإيجارات",
+    "en": "Liabilities, bonds and leases"
    },
    "q": {
     "ar": "دعوى قضائية: ٤٠٪ احتمال خسارة ٣٠٠,٠٠٠، ٦٠٪ احتمال خسارة ١٠٠,٠٠٠، والمحامي يرجّح الخسارة. ما المخصص المطلوب؟",
@@ -455,8 +455,8 @@
    "s": "f-05",
    "ex": true,
    "d": {
-    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
-    "en": "Liabilities, provisions and subsequent events"
+    "ar": "الالتزامات والسندات والإيجارات",
+    "en": "Liabilities, bonds and leases"
    },
    "q": {
     "ar": "أُصدرت القوائم في ٢٠ مارس. في ٥ مارس صدر حكم قضائي بقيمة ٢٠٠,٠٠٠ عن نزاع قائم في تاريخ التقرير. في ٢٥ مارس احترق مستودع بقيمة ٥٠٠,٠٠٠. ما المعالجة؟",
@@ -505,6 +505,62 @@
    ],
    "lv": 3,
    "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-05",
+   "d": {
+    "ar": "الالتزامات والسندات والإيجارات",
+    "en": "Liabilities, bonds and leases"
+   },
+   "q": {
+    "ar": "ما معالجة أصل حق الاستخدام في عقد إيجار عند بدء العقد؟",
+    "en": "How is a right-of-use asset measured at lease commencement?"
+   },
+   "o": [
+    {
+     "ar": "بإجمالي الدفعات المستقبلية غير المخصومة",
+     "en": "Total undiscounted future payments"
+    },
+    {
+     "ar": "بالقيمة الحالية لالتزام الإيجار مضافًا إليها الدفعات الأولية والتكاليف المباشرة",
+     "en": "Present value of the lease liability plus initial payments and direct costs"
+    },
+    {
+     "ar": "بلا اعتراف",
+     "en": "No recognition"
+    },
+    {
+     "ar": "بسعر السوق للعقار",
+     "en": "The property’s market price"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "أصل حق الاستخدام يُقاس بالقيمة الحالية للالتزام مضافًا إليها الدفعات المسبقة والتكاليف المباشرة وتقديرات الترميم.",
+    "en": "The right-of-use asset is measured at the lease liability’s present value plus prepaid payments, direct costs and restoration estimates."
+   },
+   "x": [
+    {
+     "ar": "غير المخصوم يبالغ في القيمة.",
+     "en": "Undiscounted overstates."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدم الاعتراف يخالف المعيار.",
+     "en": "Non-recognition contradicts the standard."
+    },
+    {
+     "ar": "سعر السوق ليس أساس القياس.",
+     "en": "Market price is not the basis."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
    "src": "qbank"
   }
  ]
