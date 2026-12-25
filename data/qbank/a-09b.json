@@ -506,6 +506,62 @@
    "lv": 3,
    "df": "hard",
    "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الإجراء الصحيح عند رفض الإدارة تزويد المدقق بإقرارات مكتوبة عن مسؤولياتها؟",
+    "en": "What is the right response when management refuses to provide written representations of its responsibilities?"
+   },
+   "o": [
+    {
+     "ar": "الاكتفاء بالإقرار الشفهي",
+     "en": "Accept oral representations"
+    },
+    {
+     "ar": "اعتبار ذلك قيدًا على النطاق يستدعي تعديل الاستنتاج أو الانسحاب بحسب أثره",
+     "en": "Treat it as a scope limitation requiring a modified conclusion or withdrawal depending on effect"
+    },
+    {
+     "ar": "إصدار رأي غير معدل",
+     "en": "Issue an unmodified opinion"
+    },
+    {
+     "ar": "تأجيل التقرير سنة",
+     "en": "Delay the report a year"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإقرارات المكتوبة دليل ضروري على مسؤوليات الإدارة؛ رفضها يترك فجوة في الأدلة لا يمكن سدها بالإقرار الشفهي، فيُعدّ قيدًا على النطاق.",
+    "en": "Written representations are essential evidence of management responsibilities; refusal leaves an evidence gap that oral confirmation cannot fill, making it a scope limitation."
+   },
+   "x": [
+    {
+     "ar": "الشفهي ليس بديلًا.",
+     "en": "Oral is no substitute."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "غير المعدل يتجاهل الفجوة.",
+     "en": "Unmodified ignores the gap."
+    },
+    {
+     "ar": "التأجيل لا يسد الفجوة.",
+     "en": "Delay does not close the gap."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
   }
  ]
 }
