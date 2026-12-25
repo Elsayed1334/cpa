@@ -41,16 +41,16 @@
      "en": "Headcount is not a quality indicator."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "البرنامج أداة تنفيذ لا أساس نظام.",
      "en": "Software is a delivery tool, not the system’s foundation."
     },
     {
      "ar": "المراجعة الخارجية عنصر تأكيد دوري لا أساس.",
      "en": "An external review is a periodic assurance element, not the base."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -97,16 +97,16 @@
      "en": "The budget follows scoping, it does not justify acceptance."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "إرضاء المدير ليس معيارًا مهنيًا.",
      "en": "Pleasing a manager is not a professional criterion."
     },
     {
      "ar": "السرعة على حساب النطاق تُنتج تأكيدًا ضعيفًا.",
      "en": "Speed at the expense of scope produces weak assurance."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -153,16 +153,16 @@
      "en": "Staff names are not the substance of the agreement."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "المكافآت ليست بندًا في خطاب الارتباط المهني.",
      "en": "Bonuses do not belong in a professional engagement letter."
     },
     {
      "ar": "المخالفات السابقة نتيجة عمل لا شرط ارتباط.",
      "en": "Prior findings are an output, not a term of engagement."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -209,16 +209,16 @@
      "en": "The distinction is substantive."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التقسيم ليس بحسب التقنية والمالية.",
      "en": "The split is not technology versus finance."
     },
     {
      "ar": "الاثنان إلزاميان.",
      "en": "Both sets are mandatory."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -265,16 +265,16 @@
      "en": "Fees are not the professional risk."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "المستندات مسألة إجرائية.",
      "en": "Documentation is procedural."
     },
     {
      "ar": "التأخير مسألة تنظيمية.",
      "en": "Delay is a scheduling matter."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -321,16 +321,16 @@
      "en": "Evidence gathering is direct delivery."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الكتابة جزء من التنفيذ.",
      "en": "Writing is part of delivery."
     },
     {
      "ar": "المقابلة إجراء ميداني.",
      "en": "Interviewing is a field procedure."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -377,16 +377,16 @@
      "en": "Data difficulty is handled by procedures, not refusal."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الاجتماعات مسألة تنظيم.",
      "en": "Meetings are a scheduling matter."
     },
     {
      "ar": "قصر المدة يُدار بتعديل النطاق أو الموارد.",
      "en": "A short timeframe is managed by scope or resourcing."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -433,16 +433,16 @@
      "en": "Signing remains with the responsible auditor."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "تقليل الملاحظات ليس هدفًا.",
      "en": "Reducing findings is not the objective."
     },
     {
      "ar": "التسريع قد يكون عكس المقصود.",
      "en": "Speed may be the opposite of the intent."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -489,16 +489,16 @@
      "en": "Following the external auditor removes the function’s independence."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإخفاء يخالف الشفافية الداخلية.",
      "en": "Withholding breaches internal transparency."
     },
     {
      "ar": "الخطة تبقى مسؤولية المدقق الداخلي.",
      "en": "The plan remains the internal auditor’s responsibility."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -541,16 +541,16 @@
    },
    "x": [
     {
-     "ar": "تقييم المخاطر أساس النظام.",
-     "en": "Risk assessment is the system’s base."
+     "ar": "",
+     "en": ""
     },
     {
-     "ar": "الموارد الكفؤة مكون أساسي.",
-     "en": "Competent resources are a core component."
+     "ar": "",
+     "en": ""
     },
     {
-     "ar": "المراقبة والتحسين مكون أساسي.",
-     "en": "Monitoring and improvement are core components."
+     "ar": "",
+     "en": ""
     },
     {
      "ar": "",
@@ -601,16 +601,16 @@
      "en": "Sending breaches confidentiality."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "إخفاء الأسماء لا يجعل التقرير غير سري.",
      "en": "Removing names does not make the report non-confidential."
     },
     {
      "ar": "الرفض بلا إحالة يمنع المنشأة من قرارها.",
      "en": "Refusing without referral removes the entity’s decision."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -657,16 +657,16 @@
      "en": "Documented methodology is a strength."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التدريب الموثق علامة قوة.",
      "en": "Documented training is a strength."
     },
     {
      "ar": "مراجعة المؤشرات علامة قوة.",
      "en": "Reviewed measures are a strength."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -713,16 +713,16 @@
      "en": "A manual is design, not operation."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "عدد السياسات ليس مؤشرًا.",
      "en": "Policy count is not an indicator."
     },
     {
      "ar": "الشهادة لا تُثبت التشغيل اليومي.",
      "en": "A certificate does not prove daily operation."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -769,16 +769,16 @@
      "en": "The expert is responsible only for its work."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإدارة مسؤولة عن الموضوع لا عن التأكيد.",
      "en": "Management owns the subject matter, not the assurance."
     },
     {
      "ar": "اللجنة تتلقى التأكيد ولا تصنعه.",
      "en": "The committee receives assurance, it does not produce it."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -825,16 +825,16 @@
      "en": "Silence proves nothing."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "المنافسون خارج الموضوع.",
      "en": "Competitors are irrelevant."
     },
     {
      "ar": "الميزانية ليست سبب الرفض المهني.",
      "en": "Budget is not the professional reason."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -881,16 +881,16 @@
      "en": "A senior reviewer supports competence."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأدوات تدعم لا تعوّض.",
      "en": "Tools support, they do not replace."
     },
     {
      "ar": "الوقت الكافي يقلل الخطر.",
      "en": "Enough time reduces risk."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -937,16 +937,16 @@
      "en": "Formalism is not the aim."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "تقليل المهام ليس جودة.",
      "en": "Fewer engagements is not quality."
     },
     {
      "ar": "كثرة السياسات قد تُضعف التركيز.",
      "en": "More policies can dilute focus."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -993,16 +993,16 @@
      "en": "Issuance does not end responsibility."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الحذف انتهاك للتوثيق.",
      "en": "Deletion breaches documentation."
     },
     {
      "ar": "الإصلاح الصامت يُخفي الأثر.",
      "en": "Silent correction hides the effect."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -1045,16 +1045,16 @@
    },
    "x": [
     {
-     "ar": "الاستقلالية معيار أساسي.",
-     "en": "Independence is core."
+     "ar": "",
+     "en": ""
     },
     {
-     "ar": "الكفاءة معيار أساسي.",
-     "en": "Proficiency is core."
+     "ar": "",
+     "en": ""
     },
     {
-     "ar": "إدارة المهمة معيار أساسي.",
-     "en": "Engagement management is core."
+     "ar": "",
+     "en": ""
     },
     {
      "ar": "",
@@ -1105,16 +1105,16 @@
      "en": "A request does not override a standard."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأغلبية ليست معيارًا.",
      "en": "Majority is not a standard."
     },
     {
      "ar": "الوقت ليس معيارًا مهنيًا.",
      "en": "Time is not a professional criterion."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1161,16 +1161,16 @@
      "en": "Rewards are a possible element, not the purpose."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأتعاب ليست مقياسًا للأداء المهني.",
      "en": "Fees do not measure professional performance."
     },
     {
      "ar": "عدد التقارير ليس مؤشر قيمة.",
      "en": "Report count is not a value indicator."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1217,16 +1217,16 @@
      "en": "The distinction is substantive."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التقسيم ليس بحسب الوظيفة.",
      "en": "The split is not by function."
     },
     {
      "ar": "التكرار ليس معيار التقسيم.",
      "en": "Frequency is not the criterion."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,

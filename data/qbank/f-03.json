@@ -1,378 +1,1237 @@
 {
  "topic": "f-03",
  "questions": [
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "أي مما يلي يُعد نقدًا وما يعادله؟",
-         "en": "Which qualifies as cash and cash equivalents?"},
-   "o": [{"ar": "سهم في شركة مدرجة", "en": "A listed share"},
-         {"ar": "سند خزانة يستحق خلال ثلاثة أشهر من تاريخ الشراء", "en": "A treasury bill maturing within three months of purchase"},
-         {"ar": "مخزون جاهز للبيع", "en": "Inventory ready for sale"},
-         {"ar": "شهرة", "en": "Goodwill"}],
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد نقدًا وما يعادله؟",
+    "en": "Which qualifies as cash and cash equivalents?"
+   },
+   "o": [
+    {
+     "ar": "سهم في شركة مدرجة",
+     "en": "A listed share"
+    },
+    {
+     "ar": "سند خزانة يستحق خلال ثلاثة أشهر من تاريخ الشراء",
+     "en": "A treasury bill maturing within three months of purchase"
+    },
+    {
+     "ar": "مخزون جاهز للبيع",
+     "en": "Inventory ready for sale"
+    },
+    {
+     "ar": "شهرة",
+     "en": "Goodwill"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المعادل النقدي قصير الأجل جدًا ومنخفض المخاطر وقابل للتحويل بسهولة، وشرط الثلاثة أشهر يُقاس من تاريخ الشراء لا الاستحقاق الأصلي.",
-         "en": "A cash equivalent is very short-term, low risk and readily convertible; the three-month test runs from purchase date, not original maturity."},
-   "x": [{"ar": "الأسهم معرضة لتقلب القيمة.", "en": "Shares carry price risk."},
-         {"ar": "المخزون ليس نقدًا.", "en": "Inventory is not cash."},
-         {"ar": "الشهرة أصل غير ملموس.", "en": "Goodwill is intangible."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "كيف تُعالج النقد المقيد لغرض محدد في الميزانية؟",
-         "en": "How is cash restricted for a specific purpose presented?"},
-   "o": [{"ar": "ضمن النقد بلا إفصاح", "en": "Within cash with no disclosure"},
-         {"ar": "منفصلًا عن النقد أو مفصحًا عنه إن كان جوهريًا", "en": "Separately from cash or disclosed where material"},
-         {"ar": "يُستبعد من القوائم", "en": "Excluded from the statements"},
-         {"ar": "يُسجل إيرادًا", "en": "Recorded as revenue"}],
+   "w": {
+    "ar": "المعادل النقدي قصير الأجل جدًا ومنخفض المخاطر وقابل للتحويل بسهولة، وشرط الثلاثة أشهر يُقاس من تاريخ الشراء لا الاستحقاق الأصلي.",
+    "en": "A cash equivalent is very short-term, low risk and readily convertible; the three-month test runs from purchase date, not original maturity."
+   },
+   "x": [
+    {
+     "ar": "الأسهم معرضة لتقلب القيمة.",
+     "en": "Shares carry price risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المخزون ليس نقدًا.",
+     "en": "Inventory is not cash."
+    },
+    {
+     "ar": "الشهرة أصل غير ملموس.",
+     "en": "Goodwill is intangible."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "كيف تُعالج النقد المقيد لغرض محدد في الميزانية؟",
+    "en": "How is cash restricted for a specific purpose presented?"
+   },
+   "o": [
+    {
+     "ar": "ضمن النقد بلا إفصاح",
+     "en": "Within cash with no disclosure"
+    },
+    {
+     "ar": "منفصلًا عن النقد أو مفصحًا عنه إن كان جوهريًا",
+     "en": "Separately from cash or disclosed where material"
+    },
+    {
+     "ar": "يُستبعد من القوائم",
+     "en": "Excluded from the statements"
+    },
+    {
+     "ar": "يُسجل إيرادًا",
+     "en": "Recorded as revenue"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "القيد يمنع استخدام النقد بحرية، فيُعرض منفصلًا أو يُفصح عنه حتى لا يبالغ المستخدم في تقدير السيولة.",
-         "en": "Restriction limits free use, so separate presentation or disclosure prevents overstating liquidity."},
-   "x": [{"ar": "الدمج يضلل بشأن السيولة.", "en": "Combining misleads on liquidity."},
-         {"ar": "الاستبعاد يخالف الاكتمال.", "en": "Exclusion breaks completeness."},
-         {"ar": "ليس إيرادًا.", "en": "It is not revenue."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما الفرق بين طريقة المخصص (allowance) وطريقة الشطب المباشر للديون المعدومة؟",
-         "en": "What distinguishes the allowance method from direct write-off?"},
-   "o": [{"ar": "لا فرق في الأثر", "en": "There is no difference in effect"},
-         {"ar": "المخصص يعترف بالخسارة المتوقعة مقدمًا ويحقق المقابلة، والشطب المباشر يؤجل الاعتراف حتى التأكد", "en": "The allowance recognizes expected loss in advance and matches it, while direct write-off defers until certainty"},
-         {"ar": "المخصص ممنوع في المعايير", "en": "The allowance is prohibited"},
-         {"ar": "الشطب المباشر أدق دائمًا", "en": "Direct write-off is always more accurate"}],
+   "w": {
+    "ar": "القيد يمنع استخدام النقد بحرية، فيُعرض منفصلًا أو يُفصح عنه حتى لا يبالغ المستخدم في تقدير السيولة.",
+    "en": "Restriction limits free use, so separate presentation or disclosure prevents overstating liquidity."
+   },
+   "x": [
+    {
+     "ar": "الدمج يضلل بشأن السيولة.",
+     "en": "Combining misleads on liquidity."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستبعاد يخالف الاكتمال.",
+     "en": "Exclusion breaks completeness."
+    },
+    {
+     "ar": "ليس إيرادًا.",
+     "en": "It is not revenue."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الفرق بين طريقة المخصص (allowance) وطريقة الشطب المباشر للديون المعدومة؟",
+    "en": "What distinguishes the allowance method from direct write-off?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق في الأثر",
+     "en": "There is no difference in effect"
+    },
+    {
+     "ar": "المخصص يعترف بالخسارة المتوقعة مقدمًا ويحقق المقابلة، والشطب المباشر يؤجل الاعتراف حتى التأكد",
+     "en": "The allowance recognizes expected loss in advance and matches it, while direct write-off defers until certainty"
+    },
+    {
+     "ar": "المخصص ممنوع في المعايير",
+     "en": "The allowance is prohibited"
+    },
+    {
+     "ar": "الشطب المباشر أدق دائمًا",
+     "en": "Direct write-off is always more accurate"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المخصص يطابق الخسارة المتوقعة مع إيراد الفترة، والشطب المباشر يخالف المقابلة ويهمل تقدير عدم التحصيل.",
-         "en": "The allowance matches expected loss to period revenue; direct write-off breaks matching and ignores collection risk."},
-   "x": [{"ar": "الأثر الزمني مختلف.", "en": "The timing effect differs."},
-         {"ar": "المخصص مقبول ومطلوب عمليًا.", "en": "The allowance is accepted and expected."},
-         {"ar": "الدقة ليست في التأجيل.", "en": "Accuracy is not in deferral."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "أرصدة المدينين 500,000 والمخصص 20,000 قبل التعديل. أُعد مخصص 5% من الأرصدة. ما صافي المدينين بعد التعديل؟",
-         "en": "Receivables 500,000 and allowance 20,000 before adjustment. An allowance of 5% of receivables is required. What is net receivables after adjustment?"},
-   "o": [{"ar": "500,000", "en": "500,000"},
-         {"ar": "475,000", "en": "475,000"},
-         {"ar": "480,000", "en": "480,000"},
-         {"ar": "495,000", "en": "495,000"}],
+   "w": {
+    "ar": "المخصص يطابق الخسارة المتوقعة مع إيراد الفترة، والشطب المباشر يخالف المقابلة ويهمل تقدير عدم التحصيل.",
+    "en": "The allowance matches expected loss to period revenue; direct write-off breaks matching and ignores collection risk."
+   },
+   "x": [
+    {
+     "ar": "الأثر الزمني مختلف.",
+     "en": "The timing effect differs."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المخصص مقبول ومطلوب عمليًا.",
+     "en": "The allowance is accepted and expected."
+    },
+    {
+     "ar": "الدقة ليست في التأجيل.",
+     "en": "Accuracy is not in deferral."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "أرصدة المدينين 500,000 والمخصص 20,000 قبل التعديل. أُعد مخصص 5% من الأرصدة. ما صافي المدينين بعد التعديل؟",
+    "en": "Receivables 500,000 and allowance 20,000 before adjustment. An allowance of 5% of receivables is required. What is net receivables after adjustment?"
+   },
+   "o": [
+    {
+     "ar": "500,000",
+     "en": "500,000"
+    },
+    {
+     "ar": "475,000",
+     "en": "475,000"
+    },
+    {
+     "ar": "480,000",
+     "en": "480,000"
+    },
+    {
+     "ar": "495,000",
+     "en": "495,000"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المخصص المطلوب = 5% × 500,000 = 25,000. صافي المدينين = 500,000 − 25,000 = 475,000. الرصيد القديم لا يُخصم مرتين.",
-         "en": "Required allowance = 5% × 500,000 = 25,000. Net receivables = 500,000 − 25,000 = 475,000; the old balance is not deducted twice."},
-   "x": [{"ar": "هذا الرقم الإجمالي بلا مخصص.", "en": "That is the gross figure."},
-         {"ar": "خصم المخصص القديم مرة أخرى خطأ.", "en": "Deducting the old allowance again is an error."},
-         {"ar": "5,000 هو التعديل لا المخصص.", "en": "5,000 is the adjustment, not the allowance."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما الأثر المحاسبي لشطب حساب مدين معدوم مقابل المخصص؟",
-         "en": "What is the accounting effect of writing off a bad account against the allowance?"},
-   "o": [{"ar": "ينخفض صافي المدينين", "en": "Net receivables fall"},
-         {"ar": "لا يتغير صافي المدينين لأن الأصل والمخصص ينخفضان بنفس المبلغ", "en": "Net receivables are unchanged because both asset and allowance fall equally"},
-         {"ar": "يرتفع صافي الدخل", "en": "Net income rises"},
-         {"ar": "ينخفض المخصص فقط دون أثر على الأرصدة", "en": "Only the allowance falls with no effect on receivables"}],
+   "w": {
+    "ar": "المخصص المطلوب = 5% × 500,000 = 25,000. صافي المدينين = 500,000 − 25,000 = 475,000. الرصيد القديم لا يُخصم مرتين.",
+    "en": "Required allowance = 5% × 500,000 = 25,000. Net receivables = 500,000 − 25,000 = 475,000; the old balance is not deducted twice."
+   },
+   "x": [
+    {
+     "ar": "هذا الرقم الإجمالي بلا مخصص.",
+     "en": "That is the gross figure."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "خصم المخصص القديم مرة أخرى خطأ.",
+     "en": "Deducting the old allowance again is an error."
+    },
+    {
+     "ar": "5,000 هو التعديل لا المخصص.",
+     "en": "5,000 is the adjustment, not the allowance."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الأثر المحاسبي لشطب حساب مدين معدوم مقابل المخصص؟",
+    "en": "What is the accounting effect of writing off a bad account against the allowance?"
+   },
+   "o": [
+    {
+     "ar": "ينخفض صافي المدينين",
+     "en": "Net receivables fall"
+    },
+    {
+     "ar": "لا يتغير صافي المدينين لأن الأصل والمخصص ينخفضان بنفس المبلغ",
+     "en": "Net receivables are unchanged because both asset and allowance fall equally"
+    },
+    {
+     "ar": "يرتفع صافي الدخل",
+     "en": "Net income rises"
+    },
+    {
+     "ar": "ينخفض المخصص فقط دون أثر على الأرصدة",
+     "en": "Only the allowance falls with no effect on receivables"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الشطب يخصم من المدينين ومن المخصص معًا، فالصافي ثابت. الخسارة سبق الاعتراف بها عند تكوين المخصص.",
-         "en": "The write-off reduces both receivables and the allowance, so the net is unchanged; the loss was recognized when the allowance was built."},
-   "x": [{"ar": "الصافي ثابت.", "en": "The net is unchanged."},
-         {"ar": "الدخل لا يتأثر بالشطب.", "en": "Income is unaffected."},
-         {"ar": "الأرصدة تنخفض أيضًا.", "en": "Receivables fall too."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "عند بيع المدينين مع حق الرجوع (with recourse)، كيف يُعالج البيع إذا انتقلت المخاطر والمنافع جوهريًا؟",
-         "en": "Where receivables are sold with recourse and risks and rewards transfer substantially, the sale is treated as:"},
-   "o": [{"ar": "قرضًا مضمونًا", "en": "A secured borrowing"},
-         {"ar": "بيعًا مع الاعتراف بالتزام محتمل عن حق الرجوع", "en": "A sale with a contingent liability for the recourse"},
-         {"ar": "إيرادًا بلا التزام", "en": "Revenue with no liability"},
-         {"ar": "لا شيء", "en": "Nothing"}],
+   "w": {
+    "ar": "الشطب يخصم من المدينين ومن المخصص معًا، فالصافي ثابت. الخسارة سبق الاعتراف بها عند تكوين المخصص.",
+    "en": "The write-off reduces both receivables and the allowance, so the net is unchanged; the loss was recognized when the allowance was built."
+   },
+   "x": [
+    {
+     "ar": "الصافي ثابت.",
+     "en": "The net is unchanged."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدخل لا يتأثر بالشطب.",
+     "en": "Income is unaffected."
+    },
+    {
+     "ar": "الأرصدة تنخفض أيضًا.",
+     "en": "Receivables fall too."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "عند بيع المدينين مع حق الرجوع (with recourse)، كيف يُعالج البيع إذا انتقلت المخاطر والمنافع جوهريًا؟",
+    "en": "Where receivables are sold with recourse and risks and rewards transfer substantially, the sale is treated as:"
+   },
+   "o": [
+    {
+     "ar": "قرضًا مضمونًا",
+     "en": "A secured borrowing"
+    },
+    {
+     "ar": "بيعًا مع الاعتراف بالتزام محتمل عن حق الرجوع",
+     "en": "A sale with a contingent liability for the recourse"
+    },
+    {
+     "ar": "إيرادًا بلا التزام",
+     "en": "Revenue with no liability"
+    },
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "البيع يُعترف به عند انتقال السيطرة، وحق الرجوع يمثل التزامًا محتملًا يُقاس ويُفصح عنه، لا يمنع البيع.",
-         "en": "A sale is recognized when control passes, and recourse is a contingent obligation measured and disclosed rather than a bar to sale treatment."},
-   "x": [{"ar": "القرض يخص عدم انتقال المخاطر.", "en": "A borrowing fits where risks do not transfer."},
-         {"ar": "الإهمال يخالف الاكتمال.", "en": "Omitting it breaks completeness."},
-         {"ar": "المعاملة قائمة.", "en": "There is a transaction."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما الذي ينتج عن تسوية بنكية صحيحة عند وجود شيكات معلقة؟",
-         "en": "What does a proper bank reconciliation produce where checks are outstanding?"},
-   "o": [{"ar": "فرقًا دائمًا", "en": "A permanent difference"},
-         {"ar": "تطابق الرصيد الدفتري مع رصيد البنك بعد تعديل البنود المعلقة", "en": "Agreement of book and bank balances after adjusting outstanding items"},
-         {"ar": "إلغاء الشيكات المعلقة", "en": "Cancellation of outstanding checks"},
-         {"ar": "زيادة النقد", "en": "An increase in cash"}],
+   "w": {
+    "ar": "البيع يُعترف به عند انتقال السيطرة، وحق الرجوع يمثل التزامًا محتملًا يُقاس ويُفصح عنه، لا يمنع البيع.",
+    "en": "A sale is recognized when control passes, and recourse is a contingent obligation measured and disclosed rather than a bar to sale treatment."
+   },
+   "x": [
+    {
+     "ar": "القرض يخص عدم انتقال المخاطر.",
+     "en": "A borrowing fits where risks do not transfer."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال يخالف الاكتمال.",
+     "en": "Omitting it breaks completeness."
+    },
+    {
+     "ar": "المعاملة قائمة.",
+     "en": "There is a transaction."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الذي ينتج عن تسوية بنكية صحيحة عند وجود شيكات معلقة؟",
+    "en": "What does a proper bank reconciliation produce where checks are outstanding?"
+   },
+   "o": [
+    {
+     "ar": "فرقًا دائمًا",
+     "en": "A permanent difference"
+    },
+    {
+     "ar": "تطابق الرصيد الدفتري مع رصيد البنك بعد تعديل البنود المعلقة",
+     "en": "Agreement of book and bank balances after adjusting outstanding items"
+    },
+    {
+     "ar": "إلغاء الشيكات المعلقة",
+     "en": "Cancellation of outstanding checks"
+    },
+    {
+     "ar": "زيادة النقد",
+     "en": "An increase in cash"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التسوية تطابق رصيد البنك مع الدفاتر بتعديل البنود التي لم تُسجل بعد في أحد الطرفين، فتكشف الأخطاء والاختلاس.",
-         "en": "Reconciliation matches bank and book balances by adjusting items not yet recorded on one side, exposing errors and misappropriation."},
-   "x": [{"ar": "الفرق مؤقت لا دائم.", "en": "The difference is timing, not permanent."},
-         {"ar": "الشيكات لا تُلغى.", "en": "Checks are not cancelled."},
-         {"ar": "النقد لا يزيد بمجرد التسوية.", "en": "Cash does not increase by reconciling."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما الطريقة الصحيحة لتقييم المخزون وفق المعايير الأمريكية عند انخفاض قيمته؟",
-         "en": "Under US GAAP, inventory is measured at:"},
-   "o": [{"ar": "التكلفة دائمًا", "en": "Cost always"},
-         {"ar": "الأقل بين التكلفة وصافي القيمة القابلة للتحقق", "en": "The lower of cost and net realizable value"},
-         {"ar": "القيمة السوقية العادلة دائمًا", "en": "Fair market value always"},
-         {"ar": "التكلفة مضروبة في معدل التضخم", "en": "Cost indexed for inflation"}],
+   "w": {
+    "ar": "التسوية تطابق رصيد البنك مع الدفاتر بتعديل البنود التي لم تُسجل بعد في أحد الطرفين، فتكشف الأخطاء والاختلاس.",
+    "en": "Reconciliation matches bank and book balances by adjusting items not yet recorded on one side, exposing errors and misappropriation."
+   },
+   "x": [
+    {
+     "ar": "الفرق مؤقت لا دائم.",
+     "en": "The difference is timing, not permanent."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشيكات لا تُلغى.",
+     "en": "Checks are not cancelled."
+    },
+    {
+     "ar": "النقد لا يزيد بمجرد التسوية.",
+     "en": "Cash does not increase by reconciling."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الطريقة الصحيحة لتقييم المخزون وفق المعايير الأمريكية عند انخفاض قيمته؟",
+    "en": "Under US GAAP, inventory is measured at:"
+   },
+   "o": [
+    {
+     "ar": "التكلفة دائمًا",
+     "en": "Cost always"
+    },
+    {
+     "ar": "الأقل بين التكلفة وصافي القيمة القابلة للتحقق",
+     "en": "The lower of cost and net realizable value"
+    },
+    {
+     "ar": "القيمة السوقية العادلة دائمًا",
+     "en": "Fair market value always"
+    },
+    {
+     "ar": "التكلفة مضروبة في معدل التضخم",
+     "en": "Cost indexed for inflation"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التقييم بالأقل يحمي من المبالغة في الأصول، وصافي القيمة القابلة للتحقق هو سعر البيع المتوقع ناقص تكاليف الإتمام والبيع.",
-         "en": "Measuring at the lower protects against overstated assets; net realizable value is expected selling price less costs to complete and sell."},
-   "x": [{"ar": "التكلفة وحدها تبالغ.", "en": "Cost alone overstates."},
-         {"ar": "القيمة العادلة معيار آخر.", "en": "Fair value is a different measure."},
-         {"ar": "التضخم غير ذي صلة.", "en": "Inflation is irrelevant."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "باعت شركة بضاعة بيعًا مع إرجاع محتمل. ما أثر ذلك على المخزون؟",
-         "en": "A company sold goods with a probable return. What is the inventory effect?"},
-   "o": [{"ar": "لا أثر", "en": "No effect"},
-         {"ar": "يُعترف بأصل استرداد بقيمة التكلفة المتوقعة للبضاعة العائدة", "en": "A return asset is recognized at the expected cost of returned goods"},
-         {"ar": "يُشطب المخزون كاملًا", "en": "Inventory is written off entirely"},
-         {"ar": "يُضاف إلى الإيراد", "en": "Added to revenue"}],
+   "w": {
+    "ar": "التقييم بالأقل يحمي من المبالغة في الأصول، وصافي القيمة القابلة للتحقق هو سعر البيع المتوقع ناقص تكاليف الإتمام والبيع.",
+    "en": "Measuring at the lower protects against overstated assets; net realizable value is expected selling price less costs to complete and sell."
+   },
+   "x": [
+    {
+     "ar": "التكلفة وحدها تبالغ.",
+     "en": "Cost alone overstates."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القيمة العادلة معيار آخر.",
+     "en": "Fair value is a different measure."
+    },
+    {
+     "ar": "التضخم غير ذي صلة.",
+     "en": "Inflation is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "باعت شركة بضاعة بيعًا مع إرجاع محتمل. ما أثر ذلك على المخزون؟",
+    "en": "A company sold goods with a probable return. What is the inventory effect?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "يُعترف بأصل استرداد بقيمة التكلفة المتوقعة للبضاعة العائدة",
+     "en": "A return asset is recognized at the expected cost of returned goods"
+    },
+    {
+     "ar": "يُشطب المخزون كاملًا",
+     "en": "Inventory is written off entirely"
+    },
+    {
+     "ar": "يُضاف إلى الإيراد",
+     "en": "Added to revenue"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "البضاعة المتوقع عودتها ما زالت موردًا يملكه البائع، فيُعرض أصلًا منفصلًا بتكلفتها لا كمصروف.",
-         "en": "Goods expected back remain a resource of the seller, shown as a separate asset at cost rather than expensed."},
-   "x": [{"ar": "الأثر قائم.", "en": "There is an effect."},
-         {"ar": "الشطب الكامل خطأ.", "en": "Full write-off is wrong."},
-         {"ar": "الأصل لا يُضاف للإيراد.", "en": "An asset is not added to revenue."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما أثر استخدام طريقة الوارد أولًا صادر أولًا (FIFO) في فترة ارتفاع الأسعار؟",
-         "en": "What is the effect of FIFO during rising prices?"},
-   "o": [{"ar": "تكلفة مبيعات أعلى وربح أقل", "en": "Higher cost of sales and lower profit"},
-         {"ar": "تكلفة مبيعات أقل وربح أعلى ومخزون نهائي أعلى", "en": "Lower cost of sales, higher profit and higher ending inventory"},
-         {"ar": "لا أثر", "en": "No effect"},
-         {"ar": "مخزون نهائي أقل", "en": "Lower ending inventory"}],
+   "w": {
+    "ar": "البضاعة المتوقع عودتها ما زالت موردًا يملكه البائع، فيُعرض أصلًا منفصلًا بتكلفتها لا كمصروف.",
+    "en": "Goods expected back remain a resource of the seller, shown as a separate asset at cost rather than expensed."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشطب الكامل خطأ.",
+     "en": "Full write-off is wrong."
+    },
+    {
+     "ar": "الأصل لا يُضاف للإيراد.",
+     "en": "An asset is not added to revenue."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما أثر استخدام طريقة الوارد أولًا صادر أولًا (FIFO) في فترة ارتفاع الأسعار؟",
+    "en": "What is the effect of FIFO during rising prices?"
+   },
+   "o": [
+    {
+     "ar": "تكلفة مبيعات أعلى وربح أقل",
+     "en": "Higher cost of sales and lower profit"
+    },
+    {
+     "ar": "تكلفة مبيعات أقل وربح أعلى ومخزون نهائي أعلى",
+     "en": "Lower cost of sales, higher profit and higher ending inventory"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "مخزون نهائي أقل",
+     "en": "Lower ending inventory"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "FIFO يصرف التكاليف الأقدم الأقل في فترة الصعود، فيقل المصروف ويرتفع الربح ويبقى المخزون بالتكاليف الأحدث الأعلى.",
-         "en": "FIFO charges the older, cheaper costs when prices rise, so expense is lower, profit higher and ending inventory carries newer, higher costs."},
-   "x": [{"ar": "هذا أثر LIFO.", "en": "That is the LIFO effect."},
-         {"ar": "الأثر قائم وواضح.", "en": "The effect is real and clear."},
-         {"ar": "المخزون أعلى لا أقل.", "en": "Inventory is higher, not lower."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما معنى «تصفية طبقات LIFO» (LIFO liquidation) وأثرها؟",
-         "en": "What is a LIFO liquidation and its effect?"},
-   "o": [{"ar": "بيع بضاعة جديدة", "en": "Selling new goods"},
-         {"ar": "انخفاض المخزون فتتحرر طبقات قديمة رخيصة فيرتفع الربح", "en": "Inventory falls, releasing old low-cost layers and raising profit"},
-         {"ar": "زيادة المخزون فيرتفع الربح", "en": "Inventory rises, raising profit"},
-         {"ar": "لا أثر على الربح", "en": "No profit effect"}],
+   "w": {
+    "ar": "FIFO يصرف التكاليف الأقدم الأقل في فترة الصعود، فيقل المصروف ويرتفع الربح ويبقى المخزون بالتكاليف الأحدث الأعلى.",
+    "en": "FIFO charges the older, cheaper costs when prices rise, so expense is lower, profit higher and ending inventory carries newer, higher costs."
+   },
+   "x": [
+    {
+     "ar": "هذا أثر LIFO.",
+     "en": "That is the LIFO effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأثر قائم وواضح.",
+     "en": "The effect is real and clear."
+    },
+    {
+     "ar": "المخزون أعلى لا أقل.",
+     "en": "Inventory is higher, not lower."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما معنى «تصفية طبقات LIFO» (LIFO liquidation) وأثرها؟",
+    "en": "What is a LIFO liquidation and its effect?"
+   },
+   "o": [
+    {
+     "ar": "بيع بضاعة جديدة",
+     "en": "Selling new goods"
+    },
+    {
+     "ar": "انخفاض المخزون فتتحرر طبقات قديمة رخيصة فيرتفع الربح",
+     "en": "Inventory falls, releasing old low-cost layers and raising profit"
+    },
+    {
+     "ar": "زيادة المخزون فيرتفع الربح",
+     "en": "Inventory rises, raising profit"
+    },
+    {
+     "ar": "لا أثر على الربح",
+     "en": "No profit effect"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "تصفية الطبقات القديمة تخفض تكلفة المبيعات فتظهر أرباح غير تشغيلية، ولذا يُفصح عن أثرها.",
-         "en": "Releasing old layers lowers cost of sales and produces non-operating profit, which is why its effect is disclosed."},
-   "x": [{"ar": "البيع وحده ليس تصفية.", "en": "Selling alone is not liquidation."},
-         {"ar": "الزيادة عكس التصفية.", "en": "A rise is the opposite."},
-         {"ar": "الأثر موجود.", "en": "There is an effect."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما الطريقة المناسبة لتقدير المخزون عند فقدان السجلات باستخدام هامش الربح الإجمالي؟",
-         "en": "How is inventory estimated with the gross profit method when records are lost?"},
-   "o": [{"ar": "بضرب المبيعات في نسبة المخزون", "en": "Multiply sales by an inventory ratio"},
-         {"ar": "تقدير تكلفة المبيعات بنسبة (1 − هامش الربح)، ثم طرحها من التكلفة المتاحة للبيع", "en": "Estimate cost of sales at (1 − gross margin) and deduct from cost available for sale"},
-         {"ar": "بجرد كامل", "en": "By a full count"},
-         {"ar": "بمتوسط أسعار السوق", "en": "By average market prices"}],
+   "w": {
+    "ar": "تصفية الطبقات القديمة تخفض تكلفة المبيعات فتظهر أرباح غير تشغيلية، ولذا يُفصح عن أثرها.",
+    "en": "Releasing old layers lowers cost of sales and produces non-operating profit, which is why its effect is disclosed."
+   },
+   "x": [
+    {
+     "ar": "البيع وحده ليس تصفية.",
+     "en": "Selling alone is not liquidation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الزيادة عكس التصفية.",
+     "en": "A rise is the opposite."
+    },
+    {
+     "ar": "الأثر موجود.",
+     "en": "There is an effect."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الطريقة المناسبة لتقدير المخزون عند فقدان السجلات باستخدام هامش الربح الإجمالي؟",
+    "en": "How is inventory estimated with the gross profit method when records are lost?"
+   },
+   "o": [
+    {
+     "ar": "بضرب المبيعات في نسبة المخزون",
+     "en": "Multiply sales by an inventory ratio"
+    },
+    {
+     "ar": "تقدير تكلفة المبيعات بنسبة (1 − هامش الربح)، ثم طرحها من التكلفة المتاحة للبيع",
+     "en": "Estimate cost of sales at (1 − gross margin) and deduct from cost available for sale"
+    },
+    {
+     "ar": "بجرد كامل",
+     "en": "By a full count"
+    },
+    {
+     "ar": "بمتوسط أسعار السوق",
+     "en": "By average market prices"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الطريقة تستنبط تكلفة المبيعات من نسبة الربح الإجمالي، والباقي من التكلفة المتاحة للبيع هو المخزون المقدَّر.",
-         "en": "The method derives cost of sales from the gross margin ratio, leaving estimated inventory from cost available for sale."},
-   "x": [{"ar": "ضرب المبيعات في نسبة المخزون بلا منطق.", "en": "Multiplying by an inventory ratio has no logic."},
-         {"ar": "الجرد غير متاح عند فقدان السجلات.", "en": "A count is unavailable when records are lost."},
-         {"ar": "أسعار السوق ليست تقدير تكلفة.", "en": "Market prices are not a cost estimate."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "تكلفة البضاعة المتاحة للبيع 400,000، والمبيعات 500,000، ونسبة الربح الإجمالي 30%. ما المخزون النهائي المقدَّر؟",
-         "en": "Cost of goods available for sale 400,000, sales 500,000, gross margin 30%. What is estimated ending inventory?"},
-   "o": [{"ar": "150,000", "en": "150,000"},
-         {"ar": "50,000", "en": "50,000"},
-         {"ar": "100,000", "en": "100,000"},
-         {"ar": "250,000", "en": "250,000"}],
+   "w": {
+    "ar": "الطريقة تستنبط تكلفة المبيعات من نسبة الربح الإجمالي، والباقي من التكلفة المتاحة للبيع هو المخزون المقدَّر.",
+    "en": "The method derives cost of sales from the gross margin ratio, leaving estimated inventory from cost available for sale."
+   },
+   "x": [
+    {
+     "ar": "ضرب المبيعات في نسبة المخزون بلا منطق.",
+     "en": "Multiplying by an inventory ratio has no logic."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الجرد غير متاح عند فقدان السجلات.",
+     "en": "A count is unavailable when records are lost."
+    },
+    {
+     "ar": "أسعار السوق ليست تقدير تكلفة.",
+     "en": "Market prices are not a cost estimate."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "تكلفة البضاعة المتاحة للبيع 400,000، والمبيعات 500,000، ونسبة الربح الإجمالي 30%. ما المخزون النهائي المقدَّر؟",
+    "en": "Cost of goods available for sale 400,000, sales 500,000, gross margin 30%. What is estimated ending inventory?"
+   },
+   "o": [
+    {
+     "ar": "150,000",
+     "en": "150,000"
+    },
+    {
+     "ar": "50,000",
+     "en": "50,000"
+    },
+    {
+     "ar": "100,000",
+     "en": "100,000"
+    },
+    {
+     "ar": "250,000",
+     "en": "250,000"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "تكلفة المبيعات = 500,000 × 70% = 350,000. المخزون = 400,000 − 350,000 = 50,000.",
-         "en": "Cost of sales = 500,000 × 70% = 350,000. Ending inventory = 400,000 − 350,000 = 50,000."},
-   "x": [{"ar": "150,000 ينتج من خطأ في النسبة.", "en": "150,000 comes from a ratio error."},
-         {"ar": "100,000 ينتج من استخدام 20% خطأً.", "en": "100,000 assumes a wrong ratio."},
-         {"ar": "250,000 لا يتسق مع الحساب.", "en": "250,000 does not follow the computation."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما معالجة البضاعة الموجودة لدى الوكيل بيعًا بالأمانة (consignment)؟",
-         "en": "How is consigned inventory held by a dealer treated?"},
-   "o": [{"ar": "مخزون لدى الوكيل", "en": "Inventory of the dealer"},
-         {"ar": "مخزون لدى المُرسِل حتى البيع للعميل النهائي", "en": "Inventory of the consignor until sold to the end customer"},
-         {"ar": "إيراد فوري للمُرسِل", "en": "Immediate revenue for the consignor"},
-         {"ar": "أصل غير ملموس", "en": "An intangible asset"}],
+   "w": {
+    "ar": "تكلفة المبيعات = 500,000 × 70% = 350,000. المخزون = 400,000 − 350,000 = 50,000.",
+    "en": "Cost of sales = 500,000 × 70% = 350,000. Ending inventory = 400,000 − 350,000 = 50,000."
+   },
+   "x": [
+    {
+     "ar": "150,000 ينتج من خطأ في النسبة.",
+     "en": "150,000 comes from a ratio error."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "100,000 ينتج من استخدام 20% خطأً.",
+     "en": "100,000 assumes a wrong ratio."
+    },
+    {
+     "ar": "250,000 لا يتسق مع الحساب.",
+     "en": "250,000 does not follow the computation."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما معالجة البضاعة الموجودة لدى الوكيل بيعًا بالأمانة (consignment)؟",
+    "en": "How is consigned inventory held by a dealer treated?"
+   },
+   "o": [
+    {
+     "ar": "مخزون لدى الوكيل",
+     "en": "Inventory of the dealer"
+    },
+    {
+     "ar": "مخزون لدى المُرسِل حتى البيع للعميل النهائي",
+     "en": "Inventory of the consignor until sold to the end customer"
+    },
+    {
+     "ar": "إيراد فوري للمُرسِل",
+     "en": "Immediate revenue for the consignor"
+    },
+    {
+     "ar": "أصل غير ملموس",
+     "en": "An intangible asset"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الوكيل لا يتحمل مخاطر الملكية ولا يسيطر على البضاعة، فتبقى في مخزون المُرسِل ولا يُعترف بالإيراد قبل البيع النهائي.",
-         "en": "The dealer bears no ownership risk and does not control the goods, so they stay in the consignor’s inventory with no revenue before final sale."},
-   "x": [{"ar": "الملكية لم تنتقل.", "en": "Title has not passed."},
-         {"ar": "الإيراد قبل البيع النهائي سابق لأوانه.", "en": "Revenue before final sale is premature."},
-         {"ar": "البضاعة أصل ملموس.", "en": "The goods are tangible."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما أثر خطأ في تقييم المخزون النهائي بالزيادة على القوائم؟",
-         "en": "What is the effect of overstating ending inventory?"},
-   "o": [{"ar": "انخفاض الربح", "en": "Lower profit"},
-         {"ar": "زيادة الربح والأصول في نفس السنة، وانعكاس في السنة التالية", "en": "Higher profit and assets in the same year, reversing next year"},
-         {"ar": "لا أثر", "en": "No effect"},
-         {"ar": "زيادة المصروفات", "en": "Higher expenses"}],
+   "w": {
+    "ar": "الوكيل لا يتحمل مخاطر الملكية ولا يسيطر على البضاعة، فتبقى في مخزون المُرسِل ولا يُعترف بالإيراد قبل البيع النهائي.",
+    "en": "The dealer bears no ownership risk and does not control the goods, so they stay in the consignor’s inventory with no revenue before final sale."
+   },
+   "x": [
+    {
+     "ar": "الملكية لم تنتقل.",
+     "en": "Title has not passed."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإيراد قبل البيع النهائي سابق لأوانه.",
+     "en": "Revenue before final sale is premature."
+    },
+    {
+     "ar": "البضاعة أصل ملموس.",
+     "en": "The goods are tangible."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما أثر خطأ في تقييم المخزون النهائي بالزيادة على القوائم؟",
+    "en": "What is the effect of overstating ending inventory?"
+   },
+   "o": [
+    {
+     "ar": "انخفاض الربح",
+     "en": "Lower profit"
+    },
+    {
+     "ar": "زيادة الربح والأصول في نفس السنة، وانعكاس في السنة التالية",
+     "en": "Higher profit and assets in the same year, reversing next year"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "زيادة المصروفات",
+     "en": "Higher expenses"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المخزون الأعلى يخفض تكلفة المبيعات فيرتفع الربح، ويصحح نفسه في السنة التالية لأن البداية تصبح أعلى.",
-         "en": "Higher inventory lowers cost of sales and raises profit, self-correcting next year as opening inventory rises."},
-   "x": [{"ar": "الربح يرتفع لا ينخفض.", "en": "Profit rises, not falls."},
-         {"ar": "الأثر مزدوج ومؤقت.", "en": "The effect is dual and temporary."},
-         {"ar": "المصروفات تنخفض.", "en": "Expenses fall."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "أي مما يلي يُعد التزامًا بالشراء (purchase commitment) يستدعي الاعتراف؟",
-         "en": "Which purchase commitment requires recognition?"},
-   "o": [{"ar": "أمر شراء عادي بأسعار السوق", "en": "An ordinary purchase order at market prices"},
-         {"ar": "التزام بشراء بضاعة بسعر أعلى من السوق مع توقع خسارة", "en": "A commitment to buy above market with a loss expected"},
-         {"ar": "اتفاق إطاري بلا كميات", "en": "A framework agreement without quantities"},
-         {"ar": "عرض سعر من مورد", "en": "A supplier quotation"}],
+   "w": {
+    "ar": "المخزون الأعلى يخفض تكلفة المبيعات فيرتفع الربح، ويصحح نفسه في السنة التالية لأن البداية تصبح أعلى.",
+    "en": "Higher inventory lowers cost of sales and raises profit, self-correcting next year as opening inventory rises."
+   },
+   "x": [
+    {
+     "ar": "الربح يرتفع لا ينخفض.",
+     "en": "Profit rises, not falls."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأثر مزدوج ومؤقت.",
+     "en": "The effect is dual and temporary."
+    },
+    {
+     "ar": "المصروفات تنخفض.",
+     "en": "Expenses fall."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد التزامًا بالشراء (purchase commitment) يستدعي الاعتراف؟",
+    "en": "Which purchase commitment requires recognition?"
+   },
+   "o": [
+    {
+     "ar": "أمر شراء عادي بأسعار السوق",
+     "en": "An ordinary purchase order at market prices"
+    },
+    {
+     "ar": "التزام بشراء بضاعة بسعر أعلى من السوق مع توقع خسارة",
+     "en": "A commitment to buy above market with a loss expected"
+    },
+    {
+     "ar": "اتفاق إطاري بلا كميات",
+     "en": "A framework agreement without quantities"
+    },
+    {
+     "ar": "عرض سعر من مورد",
+     "en": "A supplier quotation"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الالتزام غير القابل للإلغاء بخسارة متوقعة يُعترف به التزامًا، بخلاف أوامر الشراء العادية.",
-         "en": "A non-cancellable commitment with an expected loss is recognized as a liability, unlike ordinary purchase orders."},
-   "x": [{"ar": "الأمر العادي لا يُعترف به.", "en": "An ordinary order is not recognized."},
-         {"ar": "الإطار بلا كميات غير قابل للقياس.", "en": "A framework without quantities is unmeasurable."},
-         {"ar": "العرض ليس التزامًا.", "en": "A quotation is not a commitment."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما الأثر على الميزانية عند إصدار شيك لم يُصرف بعد؟",
-         "en": "What is the effect where a check has been issued but not yet cashed?"},
-   "o": [{"ar": "لا يُسجل حتى الصرف", "en": "Not recorded until cashed"},
-         {"ar": "يُخفض النقد ويُثبت الالتزام، فيظهر في التسوية كشيك معلق", "en": "Cash falls and the liability is recorded, appearing as an outstanding check in reconciliation"},
-         {"ar": "يُثبت الالتزام فقط بلا أثر على النقد", "en": "Only the liability is recorded"},
-         {"ar": "يُسجل إيرادًا", "en": "Recorded as revenue"}],
+   "w": {
+    "ar": "الالتزام غير القابل للإلغاء بخسارة متوقعة يُعترف به التزامًا، بخلاف أوامر الشراء العادية.",
+    "en": "A non-cancellable commitment with an expected loss is recognized as a liability, unlike ordinary purchase orders."
+   },
+   "x": [
+    {
+     "ar": "الأمر العادي لا يُعترف به.",
+     "en": "An ordinary order is not recognized."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإطار بلا كميات غير قابل للقياس.",
+     "en": "A framework without quantities is unmeasurable."
+    },
+    {
+     "ar": "العرض ليس التزامًا.",
+     "en": "A quotation is not a commitment."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الأثر على الميزانية عند إصدار شيك لم يُصرف بعد؟",
+    "en": "What is the effect where a check has been issued but not yet cashed?"
+   },
+   "o": [
+    {
+     "ar": "لا يُسجل حتى الصرف",
+     "en": "Not recorded until cashed"
+    },
+    {
+     "ar": "يُخفض النقد ويُثبت الالتزام، فيظهر في التسوية كشيك معلق",
+     "en": "Cash falls and the liability is recorded, appearing as an outstanding check in reconciliation"
+    },
+    {
+     "ar": "يُثبت الالتزام فقط بلا أثر على النقد",
+     "en": "Only the liability is recorded"
+    },
+    {
+     "ar": "يُسجل إيرادًا",
+     "en": "Recorded as revenue"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "إصدار الشيك ينشئ التزامًا ويخفض النقد دفتريًا، والبنك لا يعلم به بعد فيظهر فرق تسوية مؤقت.",
-         "en": "Issuing a check creates a liability and reduces book cash; the bank does not know yet, creating a timing difference."},
-   "x": [{"ar": "الإصدار حدث محاسبي.", "en": "Issuance is an accounting event."},
-         {"ar": "النقد يتأثر أيضًا.", "en": "Cash is affected too."},
-         {"ar": "الشيك ليس إيرادًا.", "en": "A check is not revenue."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما معالجة خصم الكميات النقدية عند الدفع المبكر (cash discount)؟",
-         "en": "How is a cash discount for early payment treated?"},
-   "o": [{"ar": "إيرادًا آخر", "en": "As other income"},
-         {"ar": "تخفيضًا للإيراد أو تكلفة الشراء حسب الطرف الذي يمنحه", "en": "A reduction of revenue if granted, or of purchase cost if received"},
-         {"ar": "مصروفًا إداريًا", "en": "An administrative expense"},
-         {"ar": "بلا معالجة", "en": "No treatment"}],
+   "w": {
+    "ar": "إصدار الشيك ينشئ التزامًا ويخفض النقد دفتريًا، والبنك لا يعلم به بعد فيظهر فرق تسوية مؤقت.",
+    "en": "Issuing a check creates a liability and reduces book cash; the bank does not know yet, creating a timing difference."
+   },
+   "x": [
+    {
+     "ar": "الإصدار حدث محاسبي.",
+     "en": "Issuance is an accounting event."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النقد يتأثر أيضًا.",
+     "en": "Cash is affected too."
+    },
+    {
+     "ar": "الشيك ليس إيرادًا.",
+     "en": "A check is not revenue."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما معالجة خصم الكميات النقدية عند الدفع المبكر (cash discount)؟",
+    "en": "How is a cash discount for early payment treated?"
+   },
+   "o": [
+    {
+     "ar": "إيرادًا آخر",
+     "en": "As other income"
+    },
+    {
+     "ar": "تخفيضًا للإيراد أو تكلفة الشراء حسب الطرف الذي يمنحه",
+     "en": "A reduction of revenue if granted, or of purchase cost if received"
+    },
+    {
+     "ar": "مصروفًا إداريًا",
+     "en": "An administrative expense"
+    },
+    {
+     "ar": "بلا معالجة",
+     "en": "No treatment"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الخصم يعكس تعديلًا في سعر المعاملة، فيخفض الإيراد للمنشأة البائعة ويكون تخفيضًا لتكلفة المخزون للمشتري.",
-         "en": "A discount adjusts the transaction price, reducing revenue for the seller and inventory cost for the buyer."},
-   "x": [{"ar": "ليس إيرادًا منفصلًا.", "en": "It is not separate income."},
-         {"ar": "ليس مصروفًا إداريًا.", "en": "It is not administrative expense."},
-         {"ar": "المعالجة مطلوبة.", "en": "Treatment is required."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "أي مما يلي يزيد خطر تقييم المخزون بالزيادة؟",
-         "en": "Which increases the risk of overstated inventory?"},
-   "o": [{"ar": "جرد مزدوج لعينة", "en": "Double counting of a sample"},
-         {"ar": "تضمين بضاعة مؤجلة الشحن غير المملوكة للشركة", "en": "Including deferred-shipment goods not owned"},
-         {"ar": "استخدام تكلفة الاستبدال", "en": "Using replacement cost"},
-         {"ar": "استبعاد المخزون التالف", "en": "Excluding damaged stock"}],
+   "w": {
+    "ar": "الخصم يعكس تعديلًا في سعر المعاملة، فيخفض الإيراد للمنشأة البائعة ويكون تخفيضًا لتكلفة المخزون للمشتري.",
+    "en": "A discount adjusts the transaction price, reducing revenue for the seller and inventory cost for the buyer."
+   },
+   "x": [
+    {
+     "ar": "ليس إيرادًا منفصلًا.",
+     "en": "It is not separate income."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس مصروفًا إداريًا.",
+     "en": "It is not administrative expense."
+    },
+    {
+     "ar": "المعالجة مطلوبة.",
+     "en": "Treatment is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "أي مما يلي يزيد خطر تقييم المخزون بالزيادة؟",
+    "en": "Which increases the risk of overstated inventory?"
+   },
+   "o": [
+    {
+     "ar": "جرد مزدوج لعينة",
+     "en": "Double counting of a sample"
+    },
+    {
+     "ar": "تضمين بضاعة مؤجلة الشحن غير المملوكة للشركة",
+     "en": "Including deferred-shipment goods not owned"
+    },
+    {
+     "ar": "استخدام تكلفة الاستبدال",
+     "en": "Using replacement cost"
+    },
+    {
+     "ar": "استبعاد المخزون التالف",
+     "en": "Excluding damaged stock"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "إدراج بضاعة لا تملكها الشركة يبالغ في الأصول ويكون ربحًا وهميًا، بخلاف ما يقلل التقييم أو يصححه.",
-         "en": "Including goods not owned overstates assets and creates fictitious profit, unlike measures that reduce or correct the valuation."},
-   "x": [{"ar": "العدّ المزدوج لعينة إجراء رقابي.", "en": "Sample recounting is a control."},
-         {"ar": "تكلفة الاستبدال قد تكون أساس قياس.", "en": "Replacement cost may be a measure."},
-         {"ar": "استبعاد التالف يصحح التقييم.", "en": "Excluding damage corrects valuation."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "كيف يُعالج رصيد نقدي مخصص كضمان لاتفاقية قرض (compensating balance)؟",
-         "en": "How is a compensating balance held against a loan treated?"},
-   "o": [{"ar": "نقدًا متاحًا", "en": "Available cash"},
-         {"ar": "مقيدًا ويُعرض منفصلًا أو يُفصح عنه بحسب المدة والاتفاق", "en": "Restricted, presented separately or disclosed depending on term and agreement"},
-         {"ar": "يُستبعد تمامًا", "en": "Fully excluded"},
-         {"ar": "أصلًا غير ملموس", "en": "An intangible"}],
+   "w": {
+    "ar": "إدراج بضاعة لا تملكها الشركة يبالغ في الأصول ويكون ربحًا وهميًا، بخلاف ما يقلل التقييم أو يصححه.",
+    "en": "Including goods not owned overstates assets and creates fictitious profit, unlike measures that reduce or correct the valuation."
+   },
+   "x": [
+    {
+     "ar": "العدّ المزدوج لعينة إجراء رقابي.",
+     "en": "Sample recounting is a control."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تكلفة الاستبدال قد تكون أساس قياس.",
+     "en": "Replacement cost may be a measure."
+    },
+    {
+     "ar": "استبعاد التالف يصحح التقييم.",
+     "en": "Excluding damage corrects valuation."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "كيف يُعالج رصيد نقدي مخصص كضمان لاتفاقية قرض (compensating balance)؟",
+    "en": "How is a compensating balance held against a loan treated?"
+   },
+   "o": [
+    {
+     "ar": "نقدًا متاحًا",
+     "en": "Available cash"
+    },
+    {
+     "ar": "مقيدًا ويُعرض منفصلًا أو يُفصح عنه بحسب المدة والاتفاق",
+     "en": "Restricted, presented separately or disclosed depending on term and agreement"
+    },
+    {
+     "ar": "يُستبعد تمامًا",
+     "en": "Fully excluded"
+    },
+    {
+     "ar": "أصلًا غير ملموس",
+     "en": "An intangible"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الرصيد غير متاح للاستخدام العام، فيجب ألا يُعرض ضمن النقد المتاح بلا توضيح للمستخدم.",
-         "en": "The balance is not freely available, so it must not appear as unrestricted cash without explanation."},
-   "x": [{"ar": "غير متاح للاستخدام.", "en": "It is not freely available."},
-         {"ar": "الاستبعاد الكامل يخالف الاكتمال.", "en": "Full exclusion breaks completeness."},
-         {"ar": "ليس أصلًا غير ملموس.", "en": "It is not intangible."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "ما الأثر المحاسبي لتحصيل دين مشطوب سابقًا؟",
-         "en": "What is the accounting effect of recovering a previously written-off account?"},
-   "o": [{"ar": "زيادة المدينين بلا أثر على الدخل", "en": "Increase receivables with no income effect"},
-         {"ar": "إعادة إثبات المبلغ في الدخل أو زيادة المخصص، ثم تسجيل التحصيل", "en": "Reinstate the amount in income or increase the allowance, then record collection"},
-         {"ar": "لا يُسجل", "en": "Not recorded"},
-         {"ar": "يُسجل في حقوق الملكية", "en": "Recorded in equity"}],
+   "w": {
+    "ar": "الرصيد غير متاح للاستخدام العام، فيجب ألا يُعرض ضمن النقد المتاح بلا توضيح للمستخدم.",
+    "en": "The balance is not freely available, so it must not appear as unrestricted cash without explanation."
+   },
+   "x": [
+    {
+     "ar": "غير متاح للاستخدام.",
+     "en": "It is not freely available."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستبعاد الكامل يخالف الاكتمال.",
+     "en": "Full exclusion breaks completeness."
+    },
+    {
+     "ar": "ليس أصلًا غير ملموس.",
+     "en": "It is not intangible."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الأثر المحاسبي لتحصيل دين مشطوب سابقًا؟",
+    "en": "What is the accounting effect of recovering a previously written-off account?"
+   },
+   "o": [
+    {
+     "ar": "زيادة المدينين بلا أثر على الدخل",
+     "en": "Increase receivables with no income effect"
+    },
+    {
+     "ar": "إعادة إثبات المبلغ في الدخل أو زيادة المخصص، ثم تسجيل التحصيل",
+     "en": "Reinstate the amount in income or increase the allowance, then record collection"
+    },
+    {
+     "ar": "لا يُسجل",
+     "en": "Not recorded"
+    },
+    {
+     "ar": "يُسجل في حقوق الملكية",
+     "en": "Recorded in equity"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الاسترداد يعكس خسارة سابقة، فيُعاد الاعتراف به كإيراد أو تخفيض للمخصص ثم يُقفل النقد مقابل المدين.",
-         "en": "Recovery reverses an earlier loss, recognized as income or an allowance increase, then cash is recorded against the receivable."},
-   "x": [{"ar": "الدخل يتأثر.", "en": "Income is affected."},
-         {"ar": "الإهمال يخالف الاكتمال.", "en": "Omitting it breaks completeness."},
-         {"ar": "حقوق الملكية ليست المكان.", "en": "Equity is not the place."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-03",
-   "d": {"ar": "النقد والمدينون والمخزون", "en": "Cash, receivables and inventory"},
-   "q": {"ar": "أي مما يلي يُصحح عند إعداد التسوية البنكية من جانب الدفاتر؟",
-         "en": "Which is adjusted on the book side of a bank reconciliation?"},
-   "o": [{"ar": "شيكات معلقة", "en": "Outstanding checks"},
-         {"ar": "رسوم بنكية لم تُسجل بعد", "en": "Bank charges not yet recorded"},
-         {"ar": "إيداعات في الطريق", "en": "Deposits in transit"},
-         {"ar": "أخطاء البنك", "en": "Bank errors"}],
+   "w": {
+    "ar": "الاسترداد يعكس خسارة سابقة، فيُعاد الاعتراف به كإيراد أو تخفيض للمخصص ثم يُقفل النقد مقابل المدين.",
+    "en": "Recovery reverses an earlier loss, recognized as income or an allowance increase, then cash is recorded against the receivable."
+   },
+   "x": [
+    {
+     "ar": "الدخل يتأثر.",
+     "en": "Income is affected."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال يخالف الاكتمال.",
+     "en": "Omitting it breaks completeness."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "أي مما يلي يُصحح عند إعداد التسوية البنكية من جانب الدفاتر؟",
+    "en": "Which is adjusted on the book side of a bank reconciliation?"
+   },
+   "o": [
+    {
+     "ar": "شيكات معلقة",
+     "en": "Outstanding checks"
+    },
+    {
+     "ar": "رسوم بنكية لم تُسجل بعد",
+     "en": "Bank charges not yet recorded"
+    },
+    {
+     "ar": "إيداعات في الطريق",
+     "en": "Deposits in transit"
+    },
+    {
+     "ar": "أخطاء البنك",
+     "en": "Bank errors"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الرسوم البنكية معلومة لدى البنك وغير مسجلة في الدفاتر، فتُعدّل في الدفاتر. الشيكات والإيداعات وأخطاء البنك تُعدّل في جانب البنك.",
-         "en": "Bank charges are known to the bank but not the books, so books are adjusted; outstanding checks, deposits in transit and bank errors adjust the bank side."},
-   "x": [{"ar": "الشيكات المعلقة تُعدّل البنك.", "en": "Outstanding checks adjust the bank side."},
-         {"ar": "الإيداعات في الطريق تُعدّل البنك.", "en": "Deposits in transit adjust the bank side."},
-         {"ar": "أخطاء البنك تُعدّل البنك.", "en": "Bank errors adjust the bank side."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"}
+   "w": {
+    "ar": "الرسوم البنكية معلومة لدى البنك وغير مسجلة في الدفاتر، فتُعدّل في الدفاتر. الشيكات والإيداعات وأخطاء البنك تُعدّل في جانب البنك.",
+    "en": "Bank charges are known to the bank but not the books, so books are adjusted; outstanding checks, deposits in transit and bank errors adjust the bank side."
+   },
+   "x": [
+    {
+     "ar": "الشيكات المعلقة تُعدّل البنك.",
+     "en": "Outstanding checks adjust the bank side."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإيداعات في الطريق تُعدّل البنك.",
+     "en": "Deposits in transit adjust the bank side."
+    },
+    {
+     "ar": "أخطاء البنك تُعدّل البنك.",
+     "en": "Bank errors adjust the bank side."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }

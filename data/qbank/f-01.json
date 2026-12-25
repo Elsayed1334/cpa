@@ -1,378 +1,1237 @@
 {
  "topic": "f-01",
  "questions": [
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "ما الغرض الأساسي من الإطار المفاهيمي في المحاسبة المالية؟",
-         "en": "What is the core purpose of the financial accounting conceptual framework?"},
-   "o": [{"ar": "تحديد أسعار الأسهم العادلة", "en": "Setting fair share prices"},
-         {"ar": "توفير مجموعة مترابطة من المفاهيم تُبنى عليها المعايير وتُحل بها التعارضات", "en": "Providing a coherent set of concepts on which standards are built and conflicts resolved"},
-         {"ar": "إلزام الشركات بتوزيعات نقدية", "en": "Requiring cash dividends"},
-         {"ar": "تحديد الضرائب المستحقة", "en": "Determining tax due"}],
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "ما الغرض الأساسي من الإطار المفاهيمي في المحاسبة المالية؟",
+    "en": "What is the core purpose of the financial accounting conceptual framework?"
+   },
+   "o": [
+    {
+     "ar": "تحديد أسعار الأسهم العادلة",
+     "en": "Setting fair share prices"
+    },
+    {
+     "ar": "توفير مجموعة مترابطة من المفاهيم تُبنى عليها المعايير وتُحل بها التعارضات",
+     "en": "Providing a coherent set of concepts on which standards are built and conflicts resolved"
+    },
+    {
+     "ar": "إلزام الشركات بتوزيعات نقدية",
+     "en": "Requiring cash dividends"
+    },
+    {
+     "ar": "تحديد الضرائب المستحقة",
+     "en": "Determining tax due"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الإطار ليس معيارًا ملزمًا بذاته، لكنه الأساس المنطقي للمعايير ومرجع عند غياب معيار أو تعارضه.",
-         "en": "The framework is not itself a binding standard; it is the logic behind standards and the reference where none applies or standards conflict."},
-   "x": [{"ar": "تسعير الأسهم ليس من عمله.", "en": "Share pricing is not its function."},
-         {"ar": "التوزيعات قرار إدارة.", "en": "Dividends are a management decision."},
-         {"ar": "الضرائب تتبع قانون الضريبة.", "en": "Tax follows tax law."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "أي مما يلي يُعد خاصية نوعية أساسية للمعلومة المحاسبية المفيدة؟",
-         "en": "Which is a fundamental qualitative characteristic of useful accounting information?"},
-   "o": [{"ar": "التوقيت", "en": "Timeliness"},
-         {"ar": "التمثيل الصادق", "en": "Faithful representation"},
-         {"ar": "القابلية للمقارنة", "en": "Comparability"},
-         {"ar": "القابلية للتحقق", "en": "Verifiability"}],
+   "w": {
+    "ar": "الإطار ليس معيارًا ملزمًا بذاته، لكنه الأساس المنطقي للمعايير ومرجع عند غياب معيار أو تعارضه.",
+    "en": "The framework is not itself a binding standard; it is the logic behind standards and the reference where none applies or standards conflict."
+   },
+   "x": [
+    {
+     "ar": "تسعير الأسهم ليس من عمله.",
+     "en": "Share pricing is not its function."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوزيعات قرار إدارة.",
+     "en": "Dividends are a management decision."
+    },
+    {
+     "ar": "الضرائب تتبع قانون الضريبة.",
+     "en": "Tax follows tax law."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد خاصية نوعية أساسية للمعلومة المحاسبية المفيدة؟",
+    "en": "Which is a fundamental qualitative characteristic of useful accounting information?"
+   },
+   "o": [
+    {
+     "ar": "التوقيت",
+     "en": "Timeliness"
+    },
+    {
+     "ar": "التمثيل الصادق",
+     "en": "Faithful representation"
+    },
+    {
+     "ar": "القابلية للمقارنة",
+     "en": "Comparability"
+    },
+    {
+     "ar": "القابلية للتحقق",
+     "en": "Verifiability"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الخصائص الأساسية اثنتان: الملاءمة والتمثيل الصادق. الباقي خصائص معززة تزيد الفائدة ولا تُنشئها.",
-         "en": "There are two fundamental characteristics, relevance and faithful representation; the others enhance usefulness rather than create it."},
-   "x": [{"ar": "التوقيت خاصية معززة.", "en": "Timeliness is enhancing."},
-         {"ar": "المقارنة معززة.", "en": "Comparability is enhancing."},
-         {"ar": "التحقق معزز.", "en": "Verifiability is enhancing."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "ما معنى «الملاءمة» (relevance) للمعلومة المحاسبية؟",
-         "en": "What does relevance mean for accounting information?"},
-   "o": [{"ar": "أن تكون المعلومة سهلة الحساب", "en": "The information is easy to compute"},
-         {"ar": "أن تكون قادرة على إحداث فرق في قرار المستخدم", "en": "It is capable of making a difference in a user’s decision"},
-         {"ar": "أن تكون منشورة في التقرير السنوي", "en": "It appears in the annual report"},
-         {"ar": "أن تكون مدققة", "en": "It has been audited"}],
+   "w": {
+    "ar": "الخصائص الأساسية اثنتان: الملاءمة والتمثيل الصادق. الباقي خصائص معززة تزيد الفائدة ولا تُنشئها.",
+    "en": "There are two fundamental characteristics, relevance and faithful representation; the others enhance usefulness rather than create it."
+   },
+   "x": [
+    {
+     "ar": "التوقيت خاصية معززة.",
+     "en": "Timeliness is enhancing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المقارنة معززة.",
+     "en": "Comparability is enhancing."
+    },
+    {
+     "ar": "التحقق معزز.",
+     "en": "Verifiability is enhancing."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "ما معنى «الملاءمة» (relevance) للمعلومة المحاسبية؟",
+    "en": "What does relevance mean for accounting information?"
+   },
+   "o": [
+    {
+     "ar": "أن تكون المعلومة سهلة الحساب",
+     "en": "The information is easy to compute"
+    },
+    {
+     "ar": "أن تكون قادرة على إحداث فرق في قرار المستخدم",
+     "en": "It is capable of making a difference in a user’s decision"
+    },
+    {
+     "ar": "أن تكون منشورة في التقرير السنوي",
+     "en": "It appears in the annual report"
+    },
+    {
+     "ar": "أن تكون مدققة",
+     "en": "It has been audited"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الملاءمة تُقاس بقدرة المعلومة على تغيير القرار، سواء بقيمتها التنبؤية أو التأكيدية أو بأهميتها النسبية.",
-         "en": "Relevance is measured by the capacity to change a decision, through predictive value, confirmatory value or materiality."},
-   "x": [{"ar": "سهولة الحساب ليست معيارًا.", "en": "Ease of computation is not the test."},
-         {"ar": "النشر لا يعني الملاءمة.", "en": "Publication does not make it relevant."},
-         {"ar": "التدقيق يخص الموثوقية.", "en": "Audit concerns reliability."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "أي مما يلي يضعف التمثيل الصادق للمعلومة؟",
-         "en": "Which weakens faithful representation?"},
-   "o": [{"ar": "الإفصاح عن التقديرات وعدم اليقين", "en": "Disclosing estimates and uncertainty"},
-         {"ar": "تحيّز انتقائي في اختيار ما يُعرض", "en": "Selective bias in what is presented"},
-         {"ar": "استخدام نفس السياسة كل سنة", "en": "Using the same policy each year"},
-         {"ar": "ذكر القيود على المعلومة", "en": "Stating limitations of the information"}],
+   "w": {
+    "ar": "الملاءمة تُقاس بقدرة المعلومة على تغيير القرار، سواء بقيمتها التنبؤية أو التأكيدية أو بأهميتها النسبية.",
+    "en": "Relevance is measured by the capacity to change a decision, through predictive value, confirmatory value or materiality."
+   },
+   "x": [
+    {
+     "ar": "سهولة الحساب ليست معيارًا.",
+     "en": "Ease of computation is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النشر لا يعني الملاءمة.",
+     "en": "Publication does not make it relevant."
+    },
+    {
+     "ar": "التدقيق يخص الموثوقية.",
+     "en": "Audit concerns reliability."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "أي مما يلي يضعف التمثيل الصادق للمعلومة؟",
+    "en": "Which weakens faithful representation?"
+   },
+   "o": [
+    {
+     "ar": "الإفصاح عن التقديرات وعدم اليقين",
+     "en": "Disclosing estimates and uncertainty"
+    },
+    {
+     "ar": "تحيّز انتقائي في اختيار ما يُعرض",
+     "en": "Selective bias in what is presented"
+    },
+    {
+     "ar": "استخدام نفس السياسة كل سنة",
+     "en": "Using the same policy each year"
+    },
+    {
+     "ar": "ذكر القيود على المعلومة",
+     "en": "Stating limitations of the information"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التمثيل الصادق يقتضي الكمال والحياد والخلو من الخطأ الجوهري. الانتقائية تُنتج صورة منقوصة ولو كانت كل معلومة صحيحة.",
-         "en": "Faithful representation requires completeness, neutrality and freedom from material error; selectivity yields an incomplete picture even if each item is accurate."},
-   "x": [{"ar": "الإفصاح يزيد الصدق.", "en": "Disclosure improves it."},
-         {"ar": "الثبات يدعم القابلية للمقارنة.", "en": "Consistency supports comparability."},
-         {"ar": "ذكر القيود يزيد الوضوح.", "en": "Limitations add clarity."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "متى يُعترف بالعنصر في القوائم المالية وفق الإطار المفاهيمي؟",
-         "en": "When is an element recognized under the conceptual framework?"},
-   "o": [{"ar": "عند توقيع المدير", "en": "When the manager signs"},
-         {"ar": "عندما يستوفي تعريف العنصر ويُقاس بشكل موثوق وتكون المعلومة ملاءمة", "en": "When it meets the element definition, can be measured reliably and the information is relevant"},
-         {"ar": "عندما يطلبه المحاسب", "en": "When the accountant requests it"},
-         {"ar": "عندما يصدر معيار خاص فقط", "en": "Only when a specific standard says so"}],
+   "w": {
+    "ar": "التمثيل الصادق يقتضي الكمال والحياد والخلو من الخطأ الجوهري. الانتقائية تُنتج صورة منقوصة ولو كانت كل معلومة صحيحة.",
+    "en": "Faithful representation requires completeness, neutrality and freedom from material error; selectivity yields an incomplete picture even if each item is accurate."
+   },
+   "x": [
+    {
+     "ar": "الإفصاح يزيد الصدق.",
+     "en": "Disclosure improves it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الثبات يدعم القابلية للمقارنة.",
+     "en": "Consistency supports comparability."
+    },
+    {
+     "ar": "ذكر القيود يزيد الوضوح.",
+     "en": "Limitations add clarity."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "متى يُعترف بالعنصر في القوائم المالية وفق الإطار المفاهيمي؟",
+    "en": "When is an element recognized under the conceptual framework?"
+   },
+   "o": [
+    {
+     "ar": "عند توقيع المدير",
+     "en": "When the manager signs"
+    },
+    {
+     "ar": "عندما يستوفي تعريف العنصر ويُقاس بشكل موثوق وتكون المعلومة ملاءمة",
+     "en": "When it meets the element definition, can be measured reliably and the information is relevant"
+    },
+    {
+     "ar": "عندما يطلبه المحاسب",
+     "en": "When the accountant requests it"
+    },
+    {
+     "ar": "عندما يصدر معيار خاص فقط",
+     "en": "Only when a specific standard says so"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الاعتراف يربط التعريف بالقياس بالموثوقية بالفائدة. غياب أحدها يمنع الاعتراف ويرجّح الإفصاح.",
-         "en": "Recognition links definition, reliable measurement and usefulness; failing any of them precludes recognition and favors disclosure."},
-   "x": [{"ar": "التوقيع إجراء شكلي.", "en": "Signing is procedural."},
-         {"ar": "طلب المحاسب ليس معيارًا.", "en": "An accountant’s request is not a criterion."},
-         {"ar": "المعيار يطبّق الإطار.", "en": "Standards apply the framework."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "ما معنى «أساس الاستحقاق» (accrual basis)؟",
-         "en": "What does accrual basis mean?"},
-   "o": [{"ar": "تسجيل الإيراد عند التحصيل والمصروف عند الدفع", "en": "Record revenue when collected and expense when paid"},
-         {"ar": "تسجيل الأثر عند حدوث المعاملة لا عند حركة النقد", "en": "Recording effects when transactions occur rather than when cash moves"},
-         {"ar": "تسجيل كل شيء نقدًا", "en": "Recording everything in cash"},
-         {"ar": "تأجيل كل الإيرادات", "en": "Deferring all revenue"}],
+   "w": {
+    "ar": "الاعتراف يربط التعريف بالقياس بالموثوقية بالفائدة. غياب أحدها يمنع الاعتراف ويرجّح الإفصاح.",
+    "en": "Recognition links definition, reliable measurement and usefulness; failing any of them precludes recognition and favors disclosure."
+   },
+   "x": [
+    {
+     "ar": "التوقيع إجراء شكلي.",
+     "en": "Signing is procedural."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "طلب المحاسب ليس معيارًا.",
+     "en": "An accountant’s request is not a criterion."
+    },
+    {
+     "ar": "المعيار يطبّق الإطار.",
+     "en": "Standards apply the framework."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "ما معنى «أساس الاستحقاق» (accrual basis)؟",
+    "en": "What does accrual basis mean?"
+   },
+   "o": [
+    {
+     "ar": "تسجيل الإيراد عند التحصيل والمصروف عند الدفع",
+     "en": "Record revenue when collected and expense when paid"
+    },
+    {
+     "ar": "تسجيل الأثر عند حدوث المعاملة لا عند حركة النقد",
+     "en": "Recording effects when transactions occur rather than when cash moves"
+    },
+    {
+     "ar": "تسجيل كل شيء نقدًا",
+     "en": "Recording everything in cash"
+    },
+    {
+     "ar": "تأجيل كل الإيرادات",
+     "en": "Deferring all revenue"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "أساس الاستحقاق يفصل التوقيت المحاسبي عن توقيت النقد، فيعرض الحقوق والالتزامات عند نشوئها.",
-         "en": "Accrual accounting separates accounting timing from cash timing, showing rights and obligations as they arise."},
-   "x": [{"ar": "هذا هو الأساس النقدي.", "en": "That is the cash basis."},
-         {"ar": "الأساس النقدي ليس الاستحقاق.", "en": "Cash basis is not accrual."},
-         {"ar": "التأجيل الكامل تحريف.", "en": "Blanket deferral is misstatement."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "كيف تُعرض نتيجة العمليات المتوقفة (discontinued operations) في قائمة الدخل؟",
-         "en": "How are discontinued operations presented in the income statement?"},
-   "o": [{"ar": "داخل إيرادات التشغيل", "en": "Within operating revenue"},
-         {"ar": "بصورة منفصلة بعد نتيجة العمليات المستمرة، بصافي الضريبة", "en": "Separately after continuing operations results, net of tax"},
-         {"ar": "في حقوق الملكية مباشرة", "en": "Directly in equity"},
-         {"ar": "في الإفصاحات فقط", "en": "In disclosures only"}],
+   "w": {
+    "ar": "أساس الاستحقاق يفصل التوقيت المحاسبي عن توقيت النقد، فيعرض الحقوق والالتزامات عند نشوئها.",
+    "en": "Accrual accounting separates accounting timing from cash timing, showing rights and obligations as they arise."
+   },
+   "x": [
+    {
+     "ar": "هذا هو الأساس النقدي.",
+     "en": "That is the cash basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأساس النقدي ليس الاستحقاق.",
+     "en": "Cash basis is not accrual."
+    },
+    {
+     "ar": "التأجيل الكامل تحريف.",
+     "en": "Blanket deferral is misstatement."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "كيف تُعرض نتيجة العمليات المتوقفة (discontinued operations) في قائمة الدخل؟",
+    "en": "How are discontinued operations presented in the income statement?"
+   },
+   "o": [
+    {
+     "ar": "داخل إيرادات التشغيل",
+     "en": "Within operating revenue"
+    },
+    {
+     "ar": "بصورة منفصلة بعد نتيجة العمليات المستمرة، بصافي الضريبة",
+     "en": "Separately after continuing operations results, net of tax"
+    },
+    {
+     "ar": "في حقوق الملكية مباشرة",
+     "en": "Directly in equity"
+    },
+    {
+     "ar": "في الإفصاحات فقط",
+     "en": "In disclosures only"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الفصل يسمح للمستخدم بتقييم الأداء المستمر منفصلًا عن أثر التخلي عن مكوّن، ويُعرض بصافي الضريبة.",
-         "en": "Separate presentation lets users assess continuing performance apart from a disposal, and it is shown net of tax."},
-   "x": [{"ar": "الدمج يخلط الأداء المستمر.", "en": "Combining muddles continuing performance."},
-         {"ar": "حقوق الملكية ليست مكانها.", "en": "Equity is not its place."},
-         {"ar": "العرض المزدوج مطلوب.", "en": "Face presentation is required."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "أي مما يلي يُصنَّف ضمن الدخل الشامل الآخر (OCI)؟",
-         "en": "Which is classified in other comprehensive income?"},
-   "o": [{"ar": "إيراد المبيعات", "en": "Sales revenue"},
-         {"ar": "أرباح فروق الترجمة للعمليات الأجنبية", "en": "Foreign currency translation gains"},
-         {"ar": "مصروف الإيجار", "en": "Rent expense"},
-         {"ar": "توزيعات الأرباح المدفوعة", "en": "Dividends paid"}],
+   "w": {
+    "ar": "الفصل يسمح للمستخدم بتقييم الأداء المستمر منفصلًا عن أثر التخلي عن مكوّن، ويُعرض بصافي الضريبة.",
+    "en": "Separate presentation lets users assess continuing performance apart from a disposal, and it is shown net of tax."
+   },
+   "x": [
+    {
+     "ar": "الدمج يخلط الأداء المستمر.",
+     "en": "Combining muddles continuing performance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حقوق الملكية ليست مكانها.",
+     "en": "Equity is not its place."
+    },
+    {
+     "ar": "العرض المزدوج مطلوب.",
+     "en": "Face presentation is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "أي مما يلي يُصنَّف ضمن الدخل الشامل الآخر (OCI)؟",
+    "en": "Which is classified in other comprehensive income?"
+   },
+   "o": [
+    {
+     "ar": "إيراد المبيعات",
+     "en": "Sales revenue"
+    },
+    {
+     "ar": "أرباح فروق الترجمة للعمليات الأجنبية",
+     "en": "Foreign currency translation gains"
+    },
+    {
+     "ar": "مصروف الإيجار",
+     "en": "Rent expense"
+    },
+    {
+     "ar": "توزيعات الأرباح المدفوعة",
+     "en": "Dividends paid"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الدخل الشامل الآخر يجمع بنودًا غير محققة تُستبعد من صافي الدخل مؤقتًا، مثل فروق الترجمة وتسويات المعاشات والتغيرات في قيمة بعض الأدوات المالية.",
-         "en": "OCI collects unrealized items excluded from net income, such as translation differences, pension adjustments and certain financial instrument revaluations."},
-   "x": [{"ar": "المبيعات في صافي الدخل.", "en": "Sales is in net income."},
-         {"ar": "الإيجار مصروف تشغيلي.", "en": "Rent is operating expense."},
-         {"ar": "التوزيعات في حقوق الملكية.", "en": "Dividends go to equity."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "كيف تُصنَّف الفوائد المدفوعة في قائمة التدفقات النقدية وفق المعايير الأمريكية؟",
-         "en": "Under US GAAP, how are interest paid classified in the cash flow statement?"},
-   "o": [{"ar": "تمويلية إلزامًا", "en": "Financing, mandatory"},
-         {"ar": "تشغيلية", "en": "Operating"},
-         {"ar": "استثمارية", "en": "Investing"},
-         {"ar": "لا تُعرض", "en": "Not presented"}],
+   "w": {
+    "ar": "الدخل الشامل الآخر يجمع بنودًا غير محققة تُستبعد من صافي الدخل مؤقتًا، مثل فروق الترجمة وتسويات المعاشات والتغيرات في قيمة بعض الأدوات المالية.",
+    "en": "OCI collects unrealized items excluded from net income, such as translation differences, pension adjustments and certain financial instrument revaluations."
+   },
+   "x": [
+    {
+     "ar": "المبيعات في صافي الدخل.",
+     "en": "Sales is in net income."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإيجار مصروف تشغيلي.",
+     "en": "Rent is operating expense."
+    },
+    {
+     "ar": "التوزيعات في حقوق الملكية.",
+     "en": "Dividends go to equity."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "كيف تُصنَّف الفوائد المدفوعة في قائمة التدفقات النقدية وفق المعايير الأمريكية؟",
+    "en": "Under US GAAP, how are interest paid classified in the cash flow statement?"
+   },
+   "o": [
+    {
+     "ar": "تمويلية إلزامًا",
+     "en": "Financing, mandatory"
+    },
+    {
+     "ar": "تشغيلية",
+     "en": "Operating"
+    },
+    {
+     "ar": "استثمارية",
+     "en": "Investing"
+    },
+    {
+     "ar": "لا تُعرض",
+     "en": "Not presented"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المعايير الأمريكية تصنف الفوائد المدفوعة والمقبوضة وتوزيعات الأرباح المقبوضة ضمن التدفقات التشغيلية، وتوزيعات الأرباح المدفوعة ضمن التمويلية.",
-         "en": "US GAAP classifies interest paid and received and dividends received as operating, and dividends paid as financing."},
-   "x": [{"ar": "التمويلية للتوزيعات المدفوعة.", "en": "Financing is for dividends paid."},
-         {"ar": "الاستثمارية للأصول.", "en": "Investing relates to assets."},
-         {"ar": "العرض مطلوب.", "en": "Presentation is required."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "ما المستوى الأدنى في هرم القيمة العادلة (Level 3)؟",
-         "en": "What is Level 3 of the fair value hierarchy?"},
-   "o": [{"ar": "أسعار معلنة في سوق نشط", "en": "Quoted prices in an active market"},
-         {"ar": "مدخلات غير قابلة للملاحظة تعتمد على افتراضات المنشأة", "en": "Unobservable inputs based on the entity’s own assumptions"},
-         {"ar": "أسعار سوق مشابهة مباشرة", "en": "Direct prices from similar markets"},
-         {"ar": "قيمة دفترية معدلة بالتضخم", "en": "Book value adjusted for inflation"}],
+   "w": {
+    "ar": "المعايير الأمريكية تصنف الفوائد المدفوعة والمقبوضة وتوزيعات الأرباح المقبوضة ضمن التدفقات التشغيلية، وتوزيعات الأرباح المدفوعة ضمن التمويلية.",
+    "en": "US GAAP classifies interest paid and received and dividends received as operating, and dividends paid as financing."
+   },
+   "x": [
+    {
+     "ar": "التمويلية للتوزيعات المدفوعة.",
+     "en": "Financing is for dividends paid."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستثمارية للأصول.",
+     "en": "Investing relates to assets."
+    },
+    {
+     "ar": "العرض مطلوب.",
+     "en": "Presentation is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "ما المستوى الأدنى في هرم القيمة العادلة (Level 3)؟",
+    "en": "What is Level 3 of the fair value hierarchy?"
+   },
+   "o": [
+    {
+     "ar": "أسعار معلنة في سوق نشط",
+     "en": "Quoted prices in an active market"
+    },
+    {
+     "ar": "مدخلات غير قابلة للملاحظة تعتمد على افتراضات المنشأة",
+     "en": "Unobservable inputs based on the entity’s own assumptions"
+    },
+    {
+     "ar": "أسعار سوق مشابهة مباشرة",
+     "en": "Direct prices from similar markets"
+    },
+    {
+     "ar": "قيمة دفترية معدلة بالتضخم",
+     "en": "Book value adjusted for inflation"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المستوى 3 يعتمد على مدخلات غير ملحوظة، لذا يُفصح عن الافتراضات وتحليل الحساسية لأنه الأقل موثوقية.",
-         "en": "Level 3 relies on unobservable inputs, so assumptions and sensitivity are disclosed because it is the least verifiable level."},
-   "x": [{"ar": "هذا المستوى 1.", "en": "That is Level 1."},
-         {"ar": "الأسعار المشابهة مستوى 2.", "en": "Similar-market prices are Level 2."},
-         {"ar": "القيمة الدفترية ليست قيمة عادلة.", "en": "Book value is not fair value."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "ما المعالجة الصحيحة لتغير في التقدير المحاسبي (change in estimate)؟",
-         "en": "How is a change in accounting estimate treated?"},
-   "o": [{"ar": "تعديل بأثر رجعي لكل السنوات", "en": "Retrospective restatement of all years"},
-         {"ar": "تطبيق مستقبلي يؤثر في الفترة الحالية واللاحقة", "en": "Prospective application affecting the current and future periods"},
-         {"ar": "تسجيل في حقوق الملكية", "en": "Recorded in equity"},
-         {"ar": "لا يُعالج", "en": "Not accounted for"}],
+   "w": {
+    "ar": "المستوى 3 يعتمد على مدخلات غير ملحوظة، لذا يُفصح عن الافتراضات وتحليل الحساسية لأنه الأقل موثوقية.",
+    "en": "Level 3 relies on unobservable inputs, so assumptions and sensitivity are disclosed because it is the least verifiable level."
+   },
+   "x": [
+    {
+     "ar": "هذا المستوى 1.",
+     "en": "That is Level 1."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأسعار المشابهة مستوى 2.",
+     "en": "Similar-market prices are Level 2."
+    },
+    {
+     "ar": "القيمة الدفترية ليست قيمة عادلة.",
+     "en": "Book value is not fair value."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "ما المعالجة الصحيحة لتغير في التقدير المحاسبي (change in estimate)؟",
+    "en": "How is a change in accounting estimate treated?"
+   },
+   "o": [
+    {
+     "ar": "تعديل بأثر رجعي لكل السنوات",
+     "en": "Retrospective restatement of all years"
+    },
+    {
+     "ar": "تطبيق مستقبلي يؤثر في الفترة الحالية واللاحقة",
+     "en": "Prospective application affecting the current and future periods"
+    },
+    {
+     "ar": "تسجيل في حقوق الملكية",
+     "en": "Recorded in equity"
+    },
+    {
+     "ar": "لا يُعالج",
+     "en": "Not accounted for"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "تغير التقدير نتيجة معلومة جديدة، فلا يصح إعادة كتابة الماضي. التغير في المبدأ المحاسبي هو ما يُطبَّق بأثر رجعي.",
-         "en": "A change in estimate follows new information, so rewriting the past is inappropriate; a change in principle is what applies retrospectively."},
-   "x": [{"ar": "الرجعية لتغير المبدأ.", "en": "Retrospective treatment fits a principle change."},
-         {"ar": "حقوق الملكية ليست المكان.", "en": "Equity is not the place."},
-         {"ar": "المعالجة مطلوبة.", "en": "Treatment is required."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "ما معنى العرض «المقارن» للقوائم المالية؟",
-         "en": "What does comparative presentation mean?"},
-   "o": [{"ar": "عرض أرقام السنة الحالية فقط", "en": "Showing current-year figures only"},
-         {"ar": "عرض فترات سابقة إلى جانب الفترة الحالية لتمكين المقارنة", "en": "Showing prior periods alongside the current one to enable comparison"},
-         {"ar": "عرض القوائم بلا إفصاحات", "en": "Showing statements without notes"},
-         {"ar": "عرض بيانات التوقعات", "en": "Showing forecast data"}],
+   "w": {
+    "ar": "تغير التقدير نتيجة معلومة جديدة، فلا يصح إعادة كتابة الماضي. التغير في المبدأ المحاسبي هو ما يُطبَّق بأثر رجعي.",
+    "en": "A change in estimate follows new information, so rewriting the past is inappropriate; a change in principle is what applies retrospectively."
+   },
+   "x": [
+    {
+     "ar": "الرجعية لتغير المبدأ.",
+     "en": "Retrospective treatment fits a principle change."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    },
+    {
+     "ar": "المعالجة مطلوبة.",
+     "en": "Treatment is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "ما معنى العرض «المقارن» للقوائم المالية؟",
+    "en": "What does comparative presentation mean?"
+   },
+   "o": [
+    {
+     "ar": "عرض أرقام السنة الحالية فقط",
+     "en": "Showing current-year figures only"
+    },
+    {
+     "ar": "عرض فترات سابقة إلى جانب الفترة الحالية لتمكين المقارنة",
+     "en": "Showing prior periods alongside the current one to enable comparison"
+    },
+    {
+     "ar": "عرض القوائم بلا إفصاحات",
+     "en": "Showing statements without notes"
+    },
+    {
+     "ar": "عرض بيانات التوقعات",
+     "en": "Showing forecast data"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المقارنة خاصية معززة تحتاج مرجعًا زمنيًا، والأرقام المقارنة جزء من العرض لا زيادة اختيارية.",
-         "en": "Comparability is an enhancing characteristic needing a time reference; comparatives are part of presentation, not optional extras."},
-   "x": [{"ar": "الرقم الواحد لا يُقارن.", "en": "One figure cannot be compared."},
-         {"ar": "الإفصاحات جزء من القوائم.", "en": "Notes are part of the statements."},
-         {"ar": "التوقعات ليست قوائم تاريخية.", "en": "Forecasts are not historical statements."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "أي مما يلي يُعد «تصحيح خطأ فترة سابقة» (prior period adjustment)؟",
-         "en": "Which is a prior period adjustment?"},
-   "o": [{"ar": "تغير في تقدير العمر الإنتاجي", "en": "A change in useful life estimate"},
-         {"ar": "اكتشاف إغفال مصروف جوهري لسنة سابقة", "en": "Discovery of an omitted material expense from a prior year"},
-         {"ar": "تغير في سعر الصرف", "en": "A change in exchange rate"},
-         {"ar": "قرار جديد للإدارة", "en": "A new management decision"}],
+   "w": {
+    "ar": "المقارنة خاصية معززة تحتاج مرجعًا زمنيًا، والأرقام المقارنة جزء من العرض لا زيادة اختيارية.",
+    "en": "Comparability is an enhancing characteristic needing a time reference; comparatives are part of presentation, not optional extras."
+   },
+   "x": [
+    {
+     "ar": "الرقم الواحد لا يُقارن.",
+     "en": "One figure cannot be compared."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاحات جزء من القوائم.",
+     "en": "Notes are part of the statements."
+    },
+    {
+     "ar": "التوقعات ليست قوائم تاريخية.",
+     "en": "Forecasts are not historical statements."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد «تصحيح خطأ فترة سابقة» (prior period adjustment)؟",
+    "en": "Which is a prior period adjustment?"
+   },
+   "o": [
+    {
+     "ar": "تغير في تقدير العمر الإنتاجي",
+     "en": "A change in useful life estimate"
+    },
+    {
+     "ar": "اكتشاف إغفال مصروف جوهري لسنة سابقة",
+     "en": "Discovery of an omitted material expense from a prior year"
+    },
+    {
+     "ar": "تغير في سعر الصرف",
+     "en": "A change in exchange rate"
+    },
+    {
+     "ar": "قرار جديد للإدارة",
+     "en": "A new management decision"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الأخطاء تُصحح بأثر رجعي لأن القوائم السابقة كانت خاطئة، بخلاف تغير التقدير الذي يعكس معلومة جديدة.",
-         "en": "Errors are corrected retrospectively because the earlier statements were wrong, unlike estimate changes reflecting new information."},
-   "x": [{"ar": "تغير التقدير مستقبلي.", "en": "Estimate changes are prospective."},
-         {"ar": "سعر الصرف ليس خطأً.", "en": "An exchange rate is not an error."},
-         {"ar": "قرار الإدارة ليس خطأً محاسبيًا.", "en": "A management decision is not an accounting error."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "ما الأثر الصحيح لتصحيح خطأ جوهري في فترة سابقة على الأرصدة الافتتاحية؟",
-         "en": "What is the correct effect of a material prior-period error correction on opening balances?"},
-   "o": [{"ar": "لا أثر", "en": "No effect"},
-         {"ar": "تعديل الأرباح المحتجزة الافتتاحية بصافي أثر الضريبة", "en": "Adjust opening retained earnings net of tax"},
-         {"ar": "تسجيله في الدخل الحالي بالكامل", "en": "Record it entirely in current income"},
-         {"ar": "تسجيله في رأس المال المدفوع", "en": "Record it in paid-in capital"}],
+   "w": {
+    "ar": "الأخطاء تُصحح بأثر رجعي لأن القوائم السابقة كانت خاطئة، بخلاف تغير التقدير الذي يعكس معلومة جديدة.",
+    "en": "Errors are corrected retrospectively because the earlier statements were wrong, unlike estimate changes reflecting new information."
+   },
+   "x": [
+    {
+     "ar": "تغير التقدير مستقبلي.",
+     "en": "Estimate changes are prospective."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "سعر الصرف ليس خطأً.",
+     "en": "An exchange rate is not an error."
+    },
+    {
+     "ar": "قرار الإدارة ليس خطأً محاسبيًا.",
+     "en": "A management decision is not an accounting error."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "ما الأثر الصحيح لتصحيح خطأ جوهري في فترة سابقة على الأرصدة الافتتاحية؟",
+    "en": "What is the correct effect of a material prior-period error correction on opening balances?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "تعديل الأرباح المحتجزة الافتتاحية بصافي أثر الضريبة",
+     "en": "Adjust opening retained earnings net of tax"
+    },
+    {
+     "ar": "تسجيله في الدخل الحالي بالكامل",
+     "en": "Record it entirely in current income"
+    },
+    {
+     "ar": "تسجيله في رأس المال المدفوع",
+     "en": "Record it in paid-in capital"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التصحيح الرجعي يصحح رصيد البداية، لأن الخطأ نشأ في فترة سابقة ولا يخص أداء السنة الحالية.",
-         "en": "Retrospective correction adjusts the opening balance, since the error arose earlier and does not reflect current-year performance."},
-   "x": [{"ar": "الأثر قائم.", "en": "There is an effect."},
-         {"ar": "الدخل الحالي لا يتحمل خطأ الماضي.", "en": "Current income should not carry a past error."},
-         {"ar": "رأس المال المدفوع لا يتأثر.", "en": "Paid-in capital is unaffected."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "أي مما يلي يُصنَّف ضمن الالتزامات المتداولة؟",
-         "en": "Which is classified as a current liability?"},
-   "o": [{"ar": "سندات تستحق بعد خمس سنوات", "en": "Bonds due in five years"},
-         {"ar": "مصروف مستحق يُدفع خلال ثلاثة أشهر", "en": "An accrued expense payable within three months"},
-         {"ar": "رأس المال المدفوع", "en": "Paid-in capital"},
-         {"ar": "شهرة", "en": "Goodwill"}],
+   "w": {
+    "ar": "التصحيح الرجعي يصحح رصيد البداية، لأن الخطأ نشأ في فترة سابقة ولا يخص أداء السنة الحالية.",
+    "en": "Retrospective correction adjusts the opening balance, since the error arose earlier and does not reflect current-year performance."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدخل الحالي لا يتحمل خطأ الماضي.",
+     "en": "Current income should not carry a past error."
+    },
+    {
+     "ar": "رأس المال المدفوع لا يتأثر.",
+     "en": "Paid-in capital is unaffected."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "أي مما يلي يُصنَّف ضمن الالتزامات المتداولة؟",
+    "en": "Which is classified as a current liability?"
+   },
+   "o": [
+    {
+     "ar": "سندات تستحق بعد خمس سنوات",
+     "en": "Bonds due in five years"
+    },
+    {
+     "ar": "مصروف مستحق يُدفع خلال ثلاثة أشهر",
+     "en": "An accrued expense payable within three months"
+    },
+    {
+     "ar": "رأس المال المدفوع",
+     "en": "Paid-in capital"
+    },
+    {
+     "ar": "شهرة",
+     "en": "Goodwill"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التصنيف المتداول يعتمد على الاستحقاق خلال دورة التشغيل أو سنة، أيهما أطول. المصروف المستحق خلال أشهر يتحقق فيه الشرطان.",
-         "en": "Current classification follows settlement within the operating cycle or a year, whichever is longer; a liability due in months meets it."},
-   "x": [{"ar": "السندات بعيدة الاستحقاق.", "en": "Long-dated bonds are noncurrent."},
-         {"ar": "رأس المال حق ملكية.", "en": "Capital is equity."},
-         {"ar": "الشهرة أصل.", "en": "Goodwill is an asset."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "ما معنى «الأهمية النسبية» في قرار العرض والإفصاح؟",
-         "en": "What does materiality mean for presentation and disclosure decisions?"},
-   "o": [{"ar": "كل مبلغ يُعرض بالتفصيل", "en": "Every amount is itemized"},
-         {"ar": "حد يُحذف أو يُصحف عنده ما يؤثر في قرار المستخدم", "en": "A threshold at which omitting or misstating could influence a user’s decision"},
-         {"ar": "نسبة ثابتة في كل الشركات", "en": "A fixed percentage for all entities"},
-         {"ar": "قرار المدقق وحده", "en": "The auditor’s decision alone"}],
+   "w": {
+    "ar": "التصنيف المتداول يعتمد على الاستحقاق خلال دورة التشغيل أو سنة، أيهما أطول. المصروف المستحق خلال أشهر يتحقق فيه الشرطان.",
+    "en": "Current classification follows settlement within the operating cycle or a year, whichever is longer; a liability due in months meets it."
+   },
+   "x": [
+    {
+     "ar": "السندات بعيدة الاستحقاق.",
+     "en": "Long-dated bonds are noncurrent."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "رأس المال حق ملكية.",
+     "en": "Capital is equity."
+    },
+    {
+     "ar": "الشهرة أصل.",
+     "en": "Goodwill is an asset."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "ما معنى «الأهمية النسبية» في قرار العرض والإفصاح؟",
+    "en": "What does materiality mean for presentation and disclosure decisions?"
+   },
+   "o": [
+    {
+     "ar": "كل مبلغ يُعرض بالتفصيل",
+     "en": "Every amount is itemized"
+    },
+    {
+     "ar": "حد يُحذف أو يُصحف عنده ما يؤثر في قرار المستخدم",
+     "en": "A threshold at which omitting or misstating could influence a user’s decision"
+    },
+    {
+     "ar": "نسبة ثابتة في كل الشركات",
+     "en": "A fixed percentage for all entities"
+    },
+    {
+     "ar": "قرار المدقق وحده",
+     "en": "The auditor’s decision alone"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الأهمية تُقاس بأثرها على القرار لا برقم واحد، وتختلف بحسب حجم المنشأة وطبيعة البند وسياق المستخدم.",
-         "en": "Materiality is judged by effect on decisions, not a single number, and varies with entity size, item nature and user context."},
-   "x": [{"ar": "التفصيل الكامل غير عملي ولا مطلوب.", "en": "Full itemization is impractical and unnecessary."},
-         {"ar": "النسبة الثابتة تبسيط خاطئ.", "en": "A fixed percentage is a wrong simplification."},
-         {"ar": "الإدارة تشارك في التقدير.", "en": "Management shares in the judgment."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "أي مما يلي يُعد تغييرًا في المبدأ المحاسبي يستدعي تطبيقًا رجعيًا؟",
-         "en": "Which is a change in accounting principle requiring retrospective application?"},
-   "o": [{"ar": "تعديل العمر الإنتاجي للأصل", "en": "Revising an asset’s useful life"},
-         {"ar": "الانتقال من طريقة متوسط التكلفة إلى الوارد أولًا صادر أولًا للمخزون", "en": "Moving inventory from average cost to FIFO"},
-         {"ar": "تعديل مخصص الديون المشكوك فيها", "en": "Adjusting the doubtful debt allowance"},
-         {"ar": "تغير سعر الفائدة", "en": "A change in interest rate"}],
+   "w": {
+    "ar": "الأهمية تُقاس بأثرها على القرار لا برقم واحد، وتختلف بحسب حجم المنشأة وطبيعة البند وسياق المستخدم.",
+    "en": "Materiality is judged by effect on decisions, not a single number, and varies with entity size, item nature and user context."
+   },
+   "x": [
+    {
+     "ar": "التفصيل الكامل غير عملي ولا مطلوب.",
+     "en": "Full itemization is impractical and unnecessary."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النسبة الثابتة تبسيط خاطئ.",
+     "en": "A fixed percentage is a wrong simplification."
+    },
+    {
+     "ar": "الإدارة تشارك في التقدير.",
+     "en": "Management shares in the judgment."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد تغييرًا في المبدأ المحاسبي يستدعي تطبيقًا رجعيًا؟",
+    "en": "Which is a change in accounting principle requiring retrospective application?"
+   },
+   "o": [
+    {
+     "ar": "تعديل العمر الإنتاجي للأصل",
+     "en": "Revising an asset’s useful life"
+    },
+    {
+     "ar": "الانتقال من طريقة متوسط التكلفة إلى الوارد أولًا صادر أولًا للمخزون",
+     "en": "Moving inventory from average cost to FIFO"
+    },
+    {
+     "ar": "تعديل مخصص الديون المشكوك فيها",
+     "en": "Adjusting the doubtful debt allowance"
+    },
+    {
+     "ar": "تغير سعر الفائدة",
+     "en": "A change in interest rate"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "تغير المبدأ يقارن بين قاعدتين مختلفتين، فيُعاد عرض الفترات السابقة لتبقى المقارنة ذات معنى.",
-         "en": "A principle change compares two different bases, so prior periods are restated to keep comparison meaningful."},
-   "x": [{"ar": "العمر الإنتاجي تقدير.", "en": "Useful life is an estimate."},
-         {"ar": "المخصص تقدير.", "en": "The allowance is an estimate."},
-         {"ar": "الفائدة ظرف خارجي.", "en": "Interest is an external condition."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "ما الذي يعنيه «الحياد» (neutrality) في العرض المالي؟",
-         "en": "What does neutrality mean in financial reporting?"},
-   "o": [{"ar": "عدم إبداء رأي", "en": "Having no opinion"},
-         {"ar": "خلو العرض من التحيّز الذي يدفع المستخدم نحو نتيجة معينة", "en": "Freedom from bias that steers users toward a particular outcome"},
-         {"ar": "عرض الأرقام بلا إفصاح", "en": "Showing figures without disclosure"},
-         {"ar": "اختيار الأرقام الأفضل", "en": "Choosing the best-looking figures"}],
+   "w": {
+    "ar": "تغير المبدأ يقارن بين قاعدتين مختلفتين، فيُعاد عرض الفترات السابقة لتبقى المقارنة ذات معنى.",
+    "en": "A principle change compares two different bases, so prior periods are restated to keep comparison meaningful."
+   },
+   "x": [
+    {
+     "ar": "العمر الإنتاجي تقدير.",
+     "en": "Useful life is an estimate."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المخصص تقدير.",
+     "en": "The allowance is an estimate."
+    },
+    {
+     "ar": "الفائدة ظرف خارجي.",
+     "en": "Interest is an external condition."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «الحياد» (neutrality) في العرض المالي؟",
+    "en": "What does neutrality mean in financial reporting?"
+   },
+   "o": [
+    {
+     "ar": "عدم إبداء رأي",
+     "en": "Having no opinion"
+    },
+    {
+     "ar": "خلو العرض من التحيّز الذي يدفع المستخدم نحو نتيجة معينة",
+     "en": "Freedom from bias that steers users toward a particular outcome"
+    },
+    {
+     "ar": "عرض الأرقام بلا إفصاح",
+     "en": "Showing figures without disclosure"
+    },
+    {
+     "ar": "اختيار الأرقام الأفضل",
+     "en": "Choosing the best-looking figures"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الحياد يمنع انتقاء المعلومات أو صياغتها لتوجيه القرار، وهو جزء من التمثيل الصادق.",
-         "en": "Neutrality forbids selecting or framing information to steer decisions and is part of faithful representation."},
-   "x": [{"ar": "الحياد ليس صمتًا.", "en": "Neutrality is not silence."},
-         {"ar": "الإفصاح مطلوب.", "en": "Disclosure is required."},
-         {"ar": "اختيار الأفضل تحيّز.", "en": "Choosing the best-looking is bias."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "أي مما يلي يمثل التزامًا محتملًا يُفصح عنه ولا يُعترف به؟",
-         "en": "Which is a contingent liability that is disclosed rather than recognized?"},
-   "o": [{"ar": "قرض بنكي موقع", "en": "A signed bank loan"},
-         {"ar": "دعوى قضائية محتملة الخسارة ولا يمكن تقدير مبلغها بشكل معقول", "en": "A probable-loss lawsuit whose amount cannot be reasonably estimated"},
-         {"ar": "فاتورة مورد مستحقة", "en": "A supplier invoice due"},
-         {"ar": "أجر مستحق", "en": "Accrued wages"}],
+   "w": {
+    "ar": "الحياد يمنع انتقاء المعلومات أو صياغتها لتوجيه القرار، وهو جزء من التمثيل الصادق.",
+    "en": "Neutrality forbids selecting or framing information to steer decisions and is part of faithful representation."
+   },
+   "x": [
+    {
+     "ar": "الحياد ليس صمتًا.",
+     "en": "Neutrality is not silence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح مطلوب.",
+     "en": "Disclosure is required."
+    },
+    {
+     "ar": "اختيار الأفضل تحيّز.",
+     "en": "Choosing the best-looking is bias."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "أي مما يلي يمثل التزامًا محتملًا يُفصح عنه ولا يُعترف به؟",
+    "en": "Which is a contingent liability that is disclosed rather than recognized?"
+   },
+   "o": [
+    {
+     "ar": "قرض بنكي موقع",
+     "en": "A signed bank loan"
+    },
+    {
+     "ar": "دعوى قضائية محتملة الخسارة ولا يمكن تقدير مبلغها بشكل معقول",
+     "en": "A probable-loss lawsuit whose amount cannot be reasonably estimated"
+    },
+    {
+     "ar": "فاتورة مورد مستحقة",
+     "en": "A supplier invoice due"
+    },
+    {
+     "ar": "أجر مستحق",
+     "en": "Accrued wages"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الاعتراف يحتاج احتمالًا وقابلية للقياس. غياب تقدير معقول يمنع الاعتراف ويوجب الإفصاح عن الطبيعة وعدم اليقين.",
-         "en": "Recognition needs probability and measurability; absent a reasonable estimate, disclosure of nature and uncertainty is required instead."},
-   "x": [{"ar": "القرض التزام مؤكد.", "en": "A loan is a certain liability."},
-         {"ar": "الفاتورة التزام مؤكد.", "en": "The invoice is certain."},
-         {"ar": "الأجر المستحق مؤكد.", "en": "Wages are certain."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "ما الفرق بين «الإيراد» و«الربح» في الإطار المفاهيمي؟",
-         "en": "What distinguishes revenue from gains in the framework?"},
-   "o": [{"ar": "لا فرق", "en": "There is no difference"},
-         {"ar": "الإيراد من النشاط الرئيسي، والربح من معاملات عرضية أو غير تشغيلية", "en": "Revenue arises from principal activity, gains from incidental or non-operating transactions"},
-         {"ar": "الإيراد نقدي والربح غير نقدي", "en": "Revenue is cash, gains are non-cash"},
-         {"ar": "الإيراد للشركات والربح للأفراد", "en": "Revenue for companies, gains for individuals"}],
+   "w": {
+    "ar": "الاعتراف يحتاج احتمالًا وقابلية للقياس. غياب تقدير معقول يمنع الاعتراف ويوجب الإفصاح عن الطبيعة وعدم اليقين.",
+    "en": "Recognition needs probability and measurability; absent a reasonable estimate, disclosure of nature and uncertainty is required instead."
+   },
+   "x": [
+    {
+     "ar": "القرض التزام مؤكد.",
+     "en": "A loan is a certain liability."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الفاتورة التزام مؤكد.",
+     "en": "The invoice is certain."
+    },
+    {
+     "ar": "الأجر المستحق مؤكد.",
+     "en": "Wages are certain."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "ما الفرق بين «الإيراد» و«الربح» في الإطار المفاهيمي؟",
+    "en": "What distinguishes revenue from gains in the framework?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الإيراد من النشاط الرئيسي، والربح من معاملات عرضية أو غير تشغيلية",
+     "en": "Revenue arises from principal activity, gains from incidental or non-operating transactions"
+    },
+    {
+     "ar": "الإيراد نقدي والربح غير نقدي",
+     "en": "Revenue is cash, gains are non-cash"
+    },
+    {
+     "ar": "الإيراد للشركات والربح للأفراد",
+     "en": "Revenue for companies, gains for individuals"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التمييز يخص مصدر البند لا شكله، فيُعرض الإيراد في أعلى القائمة ويُعرض الربح منفصلًا لبيان طبيعته.",
-         "en": "The distinction concerns the item’s source, not its form, so revenue leads the statement while gains are shown separately."},
-   "x": [{"ar": "الفرق قائم.", "en": "There is a difference."},
-         {"ar": "الشكل النقدي ليس المعيار.", "en": "Cash form is not the criterion."},
-         {"ar": "التقسيم ليس بحسب نوع الكيان.", "en": "The split is not by entity type."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "لماذا يُطلب الإفصاح عن الأحداث اللاحقة لتاريخ القوائم؟",
-         "en": "Why is disclosure required for events after the statement date?"},
-   "o": [{"ar": "لتجميل النتائج", "en": "To improve results"},
-         {"ar": "لأنها قد تغيّر فهم المستخدم للحالة عند تاريخ القوائم", "en": "Because they may change the user’s understanding of the position at the statement date"},
-         {"ar": "لأن القانون يمنع غير ذلك", "en": "Because law forbids otherwise"},
-         {"ar": "لتأجيل الضريبة", "en": "To defer tax"}],
+   "w": {
+    "ar": "التمييز يخص مصدر البند لا شكله، فيُعرض الإيراد في أعلى القائمة ويُعرض الربح منفصلًا لبيان طبيعته.",
+    "en": "The distinction concerns the item’s source, not its form, so revenue leads the statement while gains are shown separately."
+   },
+   "x": [
+    {
+     "ar": "الفرق قائم.",
+     "en": "There is a difference."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشكل النقدي ليس المعيار.",
+     "en": "Cash form is not the criterion."
+    },
+    {
+     "ar": "التقسيم ليس بحسب نوع الكيان.",
+     "en": "The split is not by entity type."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "لماذا يُطلب الإفصاح عن الأحداث اللاحقة لتاريخ القوائم؟",
+    "en": "Why is disclosure required for events after the statement date?"
+   },
+   "o": [
+    {
+     "ar": "لتجميل النتائج",
+     "en": "To improve results"
+    },
+    {
+     "ar": "لأنها قد تغيّر فهم المستخدم للحالة عند تاريخ القوائم",
+     "en": "Because they may change the user’s understanding of the position at the statement date"
+    },
+    {
+     "ar": "لأن القانون يمنع غير ذلك",
+     "en": "Because law forbids otherwise"
+    },
+    {
+     "ar": "لتأجيل الضريبة",
+     "en": "To defer tax"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الأحداث اللاحقة تُظهر ما كان قائمًا أو تنشئ التزامًا جديدًا، فتُعدَّل القوائم أو يُفصح، بحسب نوع الحدث.",
-         "en": "Subsequent events either reveal conditions existing then or create new obligations, so statements are adjusted or disclosure given accordingly."},
-   "x": [{"ar": "التجميل تحريف.", "en": "Improving results is misstatement."},
-         {"ar": "المنع ليس السبب.", "en": "Prohibition is not the reason."},
-         {"ar": "الضريبة ليست الغرض.", "en": "Tax is not the purpose."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-01",
-   "d": {"ar": "الإطار المفاهيمي والمعايير وعرض القوائم", "en": "Conceptual framework, standards and presentation"},
-   "q": {"ar": "ما الافتراض المحاسبي الذي يبرر تقسيم عمر المنشأة إلى فترات؟",
-         "en": "Which accounting assumption justifies dividing an entity’s life into periods?"},
-   "o": [{"ar": "الوحدة المحاسبية", "en": "The reporting entity assumption"},
-         {"ar": "الدورية (periodicity)", "en": "Periodicity"},
-         {"ar": "الاستمرارية", "en": "Going concern"},
-         {"ar": "الثبات", "en": "Consistency"}],
+   "w": {
+    "ar": "الأحداث اللاحقة تُظهر ما كان قائمًا أو تنشئ التزامًا جديدًا، فتُعدَّل القوائم أو يُفصح، بحسب نوع الحدث.",
+    "en": "Subsequent events either reveal conditions existing then or create new obligations, so statements are adjusted or disclosure given accordingly."
+   },
+   "x": [
+    {
+     "ar": "التجميل تحريف.",
+     "en": "Improving results is misstatement."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المنع ليس السبب.",
+     "en": "Prohibition is not the reason."
+    },
+    {
+     "ar": "الضريبة ليست الغرض.",
+     "en": "Tax is not the purpose."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and presentation"
+   },
+   "q": {
+    "ar": "ما الافتراض المحاسبي الذي يبرر تقسيم عمر المنشأة إلى فترات؟",
+    "en": "Which accounting assumption justifies dividing an entity’s life into periods?"
+   },
+   "o": [
+    {
+     "ar": "الوحدة المحاسبية",
+     "en": "The reporting entity assumption"
+    },
+    {
+     "ar": "الدورية (periodicity)",
+     "en": "Periodicity"
+    },
+    {
+     "ar": "الاستمرارية",
+     "en": "Going concern"
+    },
+    {
+     "ar": "الثبات",
+     "en": "Consistency"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الدورية تفترض إمكان تقسيم النشاط المستمر إلى فترات متساوية، وهي ما يجعل القوائم الدورية ممكنة أصلًا.",
-         "en": "Periodicity assumes a continuing activity can be cut into equal periods, which makes periodic statements possible."},
-   "x": [{"ar": "الوحدة تحدد حدود الكيان.", "en": "The entity assumption sets boundaries."},
-         {"ar": "الاستمرارية تفترض بقاء النشاط.", "en": "Going concern assumes continuation."},
-         {"ar": "الثبات يخص السياسات.", "en": "Consistency concerns policies."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"}
+   "w": {
+    "ar": "الدورية تفترض إمكان تقسيم النشاط المستمر إلى فترات متساوية، وهي ما يجعل القوائم الدورية ممكنة أصلًا.",
+    "en": "Periodicity assumes a continuing activity can be cut into equal periods, which makes periodic statements possible."
+   },
+   "x": [
+    {
+     "ar": "الوحدة تحدد حدود الكيان.",
+     "en": "The entity assumption sets boundaries."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستمرارية تفترض بقاء النشاط.",
+     "en": "Going concern assumes continuation."
+    },
+    {
+     "ar": "الثبات يخص السياسات.",
+     "en": "Consistency concerns policies."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
  ]
 }

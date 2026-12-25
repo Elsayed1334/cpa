@@ -41,16 +41,16 @@
      "en": "Absolute assurance is not attainable."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "كثرة الموافقات قد تعيق لا تحمي.",
      "en": "More approvals can obstruct rather than protect."
     },
     {
      "ar": "تقليل الموظفين هدف إداري لا رقابي.",
      "en": "Headcount reduction is a management aim."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -97,16 +97,16 @@
      "en": "Training is fixable."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "وقت المراجعة ليس قيدًا على الضابط.",
      "en": "Audit timing is not a control limitation."
     },
     {
      "ar": "الفروع مسألة تعقيد لا قيد متأصل.",
      "en": "Branches are complexity, not an inherent limit."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -153,16 +153,16 @@
      "en": "An exception report is detective."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الجرد كاشف.",
      "en": "A count is detective."
     },
     {
      "ar": "المطابقة كاشفة.",
      "en": "Reconciliation is detective."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -209,16 +209,16 @@
      "en": "Substantive procedures remain required."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الخطر الكامن مستقل عن الرقابة.",
      "en": "Inherent risk is independent of controls."
     },
     {
      "ar": "الاعتماد يستلزم اختبارًا.",
      "en": "Reliance requires testing."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -265,16 +265,16 @@
      "en": "A one-day delay is not a material weakness."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "توثيق اجتماع مسألة إجرائية.",
      "en": "Documenting a meeting is procedural."
     },
     {
      "ar": "تغيير موعد الجرد إداري.",
      "en": "A count date change is administrative."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -321,16 +321,16 @@
      "en": "Numbering is automated."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التشفير مؤتمت.",
      "en": "Encryption is automated."
     },
     {
      "ar": "كلمة المرور ضابط تقني.",
      "en": "A password is a technical control."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -377,16 +377,16 @@
      "en": "An interview is weak evidence of technical behaviour."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "السياسة تصف النية لا التشغيل.",
      "en": "Policy describes intent, not operation."
     },
     {
      "ar": "تقرير الإدارة ثانوي.",
      "en": "A management report is secondary."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -433,16 +433,16 @@
      "en": "Reducing procedures raises audit risk."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإلغاء مبالغة.",
      "en": "Cancellation is excessive."
     },
     {
      "ar": "الإقرار ليس دليلًا.",
      "en": "A representation is not evidence."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -489,16 +489,16 @@
      "en": "User count is not a control."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "سرعة الشبكة مسألة أداء.",
      "en": "Network speed is performance."
     },
     {
      "ar": "الحجم مسألة سعة.",
      "en": "Size is capacity."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -545,16 +545,16 @@
      "en": "It may raise cost rather than lower it."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "قد يبطئ العمل.",
      "en": "It can slow work."
     },
     {
      "ar": "يزيد الموافقات عادةً.",
      "en": "It usually adds approvals."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -601,16 +601,16 @@
      "en": "Testing everything is impractical."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأهمية النسبية تُحسب بشكل منفصل.",
      "en": "Materiality is computed separately."
     },
     {
      "ar": "أداء الموظفين خارج نطاقه.",
      "en": "Employee performance is outside scope."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -657,16 +657,16 @@
      "en": "Salary does not address the risk."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التعهد إقرار بلا كشف.",
      "en": "An undertaking is a declaration without detection."
     },
     {
      "ar": "تغيير النظام حل جذري وليس تعويضيًا.",
      "en": "A system change is a fix, not a compensating control."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -713,16 +713,16 @@
      "en": "Wider authority increases risk."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "إلغاء التدقيق يزيد الخطر.",
      "en": "Abolishing audit increases risk."
     },
     {
      "ar": "التقارير ليست العامل.",
      "en": "Reports are not the factor."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -769,16 +769,16 @@
      "en": "Enforced policy is a strength."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "النسخ المختبَر علامة قوة.",
      "en": "Tested backups are a strength."
     },
     {
      "ar": "مراجعة الصلاحيات علامة قوة.",
      "en": "Access review is a strength."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -825,16 +825,16 @@
      "en": "Documentation does not prove execution."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الحالة الواحدة قد تكون نمطًا.",
      "en": "A single case may be a pattern."
     },
     {
      "ar": "الإلغاء مبالغة.",
      "en": "Cancellation is excessive."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -881,16 +881,16 @@
      "en": "Reconciliation is processing or output."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "توزيع التقرير ضابط إخراج.",
      "en": "Distribution is an output control."
     },
     {
      "ar": "التشفير ضابط حماية بيانات.",
      "en": "Encryption protects data at rest."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -937,16 +937,16 @@
      "en": "No exceptions may mean weak criteria."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "حجم المعاملات لا يتغير به.",
      "en": "Volume does not change."
     },
     {
      "ar": "لا يستبدل الجرد المادي.",
      "en": "It does not replace physical counting."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -993,16 +993,16 @@
      "en": "Generalisation is a common error."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الضوابط تخفض الخطر عادة.",
      "en": "Controls usually reduce risk."
     },
     {
      "ar": "السياسة بلا تنفيذ لا تدير خطرًا.",
      "en": "Policy without execution manages nothing."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1049,16 +1049,16 @@
      "en": "Staff count is not the driver."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "حجم الشركة عامل غير مباشر.",
      "en": "Company size is indirect."
     },
     {
      "ar": "رأي الإدارة ليس معيارًا.",
      "en": "Management’s view is not a criterion."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1105,16 +1105,16 @@
      "en": "A code is entity-level."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الحوكمة على مستوى المنشأة.",
      "en": "Governance is entity-level."
     },
     {
      "ar": "سياسة التعيين على مستوى المنشأة.",
      "en": "Hiring policy is entity-level."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -1161,16 +1161,16 @@
      "en": "Total absence raises doubt."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "بلا معالجة لا قيمة.",
      "en": "Without resolution there is no value."
     },
     {
      "ar": "الإلغاء يلغي الكشف.",
      "en": "Cancellation removes detection."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1217,16 +1217,16 @@
      "en": "Not every documented control is key."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "من ينفذه ليس معيارًا.",
      "en": "The performer is not the criterion."
     },
     {
      "ar": "الآلي ليس شرطًا.",
      "en": "Automation is not required."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,

@@ -41,16 +41,16 @@
      "en": "Immediate expensing breaks accrual."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الخصم ليس إيرادًا.",
      "en": "A discount is not revenue."
     },
     {
      "ar": "الإهمال يبالغ في الالتزام.",
      "en": "Ignoring it overstates the liability."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -97,16 +97,16 @@
      "en": "A premium arises when the coupon exceeds the yield."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الاسمية عند التعادل.",
      "en": "Par is when they match."
     },
     {
      "ar": "الإصدار ممكن.",
      "en": "Issuance is possible."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -153,16 +153,16 @@
      "en": "8,000 is the cash coupon."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "10,000 يعتمد على الاسمية خطأً.",
      "en": "10,000 uses face value."
     },
     {
      "ar": "7,840 لا يتسق مع الحساب.",
      "en": "7,840 does not follow."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -209,16 +209,16 @@
      "en": "Equity is not the place."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإهمال يشوّه الدخل.",
      "en": "Ignoring it distorts income."
     },
     {
      "ar": "ليس إيرادًا تجاريًا.",
      "en": "It is not trading revenue."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -265,16 +265,16 @@
      "en": "A short term is the opposite."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الحجم غير ذي صلة.",
      "en": "Size is irrelevant."
     },
     {
      "ar": "دورية السداد غير ذي صلة.",
      "en": "Payment frequency is irrelevant."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -321,16 +321,16 @@
      "en": "The undiscounted total overstates it."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "القيمة العادلة تخص أصل حق الاستخدام.",
      "en": "Fair value relates to the right-of-use asset."
     },
     {
      "ar": "المبلغ الرمزي غير صحيح.",
      "en": "A nominal amount is wrong."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -377,16 +377,16 @@
      "en": "The difference exists in presentation and pattern."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التشغيلي لا يعرض فائدة منفصلة.",
      "en": "Operating does not show separate interest."
     },
     {
      "ar": "التمويلي يعرض مصروفًا.",
      "en": "Finance does show expense."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -433,16 +433,16 @@
      "en": "Disclosure alone is insufficient."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الاعتراف متأخر في هذه الحالة.",
      "en": "Recording at removal is too late."
     },
     {
      "ar": "حقوق الملكية ليست المكان.",
      "en": "Equity is not the place."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -489,16 +489,16 @@
      "en": "Disclosure fits remote or unestimable cases."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإهمال يخالف المسؤولية.",
      "en": "Ignoring it breaches duty."
     },
     {
      "ar": "ليس أصلًا.",
      "en": "It is not an asset."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -545,16 +545,16 @@
      "en": "A confirmed refund is recognized."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الفاتورة معاملة مكتملة.",
      "en": "The invoice is a completed transaction."
     },
     {
      "ar": "الخدمة المكتملة إيراد.",
      "en": "Completed services are revenue."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -601,16 +601,16 @@
      "en": "It is not cash."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "ليس حق ملكية.",
      "en": "It is not equity."
     },
     {
      "ar": "العرض مطلوب.",
      "en": "Presentation is required."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -657,16 +657,16 @@
      "en": "It is not trading revenue."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأثر قائم.",
      "en": "There is an effect."
     },
     {
      "ar": "المدين ينتفع لا يخسر.",
      "en": "The debtor benefits."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -713,16 +713,16 @@
      "en": "The cost exists."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "حقوق الملكية ليست المكان.",
      "en": "Equity is not the place."
     },
     {
      "ar": "الاعتراف الفوري يخالف الاستحقاق.",
      "en": "Immediate recognition breaks accrual."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -769,16 +769,16 @@
      "en": "A contract-based accrual is sound."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الضريبة المستحقة سليمة.",
      "en": "Tax due is valid."
     },
     {
      "ar": "الأجر المستحق سليم.",
      "en": "Accrued wages are valid."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -825,16 +825,16 @@
      "en": "Risk differs."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "العائد يعتمد على السوق لا قاعدة ثابتة.",
      "en": "Yield follows the market, not a fixed rule."
     },
     {
      "ar": "المضمونة قابلة للتداول.",
      "en": "Secured bonds are tradable."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -881,16 +881,16 @@
      "en": "Full inclusion overstates the liability."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإهمال الكامل خطأ.",
      "en": "Ignoring entirely is wrong."
     },
     {
      "ar": "الرسملة غير مناسبة.",
      "en": "Capitalization does not fit."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -937,16 +937,16 @@
      "en": "A lease liability exists."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإلغاء يخالف جوهر المعاملة.",
      "en": "Cancelling contradicts the substance."
     },
     {
      "ar": "الخسارة ليست قاعدة.",
      "en": "A loss is not the rule."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -993,16 +993,16 @@
      "en": "Immediate recognition breaks matching."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإهمال يخالف الاكتمال.",
      "en": "Ignoring breaks completeness."
     },
     {
      "ar": "الالتزام الدائم يبالغ في التأجيل.",
      "en": "A permanent liability overstates deferral."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1049,16 +1049,16 @@
      "en": "Expense falls, not rises."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأثر قائم.",
      "en": "There is an effect."
     },
     {
      "ar": "التحويل إلى إيراد غير صحيح.",
      "en": "Conversion to revenue is wrong."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1105,16 +1105,16 @@
      "en": "Disclosure is required."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "أسماء المستشارين غير مطلوبة.",
      "en": "Adviser names are not required."
     },
     {
      "ar": "الاستراتيجية قد تضر.",
      "en": "Strategy detail may be harmful."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -1161,16 +1161,16 @@
      "en": "Agreement is healthy."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "انخفاض المصروفات قد يكون طبيعيًا.",
      "en": "Falling expenses may be normal."
     },
     {
      "ar": "زيادة النقد مؤشر سيولة.",
      "en": "Rising cash is a liquidity sign."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1217,16 +1217,16 @@
      "en": "There is no obligation."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الصرف الفوري يخالف المقابلة.",
      "en": "Immediate expensing breaks matching."
     },
     {
      "ar": "الإيراد المؤجل يخص البائع.",
      "en": "Deferred revenue belongs to the seller."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,

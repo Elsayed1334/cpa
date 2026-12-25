@@ -41,16 +41,16 @@
      "en": "Profit is a result, not the assumption."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "النمو ليس شرطًا.",
      "en": "Growth is not required."
     },
     {
      "ar": "البيع المحتمل يناقض الافتراض.",
      "en": "A possible sale contradicts it."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -97,16 +97,16 @@
      "en": "Improvement is positive."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التجديد يقلل الشك.",
      "en": "Refinancing reduces doubt."
     },
     {
      "ar": "تعيين مدير ليس مؤشرًا.",
      "en": "An appointment is not an indicator."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -153,16 +153,16 @@
      "en": "The distinction is substantive."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التقسيم ليس بحسب النوع.",
      "en": "The split is not by type."
     },
     {
      "ar": "غير المعدّل يُفصح عنه ولا يُهمل.",
      "en": "Non-adjusting events are disclosed, not ignored."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -209,16 +209,16 @@
      "en": "Year end starts the period."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الاجتماع السنوي لاحق.",
      "en": "The annual meeting is later."
     },
     {
      "ar": "الإصدار للمساهمين لاحق.",
      "en": "Issue to shareholders is later."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -265,16 +265,16 @@
      "en": "Full verification is separate."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التوقع ليس من عمل التدقيق.",
      "en": "Forecasting is not audit work."
     },
     {
      "ar": "تقييم الأداء خارج النطاق.",
      "en": "Performance appraisal is outside scope."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -321,16 +321,16 @@
      "en": "Issuing unchanged is misstatement."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الحذف انتهاك.",
      "en": "Removal is a breach."
     },
     {
      "ar": "التأجيل مبالغة.",
      "en": "Delay is excessive."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -377,16 +377,16 @@
      "en": "Evidence is not replaced."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الحماية نتيجة لا غرض.",
      "en": "Protection is a by-product."
     },
     {
      "ar": "حجم الملف ليس هدفًا.",
      "en": "File size is not the aim."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -433,16 +433,16 @@
      "en": "Archiving without review preserves errors."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الملف داخلي لا يُرسل للإدارة.",
      "en": "The file stays internal."
     },
     {
      "ar": "حذف المسودات يخالف التوثيق.",
      "en": "Deleting drafts breaches documentation."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -489,16 +489,16 @@
      "en": "Acceptance without examination breaches care."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإفصاح وحده لا يعالج الشك.",
      "en": "Disclosure alone does not address the doubt."
     },
     {
      "ar": "الإلغاء مبالغة.",
      "en": "Cancellation is excessive."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -545,16 +545,16 @@
      "en": "Settlement clarifies an existing condition."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "اكتشاف الخطأ يصحح رقمًا.",
      "en": "An error discovery corrects a figure."
     },
     {
      "ar": "التحصيل يؤكد تقديرًا سابقًا.",
      "en": "Collection confirms an earlier estimate."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -601,16 +601,16 @@
      "en": "A difference of views is separate."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأتعاب ليست موضوع التقرير.",
      "en": "Fees are not the subject."
     },
     {
      "ar": "الخطة والتنفيذ مسألة إدارية.",
      "en": "Plan and execution is management."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -657,16 +657,16 @@
      "en": "All detail burdens the report."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأسماء مسألة إدارية.",
      "en": "Names are a management matter."
     },
     {
      "ar": "الرواتب خارج النطاق.",
      "en": "Payroll is outside scope."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -713,16 +713,16 @@
      "en": "Refusal is significant."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإلغاء مبالغة.",
      "en": "Cancellation is excessive."
     },
     {
      "ar": "الإقرار السابق لا يغطي الفترة.",
      "en": "A prior representation does not cover the period."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -769,16 +769,16 @@
      "en": "Misstatement is substantive."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الضعف موضوعي.",
      "en": "Weakness is substantive."
     },
     {
      "ar": "المخاطر موضوعية.",
      "en": "Risk is substantive."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -825,16 +825,16 @@
      "en": "Generality produces no action."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأسماء تُشخصن وتُضعف الأثر.",
      "en": "Names personalise and weaken impact."
     },
     {
      "ar": "الإشارة للملف لا تُفيد القارئ.",
      "en": "A file reference does not help the reader."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -881,16 +881,16 @@
      "en": "Count is not effect."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "تقييم الموظفين خارج النطاق.",
      "en": "Staff appraisal is outside scope."
     },
     {
      "ar": "الميزانية غير ذات صلة.",
      "en": "The budget is irrelevant."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -937,16 +937,16 @@
      "en": "A manager change does not affect the conclusion."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "تأخر التنفيذ يُتابع لا يصحح التقرير.",
      "en": "Delay is followed up, not a report correction."
     },
     {
      "ar": "إعادة التنظيم لا تُغيّر الأدلة.",
      "en": "Reorganisation does not change evidence."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -993,16 +993,16 @@
      "en": "Silence hides material information."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الرأي المعاكس لحالة عدم يقين مبالغة.",
      "en": "Adverse for uncertainty is excessive."
     },
     {
      "ar": "الامتناع ليس النتيجة التلقائية.",
      "en": "A disclaimer is not automatic."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1049,16 +1049,16 @@
      "en": "Agreement is healthy."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "اكتمال الأدلة علامة سليمة.",
      "en": "Complete evidence is healthy."
     },
     {
      "ar": "الإقرار ليس دليلًا.",
      "en": "A representation is not evidence."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1105,16 +1105,16 @@
      "en": "Slowness is not a benefit."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "لا تستبدل المراجعة قبل الإصدار.",
      "en": "It does not replace pre-issue review."
     },
     {
      "ar": "تقليل المهام ليس هدف جودة.",
      "en": "Fewer engagements is not a quality aim."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1161,16 +1161,16 @@
      "en": "The report date ends the period, it is not the whole of it."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "سنة كاملة تتجاوز المسؤولية.",
      "en": "A full year exceeds the duty."
     },
     {
      "ar": "الفترة محددة.",
      "en": "The period is defined."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1217,16 +1217,16 @@
      "en": "An unmodified opinion breaches duty."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التأجيل الطويل تعطيل.",
      "en": "A long delay is obstruction."
     },
     {
      "ar": "الإخفاء انتهاك.",
      "en": "Concealment is a breach."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,

@@ -41,16 +41,16 @@
      "en": "Acknowledgements are not a professional element."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "أسماء الفريق ليست مطلوبة.",
      "en": "Team names are not required."
     },
     {
      "ar": "الميزانية غير ذات صلة.",
      "en": "The budget is irrelevant."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -97,16 +97,16 @@
      "en": "Insufficient evidence is different."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الاستمرارية ليست رأيًا معاكسًا تلقائيًا.",
      "en": "Going concern is not automatically adverse."
     },
     {
      "ar": "تغيير السياسة ليس تحريفًا.",
      "en": "A policy change is not misstatement."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -153,16 +153,16 @@
      "en": "The difference is nature and pervasiveness."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التقسيم ليس بحسب الغش.",
      "en": "The split is not by fraud."
     },
     {
      "ar": "الامتناع أشد.",
      "en": "A disclaimer is stronger."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -209,16 +209,16 @@
      "en": "Size alone is insufficient."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التكرار ليس الانتشار.",
      "en": "Recurrence is not pervasiveness."
     },
     {
      "ar": "الرفض لا يحدد الانتشار.",
      "en": "Refusal does not define pervasiveness."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -265,16 +265,16 @@
      "en": "Silence hides an assurance limit."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الفصل قرار إداري.",
      "en": "Dismissal is a management decision."
     },
     {
      "ar": "قائمة المفقود بلا أثر لا تكفي.",
      "en": "A list without effect is insufficient."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -321,16 +321,16 @@
      "en": "Misstatement modifies the conclusion."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "القيد يعدّل الاستنتاج.",
      "en": "A limitation modifies it."
     },
     {
      "ar": "رفض الإقرار قيد.",
      "en": "Refusal is a limitation."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -377,16 +377,16 @@
      "en": "Length is not the aim."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "أكثر من إلزام شكلي.",
      "en": "It is more than a formality."
     },
     {
      "ar": "الإدارة ليست معيار التقرير.",
      "en": "Management is not the standard."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -433,16 +433,16 @@
      "en": "Deletion hides information."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التأجيل بلا حد تعطيل.",
      "en": "Endless delay is obstruction."
     },
     {
      "ar": "الإبلاغ الخارجي يخالف القنوات.",
      "en": "External disclosure breaches channels."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -489,16 +489,16 @@
      "en": "No owner, no action."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "العقوبات ليست من عمل المدقق.",
      "en": "Penalties are not the auditor’s role."
     },
     {
      "ar": "كل صغيرة تُشتت التقرير.",
      "en": "Every minor item dilutes the report."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -545,16 +545,16 @@
      "en": "Clear scope is required."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "المعيار مطلوب.",
      "en": "Criteria are required."
     },
     {
      "ar": "رد الإدارة يزيد التوازن.",
      "en": "A response adds balance."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -601,16 +601,16 @@
      "en": "Acceptance breaches duty."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإخفاء انتهاك.",
      "en": "Concealment is a breach."
     },
     {
      "ar": "الانسحاب ليس تلقائيًا.",
      "en": "Withdrawal is not automatic."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -657,16 +657,16 @@
      "en": "Hours are not scope."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأسماء تفاصيل تنفيذ.",
      "en": "Names are execution detail."
     },
     {
      "ar": "الأتعاب ليست نطاقًا.",
      "en": "Fees are not scope."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -713,16 +713,16 @@
      "en": "Risks remain."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الدقة المطلقة غير ممكنة.",
      "en": "Absolute accuracy is unattainable."
     },
     {
      "ar": "جودة الإدارة ليست موضوع الرأي.",
      "en": "Management quality is not the subject."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -769,16 +769,16 @@
      "en": "One year’s loss is not a material doubt."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "تغيير المدقق غير ذي صلة.",
      "en": "An auditor change is irrelevant."
     },
     {
      "ar": "التدفق القوي يقلل الشك.",
      "en": "Strong cash flow reduces doubt."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -825,16 +825,16 @@
      "en": "Responsibility is not split equally."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الحماية الكاملة غير ممكنة.",
      "en": "Full protection is not possible."
     },
     {
      "ar": "الطول ليس غرضًا.",
      "en": "Length is not the aim."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -881,16 +881,16 @@
      "en": "An acceptable choice is not misstatement."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التقدير المعقول مقبول.",
      "en": "A reasonable estimate is acceptable."
     },
     {
      "ar": "الإفصاح الإضافي مفيد.",
      "en": "Extra disclosure is helpful."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -937,16 +937,16 @@
      "en": "Issuance does not end responsibility."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الحذف انتهاك.",
      "en": "Deletion is a breach."
     },
     {
      "ar": "الإصلاح الصامت يخفي الأثر.",
      "en": "Silent correction hides the effect."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -993,16 +993,16 @@
      "en": "A basis strengthens it."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "القيود تزيد الشفافية.",
      "en": "Limitations add transparency."
     },
     {
      "ar": "رد الإدارة يزيد التوازن.",
      "en": "A response adds balance."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -1049,16 +1049,16 @@
      "en": "Pervasive misstatement is adverse."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الاستمرارية إشارة لا امتناع.",
      "en": "Going concern is a reference, not a disclaimer."
     },
     {
      "ar": "تغيير الإدارة غير ذي صلة.",
      "en": "A management change is irrelevant."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1105,16 +1105,16 @@
      "en": "Length is not quality."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "إخفاء الملاحظات يخالف المسؤولية.",
      "en": "Hiding findings breaches duty."
     },
     {
      "ar": "التعقيد يُبعد القارئ.",
      "en": "Complexity distances the reader."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -1161,16 +1161,16 @@
      "en": "A general judgment does not help a decision."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأسماء غير لازمة وقد تكون مسيئة.",
      "en": "Names are unnecessary and potentially unfair."
     },
     {
      "ar": "التكلفة خارج نطاق التقرير.",
      "en": "Cost is outside the report’s scope."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1217,16 +1217,16 @@
      "en": "Logical order helps."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "المعيار يوضح الأساس.",
      "en": "Criteria clarify the basis."
     },
     {
      "ar": "الإبراز يوجه الانتباه.",
      "en": "Highlighting guides attention."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,

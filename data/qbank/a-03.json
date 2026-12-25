@@ -1,412 +1,1349 @@
 {
  "topic": "a-03",
  "questions": [
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "ما الفرق بين الخطر الكامن والخطر المتبقي؟",
-         "en": "What distinguishes inherent risk from residual risk?"},
-   "o": [{"ar": "لا فرق، الاثنان بلا ضوابط", "en": "No difference, both exclude controls"},
-         {"ar": "الكامن قبل الضوابط، والمتبقي بعد تطبيق الضوابط", "en": "Inherent is before controls and residual after controls"},
-         {"ar": "الكامن مالي والمتبقي تشغيلي", "en": "Inherent is financial and residual operational"},
-         {"ar": "المتبقي يُقاس بالمال والكامن بالنسب", "en": "Residual is measured in money and inherent in ratios"}],
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "ما الفرق بين الخطر الكامن والخطر المتبقي؟",
+    "en": "What distinguishes inherent risk from residual risk?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق، الاثنان بلا ضوابط",
+     "en": "No difference, both exclude controls"
+    },
+    {
+     "ar": "الكامن قبل الضوابط، والمتبقي بعد تطبيق الضوابط",
+     "en": "Inherent is before controls and residual after controls"
+    },
+    {
+     "ar": "الكامن مالي والمتبقي تشغيلي",
+     "en": "Inherent is financial and residual operational"
+    },
+    {
+     "ar": "المتبقي يُقاس بالمال والكامن بالنسب",
+     "en": "Residual is measured in money and inherent in ratios"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الخطر الكامن هو مستوى الخطر بلا ضوابط، والمتبقي ما يبقى بعد عمل الضوابط فعليًا. الفجوة بينهما هي أثر الضوابط.",
-         "en": "Inherent risk is the level without controls, while residual is what remains after controls actually operate. The gap between them is the control effect."},
-   "x": [{"ar": "الضوابط هي الفارق الجوهري.", "en": "Controls are the whole difference."},
-         {"ar": "التقسيم ليس بحسب النوع المالي.", "en": "The split is not by financial type."},
-         {"ar": "وحدة القياس ليست معيار التقسيم.", "en": "Unit of measure is not the criterion."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "سجل المخاطر (risk register) يفيد المدقق أساسًا في:",
-         "en": "A risk register is most useful to the auditor because it:"},
-   "o": [{"ar": "إثبات أن الإدارة تعمل", "en": "Proves management is working"},
-         {"ar": "تحديد المخاطر التي تعرفها الإدارة وكيف تقيّمها وتديرها", "en": "Shows which risks management knows, how it rates them and how it responds"},
-         {"ar": "حساب الأتعاب", "en": "Calculates fees"},
-         {"ar": "استبدال إجراءات جمع الأدلة", "en": "Replaces evidence-gathering procedures"}],
+   "w": {
+    "ar": "الخطر الكامن هو مستوى الخطر بلا ضوابط، والمتبقي ما يبقى بعد عمل الضوابط فعليًا. الفجوة بينهما هي أثر الضوابط.",
+    "en": "Inherent risk is the level without controls, while residual is what remains after controls actually operate. The gap between them is the control effect."
+   },
+   "x": [
+    {
+     "ar": "الضوابط هي الفارق الجوهري.",
+     "en": "Controls are the whole difference."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التقسيم ليس بحسب النوع المالي.",
+     "en": "The split is not by financial type."
+    },
+    {
+     "ar": "وحدة القياس ليست معيار التقسيم.",
+     "en": "Unit of measure is not the criterion."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "سجل المخاطر (risk register) يفيد المدقق أساسًا في:",
+    "en": "A risk register is most useful to the auditor because it:"
+   },
+   "o": [
+    {
+     "ar": "إثبات أن الإدارة تعمل",
+     "en": "Proves management is working"
+    },
+    {
+     "ar": "تحديد المخاطر التي تعرفها الإدارة وكيف تقيّمها وتديرها",
+     "en": "Shows which risks management knows, how it rates them and how it responds"
+    },
+    {
+     "ar": "حساب الأتعاب",
+     "en": "Calculates fees"
+    },
+    {
+     "ar": "استبدال إجراءات جمع الأدلة",
+     "en": "Replaces evidence-gathering procedures"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "السجل يكشف خريطة مخاطر الإدارة وتقييمها واستجابتها، وهو نقطة بداية لتحديد ما لم يُذكر أو ما بُوِّب خطأً.",
-         "en": "The register reveals management’s risk map, ratings and responses, and is a starting point for spotting what is missing or wrongly assessed."},
-   "x": [{"ar": "وجوده لا يثبت الأداء.", "en": "Its existence does not prove performance."},
-         {"ar": "الأتعاب تُحسب من نطاق العمل.", "en": "Fees follow scope."},
-         {"ar": "لا يُغني عن الأدلة.", "en": "It does not replace evidence."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أي مما يلي يُعد مخاطرة بيئية خارجية على المنشأة؟",
-         "en": "Which is an external environmental risk for the entity?"},
-   "o": [{"ar": "ضعف فصل الواجبات في الصندوق", "en": "Weak segregation of duties in the cash office"},
-         {"ar": "تغيّر تنظيمي يفرض متطلبات إفصاح جديدة", "en": "A regulatory change imposing new disclosure requirements"},
-         {"ar": "عدم تدريب موظف جديد", "en": "A new employee not being trained"},
-         {"ar": "قدم نظام المحاسبة", "en": "An ageing accounting system"}],
+   "w": {
+    "ar": "السجل يكشف خريطة مخاطر الإدارة وتقييمها واستجابتها، وهو نقطة بداية لتحديد ما لم يُذكر أو ما بُوِّب خطأً.",
+    "en": "The register reveals management’s risk map, ratings and responses, and is a starting point for spotting what is missing or wrongly assessed."
+   },
+   "x": [
+    {
+     "ar": "وجوده لا يثبت الأداء.",
+     "en": "Its existence does not prove performance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأتعاب تُحسب من نطاق العمل.",
+     "en": "Fees follow scope."
+    },
+    {
+     "ar": "لا يُغني عن الأدلة.",
+     "en": "It does not replace evidence."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مخاطرة بيئية خارجية على المنشأة؟",
+    "en": "Which is an external environmental risk for the entity?"
+   },
+   "o": [
+    {
+     "ar": "ضعف فصل الواجبات في الصندوق",
+     "en": "Weak segregation of duties in the cash office"
+    },
+    {
+     "ar": "تغيّر تنظيمي يفرض متطلبات إفصاح جديدة",
+     "en": "A regulatory change imposing new disclosure requirements"
+    },
+    {
+     "ar": "عدم تدريب موظف جديد",
+     "en": "A new employee not being trained"
+    },
+    {
+     "ar": "قدم نظام المحاسبة",
+     "en": "An ageing accounting system"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المخاطر الخارجية تنشأ من البيئة التي تعمل فيها المنشأة: تنظيمية أو اقتصادية أو تقنية أو اجتماعية. الباقي مخاطر داخلية.",
-         "en": "External risks arise from the environment the entity operates in: regulatory, economic, technological or social. The rest are internal."},
-   "x": [{"ar": "فصل الواجبات خطر داخلي.", "en": "Segregation of duties is internal."},
-         {"ar": "التدريب خطر داخلي.", "en": "Training is internal."},
-         {"ar": "قدم النظام خطر داخلي.", "en": "System age is internal."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "الاستجابة المناسبة لخطر عالٍ واحتمال مرتفع مع تكلفة ضوابط تفوق الفائدة تكون غالبًا:",
-         "en": "The fitting response to a high-impact, high-likelihood risk where control cost exceeds benefit is usually to:"},
-   "o": [{"ar": "تجاهل الخطر", "en": "Ignore the risk"},
-         {"ar": "تجنّب النشاط أو نقل الخطر أو قبوله بقرار موثق", "en": "Avoid the activity, transfer the risk, or accept it by documented decision"},
-         {"ar": "زيادة عدد الموظفين فقط", "en": "Only add staff"},
-         {"ar": "تأجيل المراجعة", "en": "Postpone the audit"}],
+   "w": {
+    "ar": "المخاطر الخارجية تنشأ من البيئة التي تعمل فيها المنشأة: تنظيمية أو اقتصادية أو تقنية أو اجتماعية. الباقي مخاطر داخلية.",
+    "en": "External risks arise from the environment the entity operates in: regulatory, economic, technological or social. The rest are internal."
+   },
+   "x": [
+    {
+     "ar": "فصل الواجبات خطر داخلي.",
+     "en": "Segregation of duties is internal."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التدريب خطر داخلي.",
+     "en": "Training is internal."
+    },
+    {
+     "ar": "قدم النظام خطر داخلي.",
+     "en": "System age is internal."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "الاستجابة المناسبة لخطر عالٍ واحتمال مرتفع مع تكلفة ضوابط تفوق الفائدة تكون غالبًا:",
+    "en": "The fitting response to a high-impact, high-likelihood risk where control cost exceeds benefit is usually to:"
+   },
+   "o": [
+    {
+     "ar": "تجاهل الخطر",
+     "en": "Ignore the risk"
+    },
+    {
+     "ar": "تجنّب النشاط أو نقل الخطر أو قبوله بقرار موثق",
+     "en": "Avoid the activity, transfer the risk, or accept it by documented decision"
+    },
+    {
+     "ar": "زيادة عدد الموظفين فقط",
+     "en": "Only add staff"
+    },
+    {
+     "ar": "تأجيل المراجعة",
+     "en": "Postpone the audit"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الاستجابات أربع: تجنب، تخفيف، نقل، قبول. والقبول جائز إذا كان موثقًا ومصرحًا به من المستوى المناسب، لا إذا كان نتيجة إهمال.",
-         "en": "Responses are four: avoid, reduce, transfer, accept. Acceptance is legitimate when documented and authorised at the right level, not when it results from neglect."},
-   "x": [{"ar": "التجاهل ليس استجابة.", "en": "Ignoring is not a response."},
-         {"ar": "زيادة الموظفين إجراء واحد فقط.", "en": "Adding staff is only one measure."},
-         {"ar": "التأجيل يؤجل الخطر ولا يديره.", "en": "Postponement defers risk rather than managing it."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "عند تحديد مخاطر المهمة، فإن المخاطر التي تُبنى عليها خطة التدقيق هي:",
-         "en": "When identifying engagement risks, the risks the audit plan is built on are those that:"},
-   "o": [{"ar": "كل المخاطر بلا استثناء", "en": "All risks without exception"},
-         {"ar": "المخاطر التي قد تؤدي إلى تحريفات جوهرية في الموضوع محل التأكيد", "en": "Risks that could lead to material misstatement in the subject matter being assured"},
-         {"ar": "المخاطر التي ذكرها المدير فقط", "en": "Only those mentioned by the manager"},
-         {"ar": "المخاطر المالية فقط", "en": "Financial risks only"}],
+   "w": {
+    "ar": "الاستجابات أربع: تجنب، تخفيف، نقل، قبول. والقبول جائز إذا كان موثقًا ومصرحًا به من المستوى المناسب، لا إذا كان نتيجة إهمال.",
+    "en": "Responses are four: avoid, reduce, transfer, accept. Acceptance is legitimate when documented and authorised at the right level, not when it results from neglect."
+   },
+   "x": [
+    {
+     "ar": "التجاهل ليس استجابة.",
+     "en": "Ignoring is not a response."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "زيادة الموظفين إجراء واحد فقط.",
+     "en": "Adding staff is only one measure."
+    },
+    {
+     "ar": "التأجيل يؤجل الخطر ولا يديره.",
+     "en": "Postponement defers risk rather than managing it."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "عند تحديد مخاطر المهمة، فإن المخاطر التي تُبنى عليها خطة التدقيق هي:",
+    "en": "When identifying engagement risks, the risks the audit plan is built on are those that:"
+   },
+   "o": [
+    {
+     "ar": "كل المخاطر بلا استثناء",
+     "en": "All risks without exception"
+    },
+    {
+     "ar": "المخاطر التي قد تؤدي إلى تحريفات جوهرية في الموضوع محل التأكيد",
+     "en": "Risks that could lead to material misstatement in the subject matter being assured"
+    },
+    {
+     "ar": "المخاطر التي ذكرها المدير فقط",
+     "en": "Only those mentioned by the manager"
+    },
+    {
+     "ar": "المخاطر المالية فقط",
+     "en": "Financial risks only"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الخطة المبنية على المخاطر تُركّز على ما قد يُنتج تحريفًا جوهريًا في الموضوع، لا على كل خطر تشغيلي في المنشأة.",
-         "en": "A risk-based plan focuses on what could produce a material misstatement in the subject matter, not on every operational risk in the entity."},
-   "x": [{"ar": "كل المخاطر يعني بلا أولوية.", "en": "All risks means no prioritisation."},
-         {"ar": "كلام المدير مصدر واحد لا الحصر.", "en": "Management’s list is one input, not the whole."},
-         {"ar": "المخاطر غير المالية قد تكون جوهرية.", "en": "Non-financial risks can be material."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أي مما يلي يوصف بأنه خطر غش في بيئة المنشأة؟",
-         "en": "Which is a fraud risk factor in the entity’s environment?"},
-   "o": [{"ar": "إصدار تقرير متأخر أسبوعًا", "en": "A report issued a week late"},
-         {"ar": "ضغط لتحقيق أهداف ربحية مع مكافآت مرتبطة بها", "en": "Pressure to hit profit targets tied to bonuses"},
-         {"ar": "تغيير مزود البرامج", "en": "Changing a software vendor"},
-         {"ar": "زيادة عدد الاجتماعات", "en": "More meetings"}],
+   "w": {
+    "ar": "الخطة المبنية على المخاطر تُركّز على ما قد يُنتج تحريفًا جوهريًا في الموضوع، لا على كل خطر تشغيلي في المنشأة.",
+    "en": "A risk-based plan focuses on what could produce a material misstatement in the subject matter, not on every operational risk in the entity."
+   },
+   "x": [
+    {
+     "ar": "كل المخاطر يعني بلا أولوية.",
+     "en": "All risks means no prioritisation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "كلام المدير مصدر واحد لا الحصر.",
+     "en": "Management’s list is one input, not the whole."
+    },
+    {
+     "ar": "المخاطر غير المالية قد تكون جوهرية.",
+     "en": "Non-financial risks can be material."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يوصف بأنه خطر غش في بيئة المنشأة؟",
+    "en": "Which is a fraud risk factor in the entity’s environment?"
+   },
+   "o": [
+    {
+     "ar": "إصدار تقرير متأخر أسبوعًا",
+     "en": "A report issued a week late"
+    },
+    {
+     "ar": "ضغط لتحقيق أهداف ربحية مع مكافآت مرتبطة بها",
+     "en": "Pressure to hit profit targets tied to bonuses"
+    },
+    {
+     "ar": "تغيير مزود البرامج",
+     "en": "Changing a software vendor"
+    },
+    {
+     "ar": "زيادة عدد الاجتماعات",
+     "en": "More meetings"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "عناصر مثلث الغش: ضغط وحافز، وفرصة، وتبرير. ربط المكافآت بالأهداف يخلق ضغطًا وهو مؤشر خطر معروف.",
-         "en": "The fraud triangle is pressure and incentive, opportunity and rationalisation. Tying bonuses to targets creates pressure and is a recognised risk indicator."},
-   "x": [{"ar": "التأخير مسألة كفاءة.", "en": "Delay is an efficiency matter."},
-         {"ar": "تغيير المزود خطر تشغيلي عادي.", "en": "A vendor change is ordinary operational risk."},
-         {"ar": "الاجتماعات ليست مؤشر غش.", "en": "Meetings are not a fraud indicator."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "الغرض من فهم العمليات التشغيلية للمنشأة قبل التخطيط هو:",
-         "en": "The purpose of understanding the entity’s operating processes before planning is to:"},
-   "o": [{"ar": "كتابة وصف طويل في التقرير", "en": "Write a long description in the report"},
-         {"ar": "معرفة أين تُنشأ البيانات وكيف تتحول، فتحدد نقاط الخطر والضوابط", "en": "Learn where data originates and how it transforms, to locate risk points and controls"},
-         {"ar": "تقليل عدد المقابلات", "en": "Reduce the number of interviews"},
-         {"ar": "تحديد الأتعاب بدقة", "en": "Set fees precisely"}],
+   "w": {
+    "ar": "عناصر مثلث الغش: ضغط وحافز، وفرصة، وتبرير. ربط المكافآت بالأهداف يخلق ضغطًا وهو مؤشر خطر معروف.",
+    "en": "The fraud triangle is pressure and incentive, opportunity and rationalisation. Tying bonuses to targets creates pressure and is a recognised risk indicator."
+   },
+   "x": [
+    {
+     "ar": "التأخير مسألة كفاءة.",
+     "en": "Delay is an efficiency matter."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تغيير المزود خطر تشغيلي عادي.",
+     "en": "A vendor change is ordinary operational risk."
+    },
+    {
+     "ar": "الاجتماعات ليست مؤشر غش.",
+     "en": "Meetings are not a fraud indicator."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "الغرض من فهم العمليات التشغيلية للمنشأة قبل التخطيط هو:",
+    "en": "The purpose of understanding the entity’s operating processes before planning is to:"
+   },
+   "o": [
+    {
+     "ar": "كتابة وصف طويل في التقرير",
+     "en": "Write a long description in the report"
+    },
+    {
+     "ar": "معرفة أين تُنشأ البيانات وكيف تتحول، فتحدد نقاط الخطر والضوابط",
+     "en": "Learn where data originates and how it transforms, to locate risk points and controls"
+    },
+    {
+     "ar": "تقليل عدد المقابلات",
+     "en": "Reduce the number of interviews"
+    },
+    {
+     "ar": "تحديد الأتعاب بدقة",
+     "en": "Set fees precisely"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "فهم تدفق العمليات والبيانات يكشف مواضع الخطأ والغش والضوابط، ويوجّه الاختبار إلى حيث يقع الخطر فعلًا.",
-         "en": "Understanding process and data flows reveals where error, fraud and controls sit, directing testing to where the risk actually is."},
-   "x": [{"ar": "الوصف الطويل بلا تحليل بلا قيمة.", "en": "Long description without analysis adds nothing."},
-         {"ar": "تقليل المقابلات هدف ثانوي.", "en": "Fewer interviews is a side effect."},
-         {"ar": "الأتعاب تُقدّر من النطاق.", "en": "Fees follow scoping."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أي مما يلي يُعد مؤشرًا على أن تقييم المخاطر لدى الإدارة غير فعّال؟",
-         "en": "Which suggests management’s risk assessment is ineffective?"},
-   "o": [{"ar": "تحديث سجل المخاطر كل ربع", "en": "Updating the risk register quarterly"},
-         {"ar": "سجل مخاطر لم يُحدَّث منذ ثلاث سنوات مع تغيّر كبير في النشاط", "en": "A register unchanged for three years despite a major change in the business"},
-         {"ar": "وجود مسؤول مخاطر مستقل", "en": "An independent risk officer"},
-         {"ar": "مراجعة المخاطر من لجنة المخاطر", "en": "Risk review by a risk committee"}],
+   "w": {
+    "ar": "فهم تدفق العمليات والبيانات يكشف مواضع الخطأ والغش والضوابط، ويوجّه الاختبار إلى حيث يقع الخطر فعلًا.",
+    "en": "Understanding process and data flows reveals where error, fraud and controls sit, directing testing to where the risk actually is."
+   },
+   "x": [
+    {
+     "ar": "الوصف الطويل بلا تحليل بلا قيمة.",
+     "en": "Long description without analysis adds nothing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقليل المقابلات هدف ثانوي.",
+     "en": "Fewer interviews is a side effect."
+    },
+    {
+     "ar": "الأتعاب تُقدّر من النطاق.",
+     "en": "Fees follow scoping."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مؤشرًا على أن تقييم المخاطر لدى الإدارة غير فعّال؟",
+    "en": "Which suggests management’s risk assessment is ineffective?"
+   },
+   "o": [
+    {
+     "ar": "تحديث سجل المخاطر كل ربع",
+     "en": "Updating the risk register quarterly"
+    },
+    {
+     "ar": "سجل مخاطر لم يُحدَّث منذ ثلاث سنوات مع تغيّر كبير في النشاط",
+     "en": "A register unchanged for three years despite a major change in the business"
+    },
+    {
+     "ar": "وجود مسؤول مخاطر مستقل",
+     "en": "An independent risk officer"
+    },
+    {
+     "ar": "مراجعة المخاطر من لجنة المخاطر",
+     "en": "Risk review by a risk committee"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "تقييم المخاطر عملية مستمرة؛ جمود السجل مع تغيّر النشاط يعني أن المخاطر الجديدة غير مُدارة ولا معروفة.",
-         "en": "Risk assessment is continuous; a static register after the business changes means new risks are neither managed nor known."},
-   "x": [{"ar": "التحديث الدوري علامة قوة.", "en": "Regular updates are a strength."},
-         {"ar": "مسؤول المخاطر علامة قوة.", "en": "A risk officer is a strength."},
-         {"ar": "مراجعة اللجنة علامة قوة.", "en": "Committee review is a strength."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "ما المقصود بـ«شهية المخاطر»؟",
-         "en": "What is risk appetite?"},
-   "o": [{"ar": "قدرة المنشأة على تحمل الخسائر", "en": "The entity’s capacity to absorb losses"},
-         {"ar": "مستوى المخاطر الذي ترغب المنشأة في تحمله لتحقيق أهدافها", "en": "The level of risk the entity is willing to take to pursue its objectives"},
-         {"ar": "عدد المخاطر المسجلة", "en": "The number of registered risks"},
-         {"ar": "سرعة الاستجابة للحوادث", "en": "The speed of incident response"}],
+   "w": {
+    "ar": "تقييم المخاطر عملية مستمرة؛ جمود السجل مع تغيّر النشاط يعني أن المخاطر الجديدة غير مُدارة ولا معروفة.",
+    "en": "Risk assessment is continuous; a static register after the business changes means new risks are neither managed nor known."
+   },
+   "x": [
+    {
+     "ar": "التحديث الدوري علامة قوة.",
+     "en": "Regular updates are a strength."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "مسؤول المخاطر علامة قوة.",
+     "en": "A risk officer is a strength."
+    },
+    {
+     "ar": "مراجعة اللجنة علامة قوة.",
+     "en": "Committee review is a strength."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "ما المقصود بـ«شهية المخاطر»؟",
+    "en": "What is risk appetite?"
+   },
+   "o": [
+    {
+     "ar": "قدرة المنشأة على تحمل الخسائر",
+     "en": "The entity’s capacity to absorb losses"
+    },
+    {
+     "ar": "مستوى المخاطر الذي ترغب المنشأة في تحمله لتحقيق أهدافها",
+     "en": "The level of risk the entity is willing to take to pursue its objectives"
+    },
+    {
+     "ar": "عدد المخاطر المسجلة",
+     "en": "The number of registered risks"
+    },
+    {
+     "ar": "سرعة الاستجابة للحوادث",
+     "en": "The speed of incident response"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الشهية هي الرغبة المعلنة في تحمل المخاطر، وتختلف عن القدرة التي هي الطاقة الفعلية على التحمل. الفجوة بينهما مصدر خطر.",
-         "en": "Appetite is the stated willingness to take risk, distinct from capacity, which is the actual ability to absorb it. A gap between the two is a risk source."},
-   "x": [{"ar": "القدرة غير الرغبة.", "en": "Capacity is not appetite."},
-         {"ar": "العدد مقياس إداري لا مفهوم.", "en": "Count is a measure, not the concept."},
-         {"ar": "الاستجابة ممارسة لا شهية.", "en": "Response is practice, not appetite."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أي مما يلي يُعد ضابطًا على مستوى المنشأة (entity-level control)؟",
-         "en": "Which is an entity-level control?"},
-   "o": [{"ar": "مطابقة حساب المورد شهريًا", "en": "Monthly supplier statement reconciliation"},
-         {"ar": "مدونة السلوك وسياسة تضارب المصالح المعتمدة من المجلس", "en": "A board-approved code of conduct and conflict of interest policy"},
-         {"ar": "جرد المستودع ربع سنويًا", "en": "A quarterly warehouse count"},
-         {"ar": "مراجعة أمر شراء قبل الصرف", "en": "Review of a purchase order before payment"}],
+   "w": {
+    "ar": "الشهية هي الرغبة المعلنة في تحمل المخاطر، وتختلف عن القدرة التي هي الطاقة الفعلية على التحمل. الفجوة بينهما مصدر خطر.",
+    "en": "Appetite is the stated willingness to take risk, distinct from capacity, which is the actual ability to absorb it. A gap between the two is a risk source."
+   },
+   "x": [
+    {
+     "ar": "القدرة غير الرغبة.",
+     "en": "Capacity is not appetite."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العدد مقياس إداري لا مفهوم.",
+     "en": "Count is a measure, not the concept."
+    },
+    {
+     "ar": "الاستجابة ممارسة لا شهية.",
+     "en": "Response is practice, not appetite."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد ضابطًا على مستوى المنشأة (entity-level control)؟",
+    "en": "Which is an entity-level control?"
+   },
+   "o": [
+    {
+     "ar": "مطابقة حساب المورد شهريًا",
+     "en": "Monthly supplier statement reconciliation"
+    },
+    {
+     "ar": "مدونة السلوك وسياسة تضارب المصالح المعتمدة من المجلس",
+     "en": "A board-approved code of conduct and conflict of interest policy"
+    },
+    {
+     "ar": "جرد المستودع ربع سنويًا",
+     "en": "A quarterly warehouse count"
+    },
+    {
+     "ar": "مراجعة أمر شراء قبل الصرف",
+     "en": "Review of a purchase order before payment"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "ضوابط مستوى المنشأة تحكم البيئة العامة: النزاهة والسياسات والحوكمة. الباقي ضوابط معاملات أو عمليات.",
-         "en": "Entity-level controls govern the overall environment: integrity, policies and governance. The rest are transaction or process controls."},
-   "x": [{"ar": "المطابقة ضابط معاملة.", "en": "Reconciliation is a transaction control."},
-         {"ar": "الجرد ضابط عملية.", "en": "Counting is a process control."},
-         {"ar": "مراجعة أمر الشراء ضابط معاملة.", "en": "Purchase order review is a transaction control."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "عند بناء «كون التدقيق» (audit universe)، الأساس المنطقي للتقسيم هو:",
-         "en": "When building the audit universe, the logical basis for segmentation is:"},
-   "o": [{"ar": "عدد موظفي كل إدارة", "en": "Headcount per department"},
-         {"ar": "وحدات قابلة للتدقيق مرتبطة بأهداف ومخاطر المنشأة", "en": "Auditable units linked to the entity’s objectives and risks"},
-         {"ar": "ترتيب الإدارات أبجديًا", "en": "Departments in alphabetical order"},
-         {"ar": "ميزانية كل إدارة", "en": "Each department’s budget"}],
+   "w": {
+    "ar": "ضوابط مستوى المنشأة تحكم البيئة العامة: النزاهة والسياسات والحوكمة. الباقي ضوابط معاملات أو عمليات.",
+    "en": "Entity-level controls govern the overall environment: integrity, policies and governance. The rest are transaction or process controls."
+   },
+   "x": [
+    {
+     "ar": "المطابقة ضابط معاملة.",
+     "en": "Reconciliation is a transaction control."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الجرد ضابط عملية.",
+     "en": "Counting is a process control."
+    },
+    {
+     "ar": "مراجعة أمر الشراء ضابط معاملة.",
+     "en": "Purchase order review is a transaction control."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "عند بناء «كون التدقيق» (audit universe)، الأساس المنطقي للتقسيم هو:",
+    "en": "When building the audit universe, the logical basis for segmentation is:"
+   },
+   "o": [
+    {
+     "ar": "عدد موظفي كل إدارة",
+     "en": "Headcount per department"
+    },
+    {
+     "ar": "وحدات قابلة للتدقيق مرتبطة بأهداف ومخاطر المنشأة",
+     "en": "Auditable units linked to the entity’s objectives and risks"
+    },
+    {
+     "ar": "ترتيب الإدارات أبجديًا",
+     "en": "Departments in alphabetical order"
+    },
+    {
+     "ar": "ميزانية كل إدارة",
+     "en": "Each department’s budget"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "كون التدقيق يُقسّم المنشأة إلى وحدات قابلة للتدقيق ومتصلة بأهداف ومخاطر، ليمكن ترتيب الأولويات بمخاطرها.",
-         "en": "The audit universe divides the entity into auditable units tied to objectives and risks, so priorities can follow risk."},
-   "x": [{"ar": "العدد لا يعكس الخطر.", "en": "Headcount does not reflect risk."},
-         {"ar": "الترتيب الأبجدي بلا معنى مخاطري.", "en": "Alphabetical order carries no risk meaning."},
-         {"ar": "الميزانية مؤشر واحد فقط.", "en": "Budget is only one indicator."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أي مما يلي يزيد خطر التحريف في تقدير محاسبي جوهري؟",
-         "en": "Which increases the risk of misstatement in a significant accounting estimate?"},
-   "o": [{"ar": "وجود بيانات سوق قابلة للملاحظة", "en": "Observable market data exists"},
-         {"ar": "الاعتماد على افتراضات إدارية غير موثقة بلا اختبار مستقل", "en": "Reliance on undocumented management assumptions with no independent challenge"},
-         {"ar": "استخدام خبير تقييم مستقل", "en": "An independent valuation expert is used"},
-         {"ar": "مراجعة التقدير من لجنة المراجعة", "en": "The audit committee reviews the estimate"}],
+   "w": {
+    "ar": "كون التدقيق يُقسّم المنشأة إلى وحدات قابلة للتدقيق ومتصلة بأهداف ومخاطر، ليمكن ترتيب الأولويات بمخاطرها.",
+    "en": "The audit universe divides the entity into auditable units tied to objectives and risks, so priorities can follow risk."
+   },
+   "x": [
+    {
+     "ar": "العدد لا يعكس الخطر.",
+     "en": "Headcount does not reflect risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الترتيب الأبجدي بلا معنى مخاطري.",
+     "en": "Alphabetical order carries no risk meaning."
+    },
+    {
+     "ar": "الميزانية مؤشر واحد فقط.",
+     "en": "Budget is only one indicator."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يزيد خطر التحريف في تقدير محاسبي جوهري؟",
+    "en": "Which increases the risk of misstatement in a significant accounting estimate?"
+   },
+   "o": [
+    {
+     "ar": "وجود بيانات سوق قابلة للملاحظة",
+     "en": "Observable market data exists"
+    },
+    {
+     "ar": "الاعتماد على افتراضات إدارية غير موثقة بلا اختبار مستقل",
+     "en": "Reliance on undocumented management assumptions with no independent challenge"
+    },
+    {
+     "ar": "استخدام خبير تقييم مستقل",
+     "en": "An independent valuation expert is used"
+    },
+    {
+     "ar": "مراجعة التقدير من لجنة المراجعة",
+     "en": "The audit committee reviews the estimate"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التقديرات خطرها في الافتراضات. غياب التوثيق والتحدي المستقل يعني أن الرقم بلا سند قابل للاختبار.",
-         "en": "Estimates carry their risk in the assumptions. Undocumented and unchallenged assumptions leave the figure without testable support."},
-   "x": [{"ar": "البيانات القابلة للملاحظة تقلل الخطر.", "en": "Observable data reduces risk."},
-         {"ar": "الخبير المستقل يقلل الخطر.", "en": "An independent expert reduces risk."},
-         {"ar": "مراجعة اللجنة تقلل الخطر.", "en": "Committee review reduces risk."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "في نموذج الخطوط الثلاثة، الخط الثالث مسؤول عن:",
-         "en": "In the three lines model, the third line is responsible for:"},
-   "o": [{"ar": "إدارة المخاطر اليومية", "en": "Day-to-day risk management"},
-         {"ar": "التأكيد المستقل والموضوعي للحوكمة والمخاطر والرقابة", "en": "Independent objective assurance over governance, risk and control"},
-         {"ar": "تحديد الاستراتيجية", "en": "Setting strategy"},
-         {"ar": "تنفيذ الضوابط التشغيلية", "en": "Operating controls"}],
+   "w": {
+    "ar": "التقديرات خطرها في الافتراضات. غياب التوثيق والتحدي المستقل يعني أن الرقم بلا سند قابل للاختبار.",
+    "en": "Estimates carry their risk in the assumptions. Undocumented and unchallenged assumptions leave the figure without testable support."
+   },
+   "x": [
+    {
+     "ar": "البيانات القابلة للملاحظة تقلل الخطر.",
+     "en": "Observable data reduces risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخبير المستقل يقلل الخطر.",
+     "en": "An independent expert reduces risk."
+    },
+    {
+     "ar": "مراجعة اللجنة تقلل الخطر.",
+     "en": "Committee review reduces risk."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "في نموذج الخطوط الثلاثة، الخط الثالث مسؤول عن:",
+    "en": "In the three lines model, the third line is responsible for:"
+   },
+   "o": [
+    {
+     "ar": "إدارة المخاطر اليومية",
+     "en": "Day-to-day risk management"
+    },
+    {
+     "ar": "التأكيد المستقل والموضوعي للحوكمة والمخاطر والرقابة",
+     "en": "Independent objective assurance over governance, risk and control"
+    },
+    {
+     "ar": "تحديد الاستراتيجية",
+     "en": "Setting strategy"
+    },
+    {
+     "ar": "تنفيذ الضوابط التشغيلية",
+     "en": "Operating controls"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الخط الأول التشغيل، والثاني إدارة المخاطر والامتثال، والثالث التدقيق الداخلي بالتأكيد المستقل. الاستراتيجية مسؤولية المجلس والإدارة.",
-         "en": "The first line operates, the second manages risk and compliance, and the third provides independent assurance. Strategy belongs to the board and management."},
-   "x": [{"ar": "المخاطر اليومية خط أول أو ثانٍ.", "en": "Day-to-day risk sits in the first or second line."},
-         {"ar": "الاستراتيجية ليست من الخط الثالث.", "en": "Strategy is not the third line’s role."},
-         {"ar": "تشغيل الضوابط خط أول.", "en": "Operating controls is the first line."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أي مما يلي يُعد مصدرًا جيدًا لتحديد المخاطر الناشئة؟",
-         "en": "Which is a good source for identifying emerging risks?"},
-   "o": [{"ar": "تقارير السنوات السابقة فقط", "en": "Prior years’ reports only"},
-         {"ar": "مقابلات مع الإدارة التنفيذية ومتابعة التغيّرات التنظيمية والتقنية في القطاع", "en": "Interviews with executive management and tracking regulatory and technology change in the sector"},
-         {"ar": "سجل المخاطر فقط", "en": "The risk register only"},
-         {"ar": "ملفات التدقيق القديمة", "en": "Old audit files"}],
+   "w": {
+    "ar": "الخط الأول التشغيل، والثاني إدارة المخاطر والامتثال، والثالث التدقيق الداخلي بالتأكيد المستقل. الاستراتيجية مسؤولية المجلس والإدارة.",
+    "en": "The first line operates, the second manages risk and compliance, and the third provides independent assurance. Strategy belongs to the board and management."
+   },
+   "x": [
+    {
+     "ar": "المخاطر اليومية خط أول أو ثانٍ.",
+     "en": "Day-to-day risk sits in the first or second line."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستراتيجية ليست من الخط الثالث.",
+     "en": "Strategy is not the third line’s role."
+    },
+    {
+     "ar": "تشغيل الضوابط خط أول.",
+     "en": "Operating controls is the first line."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد مصدرًا جيدًا لتحديد المخاطر الناشئة؟",
+    "en": "Which is a good source for identifying emerging risks?"
+   },
+   "o": [
+    {
+     "ar": "تقارير السنوات السابقة فقط",
+     "en": "Prior years’ reports only"
+    },
+    {
+     "ar": "مقابلات مع الإدارة التنفيذية ومتابعة التغيّرات التنظيمية والتقنية في القطاع",
+     "en": "Interviews with executive management and tracking regulatory and technology change in the sector"
+    },
+    {
+     "ar": "سجل المخاطر فقط",
+     "en": "The risk register only"
+    },
+    {
+     "ar": "ملفات التدقيق القديمة",
+     "en": "Old audit files"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المخاطر الناشئة لا تظهر في السجلات القديمة؛ تُكتشف بالمقابلات ومتابعة البيئة الخارجية والقطاع.",
-         "en": "Emerging risks are not in old records; they surface through interviews and tracking the external environment and sector."},
-   "x": [{"ar": "التقارير السابقة تصف الماضي.", "en": "Prior reports describe the past."},
-         {"ar": "السجل يعكس ما عُرف سابقًا.", "en": "The register reflects what was already known."},
-         {"ar": "الملفات القديمة ليست مصدرًا للتغيّر.", "en": "Old files are not a source of change."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أي مما يلي يوصف بأنه خطر متأصل مرتفع في تقدير الإيراد؟",
-         "en": "Which describes a high inherent risk in revenue recognition?"},
-   "o": [{"ar": "عقود بسيطة بشروط دفع فورية", "en": "Simple contracts with immediate payment terms"},
-         {"ar": "عقود متعددة العناصر بشروط قبول وتعديلات متكررة", "en": "Multi-element contracts with acceptance terms and frequent amendments"},
-         {"ar": "عميل واحد يدفع مقدمًا", "en": "A single customer paying in advance"},
-         {"ar": "مبيعات نقدية في متجر", "en": "Cash sales in a shop"}],
+   "w": {
+    "ar": "المخاطر الناشئة لا تظهر في السجلات القديمة؛ تُكتشف بالمقابلات ومتابعة البيئة الخارجية والقطاع.",
+    "en": "Emerging risks are not in old records; they surface through interviews and tracking the external environment and sector."
+   },
+   "x": [
+    {
+     "ar": "التقارير السابقة تصف الماضي.",
+     "en": "Prior reports describe the past."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السجل يعكس ما عُرف سابقًا.",
+     "en": "The register reflects what was already known."
+    },
+    {
+     "ar": "الملفات القديمة ليست مصدرًا للتغيّر.",
+     "en": "Old files are not a source of change."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يوصف بأنه خطر متأصل مرتفع في تقدير الإيراد؟",
+    "en": "Which describes a high inherent risk in revenue recognition?"
+   },
+   "o": [
+    {
+     "ar": "عقود بسيطة بشروط دفع فورية",
+     "en": "Simple contracts with immediate payment terms"
+    },
+    {
+     "ar": "عقود متعددة العناصر بشروط قبول وتعديلات متكررة",
+     "en": "Multi-element contracts with acceptance terms and frequent amendments"
+    },
+    {
+     "ar": "عميل واحد يدفع مقدمًا",
+     "en": "A single customer paying in advance"
+    },
+    {
+     "ar": "مبيعات نقدية في متجر",
+     "en": "Cash sales in a shop"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "تعقيد الشروط والالتزامات المتعددة والتعديلات يرفع الحكم المطلوب ويزيد احتمال الخطأ أو التوقيت الخاطئ للإيراد.",
-         "en": "Complex terms, multiple obligations and amendments raise the judgement required and the chance of error or wrong timing."},
-   "x": [{"ar": "الشروط البسيطة تقلل الخطر.", "en": "Simple terms reduce risk."},
-         {"ar": "الدفع المقدم ليس بذاته خطرًا مرتفعًا.", "en": "An advance payment is not high risk in itself."},
-         {"ar": "المبيعات النقدية أبسط في القياس.", "en": "Cash sales are simpler to measure."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "الغرض من تحديد «مخاطر المهمة» قبل الكتابة عن الضوابط هو:",
-         "en": "The purpose of identifying engagement risks before commenting on controls is to:"},
-   "o": [{"ar": "تأخير العمل", "en": "Delay the work"},
-         {"ar": "تحديد ما يستحق الاختبار، لأن ليس كل ضابط مهمًا لكل خطر", "en": "Decide what deserves testing, since not every control matters for every risk"},
-         {"ar": "إثبات كفاءة الفريق", "en": "Demonstrate team competence"},
-         {"ar": "إرضاء الإدارة", "en": "Satisfy management"}],
+   "w": {
+    "ar": "تعقيد الشروط والالتزامات المتعددة والتعديلات يرفع الحكم المطلوب ويزيد احتمال الخطأ أو التوقيت الخاطئ للإيراد.",
+    "en": "Complex terms, multiple obligations and amendments raise the judgement required and the chance of error or wrong timing."
+   },
+   "x": [
+    {
+     "ar": "الشروط البسيطة تقلل الخطر.",
+     "en": "Simple terms reduce risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدفع المقدم ليس بذاته خطرًا مرتفعًا.",
+     "en": "An advance payment is not high risk in itself."
+    },
+    {
+     "ar": "المبيعات النقدية أبسط في القياس.",
+     "en": "Cash sales are simpler to measure."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "الغرض من تحديد «مخاطر المهمة» قبل الكتابة عن الضوابط هو:",
+    "en": "The purpose of identifying engagement risks before commenting on controls is to:"
+   },
+   "o": [
+    {
+     "ar": "تأخير العمل",
+     "en": "Delay the work"
+    },
+    {
+     "ar": "تحديد ما يستحق الاختبار، لأن ليس كل ضابط مهمًا لكل خطر",
+     "en": "Decide what deserves testing, since not every control matters for every risk"
+    },
+    {
+     "ar": "إثبات كفاءة الفريق",
+     "en": "Demonstrate team competence"
+    },
+    {
+     "ar": "إرضاء الإدارة",
+     "en": "Satisfy management"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "تحديد الخطر أولًا يوجّه اختيار الضوابط ذات الصلة، ويمنع اختبار ضوابط لا تؤثر في الموضوع محل التأكيد.",
-         "en": "Identifying risk first directs the selection of relevant controls and avoids testing controls that do not affect the subject matter."},
-   "x": [{"ar": "التأخير ليس هدفًا.", "en": "Delay is not an objective."},
-         {"ar": "الكفاءة تُثبت بالعمل لا بالترتيب.", "en": "Competence shows in the work, not the sequence."},
-         {"ar": "الإدارة ليست معيارًا مهنيًا.", "en": "Management is not the criterion."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أي مما يلي يمثل «خطرًا ناشئًا» يستحق إدراجه في خطة التدقيق؟",
-         "en": "Which represents an emerging risk worth including in the audit plan?"},
-   "o": [{"ar": "تأخير صيانة دورية معروفة", "en": "A known maintenance delay"},
-         {"ar": "استخدام الذكاء الاصطناعي في قرارات الائتمان بلا حوكمة معلنة", "en": "Use of AI in credit decisions with no stated governance"},
-         {"ar": "زيادة الإيجار السنوي", "en": "A rent increase"},
-         {"ar": "تغيير مقر الشركة", "en": "A change of head office"}],
+   "w": {
+    "ar": "تحديد الخطر أولًا يوجّه اختيار الضوابط ذات الصلة، ويمنع اختبار ضوابط لا تؤثر في الموضوع محل التأكيد.",
+    "en": "Identifying risk first directs the selection of relevant controls and avoids testing controls that do not affect the subject matter."
+   },
+   "x": [
+    {
+     "ar": "التأخير ليس هدفًا.",
+     "en": "Delay is not an objective."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الكفاءة تُثبت بالعمل لا بالترتيب.",
+     "en": "Competence shows in the work, not the sequence."
+    },
+    {
+     "ar": "الإدارة ليست معيارًا مهنيًا.",
+     "en": "Management is not the criterion."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يمثل «خطرًا ناشئًا» يستحق إدراجه في خطة التدقيق؟",
+    "en": "Which represents an emerging risk worth including in the audit plan?"
+   },
+   "o": [
+    {
+     "ar": "تأخير صيانة دورية معروفة",
+     "en": "A known maintenance delay"
+    },
+    {
+     "ar": "استخدام الذكاء الاصطناعي في قرارات الائتمان بلا حوكمة معلنة",
+     "en": "Use of AI in credit decisions with no stated governance"
+    },
+    {
+     "ar": "زيادة الإيجار السنوي",
+     "en": "A rent increase"
+    },
+    {
+     "ar": "تغيير مقر الشركة",
+     "en": "A change of head office"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الخطر الناشئ ينشأ من تغيّر تقني أو تنظيمي جديد بلا ضوابط مصممة بعد، وهو مجال خطر مرتفع في التدقيق.",
-         "en": "An emerging risk arises from new technology or regulation without designed controls yet, a high-risk area for audit."},
-   "x": [{"ar": "تأخير الصيانة خطر معروف لا ناشئ.", "en": "Maintenance delay is known, not emerging."},
-         {"ar": "زيادة الإيجار أثر مالي معروف.", "en": "A rent increase is a known financial effect."},
-         {"ar": "تغيير المقر مسألة إدارية.", "en": "A move is administrative."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "عندما تختلف مخاطر المدقق عن مخاطر الإدارة، التصرف الصحيح:",
-         "en": "Where the auditor’s risk view differs from management’s, the correct action is to:"},
-   "o": [{"ar": "قبول تقييم الإدارة دائمًا", "en": "Always accept management’s assessment"},
-         {"ar": "توسيع الإجراءات في مجال الخطر المختلف وتوثيق الأساس وإبلاغ الإدارة", "en": "Extend procedures in the area of disagreement, document the basis and inform management"},
-         {"ar": "تجاهل الخطر المختلف", "en": "Ignore the differing risk"},
-         {"ar": "إلغاء المهمة", "en": "Cancel the engagement"}],
+   "w": {
+    "ar": "الخطر الناشئ ينشأ من تغيّر تقني أو تنظيمي جديد بلا ضوابط مصممة بعد، وهو مجال خطر مرتفع في التدقيق.",
+    "en": "An emerging risk arises from new technology or regulation without designed controls yet, a high-risk area for audit."
+   },
+   "x": [
+    {
+     "ar": "تأخير الصيانة خطر معروف لا ناشئ.",
+     "en": "Maintenance delay is known, not emerging."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "زيادة الإيجار أثر مالي معروف.",
+     "en": "A rent increase is a known financial effect."
+    },
+    {
+     "ar": "تغيير المقر مسألة إدارية.",
+     "en": "A move is administrative."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "عندما تختلف مخاطر المدقق عن مخاطر الإدارة، التصرف الصحيح:",
+    "en": "Where the auditor’s risk view differs from management’s, the correct action is to:"
+   },
+   "o": [
+    {
+     "ar": "قبول تقييم الإدارة دائمًا",
+     "en": "Always accept management’s assessment"
+    },
+    {
+     "ar": "توسيع الإجراءات في مجال الخطر المختلف وتوثيق الأساس وإبلاغ الإدارة",
+     "en": "Extend procedures in the area of disagreement, document the basis and inform management"
+    },
+    {
+     "ar": "تجاهل الخطر المختلف",
+     "en": "Ignore the differing risk"
+    },
+    {
+     "ar": "إلغاء المهمة",
+     "en": "Cancel the engagement"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "اختلاف التقييم لا يُحسم بالتبعية، بل بإجراءات إضافية موثقة وإبلاغ الإدارة ولجنة المراجعة عند الجوهرية.",
-         "en": "A difference in assessment is settled by documented additional procedures and communication with management and the audit committee where material, not by deference."},
-   "x": [{"ar": "القبول يلغي دور التأكيد.", "en": "Acceptance removes the assurance role."},
-         {"ar": "التجاهل يترك خطرًا غير مُدار.", "en": "Ignoring leaves risk unmanaged."},
-         {"ar": "الإلغاء مبالغة قبل الإجراءات.", "en": "Cancellation is excessive before procedures."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أي مما يلي يقلل خطر التحريف بدرجة أكبر؟",
-         "en": "Which reduces the risk of misstatement most?"},
-   "o": [{"ar": "وجود سياسة مكتوبة بلا تنفيذ", "en": "A written policy with no execution"},
-         {"ar": "ضابط مؤتمت مع اختبار دوري ومراقبة استثناءات", "en": "An automated control with periodic testing and exception monitoring"},
-         {"ar": "توقيع المدير على كل معاملة بلا مراجعة", "en": "Manager sign-off on every transaction without review"},
-         {"ar": "زيادة عدد المستويات الإدارية", "en": "More management layers"}],
+   "w": {
+    "ar": "اختلاف التقييم لا يُحسم بالتبعية، بل بإجراءات إضافية موثقة وإبلاغ الإدارة ولجنة المراجعة عند الجوهرية.",
+    "en": "A difference in assessment is settled by documented additional procedures and communication with management and the audit committee where material, not by deference."
+   },
+   "x": [
+    {
+     "ar": "القبول يلغي دور التأكيد.",
+     "en": "Acceptance removes the assurance role."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التجاهل يترك خطرًا غير مُدار.",
+     "en": "Ignoring leaves risk unmanaged."
+    },
+    {
+     "ar": "الإلغاء مبالغة قبل الإجراءات.",
+     "en": "Cancellation is excessive before procedures."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يقلل خطر التحريف بدرجة أكبر؟",
+    "en": "Which reduces the risk of misstatement most?"
+   },
+   "o": [
+    {
+     "ar": "وجود سياسة مكتوبة بلا تنفيذ",
+     "en": "A written policy with no execution"
+    },
+    {
+     "ar": "ضابط مؤتمت مع اختبار دوري ومراقبة استثناءات",
+     "en": "An automated control with periodic testing and exception monitoring"
+    },
+    {
+     "ar": "توقيع المدير على كل معاملة بلا مراجعة",
+     "en": "Manager sign-off on every transaction without review"
+    },
+    {
+     "ar": "زيادة عدد المستويات الإدارية",
+     "en": "More management layers"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الضابط المؤتمت مع اختبار ومراقبة استثناءات يعمل بانتظام ويُثبت عمله، بخلاف التوقيع الشكلي أو السياسة غير المنفذة.",
-         "en": "An automated control with testing and exception monitoring operates consistently and can be evidenced, unlike a formal signature or an unexecuted policy."},
-   "x": [{"ar": "السياسة بلا تنفيذ لا تخفض الخطر.", "en": "A policy without execution does not reduce risk."},
-         {"ar": "التوقيع بلا مراجعة إجراء شكلي.", "en": "Sign-off without review is formal."},
-         {"ar": "المستويات الإدارية قد تزيد البطء لا الرقابة.", "en": "Extra layers can add delay rather than control."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أفضل تسلسل لبناء خطة تدقيق مبنية على المخاطر هو:",
-         "en": "The best sequence for building a risk-based audit plan is:"},
-   "o": [{"ar": "تحديد الإجراءات ثم المخاطر ثم الأهداف", "en": "Procedures, then risks, then objectives"},
-         {"ar": "الأهداف ثم المخاطر ثم الضوابط ثم الإجراءات", "en": "Objectives, then risks, then controls, then procedures"},
-         {"ar": "الضوابط ثم الأهداف ثم المخاطر", "en": "Controls, then objectives, then risks"},
-         {"ar": "الميزانية ثم الأهداف ثم المخاطر", "en": "Budget, then objectives, then risks"}],
+   "w": {
+    "ar": "الضابط المؤتمت مع اختبار ومراقبة استثناءات يعمل بانتظام ويُثبت عمله، بخلاف التوقيع الشكلي أو السياسة غير المنفذة.",
+    "en": "An automated control with testing and exception monitoring operates consistently and can be evidenced, unlike a formal signature or an unexecuted policy."
+   },
+   "x": [
+    {
+     "ar": "السياسة بلا تنفيذ لا تخفض الخطر.",
+     "en": "A policy without execution does not reduce risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوقيع بلا مراجعة إجراء شكلي.",
+     "en": "Sign-off without review is formal."
+    },
+    {
+     "ar": "المستويات الإدارية قد تزيد البطء لا الرقابة.",
+     "en": "Extra layers can add delay rather than control."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أفضل تسلسل لبناء خطة تدقيق مبنية على المخاطر هو:",
+    "en": "The best sequence for building a risk-based audit plan is:"
+   },
+   "o": [
+    {
+     "ar": "تحديد الإجراءات ثم المخاطر ثم الأهداف",
+     "en": "Procedures, then risks, then objectives"
+    },
+    {
+     "ar": "الأهداف ثم المخاطر ثم الضوابط ثم الإجراءات",
+     "en": "Objectives, then risks, then controls, then procedures"
+    },
+    {
+     "ar": "الضوابط ثم الأهداف ثم المخاطر",
+     "en": "Controls, then objectives, then risks"
+    },
+    {
+     "ar": "الميزانية ثم الأهداف ثم المخاطر",
+     "en": "Budget, then objectives, then risks"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الأهداف تحدد ما يهم، والمخاطر تحدد ما قد يمنع تحقيقها، والضوابط تحدد ما يُختبر، ثم تُصمم الإجراءات.",
-         "en": "Objectives define what matters, risks define what could prevent them, controls define what to test, and procedures follow."},
-   "x": [{"ar": "الإجراءات آخر خطوة لا أولها.", "en": "Procedures come last, not first."},
-         {"ar": "الضوابط تأتي بعد المخاطر.", "en": "Controls follow risks."},
-         {"ar": "الميزانية ليست منطلقًا مهنيًا.", "en": "Budget is not the professional starting point."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أي مما يلي يعد مؤشرًا على مخاطر الغش في التقارير المالية؟",
-         "en": "Which indicates fraud risk in financial reporting?"},
-   "o": [{"ar": "نمو المبيعات مع نمو النقد من العمليات", "en": "Sales growth alongside growth in operating cash"},
-         {"ar": "نمو الإيراد مع تراجع النقد من العمليات وزيادة المدينين", "en": "Revenue growth with falling operating cash and rising receivables"},
-         {"ar": "ثبات الهوامش مع ثبات المبيعات", "en": "Stable margins with stable sales"},
-         {"ar": "انخفاض المخزون مع ارتفاع المبيعات", "en": "Falling inventory with rising sales"}],
+   "w": {
+    "ar": "الأهداف تحدد ما يهم، والمخاطر تحدد ما قد يمنع تحقيقها، والضوابط تحدد ما يُختبر، ثم تُصمم الإجراءات.",
+    "en": "Objectives define what matters, risks define what could prevent them, controls define what to test, and procedures follow."
+   },
+   "x": [
+    {
+     "ar": "الإجراءات آخر خطوة لا أولها.",
+     "en": "Procedures come last, not first."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضوابط تأتي بعد المخاطر.",
+     "en": "Controls follow risks."
+    },
+    {
+     "ar": "الميزانية ليست منطلقًا مهنيًا.",
+     "en": "Budget is not the professional starting point."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يعد مؤشرًا على مخاطر الغش في التقارير المالية؟",
+    "en": "Which indicates fraud risk in financial reporting?"
+   },
+   "o": [
+    {
+     "ar": "نمو المبيعات مع نمو النقد من العمليات",
+     "en": "Sales growth alongside growth in operating cash"
+    },
+    {
+     "ar": "نمو الإيراد مع تراجع النقد من العمليات وزيادة المدينين",
+     "en": "Revenue growth with falling operating cash and rising receivables"
+    },
+    {
+     "ar": "ثبات الهوامش مع ثبات المبيعات",
+     "en": "Stable margins with stable sales"
+    },
+    {
+     "ar": "انخفاض المخزون مع ارتفاع المبيعات",
+     "en": "Falling inventory with rising sales"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الفجوة بين الإيراد المحاسبي والنقد مع تضخم المدينين نمط معروف للاعتراف المبكر أو الوهمي بالإيراد.",
-         "en": "A gap between accounting revenue and cash with inflating receivables is a known pattern for early or fictitious revenue."},
-   "x": [{"ar": "النمو المتوازن مؤشر سليم.", "en": "Balanced growth is healthy."},
-         {"ar": "الثبات لا يثير شكًا.", "en": "Stability raises no concern."},
-         {"ar": "انخفاض المخزون مع نمو المبيعات منطقي.", "en": "Lower inventory with higher sales is logical."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "الغرض من تحديد «المخاطر الكبيرة» (significant risks) في المهمة هو:",
-         "en": "The purpose of identifying significant risks in an engagement is to:"},
-   "o": [{"ar": "تقليل حجم التقرير", "en": "Reduce report length"},
-         {"ar": "تخصيص إجراءات وموارد وإشراف أكبر للمناطق الأعلى خطرًا", "en": "Direct more procedures, resources and supervision to the highest-risk areas"},
-         {"ar": "إثبات وجود خطر واحد فقط", "en": "Show there is only one risk"},
-         {"ar": "استبعاد المخاطر الأخرى", "en": "Exclude other risks"}],
+   "w": {
+    "ar": "الفجوة بين الإيراد المحاسبي والنقد مع تضخم المدينين نمط معروف للاعتراف المبكر أو الوهمي بالإيراد.",
+    "en": "A gap between accounting revenue and cash with inflating receivables is a known pattern for early or fictitious revenue."
+   },
+   "x": [
+    {
+     "ar": "النمو المتوازن مؤشر سليم.",
+     "en": "Balanced growth is healthy."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الثبات لا يثير شكًا.",
+     "en": "Stability raises no concern."
+    },
+    {
+     "ar": "انخفاض المخزون مع نمو المبيعات منطقي.",
+     "en": "Lower inventory with higher sales is logical."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "الغرض من تحديد «المخاطر الكبيرة» (significant risks) في المهمة هو:",
+    "en": "The purpose of identifying significant risks in an engagement is to:"
+   },
+   "o": [
+    {
+     "ar": "تقليل حجم التقرير",
+     "en": "Reduce report length"
+    },
+    {
+     "ar": "تخصيص إجراءات وموارد وإشراف أكبر للمناطق الأعلى خطرًا",
+     "en": "Direct more procedures, resources and supervision to the highest-risk areas"
+    },
+    {
+     "ar": "إثبات وجود خطر واحد فقط",
+     "en": "Show there is only one risk"
+    },
+    {
+     "ar": "استبعاد المخاطر الأخرى",
+     "en": "Exclude other risks"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "تصنيف الخطر الكبير يوجّه تركيز الجهد والإشراف، ولا يعني إهمال المخاطر الأقل.",
-         "en": "Classifying a significant risk concentrates effort and supervision; it does not mean ignoring lesser risks."},
-   "x": [{"ar": "طول التقرير ليس هدفًا.", "en": "Report length is not the aim."},
-         {"ar": "التصنيف قد يشمل أكثر من خطر.", "en": "There may be several significant risks."},
-         {"ar": "الباقي يبقى مُدارًا.", "en": "The rest remains managed."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "أي مما يلي يُعد دليلًا على أن بيئة الرقابة قوية؟",
-         "en": "Which is evidence that the control environment is strong?"},
-   "o": [{"ar": "وجود إجراءات مكتوبة فقط", "en": "Written procedures exist"},
-         {"ar": "سلوك الإدارة العلني في الالتزام بالسياسات ومحاسبة المخالفين", "en": "Management visibly complies with policies and holds violators accountable"},
-         {"ar": "كثرة التقارير الشهرية", "en": "Many monthly reports"},
-         {"ar": "تغيير المدير المالي كل سنة", "en": "Changing the finance director every year"}],
+   "w": {
+    "ar": "تصنيف الخطر الكبير يوجّه تركيز الجهد والإشراف، ولا يعني إهمال المخاطر الأقل.",
+    "en": "Classifying a significant risk concentrates effort and supervision; it does not mean ignoring lesser risks."
+   },
+   "x": [
+    {
+     "ar": "طول التقرير ليس هدفًا.",
+     "en": "Report length is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التصنيف قد يشمل أكثر من خطر.",
+     "en": "There may be several significant risks."
+    },
+    {
+     "ar": "الباقي يبقى مُدارًا.",
+     "en": "The rest remains managed."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد دليلًا على أن بيئة الرقابة قوية؟",
+    "en": "Which is evidence that the control environment is strong?"
+   },
+   "o": [
+    {
+     "ar": "وجود إجراءات مكتوبة فقط",
+     "en": "Written procedures exist"
+    },
+    {
+     "ar": "سلوك الإدارة العلني في الالتزام بالسياسات ومحاسبة المخالفين",
+     "en": "Management visibly complies with policies and holds violators accountable"
+    },
+    {
+     "ar": "كثرة التقارير الشهرية",
+     "en": "Many monthly reports"
+    },
+    {
+     "ar": "تغيير المدير المالي كل سنة",
+     "en": "Changing the finance director every year"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "بيئة الرقابة تُقاس بالسلوك الفعلي والنبرة من القمة، لا بوجود الوثائق. الإدارة التي تحاسب المخالفين تُثبت أن السياسة تعمل.",
-         "en": "The control environment is measured by actual behaviour and tone at the top, not documents. Holding violators accountable proves the policy operates."},
-   "x": [{"ar": "الوثائق وحدها لا تثبت السلوك.", "en": "Documents alone do not prove behaviour."},
-         {"ar": "كثرة التقارير ليست مؤشرًا.", "en": "Report volume is not an indicator."},
-         {"ar": "تغيير متكرر للمالي مؤشر ضعف.", "en": "Frequent finance turnover is a weakness signal."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 1, "s": "a-03",
-   "d": {"ar": "فهم المنشأة وبيئتها وتقييم المخاطر", "en": "Understanding the entity, its environment and assessing risk"},
-   "q": {"ar": "عند استخدام تقرير خبير خارجي في تقييم مخاطر، يجب على المدقق:",
-         "en": "When using an external expert’s report in risk assessment, the auditor must:"},
-   "o": [{"ar": "قبول الاستنتاج بلا فحص", "en": "Accept the conclusion without examination"},
-         {"ar": "تقييم كفاءة الخبير وموضوعيته وملاءمة العمل للمهمة", "en": "Assess the expert’s competence, objectivity and the work’s relevance to the engagement"},
-         {"ar": "إعادة العمل بالكامل", "en": "Redo the work entirely"},
-         {"ar": "ذكر اسم الخبير في التقرير فقط", "en": "Just name the expert in the report"}],
+   "w": {
+    "ar": "بيئة الرقابة تُقاس بالسلوك الفعلي والنبرة من القمة، لا بوجود الوثائق. الإدارة التي تحاسب المخالفين تُثبت أن السياسة تعمل.",
+    "en": "The control environment is measured by actual behaviour and tone at the top, not documents. Holding violators accountable proves the policy operates."
+   },
+   "x": [
+    {
+     "ar": "الوثائق وحدها لا تثبت السلوك.",
+     "en": "Documents alone do not prove behaviour."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "كثرة التقارير ليست مؤشرًا.",
+     "en": "Report volume is not an indicator."
+    },
+    {
+     "ar": "تغيير متكرر للمالي مؤشر ضعف.",
+     "en": "Frequent finance turnover is a weakness signal."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-03",
+   "d": {
+    "ar": "فهم المنشأة وبيئتها وتقييم المخاطر",
+    "en": "Understanding the entity, its environment and assessing risk"
+   },
+   "q": {
+    "ar": "عند استخدام تقرير خبير خارجي في تقييم مخاطر، يجب على المدقق:",
+    "en": "When using an external expert’s report in risk assessment, the auditor must:"
+   },
+   "o": [
+    {
+     "ar": "قبول الاستنتاج بلا فحص",
+     "en": "Accept the conclusion without examination"
+    },
+    {
+     "ar": "تقييم كفاءة الخبير وموضوعيته وملاءمة العمل للمهمة",
+     "en": "Assess the expert’s competence, objectivity and the work’s relevance to the engagement"
+    },
+    {
+     "ar": "إعادة العمل بالكامل",
+     "en": "Redo the work entirely"
+    },
+    {
+     "ar": "ذكر اسم الخبير في التقرير فقط",
+     "en": "Just name the expert in the report"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "عمل الخبير دليل يجب تقييمه: من هو، وما علاقته بالمنشأة، وهل منهجه ملائم، وهل افتراضاته معقولة.",
-         "en": "Expert work is evidence to be evaluated: who they are, their relationship to the entity, whether the method fits and the assumptions are reasonable."},
-   "x": [{"ar": "القبول بلا فحص يخالف العناية.", "en": "Acceptance without examination breaches due care."},
-         {"ar": "الإعادة الكاملة قد تكون غير ضرورية.", "en": "Full redo may be unnecessary."},
-         {"ar": "ذكر الاسم ليس تقييمًا.", "en": "Naming is not evaluation."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"}
+   "w": {
+    "ar": "عمل الخبير دليل يجب تقييمه: من هو، وما علاقته بالمنشأة، وهل منهجه ملائم، وهل افتراضاته معقولة.",
+    "en": "Expert work is evidence to be evaluated: who they are, their relationship to the entity, whether the method fits and the assumptions are reasonable."
+   },
+   "x": [
+    {
+     "ar": "القبول بلا فحص يخالف العناية.",
+     "en": "Acceptance without examination breaches due care."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإعادة الكاملة قد تكون غير ضرورية.",
+     "en": "Full redo may be unnecessary."
+    },
+    {
+     "ar": "ذكر الاسم ليس تقييمًا.",
+     "en": "Naming is not evaluation."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }

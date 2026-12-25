@@ -41,16 +41,16 @@
      "en": "There is a difference."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الممتازة لها حقوق.",
      "en": "Preferred has rights."
     },
     {
      "ar": "العادية غير مضمونة.",
      "en": "Common is not guaranteed."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -97,16 +97,16 @@
      "en": "It is not revenue."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "ليس التزامًا.",
      "en": "It is not a liability."
     },
     {
      "ar": "الإهمال يخالف الاكتمال.",
      "en": "Ignoring breaks completeness."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -153,16 +153,16 @@
      "en": "Cost reduces equity."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الأثر قائم.",
      "en": "There is an effect."
     },
     {
      "ar": "ليس إيرادًا.",
      "en": "It is not revenue."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -209,16 +209,16 @@
      "en": "5.00 ignores preferred dividends."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "4.80 لا يتسق مع الحساب.",
      "en": "4.80 does not follow."
     },
     {
      "ar": "3.00 يخصم خطأً أكبر.",
      "en": "3.00 deducts too much."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -265,16 +265,16 @@
      "en": "No instruments means no dilution."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الخسارة ليست معيارًا.",
      "en": "Losses are not the criterion."
     },
     {
      "ar": "تُستخدم عند الحاجة.",
      "en": "It is used when relevant."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -321,16 +321,16 @@
      "en": "The arithmetic effect is clear."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "لا ترتفع بل تنخفض.",
      "en": "It falls, not rises."
     },
     {
      "ar": "لا تُلغى.",
      "en": "It is not cancelled."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -377,16 +377,16 @@
      "en": "An overpayment is different."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الالتزام عكس الأصل.",
      "en": "A liability is the opposite."
     },
     {
      "ar": "الإيراد المؤجل ليس ضريبة.",
      "en": "Deferred revenue is not tax."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -433,16 +433,16 @@
      "en": "The allowance reduces, not increases."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "ليس إلزامًا دائمًا.",
      "en": "It is not always required."
     },
     {
      "ar": "الإيراد غير ذي صلة.",
      "en": "Revenue is irrelevant."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -489,16 +489,16 @@
      "en": "A penalty is permanent."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الفوائد المعفاة فرق دائم.",
      "en": "Exempt interest is permanent."
     },
     {
      "ar": "التوزيعات ليست فرقًا ضريبيًا للشركة.",
      "en": "Dividends are not a corporate tax difference."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -545,16 +545,16 @@
      "en": "Adjustment is required."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الإلغاء يخالف القياس.",
      "en": "Cancellation misstates."
     },
     {
      "ar": "حقوق الملكية ليست دائمًا.",
      "en": "Equity is not always the place."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -601,16 +601,16 @@
      "en": "It is not income."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "ليست خسارة.",
      "en": "It is not a loss."
     },
     {
      "ar": "العدد يتغير.",
      "en": "The count changes."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -657,16 +657,16 @@
      "en": "The difference is substantive."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "المدفوع من الإصدار.",
      "en": "Paid-in comes from issuance."
     },
     {
      "ar": "المحتجز من الأرباح.",
      "en": "Retained comes from profits."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -713,16 +713,16 @@
      "en": "No gain."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "لا خسارة.",
      "en": "No loss."
     },
     {
      "ar": "الالتزام يُلغى.",
      "en": "The liability is removed."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -769,16 +769,16 @@
      "en": "It deducts, not adds."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "العرض مطلوب.",
      "en": "Presentation is required."
     },
     {
      "ar": "ليست أصلًا.",
      "en": "It is not an asset."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -825,16 +825,16 @@
      "en": "Recording is required."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "ليست نقدًا.",
      "en": "They are not cash."
     },
     {
      "ar": "ليست إيرادًا.",
      "en": "They are not revenue."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -881,16 +881,16 @@
      "en": "No reversal, no deferral."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "ليس التزامًا.",
      "en": "It is not a liability."
     },
     {
      "ar": "يُدرج في الدخل الدفتري.",
      "en": "It is in book income."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -937,16 +937,16 @@
      "en": "A cash issue brings cash."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "إعادة الشراء تخفض الأسهم.",
      "en": "A buyback reduces shares."
     },
     {
      "ar": "سداد القرض لا يخص الأسهم.",
      "en": "Repayment does not affect shares."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -993,16 +993,16 @@
      "en": "Difference is the norm."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "المؤجلة جزء فقط.",
      "en": "Deferred is only part."
     },
     {
      "ar": "التوزيعات ليست الأساس.",
      "en": "Dividends are not the basis."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1049,16 +1049,16 @@
      "en": "Full-year counting understates EPS."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الاستبعاد يبالغ.",
      "en": "Exclusion overstates."
     },
     {
      "ar": "قاعدة النصف غير موجودة.",
      "en": "There is no half rule."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1105,16 +1105,16 @@
      "en": "Names are not required."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الميزانية غير ذات صلة.",
      "en": "Budgets are irrelevant."
     },
     {
      "ar": "الأسعار اليومية ليست مطلوبة.",
      "en": "Daily prices are not required."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -1161,16 +1161,16 @@
      "en": "A capital increase does not create a deficit."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "شراء أصل لا يؤثر في الأرباح المحتجزة مباشرة.",
      "en": "Asset purchases do not hit retained earnings directly."
     },
     {
      "ar": "إصدار الأسهم يزيد رأس المال.",
      "en": "Issuance increases capital."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -1217,16 +1217,16 @@
      "en": "Cash and equity both change."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التوزيع يخفض لا يرفع.",
      "en": "It reduces, not raises."
     },
     {
      "ar": "ليس التزامًا دائمًا.",
      "en": "It is not a permanent liability."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,

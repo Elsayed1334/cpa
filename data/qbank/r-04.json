@@ -1,0 +1,1237 @@
+{
+ "topic": "r-04",
+ "questions": [
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "كيف يُحسب الأساس المعدل (adjusted basis) لأصل؟",
+    "en": "How is an asset’s adjusted basis computed?"
+   },
+   "o": [
+    {
+     "ar": "بالقيمة السوقية الحالية",
+     "en": "Current market value"
+    },
+    {
+     "ar": "أساس التكلفة مضافًا إليه التحسينات الرأسمالية ومطروحًا منه الإهلاك المسموح",
+     "en": "Cost basis plus capital improvements less allowed depreciation"
+    },
+    {
+     "ar": "بسعر البيع المتوقع",
+     "en": "Expected selling price"
+    },
+    {
+     "ar": "بلا تعديل",
+     "en": "No adjustments"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأساس يعكس الاستثمار المتبقي في الأصل: تُضاف التحسينات وتُخصم المخصصات المسموح بها، وهو ما يقاس عليه الربح عند البيع.",
+    "en": "Basis reflects the remaining investment: improvements add, allowed depreciation subtracts, and gain on sale is measured against it."
+   },
+   "x": [
+    {
+     "ar": "القيمة السوقية ليست الأساس.",
+     "en": "Market value is not basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "سعر البيع المتوقع ليس أساسًا.",
+     "en": "Expected price is not basis."
+    },
+    {
+     "ar": "التعديل مطلوب.",
+     "en": "Adjustment is required."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "اشترت شركة أصلًا بـ 50,000، وأضافت تحسينًا بـ 5,000، واستخدمت إهلاكًا مسموحًا 12,000. ما الأساس المعدل؟",
+    "en": "An asset cost 50,000, improvements 5,000 and allowed depreciation 12,000. What is the adjusted basis?"
+   },
+   "o": [
+    {
+     "ar": "50,000",
+     "en": "50,000"
+    },
+    {
+     "ar": "43,000",
+     "en": "43,000"
+    },
+    {
+     "ar": "55,000",
+     "en": "55,000"
+    },
+    {
+     "ar": "38,000",
+     "en": "38,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأساس المعدل = 50,000 + 5,000 − 12,000 = 43,000. التحسينات تُضاف والإهلاك يُخصم.",
+    "en": "Adjusted basis = 50,000 + 5,000 − 12,000 = 43,000; improvements add and depreciation subtracts."
+   },
+   "x": [
+    {
+     "ar": "50,000 يهمل التعديلات.",
+     "en": "50,000 ignores adjustments."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "55,000 يضيف التحسين ولا يخصم الإهلاك.",
+     "en": "55,000 omits depreciation."
+    },
+    {
+     "ar": "38,000 يخصم التحسين خطأً.",
+     "en": "38,000 deducts the improvement."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "كيف يُحسب الربح المحقق (realized gain) عند بيع أصل؟",
+    "en": "How is realized gain on a sale computed?"
+   },
+   "o": [
+    {
+     "ar": "المتحصلات ناقص القيمة السوقية",
+     "en": "Proceeds less market value"
+    },
+    {
+     "ar": "المبلغ المحقق ناقص الأساس المعدل",
+     "en": "Amount realized less adjusted basis"
+    },
+    {
+     "ar": "الأساس ناقص المتحصلات",
+     "en": "Basis less proceeds"
+    },
+    {
+     "ar": "المتحصلات كاملة",
+     "en": "The full proceeds"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المبلغ المحقق يشمل النقد وقيمة الممتلكات المستلمة ناقص تكاليف البيع، والربح هو الفرق عن الأساس المعدل.",
+    "en": "Amount realized includes cash and property received less selling costs; gain is the difference from adjusted basis."
+   },
+   "x": [
+    {
+     "ar": "القيمة السوقية ليست الأساس.",
+     "en": "Market value is not basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العكس يعطي خسارة بعلامة خطأ.",
+     "en": "Reversing gives a mis-signed loss."
+    },
+    {
+     "ar": "المتحصلات كاملة ليست ربحًا.",
+     "en": "Full proceeds are not gain."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "باعت شركة أصلًا بمبلغ محقق 80,000 وأساس معدل 65,000. ما الربح المحقق؟",
+    "en": "Amount realized 80,000 and adjusted basis 65,000. What is the realized gain?"
+   },
+   "o": [
+    {
+     "ar": "80,000",
+     "en": "80,000"
+    },
+    {
+     "ar": "15,000",
+     "en": "15,000"
+    },
+    {
+     "ar": "65,000",
+     "en": "65,000"
+    },
+    {
+     "ar": "145,000",
+     "en": "145,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الربح = 80,000 − 65,000 = 15,000، وهو الفرق بين ما استُلم وقيمة الاستثمار المتبقي.",
+    "en": "Gain = 80,000 − 65,000 = 15,000, the excess of what was received over remaining investment."
+   },
+   "x": [
+    {
+     "ar": "80,000 هو المبلغ المحقق.",
+     "en": "80,000 is the amount realized."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "65,000 هو الأساس.",
+     "en": "65,000 is basis."
+    },
+    {
+     "ar": "145,000 جمع لا طرح.",
+     "en": "145,000 adds instead of subtracts."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما أساس الأصل الموروث (inherited property)؟",
+    "en": "What is the basis of inherited property?"
+   },
+   "o": [
+    {
+     "ar": "أساس المورث",
+     "en": "The decedent’s basis"
+    },
+    {
+     "ar": "القيمة العادلة في تاريخ الوفاة أو البديل المسموح",
+     "en": "Fair value at date of death, or the permitted alternative date"
+    },
+    {
+     "ar": "الصفر",
+     "en": "Zero"
+    },
+    {
+     "ar": "قيمة التبرع",
+     "en": "A gift value"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الموروث يحصل على أساس مقارَب للقيمة العادلة عند الوفاة، فلا تُفرض ضريبة على الأرباح غير المحققة قبل الوفاة.",
+    "en": "Inherited property receives a basis stepped to fair value at death, so gains unrealized before death escape tax."
+   },
+   "x": [
+    {
+     "ar": "أساس المورث يخص التبرع.",
+     "en": "The decedent’s basis fits gifts."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الصفر غير صحيح.",
+     "en": "Zero is wrong."
+    },
+    {
+     "ar": "قيمة التبرع ليست أساسًا هنا.",
+     "en": "Gift value does not apply."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما أساس الهدية (gift) للمستفيد؟",
+    "en": "What basis does a gift recipient take?"
+   },
+   "o": [
+    {
+     "ar": "القيمة العادلة دائمًا",
+     "en": "Fair value always"
+    },
+    {
+     "ar": "أساس المتبرع منقولًا، مع أساس مزدوج عند البيع بخسارة",
+     "en": "The donor’s carryover basis, with dual basis on a loss sale"
+    },
+    {
+     "ar": "الصفر",
+     "en": "Zero"
+    },
+    {
+     "ar": "تكلفة إعادة الشراء",
+     "en": "Replacement cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الهدية تنقل أساس المتبرع للربح، وأساسًا معدلًا للخسارة هو الأقل بين أساس المتبرع والقيمة العادلة عند التبرع، لتفادي تحويل الهدية إلى خسارة ضريبية.",
+    "en": "A gift carries the donor’s basis for gain and a lower basis for loss equal to the lesser of donor basis and gift-date value, preventing manufactured losses."
+   },
+   "x": [
+    {
+     "ar": "القيمة العادلة للموروث لا للهدية.",
+     "en": "Fair value applies to inheritances."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الصفر غير صحيح.",
+     "en": "Zero is wrong."
+    },
+    {
+     "ar": "تكلفة الاستبدال غير ذات صلة.",
+     "en": "Replacement cost is irrelevant."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما شرط اعتبار الربح رأسماليًا طويل الأجل؟",
+    "en": "What makes a gain long-term capital?"
+   },
+   "o": [
+    {
+     "ar": "أي فترة حيازة",
+     "en": "Any holding period"
+    },
+    {
+     "ar": "حيازة الأصل لأكثر من سنة قبل البيع",
+     "en": "Holding the asset more than one year before sale"
+    },
+    {
+     "ar": "أن يكون البيع كبيرًا",
+     "en": "A large sale"
+    },
+    {
+     "ar": "أن يكون المشتري شركة",
+     "en": "A corporate buyer"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مدة الحيازة هي الفاصل: أكثر من سنة يعني طويل الأجل، وسنة أو أقل قصير الأجل، بغض النظر عن حجم الصفقة.",
+    "en": "The holding period decides: more than one year is long-term, one year or less short-term, regardless of size."
+   },
+   "x": [
+    {
+     "ar": "المدة معيار.",
+     "en": "Period is the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحجم ليس معيارًا.",
+     "en": "Size is not the test."
+    },
+    {
+     "ar": "نوع المشتري غير ذي صلة.",
+     "en": "Buyer type is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما أثر قاعدة البيع الوهمي (wash sale) على الخسارة؟",
+    "en": "What is the wash sale effect on a loss?"
+   },
+   "o": [
+    {
+     "ar": "تُضاعف الخسارة",
+     "en": "The loss doubles"
+    },
+    {
+     "ar": "تُلغى الخسارة الحالية وتُضاف إلى أساس الأسهم المشتراة بديلًا",
+     "en": "The current loss is disallowed and added to the basis of replacement shares"
+    },
+    {
+     "ar": "تُعالج كربح",
+     "en": "Treated as gain"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القاعدة تمنع تثبيت خسارة مع الاستمرار في المركز نفسه، فتُؤجل الخسارة إلى أساس الشراء الجديد.",
+    "en": "The rule prevents claiming a loss while keeping the same position, deferring it into the replacement shares’ basis."
+   },
+   "x": [
+    {
+     "ar": "لا تُضاعف.",
+     "en": "It does not double."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست ربحًا.",
+     "en": "It is not gain."
+    },
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "كيف تُعالج الخسارة الرأسمالية الزائدة عن الأرباح الرأسمالية؟",
+    "en": "How is a capital loss exceeding capital gains treated?"
+   },
+   "o": [
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُخصم من الدخل العادي بحد سنوي وتُرحّل الزيادة للسنوات اللاحقة",
+     "en": "Deducted against ordinary income up to an annual limit, with the excess carried forward"
+    },
+    {
+     "ar": "تُحوّل إلى إيراد",
+     "en": "Converted to revenue"
+    },
+    {
+     "ar": "تُضاف إلى الأساس",
+     "en": "Added to basis"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخسارة الرأسمالية لا تخفض الدخل العادي بلا حد، بل بحد سنوي، والباقي يُرحّل مع بقاء طابعه الرأسمالي.",
+    "en": "Capital losses reduce ordinary income only up to an annual limit, with the remainder carried forward keeping its character."
+   },
+   "x": [
+    {
+     "ar": "الإهمال يخالف المسؤولية.",
+     "en": "Ignoring breaches duty."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست إيرادًا.",
+     "en": "It is not revenue."
+    },
+    {
+     "ar": "الأساس لا يتأثر.",
+     "en": "Basis is unaffected."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما معالجة «المقابل الإضافي» (boot) في التبادل المؤجل الضريبة؟",
+    "en": "How is boot treated in a tax-deferred exchange?"
+   },
+   "o": [
+    {
+     "ar": "لا يُعترف به",
+     "en": "Not recognized"
+    },
+    {
+     "ar": "يُعترف بالربح بحد قيمة المقابل الإضافي المستلم",
+     "en": "Gain is recognized up to the boot received"
+    },
+    {
+     "ar": "يُعترف بالخسارة دائمًا",
+     "en": "A loss is always recognized"
+    },
+    {
+     "ar": "يُضاف إلى الأساس",
+     "en": "Added to basis"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأجيل يخص الجزء المعاد استثماره في أصل مماثل، والمقابل النقدي أو غير المماثل يُعترف به بحد الربح المحقق.",
+    "en": "Deferral covers value reinvested in like property, while cash or unlike property triggers gain up to the realized amount."
+   },
+   "x": [
+    {
+     "ar": "التأجيل ليس مطلقًا.",
+     "en": "Deferral is not absolute."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخسارة ليست القاعدة.",
+     "en": "A loss is not the rule."
+    },
+    {
+     "ar": "الإضافة للأساس تخص التأجيل.",
+     "en": "Adding to basis relates to deferral."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما الذي يميز تبادل الممتلكات المماثلة (like-kind exchange) بعد التعديلات الأخيرة؟",
+    "en": "What characterizes a like-kind exchange after recent law changes?"
+   },
+   "o": [
+    {
+     "ar": "يشمل كل الأصول",
+     "en": "Covers all assets"
+    },
+    {
+     "ar": "يقتصر على العقارات المملوكة للاستثمار أو الاستخدام في النشاط",
+     "en": "Limited to real property held for investment or productive use"
+    },
+    {
+     "ar": "لا يشمل العقارات",
+     "en": "Excludes real estate"
+    },
+    {
+     "ar": "يشمل المخزون",
+     "en": "Includes inventory"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأجيل أصبح مقتصرًا على العقارات المملوكة للاستثمار أو الاستخدام التجاري، ولا يشمل المخزون ولا الممتلكات الشخصية.",
+    "en": "Deferral now applies to real property held for investment or business use, excluding inventory and personal property."
+   },
+   "x": [
+    {
+     "ar": "ليس كل الأصول.",
+     "en": "Not all assets."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العقارات هي محوره.",
+     "en": "Real estate is the core."
+    },
+    {
+     "ar": "المخزون مستثنى.",
+     "en": "Inventory is excluded."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "كيف تُعالج التكلفة الموزعة على أصل بعد شراء عدة أصول بمبلغ واحد؟",
+    "en": "How is a lump-sum purchase price allocated among several assets?"
+   },
+   "o": [
+    {
+     "ar": "بالتساوي",
+     "en": "Equally"
+    },
+    {
+     "ar": "بنسبة القيمة العادلة لكل أصل إلى إجمالي القيم العادلة",
+     "en": "In proportion to each asset’s fair value relative to total fair value"
+    },
+    {
+     "ar": "بحسب رأي البائع",
+     "en": "Per the seller’s view"
+    },
+    {
+     "ar": "بالقيمة الدفترية",
+     "en": "At book value"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع النسبي بالقيمة العادلة يعكس القيمة الاقتصادية لكل أصل، وهو ما يحدد الأساس القابل للإهلاك لكل منها.",
+    "en": "Proportional allocation by fair value reflects each asset’s economic value and sets its depreciable basis."
+   },
+   "x": [
+    {
+     "ar": "التساوي تحكمي.",
+     "en": "Equal split is arbitrary."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "رأي البائع متحيز.",
+     "en": "The seller’s view is biased."
+    },
+    {
+     "ar": "القيمة الدفترية تخص البائع.",
+     "en": "Book value belongs to the seller."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما أثر الإهلاك الزائد المسجل سابقًا على الربح عند البيع؟",
+    "en": "How does excess depreciation previously claimed affect gain on sale?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "يُعترف بجزء من الربح كاسترداد إهلاك قد يُعامل بمعدل أعلى",
+     "en": "Part of the gain is recaptured depreciation, potentially taxed at a higher rate"
+    },
+    {
+     "ar": "يُخفض الربح",
+     "en": "It reduces the gain"
+    },
+    {
+     "ar": "يُلغى الأساس",
+     "en": "It eliminates basis"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإهلاك خفّض الأساس، فما يُسترد منه عند البيع يُعرض كاسترداد لا كربح رأسمالي خالص.",
+    "en": "Depreciation lowered basis, so the portion recovered on sale is recapture rather than pure capital gain."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يخفض الربح.",
+     "en": "It does not reduce gain."
+    },
+    {
+     "ar": "الأساس لا يُلغى.",
+     "en": "Basis is not eliminated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "كيف تُعالج الأرباح الرأسمالية للشركات مقارنة بالأفراد؟",
+    "en": "How are corporate capital gains treated compared with individuals?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "الشركات تخضع عمومًا للمعدل العادي، بينما قد يستفيد الأفراد من معدلات تفضيلية للأرباح الطويلة",
+     "en": "Corporations generally face the ordinary rate, while individuals may qualify for preferential long-term rates"
+    },
+    {
+     "ar": "الشركات معفاة",
+     "en": "Corporations are exempt"
+    },
+    {
+     "ar": "الأفراد معفون",
+     "en": "Individuals are exempt"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التمييز في المعاملة الضريبية بين الشكلين يفسر اختيار شكل الكيان، ولا يعني إعفاءً لأي منهما.",
+    "en": "Different tax treatment between the two forms drives entity choice and does not mean exemption for either."
+   },
+   "x": [
+    {
+     "ar": "الفرق قائم.",
+     "en": "A difference exists."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشركات غير معفاة.",
+     "en": "Corporations are not exempt."
+    },
+    {
+     "ar": "الأفراد غير معفيين.",
+     "en": "Individuals are not exempt."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما أساس الأصل المكتسب مقابل خدمات؟",
+    "en": "What is the basis of property acquired for services?"
+   },
+   "o": [
+    {
+     "ar": "صفر",
+     "en": "Zero"
+    },
+    {
+     "ar": "القيمة العادلة للخدمات المقدمة، وتُعترف إيرادًا للمستلم",
+     "en": "The fair value of the services rendered, recognized as income to the recipient"
+    },
+    {
+     "ar": "تكلفة الخدمات الفعلية",
+     "en": "Actual cost of the services"
+    },
+    {
+     "ar": "قيمة رمزية",
+     "en": "A nominal amount"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "مقابل الخدمات دخل بالقيمة العادلة، ويصبح الأساس نفسه للأصل المستلم، فلا تُخلق قيمة بلا اعتراف بالإيراد.",
+    "en": "Services are income at fair value and become the acquired asset’s basis, so value is not created without recognizing income."
+   },
+   "x": [
+    {
+     "ar": "الصفر يتجاهل الدخل.",
+     "en": "Zero ignores the income."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التكلفة ليست القيمة العادلة.",
+     "en": "Cost is not fair value."
+    },
+    {
+     "ar": "القيمة الرمزية تحيد عن القياس.",
+     "en": "A nominal amount misstates."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما أثر بيع الأصل بالتقسيط على الاعتراف بالربح؟",
+    "en": "How does an installment sale affect gain recognition?"
+   },
+   "o": [
+    {
+     "ar": "يُعترف بكل الربح فورًا",
+     "en": "All gain is recognized immediately"
+    },
+    {
+     "ar": "يُعترف بالربح بنسبة المتحصلات في كل سنة بحسب طريقة التقسيط",
+     "en": "Gain is recognized in proportion to collections each year under the installment method"
+    },
+    {
+     "ar": "لا يُعترف بالربح",
+     "en": "No gain is recognized"
+    },
+    {
+     "ar": "يُعترف بالخسارة",
+     "en": "A loss is recognized"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "طريقة التقسيط تربط الربح بالتحصيل الفعلي، فتُؤجل الضريبة على الجزء غير المحصل مع الحفاظ على نسبة الربح الإجمالية.",
+    "en": "The installment method ties gain to actual collection, deferring tax on uncollected amounts while preserving the gross profit ratio."
+   },
+   "x": [
+    {
+     "ar": "الفوري يخالف التوزيع الزمني.",
+     "en": "Immediate recognition ignores timing."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الربح يُعترف به تدريجيًا.",
+     "en": "Gain is recognized progressively."
+    },
+    {
+     "ar": "الخسارة ليست القاعدة.",
+     "en": "A loss is not the rule."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الأصل «مالًا رأسماليًا» (capital asset)؟",
+    "en": "What makes property a capital asset?"
+   },
+   "o": [
+    {
+     "ar": "أن يُحتفظ به للاستثمار وليس للمخزون أو النشاط المعتاد",
+     "en": "Held for investment rather than as inventory or in ordinary business"
+    },
+    {
+     "ar": "أن يكون عقارًا دائمًا",
+     "en": "It is always real estate"
+    },
+    {
+     "ar": "أن يكون مملوكًا لشركة",
+     "en": "It is owned by a company"
+    },
+    {
+     "ar": "أن يكون سعره مرتفعًا",
+     "en": "It is expensive"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "التمييز يعتمد على الاستخدام: ما يُحتفظ به للاستثمار رأسمالي، وما يُتاجر به أو يُستهلك في النشاط يخرج عن هذا الوصف.",
+    "en": "The distinction turns on use: investment holdings are capital while inventory or business-consumed items are not."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العقار ليس شرطًا.",
+     "en": "Real estate is not required."
+    },
+    {
+     "ar": "نوع المالك ليس معيارًا.",
+     "en": "Owner type is not the test."
+    },
+    {
+     "ar": "السعر ليس معيارًا.",
+     "en": "Price is not the test."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "كيف تؤثر تكاليف البيع على المبلغ المحقق؟",
+    "en": "How do selling costs affect the amount realized?"
+   },
+   "o": [
+    {
+     "ar": "تُضاف إليه",
+     "en": "They add to it"
+    },
+    {
+     "ar": "تُخصم منه فتنخفض المتحصلات والربح",
+     "en": "They reduce it, lowering proceeds and gain"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "تُضاف إلى الأساس",
+     "en": "They are added to basis"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تكاليف البيع تخفض صافي ما يستلمه البائع، فتُخصم من المبلغ المحقق لا من الأساس، مع نتيجة واحدة على الربح.",
+    "en": "Selling costs reduce net proceeds, so they reduce the amount realized rather than basis, with the same effect on gain."
+   },
+   "x": [
+    {
+     "ar": "الإضافة تبالغ.",
+     "en": "Adding overstates."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "الأساس ليس مكانها عادة.",
+     "en": "Basis is not the usual place."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما معالجة الخسارة على بيع ممتلكات شخصية مستخدمة؟",
+    "en": "How is a loss on sale of personal-use property treated?"
+   },
+   "o": [
+    {
+     "ar": "تُخصم بالكامل",
+     "en": "Fully deductible"
+    },
+    {
+     "ar": "غير قابلة للخصم لأن الأصل ليس للاستثمار أو النشاط",
+     "en": "Not deductible because the asset is not held for investment or business"
+    },
+    {
+     "ar": "تُعالج كإهلاك",
+     "en": "Treated as depreciation"
+    },
+    {
+     "ar": "تُضاف إلى الدخل",
+     "en": "Added to income"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخسارة الضريبية تُقبل على الممتلكات المنتجة للدخل أو المستخدمة في النشاط، لا على ما يُستخدم شخصيًا.",
+    "en": "Tax losses are allowed on income-producing or business property, not on personal-use items."
+   },
+   "x": [
+    {
+     "ar": "الخصم الكامل غير صحيح.",
+     "en": "Full deduction is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهلاك لا ينطبق.",
+     "en": "Depreciation does not apply."
+    },
+    {
+     "ar": "الإضافة إلى الدخل خطأ.",
+     "en": "Adding to income is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما أثر الإبلاغ عن ربح رأسمالي على صافي دخل الشركة؟",
+    "en": "How does reporting a capital gain affect corporate net income?"
+   },
+   "o": [
+    {
+     "ar": "لا يظهر في الدخل المحاسبي",
+     "en": "It does not appear in accounting income"
+    },
+    {
+     "ar": "يظهر ربحًا محاسبيًا، ويُعالج ضريبيًا بحسب طبيعته ومعدله",
+     "en": "It appears as accounting gain and is taxed according to its nature and rate"
+    },
+    {
+     "ar": "يُعرض في حقوق الملكية",
+     "en": "Shown in equity"
+    },
+    {
+     "ar": "يُعرض كإيراد مبيعات",
+     "en": "Shown as sales revenue"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الربح من بيع الأصل يظهر في الدخل المحاسبي كبند منفصل عن المبيعات، ويختلف معالجته الضريبية بحسب طبيعة الأصل.",
+    "en": "The gain appears in accounting income apart from sales, with tax treatment varying by the asset’s nature."
+   },
+   "x": [
+    {
+     "ar": "يظهر في الدخل.",
+     "en": "It does appear."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    },
+    {
+     "ar": "ليس إيراد مبيعات.",
+     "en": "It is not sales revenue."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "ما الذي يحدد أساس الأصل المستلم في تبادل مؤجل الضريبة؟",
+    "en": "What determines the basis of property received in a tax-deferred exchange?"
+   },
+   "o": [
+    {
+     "ar": "القيمة العادلة دائمًا",
+     "en": "Fair value always"
+    },
+    {
+     "ar": "أساس الأصل المتنازل عنه معدلًا بالمقابل الإضافي والربح المعترف به",
+     "en": "The relinquished property’s basis adjusted for boot and recognized gain"
+    },
+    {
+     "ar": "صفر",
+     "en": "Zero"
+    },
+    {
+     "ar": "سعر السوق وقت التبادل",
+     "en": "Market price at exchange"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأجيل يعني ترحيل الأساس، فيُبنى أساس الأصل الجديد على القديم معدلًا بما استُلم من مقابل إضافي وما اعتُرف به من ربح.",
+    "en": "Deferral carries basis forward, so the new basis builds on the old adjusted for boot received and gain recognized."
+   },
+   "x": [
+    {
+     "ar": "القيمة العادلة تُلغي التأجيل.",
+     "en": "Fair value would end deferral."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الصفر غير صحيح.",
+     "en": "Zero is wrong."
+    },
+    {
+     "ar": "سعر السوق ليس أساس التأجيل.",
+     "en": "Market price is not the deferred basis."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-04",
+   "d": {
+    "ar": "الأساس والبيع والتبادل والأرباح الرأسمالية",
+    "en": "Basis, sales, exchanges and capital gains"
+   },
+   "q": {
+    "ar": "أي مما يلي يزيد خطر تقييم الأساس بالزيادة؟",
+    "en": "Which increases the risk of overstating basis?"
+   },
+   "o": [
+    {
+     "ar": "تسجيل تحسينات فعلية بفواتير",
+     "en": "Recording actual improvements with invoices"
+    },
+    {
+     "ar": "تسجيل صيانة عادية كتحسين رأسمالي",
+     "en": "Recording routine maintenance as a capital improvement"
+    },
+    {
+     "ar": "خصم الإهلاك المسموح",
+     "en": "Deducting allowed depreciation"
+    },
+    {
+     "ar": "مراجعة سجل الأصول",
+     "en": "Reviewing the asset register"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "رسملة الصيانة ترفع الأساس بلا سند وتخفض الربح عند البيع لاحقًا، وهو ما يجب فحصه عند مراجعة الأصول.",
+    "en": "Capitalizing maintenance inflates basis without support and understates later gain, a point to test when reviewing assets."
+   },
+   "x": [
+    {
+     "ar": "الفواتير تدعم الأساس.",
+     "en": "Invoices support basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهلاك يخفض الأساس.",
+     "en": "Depreciation lowers basis."
+    },
+    {
+     "ar": "المراجعة تكشف الأخطاء.",
+     "en": "Review detects errors."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}

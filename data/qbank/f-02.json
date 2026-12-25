@@ -1,395 +1,1293 @@
 {
  "topic": "f-02",
  "questions": [
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما الخطوة الأولى في نموذج الاعتراف بالإيراد؟",
-         "en": "What is the first step of the revenue recognition model?"},
-   "o": [{"ar": "تحديد سعر المعاملة", "en": "Determine the transaction price"},
-         {"ar": "تحديد العقد مع العميل", "en": "Identify the contract with the customer"},
-         {"ar": "توزيع سعر المعاملة", "en": "Allocate the transaction price"},
-         {"ar": "الاعتراف بالإيراد", "en": "Recognize revenue"}],
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما الخطوة الأولى في نموذج الاعتراف بالإيراد؟",
+    "en": "What is the first step of the revenue recognition model?"
+   },
+   "o": [
+    {
+     "ar": "تحديد سعر المعاملة",
+     "en": "Determine the transaction price"
+    },
+    {
+     "ar": "تحديد العقد مع العميل",
+     "en": "Identify the contract with the customer"
+    },
+    {
+     "ar": "توزيع سعر المعاملة",
+     "en": "Allocate the transaction price"
+    },
+    {
+     "ar": "الاعتراف بالإيراد",
+     "en": "Recognize revenue"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "النموذج خمس خطوات تبدأ بوجود عقد ذي حقوق والتزامات قابلة للتنفيذ، ثم تُبنى بقية الخطوات عليه.",
-         "en": "The five-step model begins with an enforceable contract creating rights and obligations, and later steps build on it."},
-   "x": [{"ar": "السعر الخطوة الثالثة.", "en": "Price is the third step."},
-         {"ar": "التوزيع الخطوة الرابعة.", "en": "Allocation is the fourth."},
-         {"ar": "الاعتراف الخطوة الخامسة.", "en": "Recognition is the fifth."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "متى يُعترف بالإيراد في حالة التزام الأداء المُستوفى في نقطة زمنية؟",
-         "en": "When is revenue recognized for a performance obligation satisfied at a point in time?"},
-   "o": [{"ar": "عند توقيع العقد", "en": "When the contract is signed"},
-         {"ar": "عند انتقال السيطرة على السلعة أو الخدمة إلى العميل", "en": "When control of the good or service transfers to the customer"},
-         {"ar": "عند إصدار الفاتورة", "en": "When the invoice is issued"},
-         {"ar": "عند استلام النقد", "en": "When cash is received"}],
+   "w": {
+    "ar": "النموذج خمس خطوات تبدأ بوجود عقد ذي حقوق والتزامات قابلة للتنفيذ، ثم تُبنى بقية الخطوات عليه.",
+    "en": "The five-step model begins with an enforceable contract creating rights and obligations, and later steps build on it."
+   },
+   "x": [
+    {
+     "ar": "السعر الخطوة الثالثة.",
+     "en": "Price is the third step."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوزيع الخطوة الرابعة.",
+     "en": "Allocation is the fourth."
+    },
+    {
+     "ar": "الاعتراف الخطوة الخامسة.",
+     "en": "Recognition is the fifth."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "متى يُعترف بالإيراد في حالة التزام الأداء المُستوفى في نقطة زمنية؟",
+    "en": "When is revenue recognized for a performance obligation satisfied at a point in time?"
+   },
+   "o": [
+    {
+     "ar": "عند توقيع العقد",
+     "en": "When the contract is signed"
+    },
+    {
+     "ar": "عند انتقال السيطرة على السلعة أو الخدمة إلى العميل",
+     "en": "When control of the good or service transfers to the customer"
+    },
+    {
+     "ar": "عند إصدار الفاتورة",
+     "en": "When the invoice is issued"
+    },
+    {
+     "ar": "عند استلام النقد",
+     "en": "When cash is received"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "السيطرة هي المعيار لا الشكل: الفاتورة أو القبض قد يسبقان أو يليان انتقال السيطرة.",
-         "en": "Control is the test rather than form; invoicing or collection may precede or follow the transfer of control."},
-   "x": [{"ar": "التوقيع قد يسبق الأداء.", "en": "Signing may precede performance."},
-         {"ar": "الفاتورة ليست دليلًا حاسمًا.", "en": "An invoice is not decisive."},
-         {"ar": "القبض ليس معيارًا.", "en": "Collection is not the test."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما مؤشرات استيفاء التزام الأداء عبر الزمن؟",
-         "en": "What indicates a performance obligation is satisfied over time?"},
-   "o": [{"ar": "أن العميل يدفع مقدمًا", "en": "The customer pays in advance"},
-         {"ar": "أن العميل يتلقى المنفعة أثناء الأداء، أو يُنشئ الأداء أصلًا يسيطر عليه العميل، أو لا يوجد بديل للاستخدام مع حق الدفع مقابل الأداء المنجز", "en": "The customer receives benefit as performed, the work creates an asset the customer controls, or there is no alternative use with a right to payment for work done"},
-         {"ar": "أن العقد طويل", "en": "The contract is long"},
-         {"ar": "أن السعر متغير", "en": "The price is variable"}],
+   "w": {
+    "ar": "السيطرة هي المعيار لا الشكل: الفاتورة أو القبض قد يسبقان أو يليان انتقال السيطرة.",
+    "en": "Control is the test rather than form; invoicing or collection may precede or follow the transfer of control."
+   },
+   "x": [
+    {
+     "ar": "التوقيع قد يسبق الأداء.",
+     "en": "Signing may precede performance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الفاتورة ليست دليلًا حاسمًا.",
+     "en": "An invoice is not decisive."
+    },
+    {
+     "ar": "القبض ليس معيارًا.",
+     "en": "Collection is not the test."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما مؤشرات استيفاء التزام الأداء عبر الزمن؟",
+    "en": "What indicates a performance obligation is satisfied over time?"
+   },
+   "o": [
+    {
+     "ar": "أن العميل يدفع مقدمًا",
+     "en": "The customer pays in advance"
+    },
+    {
+     "ar": "أن العميل يتلقى المنفعة أثناء الأداء، أو يُنشئ الأداء أصلًا يسيطر عليه العميل، أو لا يوجد بديل للاستخدام مع حق الدفع مقابل الأداء المنجز",
+     "en": "The customer receives benefit as performed, the work creates an asset the customer controls, or there is no alternative use with a right to payment for work done"
+    },
+    {
+     "ar": "أن العقد طويل",
+     "en": "The contract is long"
+    },
+    {
+     "ar": "أن السعر متغير",
+     "en": "The price is variable"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المعايير الثلاثة تتعلق بمن يسيطر على العمل أثناء تنفيذه، لا بمدة العقد أو طريقة السداد.",
-         "en": "The three criteria concern who controls the work as it is performed, not contract length or payment method."},
-   "x": [{"ar": "الدفع المقدم ليس معيارًا.", "en": "Prepayment is not a criterion."},
-         {"ar": "الطول وحده لا يكفي.", "en": "Length alone is insufficient."},
-         {"ar": "السعر المتغير موضوع آخر.", "en": "Variable price is a different matter."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "كيف يُعالج المقابل المتغير (variable consideration) عند تحديد سعر المعاملة؟",
-         "en": "How is variable consideration treated in determining the transaction price?"},
-   "o": [{"ar": "يُستبعد دائمًا", "en": "Always excluded"},
-         {"ar": "يُقدَّر ويُدرج بحد لا يُرجَّح معه تخفيض الإيراد لاحقًا بشكل جوهري", "en": "Estimated and included up to an amount not expected to reverse materially"},
-         {"ar": "يُسجل عند التحصيل فقط", "en": "Recorded only on collection"},
-         {"ar": "يُقسَّم بالتساوي", "en": "Split evenly"}],
+   "w": {
+    "ar": "المعايير الثلاثة تتعلق بمن يسيطر على العمل أثناء تنفيذه، لا بمدة العقد أو طريقة السداد.",
+    "en": "The three criteria concern who controls the work as it is performed, not contract length or payment method."
+   },
+   "x": [
+    {
+     "ar": "الدفع المقدم ليس معيارًا.",
+     "en": "Prepayment is not a criterion."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الطول وحده لا يكفي.",
+     "en": "Length alone is insufficient."
+    },
+    {
+     "ar": "السعر المتغير موضوع آخر.",
+     "en": "Variable price is a different matter."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "كيف يُعالج المقابل المتغير (variable consideration) عند تحديد سعر المعاملة؟",
+    "en": "How is variable consideration treated in determining the transaction price?"
+   },
+   "o": [
+    {
+     "ar": "يُستبعد دائمًا",
+     "en": "Always excluded"
+    },
+    {
+     "ar": "يُقدَّر ويُدرج بحد لا يُرجَّح معه تخفيض الإيراد لاحقًا بشكل جوهري",
+     "en": "Estimated and included up to an amount not expected to reverse materially"
+    },
+    {
+     "ar": "يُسجل عند التحصيل فقط",
+     "en": "Recorded only on collection"
+    },
+    {
+     "ar": "يُقسَّم بالتساوي",
+     "en": "Split evenly"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التقدير مع قيد عدم الانعكاس الجوهري يمنع الاعتراف بإيراد قد يُردّ لاحقًا، ويُحدَّث في كل فترة.",
-         "en": "Estimating subject to a constraint against material reversal prevents recognizing revenue that may be returned, and it is updated each period."},
-   "x": [{"ar": "الاستبعاد الكامل يخالف النموذج.", "en": "Full exclusion contradicts the model."},
-         {"ar": "الأساس ليس القبض.", "en": "The basis is not collection."},
-         {"ar": "التقسيم المتساوي تعسفي.", "en": "Even splitting is arbitrary."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما أساس توزيع سعر المعاملة على التزامات الأداء؟",
-         "en": "On what basis is the transaction price allocated to performance obligations?"},
-   "o": [{"ar": "بالتساوي دائمًا", "en": "Always equally"},
-         {"ar": "بنسبة أسعار البيع المستقلة لكل التزام", "en": "Relative stand-alone selling prices"},
-         {"ar": "بحسب التكلفة المتكبدة", "en": "Based on cost incurred"},
-         {"ar": "بحسب ترتيب التسليم", "en": "In delivery order"}],
+   "w": {
+    "ar": "التقدير مع قيد عدم الانعكاس الجوهري يمنع الاعتراف بإيراد قد يُردّ لاحقًا، ويُحدَّث في كل فترة.",
+    "en": "Estimating subject to a constraint against material reversal prevents recognizing revenue that may be returned, and it is updated each period."
+   },
+   "x": [
+    {
+     "ar": "الاستبعاد الكامل يخالف النموذج.",
+     "en": "Full exclusion contradicts the model."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأساس ليس القبض.",
+     "en": "The basis is not collection."
+    },
+    {
+     "ar": "التقسيم المتساوي تعسفي.",
+     "en": "Even splitting is arbitrary."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما أساس توزيع سعر المعاملة على التزامات الأداء؟",
+    "en": "On what basis is the transaction price allocated to performance obligations?"
+   },
+   "o": [
+    {
+     "ar": "بالتساوي دائمًا",
+     "en": "Always equally"
+    },
+    {
+     "ar": "بنسبة أسعار البيع المستقلة لكل التزام",
+     "en": "Relative stand-alone selling prices"
+    },
+    {
+     "ar": "بحسب التكلفة المتكبدة",
+     "en": "Based on cost incurred"
+    },
+    {
+     "ar": "بحسب ترتيب التسليم",
+     "en": "In delivery order"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "أسعار البيع المستقلة تعكس القيمة النسبية لكل التزام، فإن لم تتوفر تُقدَّر بطريقة معقولة مثل التكلفة زائد هامش.",
-         "en": "Stand-alone selling prices reflect each obligation’s relative value; if unavailable they are estimated, for example cost plus margin."},
-   "x": [{"ar": "التساوي يخالف القيمة النسبية.", "en": "Equal split ignores relative value."},
-         {"ar": "التكلفة بديل تقديري لا قاعدة.", "en": "Cost is an estimation fallback, not the rule."},
-         {"ar": "الترتيب الزمني غير ذي صلة.", "en": "Delivery order is irrelevant."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "كيف يُعالج «المكوّن التمويلي الجوهري» (significant financing component) في عقد مدته سنتان مع دفعة مقدمة؟",
-         "en": "How is a significant financing component treated where a two-year contract is prepaid?"},
-   "o": [{"ar": "يُهمل", "en": "Ignored"},
-         {"ar": "يُفصل جزء من الإيراد كمصروف فائدة على مدى الفترة", "en": "A portion is separated as interest expense over the period"},
-         {"ar": "يُسجل كإيراد فوري", "en": "Recorded as immediate revenue"},
-         {"ar": "يُضاف إلى التكلفة", "en": "Added to cost"}],
+   "w": {
+    "ar": "أسعار البيع المستقلة تعكس القيمة النسبية لكل التزام، فإن لم تتوفر تُقدَّر بطريقة معقولة مثل التكلفة زائد هامش.",
+    "en": "Stand-alone selling prices reflect each obligation’s relative value; if unavailable they are estimated, for example cost plus margin."
+   },
+   "x": [
+    {
+     "ar": "التساوي يخالف القيمة النسبية.",
+     "en": "Equal split ignores relative value."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التكلفة بديل تقديري لا قاعدة.",
+     "en": "Cost is an estimation fallback, not the rule."
+    },
+    {
+     "ar": "الترتيب الزمني غير ذي صلة.",
+     "en": "Delivery order is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "كيف يُعالج «المكوّن التمويلي الجوهري» (significant financing component) في عقد مدته سنتان مع دفعة مقدمة؟",
+    "en": "How is a significant financing component treated where a two-year contract is prepaid?"
+   },
+   "o": [
+    {
+     "ar": "يُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "يُفصل جزء من الإيراد كمصروف فائدة على مدى الفترة",
+     "en": "A portion is separated as interest expense over the period"
+    },
+    {
+     "ar": "يُسجل كإيراد فوري",
+     "en": "Recorded as immediate revenue"
+    },
+    {
+     "ar": "يُضاف إلى التكلفة",
+     "en": "Added to cost"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التوقيت بين الأداء والدفع يمثل تمويلًا، فيُعرض الإيراد بقيمته الحالية ويُعترف بالفائدة على مدة العقد.",
-         "en": "Timing between performance and payment is financing, so revenue is measured at present value with interest recognized over the term."},
-   "x": [{"ar": "الإهمال يشوّه القيمة الزمنية.", "en": "Ignoring it distorts time value."},
-         {"ar": "الإيراد الفوري يخالف الأداء.", "en": "Immediate revenue contradicts performance."},
-         {"ar": "التكلفة ليست مكان الفائدة.", "en": "Cost is not the place for interest."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما معالجة التكاليف المتكبدة للحصول على عقد (costs to obtain a contract)؟",
-         "en": "How are costs to obtain a contract treated?"},
-   "o": [{"ar": "تُصرف دائمًا", "en": "Always expensed"},
-         {"ar": "تُرسمل إذا كان متوقعًا استردادها، وتُطفأ بما يتسق مع نقل السلع أو الخدمات", "en": "Capitalized if expected to be recovered, amortized consistent with the transfer of goods or services"},
-         {"ar": "تُضاف إلى حقوق الملكية", "en": "Added to equity"},
-         {"ar": "تُسجل كإيراد مؤجل", "en": "Recorded as deferred revenue"}],
+   "w": {
+    "ar": "التوقيت بين الأداء والدفع يمثل تمويلًا، فيُعرض الإيراد بقيمته الحالية ويُعترف بالفائدة على مدة العقد.",
+    "en": "Timing between performance and payment is financing, so revenue is measured at present value with interest recognized over the term."
+   },
+   "x": [
+    {
+     "ar": "الإهمال يشوّه القيمة الزمنية.",
+     "en": "Ignoring it distorts time value."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإيراد الفوري يخالف الأداء.",
+     "en": "Immediate revenue contradicts performance."
+    },
+    {
+     "ar": "التكلفة ليست مكان الفائدة.",
+     "en": "Cost is not the place for interest."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما معالجة التكاليف المتكبدة للحصول على عقد (costs to obtain a contract)؟",
+    "en": "How are costs to obtain a contract treated?"
+   },
+   "o": [
+    {
+     "ar": "تُصرف دائمًا",
+     "en": "Always expensed"
+    },
+    {
+     "ar": "تُرسمل إذا كان متوقعًا استردادها، وتُطفأ بما يتسق مع نقل السلع أو الخدمات",
+     "en": "Capitalized if expected to be recovered, amortized consistent with the transfer of goods or services"
+    },
+    {
+     "ar": "تُضاف إلى حقوق الملكية",
+     "en": "Added to equity"
+    },
+    {
+     "ar": "تُسجل كإيراد مؤجل",
+     "en": "Recorded as deferred revenue"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الرسملة مشروطة بالاسترداد المتوقع، والإطفاء يتبع نمط نقل المنفعة لا مدة العقد آليًا.",
-         "en": "Capitalization depends on expected recovery, and amortization follows the pattern of benefit transfer, not contract length mechanically."},
-   "x": [{"ar": "الصرف الكامل يخالف مبدأ المقابلة.", "en": "Immediate expensing breaks matching."},
-         {"ar": "حقوق الملكية ليست المكان.", "en": "Equity is not the place."},
-         {"ar": "الإيراد المؤجل التزام.", "en": "Deferred revenue is a liability."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "كيف يُفرَّق بين الوكيل (agent) والأصيل (principal) في الاعتراف بالإيراد؟",
-         "en": "How are agent and principal distinguished for revenue recognition?"},
-   "o": [{"ar": "بحسب من يصدر الفاتورة", "en": "By who issues the invoice"},
-         {"ar": "الأصيل يسيطر على السلعة قبل نقلها فيعترف بالإجمالي، والوكيل يعترف بالعمولة", "en": "A principal controls the good before transfer and recognizes gross, an agent recognizes commission"},
-         {"ar": "بحسب حجم الشركة", "en": "By company size"},
-         {"ar": "بحسب مدة العقد", "en": "By contract length"}],
+   "w": {
+    "ar": "الرسملة مشروطة بالاسترداد المتوقع، والإطفاء يتبع نمط نقل المنفعة لا مدة العقد آليًا.",
+    "en": "Capitalization depends on expected recovery, and amortization follows the pattern of benefit transfer, not contract length mechanically."
+   },
+   "x": [
+    {
+     "ar": "الصرف الكامل يخالف مبدأ المقابلة.",
+     "en": "Immediate expensing breaks matching."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    },
+    {
+     "ar": "الإيراد المؤجل التزام.",
+     "en": "Deferred revenue is a liability."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "كيف يُفرَّق بين الوكيل (agent) والأصيل (principal) في الاعتراف بالإيراد؟",
+    "en": "How are agent and principal distinguished for revenue recognition?"
+   },
+   "o": [
+    {
+     "ar": "بحسب من يصدر الفاتورة",
+     "en": "By who issues the invoice"
+    },
+    {
+     "ar": "الأصيل يسيطر على السلعة قبل نقلها فيعترف بالإجمالي، والوكيل يعترف بالعمولة",
+     "en": "A principal controls the good before transfer and recognizes gross, an agent recognizes commission"
+    },
+    {
+     "ar": "بحسب حجم الشركة",
+     "en": "By company size"
+    },
+    {
+     "ar": "بحسب مدة العقد",
+     "en": "By contract length"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "معيار السيطرة على السلعة أو الخدمة قبل النقل هو الفاصل، ومن يتحمل مخزونًا أو يحدد السعر غالبًا أصيل.",
-         "en": "Control before transfer is the dividing line; bearing inventory risk or setting price usually indicates a principal."},
-   "x": [{"ar": "الفاتورة شكل لا معيار.", "en": "Invoicing is form, not substance."},
-         {"ar": "الحجم غير ذي صلة.", "en": "Size is irrelevant."},
-         {"ar": "المدة غير ذي صلة.", "en": "Length is irrelevant."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "كيف يُعرض رصيد «الإيراد المؤجل» في القوائم؟",
-         "en": "How is deferred revenue presented?"},
-   "o": [{"ar": "أصلًا", "en": "As an asset"},
-         {"ar": "التزامًا عن العقد مع العميل", "en": "As a contract liability"},
-         {"ar": "حق ملكية", "en": "As equity"},
-         {"ar": "بندًا في الدخل الشامل", "en": "An OCI item"}],
+   "w": {
+    "ar": "معيار السيطرة على السلعة أو الخدمة قبل النقل هو الفاصل، ومن يتحمل مخزونًا أو يحدد السعر غالبًا أصيل.",
+    "en": "Control before transfer is the dividing line; bearing inventory risk or setting price usually indicates a principal."
+   },
+   "x": [
+    {
+     "ar": "الفاتورة شكل لا معيار.",
+     "en": "Invoicing is form, not substance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحجم غير ذي صلة.",
+     "en": "Size is irrelevant."
+    },
+    {
+     "ar": "المدة غير ذي صلة.",
+     "en": "Length is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "كيف يُعرض رصيد «الإيراد المؤجل» في القوائم؟",
+    "en": "How is deferred revenue presented?"
+   },
+   "o": [
+    {
+     "ar": "أصلًا",
+     "en": "As an asset"
+    },
+    {
+     "ar": "التزامًا عن العقد مع العميل",
+     "en": "As a contract liability"
+    },
+    {
+     "ar": "حق ملكية",
+     "en": "As equity"
+    },
+    {
+     "ar": "بندًا في الدخل الشامل",
+     "en": "An OCI item"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الإيراد المؤجل يمثل التزام أداء لم يُستوف بعد، فيُعرض ضمن التزامات العقد.",
-         "en": "Deferred revenue represents an unsatisfied performance obligation and is shown as a contract liability."},
-   "x": [{"ar": "ليس حقًا على العميل.", "en": "It is not a right against the customer."},
-         {"ar": "ليس حق ملكية.", "en": "It is not equity."},
-         {"ar": "ليس بندًا في الدخل الشامل.", "en": "It is not OCI."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما معالجة الضمانة التي تقدم خدمة إضافية (service-type warranty)؟",
-         "en": "How is a service-type warranty accounted for?"},
-   "o": [{"ar": "تُعالج كمخصص خسائر", "en": "As a loss allowance"},
-         {"ar": "تُعد التزام أداء منفصلًا يُعترف بإيراده على مدة الضمان", "en": "A separate performance obligation with revenue recognized over the warranty period"},
-         {"ar": "تُهمل", "en": "Ignored"},
-         {"ar": "تُضاف إلى تكلفة السلعة", "en": "Added to the product cost"}],
+   "w": {
+    "ar": "الإيراد المؤجل يمثل التزام أداء لم يُستوف بعد، فيُعرض ضمن التزامات العقد.",
+    "en": "Deferred revenue represents an unsatisfied performance obligation and is shown as a contract liability."
+   },
+   "x": [
+    {
+     "ar": "ليس حقًا على العميل.",
+     "en": "It is not a right against the customer."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس حق ملكية.",
+     "en": "It is not equity."
+    },
+    {
+     "ar": "ليس بندًا في الدخل الشامل.",
+     "en": "It is not OCI."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما معالجة الضمانة التي تقدم خدمة إضافية (service-type warranty)؟",
+    "en": "How is a service-type warranty accounted for?"
+   },
+   "o": [
+    {
+     "ar": "تُعالج كمخصص خسائر",
+     "en": "As a loss allowance"
+    },
+    {
+     "ar": "تُعد التزام أداء منفصلًا يُعترف بإيراده على مدة الضمان",
+     "en": "A separate performance obligation with revenue recognized over the warranty period"
+    },
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُضاف إلى تكلفة السلعة",
+     "en": "Added to the product cost"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الضمانة التي تقدم خدمة تتجاوز التأكيد بأن السلعة مطابقة للمواصفات فهي التزام منفصل ويُؤجل إيرادها.",
-         "en": "A warranty providing service beyond assurance of conformity is a separate obligation with deferred revenue."},
-   "x": [{"ar": "مخصص الخسائر للضمانة التأكيدية.", "en": "A loss allowance fits assurance warranties."},
-         {"ar": "الإهمال يخالف الأداء المنفصل.", "en": "Ignoring it ignores separate performance."},
-         {"ar": "التكلفة ليست إيرادًا مؤجلًا.", "en": "Cost is not deferred revenue."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "كيف يُعالج حق الإرجاع (right of return) في البيع؟",
-         "en": "How is a right of return treated in a sale?"},
-   "o": [{"ar": "يُعترف بكامل الإيراد بلا تعديل", "en": "Full revenue with no adjustment"},
-         {"ar": "يُعترف بالإيراد بصافي المقابل المتوقع استرداده، مع التزام استرداد وأصل استرداد", "en": "Revenue is recognized net of expected refunds, with a refund liability and a return asset"},
-         {"ar": "يُؤجل كل الإيراد حتى انتهاء فترة الإرجاع", "en": "Defer all revenue until the return window ends"},
-         {"ar": "يُسجل الإرجاع عند حدوثه فقط", "en": "Record returns only when they occur"}],
+   "w": {
+    "ar": "الضمانة التي تقدم خدمة تتجاوز التأكيد بأن السلعة مطابقة للمواصفات فهي التزام منفصل ويُؤجل إيرادها.",
+    "en": "A warranty providing service beyond assurance of conformity is a separate obligation with deferred revenue."
+   },
+   "x": [
+    {
+     "ar": "مخصص الخسائر للضمانة التأكيدية.",
+     "en": "A loss allowance fits assurance warranties."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال يخالف الأداء المنفصل.",
+     "en": "Ignoring it ignores separate performance."
+    },
+    {
+     "ar": "التكلفة ليست إيرادًا مؤجلًا.",
+     "en": "Cost is not deferred revenue."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "كيف يُعالج حق الإرجاع (right of return) في البيع؟",
+    "en": "How is a right of return treated in a sale?"
+   },
+   "o": [
+    {
+     "ar": "يُعترف بكامل الإيراد بلا تعديل",
+     "en": "Full revenue with no adjustment"
+    },
+    {
+     "ar": "يُعترف بالإيراد بصافي المقابل المتوقع استرداده، مع التزام استرداد وأصل استرداد",
+     "en": "Revenue is recognized net of expected refunds, with a refund liability and a return asset"
+    },
+    {
+     "ar": "يُؤجل كل الإيراد حتى انتهاء فترة الإرجاع",
+     "en": "Defer all revenue until the return window ends"
+    },
+    {
+     "ar": "يُسجل الإرجاع عند حدوثه فقط",
+     "en": "Record returns only when they occur"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الإيراد يمثل المقابل الذي يتوقع الكيان استحقاقه، والمخزون المتوقع استرداده يُعرض كأصل لا كمصروف.",
-         "en": "Revenue reflects the consideration expected to be earned, and inventory expected back is shown as an asset rather than expensed."},
-   "x": [{"ar": "الكامل يتجاوز المستحق.", "en": "Full revenue exceeds what is earned."},
-         {"ar": "التأجيل الكامل يخالف انتقال السيطرة.", "en": "Full deferral contradicts control transfer."},
-         {"ar": "الانتظار يشوّه المقابلة.", "en": "Waiting breaks matching."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما شرط الاعتراف بالإيراد عند البيع مع الاحتفاظ بالسلعة لدى البائع (bill and hold)؟",
-         "en": "What condition applies to bill-and-hold revenue?"},
-   "o": [{"ar": "إصدار الفاتورة فقط", "en": "Invoicing alone"},
-         {"ar": "أن يكون للبيع سبب جوهري وأن تكون السلعة جاهزة ومحددة للعميل ولا يمكن استخدامها لعميل آخر", "en": "A substantive reason, the good is ready and identified to the customer and not usable for others"},
-         {"ar": "أن يدفع العميل كامل المبلغ", "en": "The customer pays in full"},
-         {"ar": "أن تُشحن السلعة خلال سنة", "en": "Shipping within a year"}],
+   "w": {
+    "ar": "الإيراد يمثل المقابل الذي يتوقع الكيان استحقاقه، والمخزون المتوقع استرداده يُعرض كأصل لا كمصروف.",
+    "en": "Revenue reflects the consideration expected to be earned, and inventory expected back is shown as an asset rather than expensed."
+   },
+   "x": [
+    {
+     "ar": "الكامل يتجاوز المستحق.",
+     "en": "Full revenue exceeds what is earned."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التأجيل الكامل يخالف انتقال السيطرة.",
+     "en": "Full deferral contradicts control transfer."
+    },
+    {
+     "ar": "الانتظار يشوّه المقابلة.",
+     "en": "Waiting breaks matching."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما شرط الاعتراف بالإيراد عند البيع مع الاحتفاظ بالسلعة لدى البائع (bill and hold)؟",
+    "en": "What condition applies to bill-and-hold revenue?"
+   },
+   "o": [
+    {
+     "ar": "إصدار الفاتورة فقط",
+     "en": "Invoicing alone"
+    },
+    {
+     "ar": "أن يكون للبيع سبب جوهري وأن تكون السلعة جاهزة ومحددة للعميل ولا يمكن استخدامها لعميل آخر",
+     "en": "A substantive reason, the good is ready and identified to the customer and not usable for others"
+    },
+    {
+     "ar": "أن يدفع العميل كامل المبلغ",
+     "en": "The customer pays in full"
+    },
+    {
+     "ar": "أن تُشحن السلعة خلال سنة",
+     "en": "Shipping within a year"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "البيع مع الاحتفاظ بالحيازة قد يخفي إيرادًا لم ينتقل فيه التحكم، لذا تُشترط شروط السيطرة والسبب الجوهري.",
-         "en": "Bill and hold can mask revenue without transfer of control, so control conditions and a substantive reason are required."},
-   "x": [{"ar": "الفاتورة ليست معيارًا.", "en": "Invoicing is not the test."},
-         {"ar": "الدفع الكامل ليس شرطًا.", "en": "Full payment is not required."},
-         {"ar": "مدة الشحن ليست الشرط الجوهري.", "en": "A shipping window is not the substance."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "كيف يُعترف بإيراد ترخيص (license) يمثل حقًا في استخدام ملكية فكرية لفترة محددة؟",
-         "en": "How is revenue from a license granting a right to use intellectual property over time recognized?"},
-   "o": [{"ar": "فورًا بالكامل", "en": "Immediately in full"},
-         {"ar": "على مدى فترة الترخيص لأن الالتزام يُستوفى عبر الزمن", "en": "Over the license term because the obligation is satisfied over time"},
-         {"ar": "عند التجديد فقط", "en": "Only on renewal"},
-         {"ar": "لا يُعترف به", "en": "Never recognized"}],
+   "w": {
+    "ar": "البيع مع الاحتفاظ بالحيازة قد يخفي إيرادًا لم ينتقل فيه التحكم، لذا تُشترط شروط السيطرة والسبب الجوهري.",
+    "en": "Bill and hold can mask revenue without transfer of control, so control conditions and a substantive reason are required."
+   },
+   "x": [
+    {
+     "ar": "الفاتورة ليست معيارًا.",
+     "en": "Invoicing is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدفع الكامل ليس شرطًا.",
+     "en": "Full payment is not required."
+    },
+    {
+     "ar": "مدة الشحن ليست الشرط الجوهري.",
+     "en": "A shipping window is not the substance."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "كيف يُعترف بإيراد ترخيص (license) يمثل حقًا في استخدام ملكية فكرية لفترة محددة؟",
+    "en": "How is revenue from a license granting a right to use intellectual property over time recognized?"
+   },
+   "o": [
+    {
+     "ar": "فورًا بالكامل",
+     "en": "Immediately in full"
+    },
+    {
+     "ar": "على مدى فترة الترخيص لأن الالتزام يُستوفى عبر الزمن",
+     "en": "Over the license term because the obligation is satisfied over time"
+    },
+    {
+     "ar": "عند التجديد فقط",
+     "en": "Only on renewal"
+    },
+    {
+     "ar": "لا يُعترف به",
+     "en": "Never recognized"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الترخيص الزمني حق وصول مستمر، فيُعترف بإيراده على مدى المدة. أما الترخيص الثابت ذو المنفعة القائمة فيُعترف به عند النقل.",
-         "en": "A time-based license is continuing access with revenue over the term; a static license with standalone functionality is recognized on transfer."},
-   "x": [{"ar": "الفوري للترخيص الثابت.", "en": "Immediate fits static licenses."},
-         {"ar": "التجديد ليس أساس الاعتراف.", "en": "Renewal is not the basis."},
-         {"ar": "عدم الاعتراف خطأ.", "en": "Non-recognition is wrong."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما التغير في رصيد التزامات العقد الذي يشير إلى أداء مكتمل جزئيًا؟",
-         "en": "Which change in contract liability indicates partial performance?"},
-   "o": [{"ar": "زيادة الرصيد", "en": "An increase in the balance"},
-         {"ar": "انخفاض الرصيد مع تحويل جزء منه إلى إيراد", "en": "A decrease as part is converted into revenue"},
-         {"ar": "بقاء الرصيد ثابتًا", "en": "An unchanged balance"},
-         {"ar": "تحويله إلى أصل", "en": "Converting it to an asset"}],
+   "w": {
+    "ar": "الترخيص الزمني حق وصول مستمر، فيُعترف بإيراده على مدى المدة. أما الترخيص الثابت ذو المنفعة القائمة فيُعترف به عند النقل.",
+    "en": "A time-based license is continuing access with revenue over the term; a static license with standalone functionality is recognized on transfer."
+   },
+   "x": [
+    {
+     "ar": "الفوري للترخيص الثابت.",
+     "en": "Immediate fits static licenses."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التجديد ليس أساس الاعتراف.",
+     "en": "Renewal is not the basis."
+    },
+    {
+     "ar": "عدم الاعتراف خطأ.",
+     "en": "Non-recognition is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما التغير في رصيد التزامات العقد الذي يشير إلى أداء مكتمل جزئيًا؟",
+    "en": "Which change in contract liability indicates partial performance?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الرصيد",
+     "en": "An increase in the balance"
+    },
+    {
+     "ar": "انخفاض الرصيد مع تحويل جزء منه إلى إيراد",
+     "en": "A decrease as part is converted into revenue"
+    },
+    {
+     "ar": "بقاء الرصيد ثابتًا",
+     "en": "An unchanged balance"
+    },
+    {
+     "ar": "تحويله إلى أصل",
+     "en": "Converting it to an asset"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "انخفاض التزام العقد مع الاعتراف بالإيراد يعكس استيفاء جزء من الالتزام. زيادة الرصيد تعني دفعات تسبق الأداء.",
-         "en": "A falling contract liability alongside revenue recognition reflects performance delivered; a rising balance means payments precede performance."},
-   "x": [{"ar": "الزيادة تعني تأجيل الأداء.", "en": "An increase means deferred performance."},
-         {"ar": "الثبات يعني عدم التقدم.", "en": "A constant balance means no progress."},
-         {"ar": "التحويل إلى أصل خطأ.", "en": "Conversion to an asset is wrong."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "متى لا يُعد التعديل في العقد عقدًا جديدًا (modification)?",
-         "en": "When is a contract modification not treated as a new contract?"},
-   "o": [{"ar": "عند إضافة سلع بأسعار مختلفة جوهريًا", "en": "When distinct goods are added at materially different prices"},
-         {"ar": "عندما تُضاف سلع متميزة بسعر مستقل معتاد فيصبح التعديل عقدًا منفصلًا", "en": "When distinct goods are added at their usual stand-alone price, making it a separate contract"},
-         {"ar": "عند تغيير السعر فقط", "en": "When only the price changes"},
-         {"ar": "عند تمديد المدة", "en": "When the term is extended"}],
+   "w": {
+    "ar": "انخفاض التزام العقد مع الاعتراف بالإيراد يعكس استيفاء جزء من الالتزام. زيادة الرصيد تعني دفعات تسبق الأداء.",
+    "en": "A falling contract liability alongside revenue recognition reflects performance delivered; a rising balance means payments precede performance."
+   },
+   "x": [
+    {
+     "ar": "الزيادة تعني تأجيل الأداء.",
+     "en": "An increase means deferred performance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الثبات يعني عدم التقدم.",
+     "en": "A constant balance means no progress."
+    },
+    {
+     "ar": "التحويل إلى أصل خطأ.",
+     "en": "Conversion to an asset is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "متى لا يُعد التعديل في العقد عقدًا جديدًا (modification)?",
+    "en": "When is a contract modification not treated as a new contract?"
+   },
+   "o": [
+    {
+     "ar": "عند إضافة سلع بأسعار مختلفة جوهريًا",
+     "en": "When distinct goods are added at materially different prices"
+    },
+    {
+     "ar": "عندما تُضاف سلع متميزة بسعر مستقل معتاد فيصبح التعديل عقدًا منفصلًا",
+     "en": "When distinct goods are added at their usual stand-alone price, making it a separate contract"
+    },
+    {
+     "ar": "عند تغيير السعر فقط",
+     "en": "When only the price changes"
+    },
+    {
+     "ar": "عند تمديد المدة",
+     "en": "When the term is extended"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "إضافة سلع متميزة بسعر مستقل معتاد لا تغيّر العقد الأصلي فيُعامل كعقد منفصل، وبخلاف ذلك يُعدّل العقد القائم.",
-         "en": "Distinct goods at their normal stand-alone price leave the original contract intact as a separate contract; otherwise the existing contract is adjusted."},
-   "x": [{"ar": "الأسعار المختلفة جوهريًا تعديل للعقد القائم.", "en": "Materially different prices adjust the existing contract."},
-         {"ar": "تغيير السعر وحده تعديل.", "en": "A price-only change is a modification."},
-         {"ar": "التمديد وحده تعديل.", "en": "A term extension alone is a modification."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما معنى «التزام الأداء» (performance obligation)؟",
-         "en": "What is a performance obligation?"},
-   "o": [{"ar": "وعد بدفع مبلغ", "en": "A promise to pay an amount"},
-         {"ar": "وعد بنقل سلعة أو خدمة متميزة إلى العميل", "en": "A promise to transfer a distinct good or service to a customer"},
-         {"ar": "شرط جزائي", "en": "A penalty clause"},
-         {"ar": "بند في الفاتورة", "en": "A line on the invoice"}],
+   "w": {
+    "ar": "إضافة سلع متميزة بسعر مستقل معتاد لا تغيّر العقد الأصلي فيُعامل كعقد منفصل، وبخلاف ذلك يُعدّل العقد القائم.",
+    "en": "Distinct goods at their normal stand-alone price leave the original contract intact as a separate contract; otherwise the existing contract is adjusted."
+   },
+   "x": [
+    {
+     "ar": "الأسعار المختلفة جوهريًا تعديل للعقد القائم.",
+     "en": "Materially different prices adjust the existing contract."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تغيير السعر وحده تعديل.",
+     "en": "A price-only change is a modification."
+    },
+    {
+     "ar": "التمديد وحده تعديل.",
+     "en": "A term extension alone is a modification."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما معنى «التزام الأداء» (performance obligation)؟",
+    "en": "What is a performance obligation?"
+   },
+   "o": [
+    {
+     "ar": "وعد بدفع مبلغ",
+     "en": "A promise to pay an amount"
+    },
+    {
+     "ar": "وعد بنقل سلعة أو خدمة متميزة إلى العميل",
+     "en": "A promise to transfer a distinct good or service to a customer"
+    },
+    {
+     "ar": "شرط جزائي",
+     "en": "A penalty clause"
+    },
+    {
+     "ar": "بند في الفاتورة",
+     "en": "A line on the invoice"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الالتزام هو ما وعد الكيان بتقديمه. التمييز (distinct) شرط لأن يُحسب التزامًا مستقلًا.",
-         "en": "The obligation is what the entity promises to deliver; being distinct is the test for treating it separately."},
-   "x": [{"ar": "الدفع ليس أداءً.", "en": "Payment is not performance."},
-         {"ar": "الشرط الجزائي ليس أداءً.", "en": "A penalty is not performance."},
-         {"ar": "الفاتورة انعكاس لا التزام.", "en": "An invoice reflects, it does not obligate."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "كيف يُعالج خصم حجمي متوقع (volume discount) في عقد متعدد السنوات؟",
-         "en": "How is an expected volume discount treated in a multi-year contract?"},
-   "o": [{"ar": "يُسجل عند تحققه فقط", "en": "Recorded only when achieved"},
-         {"ar": "يُقدَّر ويُخصم من سعر المعاملة ويُوزع على الالتزامات", "en": "Estimated, deducted from the transaction price and allocated across obligations"},
-         {"ar": "يُضاف إلى التكلفة", "en": "Added to cost"},
-         {"ar": "يُهمل", "en": "Ignored"}],
+   "w": {
+    "ar": "الالتزام هو ما وعد الكيان بتقديمه. التمييز (distinct) شرط لأن يُحسب التزامًا مستقلًا.",
+    "en": "The obligation is what the entity promises to deliver; being distinct is the test for treating it separately."
+   },
+   "x": [
+    {
+     "ar": "الدفع ليس أداءً.",
+     "en": "Payment is not performance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشرط الجزائي ليس أداءً.",
+     "en": "A penalty is not performance."
+    },
+    {
+     "ar": "الفاتورة انعكاس لا التزام.",
+     "en": "An invoice reflects, it does not obligate."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "كيف يُعالج خصم حجمي متوقع (volume discount) في عقد متعدد السنوات؟",
+    "en": "How is an expected volume discount treated in a multi-year contract?"
+   },
+   "o": [
+    {
+     "ar": "يُسجل عند تحققه فقط",
+     "en": "Recorded only when achieved"
+    },
+    {
+     "ar": "يُقدَّر ويُخصم من سعر المعاملة ويُوزع على الالتزامات",
+     "en": "Estimated, deducted from the transaction price and allocated across obligations"
+    },
+    {
+     "ar": "يُضاف إلى التكلفة",
+     "en": "Added to cost"
+    },
+    {
+     "ar": "يُهمل",
+     "en": "Ignored"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الخصم المتوقع جزء من المقابل المتغير، فيُقدَّر ويُخصم من السعر ويُوزَّع، بشرط ألا ينعكس جوهريًا.",
-         "en": "An expected discount is variable consideration, estimated and deducted from the price and allocated, subject to the non-reversal constraint."},
-   "x": [{"ar": "الانتظار يبالغ في الإيراد.", "en": "Waiting overstates revenue."},
-         {"ar": "التكلفة ليست مكان الخصم.", "en": "Cost is not where discounts go."},
-         {"ar": "الإهمال يخالف النموذج.", "en": "Ignoring it contradicts the model."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما الطريقة المناسبة لقياس التقدم في عقد إنشاءات يُستوفى عبر الزمن؟",
-         "en": "What method measures progress on a construction contract satisfied over time?"},
-   "o": [{"ar": "عدد ساعات الإدارة", "en": "Management hours"},
-         {"ar": "التكلفة المتكبدة إلى إجمالي التكلفة المتوقعة أو المسوحات الفنية", "en": "Cost incurred to total expected cost, or engineering surveys"},
-         {"ar": "قيمة الفواتير المصدرة", "en": "Invoiced amounts"},
-         {"ar": "التاريخ المتفق عليه", "en": "The agreed completion date"}],
+   "w": {
+    "ar": "الخصم المتوقع جزء من المقابل المتغير، فيُقدَّر ويُخصم من السعر ويُوزَّع، بشرط ألا ينعكس جوهريًا.",
+    "en": "An expected discount is variable consideration, estimated and deducted from the price and allocated, subject to the non-reversal constraint."
+   },
+   "x": [
+    {
+     "ar": "الانتظار يبالغ في الإيراد.",
+     "en": "Waiting overstates revenue."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التكلفة ليست مكان الخصم.",
+     "en": "Cost is not where discounts go."
+    },
+    {
+     "ar": "الإهمال يخالف النموذج.",
+     "en": "Ignoring it contradicts the model."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما الطريقة المناسبة لقياس التقدم في عقد إنشاءات يُستوفى عبر الزمن؟",
+    "en": "What method measures progress on a construction contract satisfied over time?"
+   },
+   "o": [
+    {
+     "ar": "عدد ساعات الإدارة",
+     "en": "Management hours"
+    },
+    {
+     "ar": "التكلفة المتكبدة إلى إجمالي التكلفة المتوقعة أو المسوحات الفنية",
+     "en": "Cost incurred to total expected cost, or engineering surveys"
+    },
+    {
+     "ar": "قيمة الفواتير المصدرة",
+     "en": "Invoiced amounts"
+    },
+    {
+     "ar": "التاريخ المتفق عليه",
+     "en": "The agreed completion date"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "قياس التقدم يعتمد على ما أُنجز فعليًا، والتكلفة النسبية أو المسح الفني أصدق من الفواتير التي تعكس جدول الدفع.",
-         "en": "Progress measurement reflects work actually done; relative cost or surveys are truer than invoices, which follow payment schedules."},
-   "x": [{"ar": "ساعات الإدارة ليست إنجازًا.", "en": "Management hours are not progress."},
-         {"ar": "الفواتير تعكس السداد.", "en": "Invoices reflect billing."},
-         {"ar": "التاريخ ليس مقياسًا.", "en": "A date is not a measure."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما الذي يُفصح عنه بشأن التزامات الأداء المتبقية؟",
-         "en": "What is disclosed about remaining performance obligations?"},
-   "o": [{"ar": "لا شيء", "en": "Nothing"},
-         {"ar": "إجمالي السعر المخصص لها وتوقيت الاعتراف المتوقع", "en": "The aggregate allocated price and expected timing of recognition"},
-         {"ar": "أسماء العملاء", "en": "Customer names"},
-         {"ar": "هوامش الربح لكل عقد", "en": "Profit margin per contract"}],
+   "w": {
+    "ar": "قياس التقدم يعتمد على ما أُنجز فعليًا، والتكلفة النسبية أو المسح الفني أصدق من الفواتير التي تعكس جدول الدفع.",
+    "en": "Progress measurement reflects work actually done; relative cost or surveys are truer than invoices, which follow payment schedules."
+   },
+   "x": [
+    {
+     "ar": "ساعات الإدارة ليست إنجازًا.",
+     "en": "Management hours are not progress."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الفواتير تعكس السداد.",
+     "en": "Invoices reflect billing."
+    },
+    {
+     "ar": "التاريخ ليس مقياسًا.",
+     "en": "A date is not a measure."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما الذي يُفصح عنه بشأن التزامات الأداء المتبقية؟",
+    "en": "What is disclosed about remaining performance obligations?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "إجمالي السعر المخصص لها وتوقيت الاعتراف المتوقع",
+     "en": "The aggregate allocated price and expected timing of recognition"
+    },
+    {
+     "ar": "أسماء العملاء",
+     "en": "Customer names"
+    },
+    {
+     "ar": "هوامش الربح لكل عقد",
+     "en": "Profit margin per contract"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الإفصاح عن حجم العمل المتبقي وتوقيته يساعد المستخدم على تقدير الإيراد المستقبلي، دون كشف تفاصيل تجارية حساسة.",
-         "en": "Disclosure of remaining work and timing helps users estimate future revenue without revealing sensitive commercial detail."},
-   "x": [{"ar": "الإفصاح مطلوب.", "en": "Disclosure is required."},
-         {"ar": "أسماء العملاء ليست مطلوبة.", "en": "Customer names are not required."},
-         {"ar": "هوامش كل عقد تفاصيل غير مطلوبة.", "en": "Per-contract margins are not required."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "أي مما يلي يمنع معالجة عقد كعقد مع عميل؟",
-         "en": "Which prevents treating an arrangement as a contract with a customer?"},
-   "o": [{"ar": "أن يكون السعر متغيرًا", "en": "The price is variable"},
-         {"ar": "عدم وجود احتمال معقول لتحصيل المقابل", "en": "No probable collection of the consideration"},
-         {"ar": "أن تكون المدة سنة", "en": "The term is one year"},
-         {"ar": "أن يكون العميل شركة", "en": "The customer is a company"}],
+   "w": {
+    "ar": "الإفصاح عن حجم العمل المتبقي وتوقيته يساعد المستخدم على تقدير الإيراد المستقبلي، دون كشف تفاصيل تجارية حساسة.",
+    "en": "Disclosure of remaining work and timing helps users estimate future revenue without revealing sensitive commercial detail."
+   },
+   "x": [
+    {
+     "ar": "الإفصاح مطلوب.",
+     "en": "Disclosure is required."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "أسماء العملاء ليست مطلوبة.",
+     "en": "Customer names are not required."
+    },
+    {
+     "ar": "هوامش كل عقد تفاصيل غير مطلوبة.",
+     "en": "Per-contract margins are not required."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "أي مما يلي يمنع معالجة عقد كعقد مع عميل؟",
+    "en": "Which prevents treating an arrangement as a contract with a customer?"
+   },
+   "o": [
+    {
+     "ar": "أن يكون السعر متغيرًا",
+     "en": "The price is variable"
+    },
+    {
+     "ar": "عدم وجود احتمال معقول لتحصيل المقابل",
+     "en": "No probable collection of the consideration"
+    },
+    {
+     "ar": "أن تكون المدة سنة",
+     "en": "The term is one year"
+    },
+    {
+     "ar": "أن يكون العميل شركة",
+     "en": "The customer is a company"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "النموذج يشترط احتمالًا معقولًا للتحصيل، وغيابه يمنع بدء الاعتراف إلى أن يتحقق.",
-         "en": "The model requires probable collection; without it recognition cannot begin until it is met."},
-   "x": [{"ar": "السعر المتغير مقبول.", "en": "Variable price is acceptable."},
-         {"ar": "المدة ليست مانعًا.", "en": "Term is not a barrier."},
-         {"ar": "نوع العميل ليس مانعًا.", "en": "Customer type is not a barrier."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "كيف تُعالج تكاليف الوفاء بالعقد (costs to fulfill) التي تُولد موردًا يُستخدم في الأداء؟",
-         "en": "How are costs to fulfill that generate a resource used in performance treated?"},
-   "o": [{"ar": "تُصرف فورًا", "en": "Expensed immediately"},
-         {"ar": "تُرسمل إذا كانت مرتبطة بعقد ومولدة لمورد وتُسترد", "en": "Capitalized if related to a contract, generating a resource, and recoverable"},
-         {"ar": "تُسجل في حقوق الملكية", "en": "Recorded in equity"},
-         {"ar": "تُضاف إلى الإيراد", "en": "Added to revenue"}],
+   "w": {
+    "ar": "النموذج يشترط احتمالًا معقولًا للتحصيل، وغيابه يمنع بدء الاعتراف إلى أن يتحقق.",
+    "en": "The model requires probable collection; without it recognition cannot begin until it is met."
+   },
+   "x": [
+    {
+     "ar": "السعر المتغير مقبول.",
+     "en": "Variable price is acceptable."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المدة ليست مانعًا.",
+     "en": "Term is not a barrier."
+    },
+    {
+     "ar": "نوع العميل ليس مانعًا.",
+     "en": "Customer type is not a barrier."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "كيف تُعالج تكاليف الوفاء بالعقد (costs to fulfill) التي تُولد موردًا يُستخدم في الأداء؟",
+    "en": "How are costs to fulfill that generate a resource used in performance treated?"
+   },
+   "o": [
+    {
+     "ar": "تُصرف فورًا",
+     "en": "Expensed immediately"
+    },
+    {
+     "ar": "تُرسمل إذا كانت مرتبطة بعقد ومولدة لمورد وتُسترد",
+     "en": "Capitalized if related to a contract, generating a resource, and recoverable"
+    },
+    {
+     "ar": "تُسجل في حقوق الملكية",
+     "en": "Recorded in equity"
+    },
+    {
+     "ar": "تُضاف إلى الإيراد",
+     "en": "Added to revenue"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الرسملة تجمع التكلفة مع الإيراد الذي ستسهم فيه، بشرط أن تُولد موردًا وتُسترد من العقد.",
-         "en": "Capitalization matches cost with the revenue it will generate, provided a resource is created and recovery is expected."},
-   "x": [{"ar": "الصرف الفوري يخالف المقابلة.", "en": "Immediate expensing breaks matching."},
-         {"ar": "حقوق الملكية ليست المكان.", "en": "Equity is not the place."},
-         {"ar": "الإيراد لا يتحمل التكلفة.", "en": "Revenue does not absorb cost."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما أفضل وصف للاعتراف بالإيراد على أساس «السلع المتميزة» في عقد مركب من تركيب وتدريب؟",
-         "en": "For a combined installation-and-training contract, revenue is recognized by:"},
-   "o": [{"ar": "الاعتراف الكامل عند التوقيع", "en": "Full recognition at signing"},
-         {"ar": "تحديد ما إذا كان كل بند متميزًا فيُعترف بكل منهما عند استيفائه", "en": "Assessing whether each item is distinct and recognizing each as satisfied"},
-         {"ar": "تقسيم المبلغ بالتساوي", "en": "Splitting equally"},
-         {"ar": "الاعتراف عند نهاية العقد", "en": "Recognizing at contract end"}],
+   "w": {
+    "ar": "الرسملة تجمع التكلفة مع الإيراد الذي ستسهم فيه، بشرط أن تُولد موردًا وتُسترد من العقد.",
+    "en": "Capitalization matches cost with the revenue it will generate, provided a resource is created and recovery is expected."
+   },
+   "x": [
+    {
+     "ar": "الصرف الفوري يخالف المقابلة.",
+     "en": "Immediate expensing breaks matching."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    },
+    {
+     "ar": "الإيراد لا يتحمل التكلفة.",
+     "en": "Revenue does not absorb cost."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما أفضل وصف للاعتراف بالإيراد على أساس «السلع المتميزة» في عقد مركب من تركيب وتدريب؟",
+    "en": "For a combined installation-and-training contract, revenue is recognized by:"
+   },
+   "o": [
+    {
+     "ar": "الاعتراف الكامل عند التوقيع",
+     "en": "Full recognition at signing"
+    },
+    {
+     "ar": "تحديد ما إذا كان كل بند متميزًا فيُعترف بكل منهما عند استيفائه",
+     "en": "Assessing whether each item is distinct and recognizing each as satisfied"
+    },
+    {
+     "ar": "تقسيم المبلغ بالتساوي",
+     "en": "Splitting equally"
+    },
+    {
+     "ar": "الاعتراف عند نهاية العقد",
+     "en": "Recognizing at contract end"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التمييز هو الاختبار: إن كان التدريب ذا منفعة مستقلة والتركيب كذلك، فلكل منهما توقيت اعتراف خاص.",
-         "en": "Distinctness is the test: if training and installation each provide standalone benefit, each has its own recognition timing."},
-   "x": [{"ar": "التوقيع ليس أداءً.", "en": "Signing is not performance."},
-         {"ar": "التقسيم المتساوي تعسفي.", "en": "Even splitting is arbitrary."},
-         {"ar": "النهاية تتجاهل التقدم.", "en": "Contract end ignores progress."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-02",
-   "d": {"ar": "الإيراد والعقود مع العملاء", "en": "Revenue recognition and contracts with customers"},
-   "q": {"ar": "ما الذي يحدث عند توقع خسارة في عقد أداء طويل الأجل؟",
-         "en": "What happens when a loss is expected on a long-term performance contract?"},
-   "o": [{"ar": "لا يُعترف بها حتى نهاية العقد", "en": "Recognized only at contract end"},
-         {"ar": "يُعترف بالخسارة المتوقعة كاملة عند العلم بها", "en": "The full expected loss is recognized when known"},
-         {"ar": "تُوزع بالتساوي على المدة", "en": "Spread evenly over the term"},
-         {"ar": "تُسجل في حقوق الملكية", "en": "Recorded in equity"}],
+   "w": {
+    "ar": "التمييز هو الاختبار: إن كان التدريب ذا منفعة مستقلة والتركيب كذلك، فلكل منهما توقيت اعتراف خاص.",
+    "en": "Distinctness is the test: if training and installation each provide standalone benefit, each has its own recognition timing."
+   },
+   "x": [
+    {
+     "ar": "التوقيع ليس أداءً.",
+     "en": "Signing is not performance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التقسيم المتساوي تعسفي.",
+     "en": "Even splitting is arbitrary."
+    },
+    {
+     "ar": "النهاية تتجاهل التقدم.",
+     "en": "Contract end ignores progress."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما الذي يحدث عند توقع خسارة في عقد أداء طويل الأجل؟",
+    "en": "What happens when a loss is expected on a long-term performance contract?"
+   },
+   "o": [
+    {
+     "ar": "لا يُعترف بها حتى نهاية العقد",
+     "en": "Recognized only at contract end"
+    },
+    {
+     "ar": "يُعترف بالخسارة المتوقعة كاملة عند العلم بها",
+     "en": "The full expected loss is recognized when known"
+    },
+    {
+     "ar": "تُوزع بالتساوي على المدة",
+     "en": "Spread evenly over the term"
+    },
+    {
+     "ar": "تُسجل في حقوق الملكية",
+     "en": "Recorded in equity"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "مبدأ التحفظ في العقود طويلة الأجل يقتضي الاعتراف الفوري بالخسارة المتوقعة كاملة، لأن الالتزام صار عبئًا.",
-         "en": "Prudence on long-term contracts requires immediate recognition of the whole expected loss, because the obligation has become onerous."},
-   "x": [{"ar": "التأجيل يخفي الالتزام.", "en": "Deferral hides the obligation."},
-         {"ar": "التوزيع يخالف التحفظ.", "en": "Spreading contradicts prudence."},
-         {"ar": "حقوق الملكية ليست المكان.", "en": "Equity is not the place."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"}
+   "w": {
+    "ar": "مبدأ التحفظ في العقود طويلة الأجل يقتضي الاعتراف الفوري بالخسارة المتوقعة كاملة، لأن الالتزام صار عبئًا.",
+    "en": "Prudence on long-term contracts requires immediate recognition of the whole expected loss, because the obligation has become onerous."
+   },
+   "x": [
+    {
+     "ar": "التأجيل يخفي الالتزام.",
+     "en": "Deferral hides the obligation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوزيع يخالف التحفظ.",
+     "en": "Spreading contradicts prudence."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
  ]
 }

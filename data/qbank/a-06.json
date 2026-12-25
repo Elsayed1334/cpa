@@ -41,16 +41,16 @@
      "en": "Quantity without reliability is useless."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "المصدر الداخلي قد يكون أضعف.",
      "en": "An internal source may be weaker."
     },
     {
      "ar": "الشكل الإلكتروني ليس معيارًا.",
      "en": "Electronic form is not the criterion."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -97,16 +97,16 @@
      "en": "Oral evidence is weakest."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "المذكرة الداخلية من داخل الموضوع.",
      "en": "An internal memo comes from within."
     },
     {
      "ar": "البريد غير الموقّع ضعيف الموثوقية.",
      "en": "An unsigned email is weakly reliable."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -153,16 +153,16 @@
      "en": "Selection is only part."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "إعداد الرد يُلغي الاستقلال.",
      "en": "Preparing the reply removes independence."
     },
     {
      "ar": "الاحتفاظ عند الإدارة يُضعف الدليل.",
      "en": "Holding replies at management weakens evidence."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -209,16 +209,16 @@
      "en": "Assuming without evidence is risky."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الشطب قرار محاسبي لا تدقيقي.",
      "en": "Write-off is an accounting decision."
     },
     {
      "ar": "إفادة الإدارة ليست بديلًا كافيًا.",
      "en": "A management statement is not a sufficient substitute."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -265,16 +265,16 @@
      "en": "Counting is management’s responsibility."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "القوائم ليست نتاج الجرد.",
      "en": "Statements are not the count’s output."
     },
     {
      "ar": "تقييم الموظفين خارج النطاق.",
      "en": "Staff appraisal is outside scope."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -321,16 +321,16 @@
      "en": "Watching is observation."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الحساب إجراء تحليلي.",
      "en": "Computation is analytical."
     },
     {
      "ar": "رأي الغير تأكيد.",
      "en": "Another’s opinion is confirmation."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -377,16 +377,16 @@
      "en": "An immutable log strengthens."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "النسخ الاحتياطي يقوّي.",
      "en": "Backups strengthen."
     },
     {
      "ar": "التشفير يقوّي.",
      "en": "Encryption strengthens."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -433,16 +433,16 @@
      "en": "Confirming the known adds little."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "تقليل العينة يحتاج مبررًا.",
      "en": "Reducing the sample needs justification."
     },
     {
      "ar": "لا يستبدل الفحص التفصيلي.",
      "en": "It does not replace detailed testing."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -489,16 +489,16 @@
      "en": "An invoice supports valuation."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "تقرير التقييم دليل تقييم.",
      "en": "A valuation report supports valuation."
     },
     {
      "ar": "سعر السوق دليل تقييم.",
      "en": "Market price supports valuation."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -545,16 +545,16 @@
      "en": "Direct reliance is weak."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التجاهل يُفقد مصدرًا مفيدًا.",
      "en": "Ignoring loses a useful lead."
     },
     {
      "ar": "التقرير يحتاج دليلًا لا رواية.",
      "en": "A report needs evidence, not narrative."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -601,16 +601,16 @@
      "en": "Readability is not the core risk."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "حجم الملف مسألة تقنية.",
      "en": "File size is technical."
     },
     {
      "ar": "الطابعة غير ذات صلة.",
      "en": "A printer is irrelevant."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -657,16 +657,16 @@
      "en": "Inspection is existence."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "المقارنة بالميزانية تحليلية.",
      "en": "Budget comparison is analytical."
     },
     {
      "ar": "إفادة الأمين ضعيفة للملكية.",
      "en": "A statement is weak for ownership."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -713,16 +713,16 @@
      "en": "Resending is not an alternative."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "تخفيض العينة يزيد الخطر.",
      "en": "Reducing the sample raises risk."
     },
     {
      "ar": "رأي الإدارة ليس دليلًا.",
      "en": "Management’s view is not evidence."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -769,16 +769,16 @@
      "en": "Management selection increases risk."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "المقابلات لا تعالج الانتقاء.",
      "en": "Interviews do not address selection."
     },
     {
      "ar": "التأجيل لا يعالج الخطر.",
      "en": "Delay does not address it."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -825,16 +825,16 @@
      "en": "Reading alone is insufficient."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الثقة الشخصية ليست دليلًا.",
      "en": "Confidence is not evidence."
     },
     {
      "ar": "المقارنة لا تُثبت الدقة.",
      "en": "Comparison does not prove accuracy."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -881,16 +881,16 @@
      "en": "Reply only on difference is negative."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الاتصال غير الموثق ضعيف.",
      "en": "An undocumented call is weak."
     },
     {
      "ar": "فحص المستندات إجراء بديل.",
      "en": "Document inspection is an alternative procedure."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -937,16 +937,16 @@
      "en": "Recorded items prove existence, not completeness."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "أرصدة الأصول اتجاه آخر.",
      "en": "Asset balances are the other direction."
     },
     {
      "ar": "المقابلة لا تكشف الإغفال.",
      "en": "An interview does not reveal omission."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 3,
@@ -993,16 +993,16 @@
      "en": "Management agreement is not required."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الحجم الصغير يقيّد الإحصاء.",
      "en": "A small population limits statistics."
     },
     {
      "ar": "اليدوي أو الآلي لا يغيّر الشرط.",
      "en": "Manual or automated does not change it."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1049,16 +1049,16 @@
      "en": "Documented confirmations are strong."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "فحص عينة كبيرة دليل كافٍ.",
      "en": "A large inspected sample is sufficient."
     },
     {
      "ar": "المطابقة الخارجية دليل قوي.",
      "en": "External reconciliation is strong."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1105,16 +1105,16 @@
      "en": "Hours are not the aim."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الحماية نتيجة لا غرض.",
      "en": "Protection is a by-product."
     },
     {
      "ar": "الإدارة ليست معيار التوثيق.",
      "en": "Management is not the documentation standard."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 1,
@@ -1161,16 +1161,16 @@
      "en": "Instructions reduce risk."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "التدريب يقلل الخطر.",
      "en": "Training reduces risk."
     },
     {
      "ar": "العدّ المزدوج يقلل الخطر.",
      "en": "Double counting reduces risk."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
@@ -1217,16 +1217,16 @@
      "en": "Cost is not a reliability criterion."
     },
     {
+     "ar": "",
+     "en": ""
+    },
+    {
      "ar": "الشكل الإلكتروني ليس السبب.",
      "en": "Electronic form is not the reason."
     },
     {
      "ar": "عدم الكتابة يخص نوعًا واحدًا.",
      "en": "Being unwritten applies only to one type."
-    },
-    {
-     "ar": "",
-     "en": ""
     }
    ],
    "lv": 2,
