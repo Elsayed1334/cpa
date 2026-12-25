@@ -4,7 +4,7 @@
 import json, os, html, subprocess, glob
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SITE = 'https://cia.itqan-ifrs.com'
+SITE = 'https://cpa.itqan-ifrs.com'
 
 def esc(t): return html.escape(str(t), quote=False)
 
