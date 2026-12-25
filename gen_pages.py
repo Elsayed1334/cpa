@@ -92,6 +92,7 @@ def gen_part(p):
             else:
                 rows.append('<tr><td><span class="ar">%s</span><span class="en">%s</span></td><td><span class="muted" style="font-size:13px"><span class="ar">قيد الإعداد</span><span class="en">In progress</span></span></td></tr>' % (esc(ta), esc(te)))
         body.append('<div class="tw"><table><thead><tr><th><span class="ar">الموضوع</span><span class="en">Topic</span></th><th>PDF</th></tr></thead><tbody>%s</tbody></table></div></section>' % ''.join(rows))
+    body.append('<p><a class="chip" href="pdfs/cpa-part%d.pdf" target="_blank" rel="noopener"><span class="ar">تحميل القسم كاملًا PDF</span><span class="en">Download the whole section as one PDF</span></a></p>' % p['n'])
     open(os.path.join(ROOT, 'part%d.html' % p['n']), 'w', encoding='utf-8').write(
         B.page('%s — إتقان CPA' % p['ar'], p['en'], '%s/part%d.html' % (SITE, p['n']), ''.join(body)))
     print('part%d.html' % p['n'])
