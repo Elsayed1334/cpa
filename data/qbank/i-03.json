@@ -1,0 +1,1237 @@
+{
+ "topic": "i-03",
+ "questions": [
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الفرق بين تقرير SOC 1 وتقرير SOC 2؟",
+    "en": "What distinguishes a SOC 1 report from a SOC 2 report?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "SOC 1 يخص الضوابط ذات الصلة بالتقارير المالية، وSOC 2 يخص الثقة والخدمات كالأمن والتوافر",
+     "en": "SOC 1 covers controls relevant to financial reporting; SOC 2 covers trust services such as security and availability"
+    },
+    {
+     "ar": "SOC 2 للتقارير المالية",
+     "en": "SOC 2 is for financial reporting"
+    },
+    {
+     "ar": "SOC 1 للامتثال الضريبي",
+     "en": "SOC 1 is for tax compliance"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التمييز جوهري للمستخدم: مدقق القوائم يحتاج SOC 1، وعميل الخدمة الذي يقيّم الأمن والخصوصية يحتاج SOC 2.",
+    "en": "The distinction matters to users: a financial statement auditor needs SOC 1, while a customer assessing security and privacy needs SOC 2."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاتجاه معاكس.",
+     "en": "The direction is reversed."
+    },
+    {
+     "ar": "الضريبة ليست موضوع SOC 1.",
+     "en": "Tax is not SOC 1’s subject."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الفرق بين النوع الأول والنوع الثاني في تقارير SOC؟",
+    "en": "What distinguishes a Type 1 from a Type 2 SOC report?"
+   },
+   "o": [
+    {
+     "ar": "النوع الأول أشمل",
+     "en": "Type 1 is broader"
+    },
+    {
+     "ar": "النوع الأول يصف التصميم في تاريخ محدد، والنوع الثاني يختبر فعالية التشغيل خلال فترة",
+     "en": "Type 1 describes design at a point in time; Type 2 tests operating effectiveness over a period"
+    },
+    {
+     "ar": "النوع الثاني لا يختبر شيئًا",
+     "en": "Type 2 tests nothing"
+    },
+    {
+     "ar": "لا فرق بينهما",
+     "en": "There is no difference"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصميم وحده لا يثبت أن الضابط يعمل، فالنوع الثاني يقدم دليلًا على التشغيل خلال فترة ويخدم تقييم المخاطر زمنيًا.",
+    "en": "Design alone does not prove operation, so Type 2 provides evidence of operation over a period and supports period-based risk assessment."
+   },
+   "x": [
+    {
+     "ar": "النوع الثاني أشمل زمنيًا.",
+     "en": "Type 2 is broader in time."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النوع الثاني يختبر.",
+     "en": "Type 2 does test."
+    },
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما حدود الاعتماد على تقرير SOC 2 لمزود خدمة؟",
+    "en": "What limits reliance on a service provider’s SOC 2 report?"
+   },
+   "o": [
+    {
+     "ar": "لا حدود، التقرير يغطي كل شيء",
+     "en": "None; it covers everything"
+    },
+    {
+     "ar": "يغطي النطاق والفترة والضوابط المذكورة فقط، ولا يشمل ما لم يُذكر أو ما بعد الفترة",
+     "en": "It covers only the stated scope, period and controls, not unlisted areas or time after the period"
+    },
+    {
+     "ar": "يغني عن أي إجراء آخر",
+     "en": "It replaces all other work"
+    },
+    {
+     "ar": "يصلح لكل العملاء بنفس الشكل",
+     "en": "It fits all customers identically"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير وثيقة محدودة النطاق والزمن، والاعتماد عليه يتطلب قراءة الوصف والاستثناءات وتقييم ما إذا كان يغطي الضوابط التي تعتمد عليها.",
+    "en": "The report is scoped and time-bound; reliance requires reading the description and exceptions and assessing coverage of the controls relied upon."
+   },
+   "x": [
+    {
+     "ar": "التغطية الشاملة غير موجودة.",
+     "en": "Universal coverage does not exist."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "البديل غير صحيح.",
+     "en": "Replacement is wrong."
+    },
+    {
+     "ar": "الملاءمة تعتمد على الحالة.",
+     "en": "Fit depends on circumstances."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتحقق قبل اعتماد تغيير على نظام في الإنتاج؟",
+    "en": "What should be verified before a system change goes to production?"
+   },
+   "o": [
+    {
+     "ar": "موافقة المطور فقط",
+     "en": "Developer approval only"
+    },
+    {
+     "ar": "اعتماد مخوّل واختبار كافٍ وخطة تراجع وفصل بيئات وتوثيق",
+     "en": "Authorized approval, adequate testing, rollback plan, separated environments and documentation"
+    },
+    {
+     "ar": "سرعة التنفيذ",
+     "en": "Speed of implementation"
+    },
+    {
+     "ar": "إبلاغ بعد التنفيذ",
+     "en": "Notification after implementation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التغيير غير المعتمد أو غير المختبر هو أحد أشهر أسباب تعطل الخدمة أو إدخال خطأ، فالضوابط تسبق التنفيذ.",
+    "en": "Unapproved or untested change is a leading cause of outages and errors, so controls precede implementation."
+   },
+   "x": [
+    {
+     "ar": "موافقة المطور ليست كافية.",
+     "en": "Developer approval is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السرعة ليست معيارًا.",
+     "en": "Speed is not the test."
+    },
+    {
+     "ar": "الإبلاغ اللاحق متأخر.",
+     "en": "After-the-fact notice is late."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الغرض من فصل بيئات التطوير والاختبار والإنتاج؟",
+    "en": "Why separate development, test and production environments?"
+   },
+   "o": [
+    {
+     "ar": "تقليل التكلفة",
+     "en": "Reducing cost"
+    },
+    {
+     "ar": "منع اختبارات أو أكواد غير معتمدة من التأثير في البيانات والخدمة الحقيقية",
+     "en": "Preventing untested or unapproved code from affecting real data and service"
+    },
+    {
+     "ar": "زيادة عدد الخوادم",
+     "en": "Adding servers"
+    },
+    {
+     "ar": "تسهيل الوصول للمطورين",
+     "en": "Easing developer access"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفصل يحمي الإنتاج من أثر العمل غير المكتمل، ويسمح بالاختبار بلا مخاطرة على بيانات حقيقية.",
+    "en": "Separation protects production from unfinished work and allows testing without risk to live data."
+   },
+   "x": [
+    {
+     "ar": "التكلفة ترتفع لا تنخفض.",
+     "en": "Cost rises, not falls."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد الخوادم ليس غرضًا.",
+     "en": "Server count is not the aim."
+    },
+    {
+     "ar": "تسهيل الوصول يزيد المخاطر.",
+     "en": "Easier access raises risk."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي يجعل مراقبة التشغيل (monitoring) فعّالة؟",
+    "en": "What makes operations monitoring effective?"
+   },
+   "o": [
+    {
+     "ar": "كثرة التنبيهات",
+     "en": "Many alerts"
+    },
+    {
+     "ar": "تحديد مؤشرات ذات معنى وحدود للتنبيه ومراجعة بشرية ومتابعة حتى الإغلاق",
+     "en": "Meaningful indicators, alert thresholds, human review and follow-up to closure"
+    },
+    {
+     "ar": "الاعتماد على الأتمتة وحدها",
+     "en": "Relying on automation alone"
+    },
+    {
+     "ar": "تسجيل الأحداث بلا مراجعة",
+     "en": "Logging events without review"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التنبيه بلا معالجة ضجيج، والمراقبة الفعالة تربط الإشارة بقرار وإجراء وإغلاق موثق.",
+    "en": "Alerts without handling are noise; effective monitoring links signal to decision, action and documented closure."
+   },
+   "x": [
+    {
+     "ar": "الكثرة تسبب إجهاد التنبيه.",
+     "en": "Excess causes alert fatigue."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأتمتة تحتاج مراجعة.",
+     "en": "Automation needs review."
+    },
+    {
+     "ar": "التسجيل بلا مراجعة لا يكشف.",
+     "en": "Logging without review detects nothing."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه اتفاق مستوى الخدمة (SLA)؟",
+    "en": "What should a service level agreement include?"
+   },
+   "o": [
+    {
+     "ar": "الأسعار فقط",
+     "en": "Prices only"
+    },
+    {
+     "ar": "مستويات الخدمة المقاسة وآلية القياس والجزاءات والتصعيد والمراجعة",
+     "en": "Measured service levels, measurement method, remedies, escalation and review"
+    },
+    {
+     "ar": "أسماء الفريق",
+     "en": "Team names"
+    },
+    {
+     "ar": "شعار المزود",
+     "en": "Provider logo"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاتفاق القابل للتنفيذ يحدد ما يُقاس وكيف ومن يتابع عند الإخفاق، وإلا صار وعدًا بلا مساءلة.",
+    "en": "An enforceable agreement defines what is measured, how and who acts on failure; otherwise it is a promise without accountability."
+   },
+   "x": [
+    {
+     "ar": "الأسعار جزء.",
+     "en": "Prices are a part."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأسماء غير مطلوبة.",
+     "en": "Names are unnecessary."
+    },
+    {
+     "ar": "الشعار غير ذي صلة.",
+     "en": "Logo is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الغرض من اختبار خطة استمرارية الأعمال (BCP)؟",
+    "en": "Why test a business continuity plan?"
+   },
+   "o": [
+    {
+     "ar": "إرضاء المدقق",
+     "en": "To satisfy the auditor"
+    },
+    {
+     "ar": "التأكد من أن الخطة قابلة للتنفيذ فعليًا وكشف الفجوات قبل وقوع الحادث",
+     "en": "To confirm the plan is executable and reveal gaps before an incident"
+    },
+    {
+     "ar": "تقليل عدد الموظفين",
+     "en": "To reduce headcount"
+    },
+    {
+     "ar": "تخفيض التكلفة",
+     "en": "To cut cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة غير المختبرة افتراض. الاختبار يكشف ما ينقص من موارد وصلاحيات واتصالات وترتيب أولويات.",
+    "en": "An untested plan is an assumption; testing exposes missing resources, access, contacts and priorities."
+   },
+   "x": [
+    {
+     "ar": "الغرض أوسع من التدقيق.",
+     "en": "The aim exceeds audit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الموظفون غير ذي صلة.",
+     "en": "Headcount is unrelated."
+    },
+    {
+     "ar": "التكلفة قد ترتفع.",
+     "en": "Cost may rise."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الفرق بين استمرارية الأعمال والتعافي من الكوارث؟",
+    "en": "How do business continuity and disaster recovery differ?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الاستمرارية تحفظ الأعمال أثناء الاضطراب، والتعافي يعيد الأنظمة والبيانات بعد التوقف",
+     "en": "Continuity keeps the business running through disruption; recovery restores systems and data after outage"
+    },
+    {
+     "ar": "التعافي أوسع نطاقًا",
+     "en": "Recovery is broader"
+    },
+    {
+     "ar": "الاستمرارية تخص التقنية فقط",
+     "en": "Continuity is technology only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستمرارية منظور أعمال شامل، والتعافي مكوّن تقني داخلها يعيد القدرات التقنية بعد التوقف.",
+    "en": "Continuity is a business-wide perspective, with recovery a technical component restoring capability after outage."
+   },
+   "x": [
+    {
+     "ar": "الفرق في النطاق.",
+     "en": "The difference is scope."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستمرارية أوسع.",
+     "en": "Continuity is broader."
+    },
+    {
+     "ar": "الاستمرارية تشمل الأعمال كلها.",
+     "en": "Continuity spans the business."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي يجب توثيقه عند إدارة الحوادث التشغيلية؟",
+    "en": "What should be documented in incident management?"
+   },
+   "o": [
+    {
+     "ar": "اسم المبلغ فقط",
+     "en": "The reporter’s name only"
+    },
+    {
+     "ar": "الوصف والأثر والأولوية والإجراءات والجذر والتصحيح الوقائي",
+     "en": "Description, impact, priority, actions, root cause and preventive fix"
+    },
+    {
+     "ar": "عدد المشاركين",
+     "en": "Participant count"
+    },
+    {
+     "ar": "التكلفة النهائية",
+     "en": "Final cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوثيق يمكّن من تحليل الجذر ومنع التكرار ومتابعة الالتزام بمدد المعالجة، لا مجرد إثبات أن الحادث حدث.",
+    "en": "Documentation enables root cause analysis, recurrence prevention and tracking of resolution times, not just proof an incident occurred."
+   },
+   "x": [
+    {
+     "ar": "الاسم وحده لا يكفي.",
+     "en": "A name alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العدد ليس جوهرًا.",
+     "en": "Count is not the substance."
+    },
+    {
+     "ar": "التكلفة عنصر جزئي.",
+     "en": "Cost is a partial element."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي يجعل ضوابط التشغيل (IT operations) ضعيفة في نظر المدقق؟",
+    "en": "What signals weak IT operations controls to an auditor?"
+   },
+   "o": [
+    {
+     "ar": "وجود جدول مهام",
+     "en": "A task schedule"
+    },
+    {
+     "ar": "غياب مراقبة الوظائف المجدولة وعدم مراجعة فشل المهام ومعالجة الأخطاء بلا توثيق",
+     "en": "No monitoring of scheduled jobs, unreviewed job failures and undocumented error handling"
+    },
+    {
+     "ar": "استخدام أدوات مراقبة",
+     "en": "Using monitoring tools"
+    },
+    {
+     "ar": "وجود إجراءات مكتوبة",
+     "en": "Written procedures"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الوظائف المجدولة تنفذ معالجات مهمة، وفشلها الصامت يُنتج بيانات ناقصة لا يكتشفها أحد، لذا المراقبة جوهرية.",
+    "en": "Scheduled jobs run critical processing, and silent failure produces undetected incomplete data, making monitoring essential."
+   },
+   "x": [
+    {
+     "ar": "الجدول مفيد.",
+     "en": "A schedule helps."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأدوات تدعم الرقابة.",
+     "en": "Tools support control."
+    },
+    {
+     "ar": "الإجراءات المكتوبة مفيدة.",
+     "en": "Written procedures help."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما معنى «الاستثناءات» (exceptions) في تقرير SOC؟",
+    "en": "What are exceptions in a SOC report?"
+   },
+   "o": [
+    {
+     "ar": "حالات لم يطبق فيها الضابط كما وُصف",
+     "en": "Instances where a control did not operate as described"
+    },
+    {
+     "ar": "قائمة الموردين",
+     "en": "A vendor list"
+    },
+    {
+     "ar": "تقديرات التكلفة",
+     "en": "Cost estimates"
+    },
+    {
+     "ar": "أسماء العملاء",
+     "en": "Customer names"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الاستثناءات هي نتائج اختبار مخالفة للوصف، وتُقيَّم بحجمها وأثرها: استثناء واحد جوهري قد يُسقط الاعتماد على الضابط.",
+    "en": "Exceptions are test results departing from the description; they are judged by extent and impact, with one material exception undermining reliance."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "قائمة الموردين غير ذات صلة.",
+     "en": "A vendor list is unrelated."
+    },
+    {
+     "ar": "التكلفة غير ذات صلة.",
+     "en": "Cost is unrelated."
+    },
+    {
+     "ar": "أسماء العملاء غير مطلوبة.",
+     "en": "Customer names are not included."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الغرض من «تقرير الجسر» (bridge letter) من المزود؟",
+    "en": "What is the purpose of a provider bridge letter?"
+   },
+   "o": [
+    {
+     "ar": "تقديم خصم على السعر",
+     "en": "Offering a discount"
+    },
+    {
+     "ar": "تغطية الفترة بين نهاية فترة تقرير SOC وتاريخ يحتاجه العميل، بإقرار عن الضوابط",
+     "en": "Covering the gap between the SOC report period end and the customer’s needed date with an assertion about controls"
+    },
+    {
+     "ar": "إلغاء التقرير الأصلي",
+     "en": "Cancelling the original report"
+    },
+    {
+     "ar": "توسيع نطاق التقرير",
+     "en": "Expanding the report scope"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تقرير SOC يغطي فترة منتهية، والجسر يقلل فراغ المعلومة لكنه إقرار إداري لا تقرير تدقيق مستقل.",
+    "en": "A SOC report covers a closed period; the bridge reduces the information gap but is a management assertion, not independent audit."
+   },
+   "x": [
+    {
+     "ar": "الخصم غير ذي صلة.",
+     "en": "A discount is unrelated."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "لا يُلغي التقرير.",
+     "en": "It does not cancel it."
+    },
+    {
+     "ar": "لا يوسع النطاق.",
+     "en": "It does not expand scope."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفحصه المدقق في إدارة التغيير الطارئ (emergency change)؟",
+    "en": "What should an auditor test in emergency change management?"
+   },
+   "o": [
+    {
+     "ar": "سرعة التنفيذ فقط",
+     "en": "Speed only"
+    },
+    {
+     "ar": "وجود اعتماد لاحق موثق واختبار ومتابعة، وأن الحالات الطارئة فعلاً طارئة",
+     "en": "Documented retrospective approval, testing and follow-up, and that cases were genuinely emergencies"
+    },
+    {
+     "ar": "اسم المنفذ",
+     "en": "Implementer name"
+    },
+    {
+     "ar": "عدد التغييرات",
+     "en": "Change count"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاستثناء الطارئ قد يصبح بابًا للتحايل، فيُختبر وجود اعتماد لاحق ومبرر حقيقي لا مجرد سرعة التنفيذ.",
+    "en": "Emergency exceptions can become a bypass, so testing looks for retrospective approval and genuine justification, not just speed."
+   },
+   "x": [
+    {
+     "ar": "السرعة ليست ضابطًا.",
+     "en": "Speed is not a control."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاسم وحده لا يكفي.",
+     "en": "A name alone is insufficient."
+    },
+    {
+     "ar": "العدد مؤشر لا اختبار.",
+     "en": "Count is an indicator, not a test."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الهدف من مراجعة صلاحيات الوصول الدورية؟",
+    "en": "What is the aim of periodic access reviews?"
+   },
+   "o": [
+    {
+     "ar": "زيادة عدد المستخدمين",
+     "en": "Adding users"
+    },
+    {
+     "ar": "التأكد من أن الوصول ما زال مبررًا بالدور الحالي وسحب ما لم يعد لازمًا",
+     "en": "Confirming access remains justified by current role and removing what is no longer needed"
+    },
+    {
+     "ar": "تغيير كلمات المرور",
+     "en": "Changing passwords"
+    },
+    {
+     "ar": "تقليل تكلفة الترخيص",
+     "en": "Reducing license cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الصلاحيات تتضخم مع تغير الأدوار، والمراجعة الدورية تكشف الزائد وتقلل سطح الهجوم وتدعم المساءلة.",
+    "en": "Access accumulates as roles change; periodic review finds excess, shrinks the attack surface and supports accountability."
+   },
+   "x": [
+    {
+     "ar": "الزيادة تزيد المخاطر.",
+     "en": "Adding users raises risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "كلمات المرور موضوع آخر.",
+     "en": "Passwords are separate."
+    },
+    {
+     "ar": "التكلفة نتيجة ثانوية.",
+     "en": "Cost is secondary."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما معنى «اكتمال ودقة المعالجة» (completeness and accuracy) كهدف ضابط؟",
+    "en": "What does completeness and accuracy mean as a control objective?"
+   },
+   "o": [
+    {
+     "ar": "سرعة المعالجة",
+     "en": "Processing speed"
+    },
+    {
+     "ar": "أن تُعالج كل المدخلات مرة واحدة صحيحة ودون فقد أو تكرار أو تعديل غير مصرح",
+     "en": "All inputs processed once, correctly, without loss, duplication or unauthorized change"
+    },
+    {
+     "ar": "تقليل عدد التقارير",
+     "en": "Fewer reports"
+    },
+    {
+     "ar": "زيادة التخزين",
+     "en": "More storage"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاكتمال يمنع الفقد والتكرار، والدقة تمنع الخطأ، وهما شرطان لأي رقم يُعتمد عليه في القرار أو التقرير.",
+    "en": "Completeness prevents loss and duplication, accuracy prevents error; both are prerequisites for any figure used in reporting or decisions."
+   },
+   "x": [
+    {
+     "ar": "السرعة ليست كفاية.",
+     "en": "Speed is not sufficiency."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد التقارير غير ذي صلة.",
+     "en": "Report count is unrelated."
+    },
+    {
+     "ar": "التخزين غير ذي صلة.",
+     "en": "Storage is unrelated."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "كيف يقيّم المدقق ضوابط مزود الخدمة عند عدم توفر تقرير SOC؟",
+    "en": "How does an auditor assess provider controls without a SOC report?"
+   },
+   "o": [
+    {
+     "ar": "يفترض أن الضوابط سليمة",
+     "en": "Assume controls are sound"
+    },
+    {
+     "ar": "بطلب أدلة بديلة كاستبيانات وزيارات وتقارير أخرى، أو بتعديل تقييم المخاطر والاختبارات",
+     "en": "By requesting alternative evidence such as questionnaires, visits or other reports, or adjusting risk assessment and testing"
+    },
+    {
+     "ar": "يتجاهل المزود",
+     "en": "Ignore the provider"
+    },
+    {
+     "ar": "يعتمد على سمعة المزود",
+     "en": "Rely on reputation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "غياب التقرير يرفع عدم التأكد، فيُعالج بأدلة بديلة أو بزيادة العمل على بيانات العميل نفسها.",
+    "en": "Absence of a report raises uncertainty, addressed with alternative evidence or more work on the client’s own data."
+   },
+   "x": [
+    {
+     "ar": "الافتراض يخالف المهنية.",
+     "en": "Assuming breaches professional care."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التجاهل يخالف الاكتمال.",
+     "en": "Ignoring breaks completeness."
+    },
+    {
+     "ar": "السمعة ليست دليلًا.",
+     "en": "Reputation is not evidence."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي يحدد ما إذا كان ضابط مزود الخدمة «مكمّلًا» (complementary)؟",
+    "en": "What makes a provider control complementary?"
+   },
+   "o": [
+    {
+     "ar": "أن يكون مؤتمتًا",
+     "en": "It is automated"
+    },
+    {
+     "ar": "أن يعمل فقط بالتفاعل مع ضوابط لدى العميل، فلا يكفي وحده لتحقيق الهدف",
+     "en": "It operates only together with client controls and is insufficient alone"
+    },
+    {
+     "ar": "أن يكون باهظ التكلفة",
+     "en": "It is expensive"
+    },
+    {
+     "ar": "أن يكون خارج نطاق التقرير",
+     "en": "It is out of scope"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضوابط المكمّلة تُفصح لأن فعالية الضابط عند المزود تعتمد على إجراء يقوم به العميل، ويجب أن يُنفذ فعليًا.",
+    "en": "Complementary controls are disclosed because provider effectiveness depends on a client action, which must actually be performed."
+   },
+   "x": [
+    {
+     "ar": "الأتمتة ليست المعيار.",
+     "en": "Automation is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التكلفة غير ذات صلة.",
+     "en": "Cost is unrelated."
+    },
+    {
+     "ar": "الضوابط المكمّلة تُذكر في التقرير.",
+     "en": "Complementary controls are described."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الغرض من إدارة مستوى الخدمة الداخلية (internal SLAs) بين فرق تقنية المعلومات؟",
+    "en": "Why use internal SLAs between IT teams?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الاجتماعات",
+     "en": "More meetings"
+    },
+    {
+     "ar": "توضيح المسؤوليات ومدد الاستجابة والتصعيد بين الفرق لتقليل التأخير والالتباس",
+     "en": "Clarifying responsibilities, response times and escalation between teams to reduce delay and confusion"
+    },
+    {
+     "ar": "تقليل التوثيق",
+     "en": "Reducing documentation"
+    },
+    {
+     "ar": "إلغاء المراقبة",
+     "en": "Removing monitoring"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحدود بين الفرق مصدر تعطل شائع، والاتفاق الداخلي يجعل المسؤولية والزمن واضحين ويمنع إلقاء اللوم.",
+    "en": "Team boundaries are a common source of delay; an internal agreement makes ownership and timing explicit and prevents blame shifting."
+   },
+   "x": [
+    {
+     "ar": "الاجتماعات ليست غرضًا.",
+     "en": "Meetings are not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوثيق يزيد لا يقل.",
+     "en": "Documentation increases."
+    },
+    {
+     "ar": "المراقبة تبقى.",
+     "en": "Monitoring remains."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي يزيد خطر عدم اكتشاف فشل ضابط رقابي مؤتمت؟",
+    "en": "What increases the risk of an automated control failing undetected?"
+   },
+   "o": [
+    {
+     "ar": "وجود سجلات تنفيذ",
+     "en": "Execution logs"
+    },
+    {
+     "ar": "غياب مراقبة استثناءات ومراجعة دورية لسجلات التنفيذ والتنبيهات",
+     "en": "No exception monitoring or periodic review of execution logs and alerts"
+    },
+    {
+     "ar": "اختبار الضابط سنويًا",
+     "en": "Annual testing of the control"
+    },
+    {
+     "ar": "توثيق قواعد الضابط",
+     "en": "Documenting control rules"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضابط المؤتمت يعمل بصمت، فإذا تعطل أو تغيرت قواعده لا يظهر الخطأ إلا بمراقبة الاستثناءات ومراجعة السجلات.",
+    "en": "An automated control runs silently, so failure or rule drift surfaces only through exception monitoring and log review."
+   },
+   "x": [
+    {
+     "ar": "السجلات تفيد إن روجعت.",
+     "en": "Logs help if reviewed."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاختبار السنوي مفيد.",
+     "en": "Annual testing helps."
+    },
+    {
+     "ar": "التوثيق مفيد.",
+     "en": "Documentation helps."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما أهمية تحديد الأدوار والمسؤوليات في عمليات تقنية المعلومات؟",
+    "en": "Why define roles and responsibilities in IT operations?"
+   },
+   "o": [
+    {
+     "ar": "لزيادة عدد الموظفين",
+     "en": "To add staff"
+    },
+    {
+     "ar": "لمنع الفراغ والتداخل في المسؤولية وضمان وجود مالك لكل ضابط وإجراء",
+     "en": "To prevent gaps and overlaps and ensure an owner for each control and process"
+    },
+    {
+     "ar": "لتقليل التوثيق",
+     "en": "To reduce documentation"
+    },
+    {
+     "ar": "لإلغاء الرقابة",
+     "en": "To remove oversight"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المسؤولية غير المحددة تعني أن لا أحد يتابع، وهو ما يسمح بتراكم الأخطاء والفجوات دون اكتشاف.",
+    "en": "Undefined ownership means nobody follows up, allowing errors and gaps to accumulate undetected."
+   },
+   "x": [
+    {
+     "ar": "العدد ليس غرضًا.",
+     "en": "Headcount is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوثيق يزيد.",
+     "en": "Documentation increases."
+    },
+    {
+     "ar": "الرقابة تبقى.",
+     "en": "Oversight remains."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي يجعل اختبار ضوابط مزود الخدمة كافيًا للمدقق؟",
+    "en": "What makes testing of provider controls sufficient for the auditor?"
+   },
+   "o": [
+    {
+     "ar": "قراءة عنوان التقرير",
+     "en": "Reading the report title"
+    },
+    {
+     "ar": "تغطية الضوابط المعتمدة على المزود في الفترة ذات الصلة مع تقييم الاستثناءات والضوابط المكمّلة",
+     "en": "Coverage of provider-dependent controls in the relevant period with evaluation of exceptions and complementary controls"
+    },
+    {
+     "ar": "وجود التقرير فقط",
+     "en": "The report’s existence"
+    },
+    {
+     "ar": "سمعة مكتب التدقيق",
+     "en": "The audit firm’s reputation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكفاية تعني تغطية الضوابط التي يعتمد عليها رأي المدقق في الفترة المناسبة، مع تقييم ما ورد من استثناءات.",
+    "en": "Sufficiency means covering the controls the auditor relies on for the relevant period while evaluating reported exceptions."
+   },
+   "x": [
+    {
+     "ar": "العنوان لا يكفي.",
+     "en": "The title is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الوجود وحده لا يكفي.",
+     "en": "Existence alone is insufficient."
+    },
+    {
+     "ar": "السمعة ليست دليلًا.",
+     "en": "Reputation is not evidence."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
