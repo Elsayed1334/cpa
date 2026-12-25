@@ -1,0 +1,1237 @@
+{
+ "topic": "r-06",
+ "questions": [
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما سمة الضريبة الأساسية في الشركة المساهمة (C corporation)؟",
+    "en": "What is the core tax feature of a C corporation?"
+   },
+   "o": [
+    {
+     "ar": "الشفافية الضريبية",
+     "en": "Tax transparency"
+    },
+    {
+     "ar": "الضريبة على مستوى الشركة، ثم على التوزيعات عند المساهم",
+     "en": "Tax at the entity level, then again on distributions to shareholders"
+    },
+    {
+     "ar": "الإعفاء الكامل",
+     "en": "Full exemption"
+    },
+    {
+     "ar": "الضريبة على المساهمين فقط",
+     "en": "Tax only at shareholder level"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشركة كيان خاضع بذاته، والتوزيعات دخل للمساهم، فينتج ازدواج ضريبي محتمل هو جوهر المفاضلة بين الأشكال.",
+    "en": "The corporation is a separate taxpayer and distributions are shareholder income, producing possible double taxation, the core trade-off between entity forms."
+   },
+   "x": [
+    {
+     "ar": "الشفافية للشركات الشفافة.",
+     "en": "Transparency fits pass-through entities."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإعفاء غير صحيح.",
+     "en": "Exemption is wrong."
+    },
+    {
+     "ar": "الضريبة على المستويين.",
+     "en": "Tax applies at both levels."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة نقل الأصول إلى شركة مقابل أسهم (transfer to a controlled corporation)؟",
+    "en": "How is a transfer of property to a corporation for stock treated?"
+   },
+   "o": [
+    {
+     "ar": "يُعترف بالربح دائمًا",
+     "en": "Gain is always recognized"
+    },
+    {
+     "ar": "قد يُؤجل الاعتراف بالربح إذا تحققت شروط السيطرة وملكية الأسهم المطلوبة",
+     "en": "Gain may be deferred where the control and ownership conditions are met"
+    },
+    {
+     "ar": "تُلغى المعاملة",
+     "en": "The transaction is void"
+    },
+    {
+     "ar": "يُعترف بخسارة",
+     "en": "A loss is recognized"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأجيل يسمح بإعادة تنظيم الملكية دون ضريبة فورية، بشرط بقاء المصلحة في الشركة وتحقق نسب الملكية المطلوبة بعد النقل.",
+    "en": "Deferral allows restructuring ownership without immediate tax where the interest continues in the corporation and ownership thresholds are met."
+   },
+   "x": [
+    {
+     "ar": "الاعتراف الفوري يخالف التأجيل المسموح.",
+     "en": "Immediate recognition ignores permitted deferral."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المعاملة صحيحة بشروطها.",
+     "en": "The transaction is valid with conditions."
+    },
+    {
+     "ar": "الخسارة ليست القاعدة.",
+     "en": "A loss is not the rule."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما مصدر التوزيع الذي يُعد توزيعًا من الأرباح (dividend) في الشركة المساهمة؟",
+    "en": "What makes a distribution a dividend in a C corporation?"
+   },
+   "o": [
+    {
+     "ar": "أي توزيع نقدي",
+     "en": "Any cash distribution"
+    },
+    {
+     "ar": "التوزيع من الأرباح والفوائض المحققة المتراكمة (earnings and profits)",
+     "en": "A distribution out of accumulated earnings and profits"
+    },
+    {
+     "ar": "التوزيع عند التصفية دائمًا",
+     "en": "Any liquidation distribution"
+    },
+    {
+     "ar": "التوزيع على المساهمين المؤسسين فقط",
+     "en": "Distributions to founders only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصنيف يعتمد على وجود أرباح متراكمة، فالتوزيع الزائد عن الأرباح يعالج كإعادة رأس مال ثم كربح من بيع الأسهم.",
+    "en": "Classification depends on accumulated earnings; a distribution exceeding them is a return of capital, then gain on the shares."
+   },
+   "x": [
+    {
+     "ar": "النقد وحده لا يحدد التصنيف.",
+     "en": "Cash alone does not classify it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التصفية حالة مختلفة.",
+     "en": "Liquidation is a different case."
+    },
+    {
+     "ar": "نوع المساهم ليس معيارًا.",
+     "en": "Shareholder type is not the test."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يميز الشركة الشفافة (S corporation) ضريبيًا؟",
+    "en": "What makes an S corporation special for tax?"
+   },
+   "o": [
+    {
+     "ar": "تُعفى من الضريبة نهائيًا",
+     "en": "It is fully exempt"
+    },
+    {
+     "ar": "الدخل والخصومات تمر إلى المساهمين بحسب حصصهم، مع بقاء الشكل القانوني للشركة",
+     "en": "Income and deductions pass through to shareholders by share, while corporate legal form remains"
+    },
+    {
+     "ar": "تُفرض عليها ضريبة أعلى",
+     "en": "It is taxed higher"
+    },
+    {
+     "ar": "لا تُلزم بإقرار",
+     "en": "It files no return"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشفافية الضريبية تنقل العبء إلى المساهمين، وتُبقي مزايا المسؤولية المحدودة، مع شروط على الأهلية والمساهمين.",
+    "en": "Tax transparency moves the burden to shareholders while keeping limited liability, with eligibility conditions on the entity and owners."
+   },
+   "x": [
+    {
+     "ar": "الإعفاء الكامل غير صحيح.",
+     "en": "Full exemption is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضريبة على المساهمين.",
+     "en": "Tax falls on shareholders."
+    },
+    {
+     "ar": "الإقرار مطلوب.",
+     "en": "A return is required."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "أي مما يلي يمنع الأهلية لاختيار الوضع الشفاف؟",
+    "en": "Which disqualifies an entity from pass-through status?"
+   },
+   "o": [
+    {
+     "ar": "وجود أكثر من مساهم",
+     "en": "Having more than one shareholder"
+    },
+    {
+     "ar": "وجود مساهم غير مؤهل كشركة أو غير مقيم، أو أكثر من فئة أسهم",
+     "en": "An ineligible or nonresident shareholder, or more than one class of stock"
+    },
+    {
+     "ar": "بيع الخدمات",
+     "en": "Selling services"
+    },
+    {
+     "ar": "تحقيق خسارة",
+     "en": "Reporting a loss"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشفافية تتطلب نوعًا محددًا من الملاك وفئة أسهم واحدة لضمان نسب واضحة للأرباح والحقوق، مع سقف لعدد المساهمين.",
+    "en": "Pass-through status requires a defined owner type and a single class of stock so profit and rights shares are clear, within a shareholder cap."
+   },
+   "x": [
+    {
+     "ar": "التعدد مسموح ضمن الحد.",
+     "en": "Multiple owners are allowed within the cap."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخدمات لا تمنع.",
+     "en": "Services do not disqualify."
+    },
+    {
+     "ar": "الخسارة لا تمنع.",
+     "en": "A loss does not disqualify."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما أساس أسهم المساهم في شركة شفافة؟",
+    "en": "What is a shareholder’s stock basis in an S corporation?"
+   },
+   "o": [
+    {
+     "ar": "القيمة السوقية دائمًا",
+     "en": "Fair value always"
+    },
+    {
+     "ar": "التكلفة معدلة بحصة الدخل والخصومات والتوزيعات",
+     "en": "Cost adjusted for the share of income, deductions and distributions"
+    },
+    {
+     "ar": "بلا تعديل",
+     "en": "No adjustment"
+    },
+    {
+     "ar": "قيمة اسمية",
+     "en": "Nominal value"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأساس يعكس استثمار المساهم، فيزيد بحصة الدخل وينقص بالتوزيعات، وهو ما يحدد الخسائر القابلة للخصم.",
+    "en": "Basis reflects the shareholder’s investment, increasing with income share and decreasing with distributions, which limits deductible losses."
+   },
+   "x": [
+    {
+     "ar": "القيمة السوقية ليست الأساس.",
+     "en": "Fair value is not basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التعديل مطلوب.",
+     "en": "Adjustment is required."
+    },
+    {
+     "ar": "القيمة الاسمية لا تعكس الاستثمار.",
+     "en": "Nominal value misstates investment."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما القيد على خسائر المساهم في شركة شفافة؟",
+    "en": "What limits a shareholder’s loss in an S corporation?"
+   },
+   "o": [
+    {
+     "ar": "بلا حد",
+     "en": "No limit"
+    },
+    {
+     "ar": "الخسارة محدودة بأساس الأسهم والقروض المباشرة، والزائد يُرحّل",
+     "en": "Loss is limited to stock and direct loan basis, with the excess carried forward"
+    },
+    {
+     "ar": "الخسارة ممنوعة",
+     "en": "Losses are prohibited"
+    },
+    {
+     "ar": "الخسارة محدودة بالدخل العادي",
+     "en": "Limited to ordinary income"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "لا يجوز أن تتجاوز الخسارة ما استثمره المساهم فعليًا، والباقي يُرحّل ويُستخدم عند توفر أساس لاحق.",
+    "en": "A loss cannot exceed what the shareholder actually invested; the excess carries forward for use when basis is available."
+   },
+   "x": [
+    {
+     "ar": "الحد قائم.",
+     "en": "A limit applies."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخسائر مسموحة بحد.",
+     "en": "Losses are allowed with limits."
+    },
+    {
+     "ar": "الحد ليس بالدخل العادي.",
+     "en": "The limit is not ordinary income."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "كيف تُعالج التوزيعات للمساهم في شركة شفافة؟",
+    "en": "How are distributions to an S corporation shareholder treated?"
+   },
+   "o": [
+    {
+     "ar": "دخل خاضع كتوزيع أرباح",
+     "en": "Taxable dividend income"
+    },
+    {
+     "ar": "غير خاضعة عادة إلى حد الأساس، ثم ربح من بيع الأسهم عند التجاوز",
+     "en": "Generally not taxable to the extent of basis, then gain on the shares beyond it"
+    },
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُعالج كأجر",
+     "en": "Treated as wages"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدخل خُضع به عند تحقيقه على مستوى المساهم، فالتوزيع ليس حدثًا ضريبيًا جديدًا إلا بمقدار ما يتجاوز الأساس.",
+    "en": "Income was already taxed at the shareholder level, so distribution is not a new tax event except beyond basis."
+   },
+   "x": [
+    {
+     "ar": "الازدواج غير موجود هنا.",
+     "en": "Double tax does not apply here."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوزيع حدث محاسبي.",
+     "en": "Distribution is an accounting event."
+    },
+    {
+     "ar": "ليس أجرًا بلا مقابل عمل.",
+     "en": "It is not wages without service."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة الدخل من شراكة (partnership) للأعضاء؟",
+    "en": "How is partnership income treated for the partners?"
+   },
+   "o": [
+    {
+     "ar": "الشراكة كيان خاضع للضريبة",
+     "en": "The partnership is a taxable entity"
+    },
+    {
+     "ar": "الشراكة تُعد إقرارًا معلوماتيًا، ويُخضع كل شريك بحصته من البنود المنفصلة",
+     "en": "The partnership files an information return and each partner is taxed on their share of separately stated items"
+    },
+    {
+     "ar": "لا إقرار للشراكة",
+     "en": "The partnership files nothing"
+    },
+    {
+     "ar": "الدخل يُخضع عند التوزيع فقط",
+     "en": "Taxed only on distribution"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشراكة شفافة: تقدم إقرارًا معلوماتيًا، ويُخضع كل شريك بحصته ولو لم يتلقَّ توزيعًا، مع بنود تحفظ طابعها الضريبي.",
+    "en": "A partnership is transparent: it files information and each partner is taxed on their share even without distribution, with items preserving their character."
+   },
+   "x": [
+    {
+     "ar": "الشراكة ليست خاضعة بذاتها.",
+     "en": "The entity is not itself taxable."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإقرار المعلوماتي مطلوب.",
+     "en": "An information return is required."
+    },
+    {
+     "ar": "الخضوع عند التحقق لا التوزيع.",
+     "en": "Tax arises on earning, not distribution."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الفرق بين الأساس «الخارجي» والأساس «الداخلي» في الشراكة؟",
+    "en": "What is the difference between outside and inside basis in a partnership?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الخارجي حق الشريك في الشراكة، والداخلي أساس الأصول لدى الشراكة",
+     "en": "Outside is the partner’s interest in the partnership; inside is the partnership’s basis in its assets"
+    },
+    {
+     "ar": "الخارجي للضرائب والداخلي للمحاسبة",
+     "en": "Outside for tax, inside for accounting"
+    },
+    {
+     "ar": "الداخلي يخص القروض فقط",
+     "en": "Inside relates to loans only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفصل ضروري لأن اختلاف الأساسين قد يُنشئ اختلافًا بين ما يُوزع وما يُخضع عند بيع الأصول.",
+    "en": "The distinction matters because differing bases can create differences between distributed value and tax on asset sales."
+   },
+   "x": [
+    {
+     "ar": "الفرق قائم.",
+     "en": "A difference exists."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس تقسيمًا محاسبيًا.",
+     "en": "It is not an accounting split."
+    },
+    {
+     "ar": "الداخلي يخص كل الأصول.",
+     "en": "Inside covers all assets."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما أثر حصة الشريك في التزامات الشراكة على أساسه؟",
+    "en": "How does a partner’s share of partnership liabilities affect basis?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "تزيد أساسه بحسب نوع الالتزام ومسؤوليته عنه",
+     "en": "It increases basis according to the liability type and the partner’s responsibility"
+    },
+    {
+     "ar": "تخفض أساسه",
+     "en": "It reduces basis"
+    },
+    {
+     "ar": "تُعالج كدخل",
+     "en": "Treated as income"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تحمل المخاطر يسمح بزيادة الأساس لأن الشريك مسؤول عن الدين، ما لم يكن محدود المسؤولية في ذلك الالتزام.",
+    "en": "Bearing economic risk permits a basis increase because the partner is liable, unless shielded from that specific obligation."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الزيادة لا النقصان عادة.",
+     "en": "It usually increases basis."
+    },
+    {
+     "ar": "ليست دخلًا.",
+     "en": "It is not income."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما «الدفعة المضمونة» (guaranteed payment) للشريك؟",
+    "en": "What is a guaranteed payment to a partner?"
+   },
+   "o": [
+    {
+     "ar": "توزيع أرباح",
+     "en": "A profit distribution"
+    },
+    {
+     "ar": "مبلغ يُدفع مقابل خدمات أو رأس مال بغض النظر عن ربح الشراكة، ويُعامل دخلًا عاديًا للشريك",
+     "en": "An amount paid for services or capital regardless of partnership profit, treated as ordinary income to the partner"
+    },
+    {
+     "ar": "قرض من الشراكة",
+     "en": "A partnership loan"
+    },
+    {
+     "ar": "إعادة رأس مال",
+     "en": "A return of capital"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدفعة المضمونة مقابل عمل أو رأس مال لا توزيع ربح، فتُخصم لدى الشراكة وتُخضع عاديًا للشريك.",
+    "en": "A guaranteed payment compensates service or capital rather than sharing profit, so it is deducted by the partnership and ordinary income to the partner."
+   },
+   "x": [
+    {
+     "ar": "التوزيع يعتمد على الربح.",
+     "en": "Distribution depends on profit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست قرضًا.",
+     "en": "It is not a loan."
+    },
+    {
+     "ar": "ليست إعادة رأس مال.",
+     "en": "It is not a return of capital."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "لماذا تُعرض بعض بنود الشراكة «منفصلة» (separately stated)؟",
+    "en": "Why are certain partnership items separately stated?"
+   },
+   "o": [
+    {
+     "ar": "لتسهيل المحاسبة",
+     "en": "To simplify bookkeeping"
+    },
+    {
+     "ar": "لأن لكل شريك معاملة ضريبية مختلفة بحسب حالته، كالأرباح الرأسمالية والتبرعات",
+     "en": "Because each partner’s tax treatment differs by situation, as with capital gains and charitable gifts"
+    },
+    {
+     "ar": "لتقليل الإفصاح",
+     "en": "To reduce disclosure"
+    },
+    {
+     "ar": "لأن القانون يمنع دمجها",
+     "en": "Because combination is prohibited"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفصل يحفظ طابع البند الضريبي وأثره الخاص لكل شريك، فلا تُفقد خصائصه بدمجه في رقم واحد.",
+    "en": "Separate statement preserves the item’s character and its specific effect for each partner, avoiding loss of character in one total."
+   },
+   "x": [
+    {
+     "ar": "المحاسبة ليست السبب.",
+     "en": "Bookkeeping is not the reason."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الفصل يزيد الإفصاح.",
+     "en": "It increases disclosure."
+    },
+    {
+     "ar": "الدمج غير ممنوع مطلقًا.",
+     "en": "Combination is not absolutely barred."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما معالجة توزيع أصل عيني (noncash distribution) للشريك؟",
+    "en": "How is a noncash distribution to a partner treated?"
+   },
+   "o": [
+    {
+     "ar": "لا تُعترف بأي أثر",
+     "en": "No effect recognized"
+    },
+    {
+     "ar": "تُقاس بقيمتها العادلة مع اعتبارات للربح غير المحقق وتخفيض الأساس",
+     "en": "Measured at fair value with consideration of unrealized gain and a basis reduction"
+    },
+    {
+     "ar": "تُسجل بقيمة دفترية دائمًا",
+     "en": "Always at book value"
+    },
+    {
+     "ar": "تُعالج كبيع نقدي دائمًا",
+     "en": "Always as a cash sale"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع العيني قد ينقل قيمة غير محققة، فالمعالجة توازن بين الأساس والقيمة العادلة وتفرض قواعد للربح في حالات محددة.",
+    "en": "A noncash distribution may transfer unrealized value, so treatment balances basis and fair value with gain rules in defined cases."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القيمة الدفترية ليست القاعدة المطلقة.",
+     "en": "Book value is not the absolute rule."
+    },
+    {
+     "ar": "البيع النقدي حالة مختلفة.",
+     "en": "A cash sale is different."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما شرط خصم خسارة الشريك في الشراكة؟",
+    "en": "What conditions limit a partner’s deductible loss?"
+   },
+   "o": [
+    {
+     "ar": "بلا شروط",
+     "en": "No conditions"
+    },
+    {
+     "ar": "أساس كافٍ وقواعد المخاطر ومحددات النشاط السلبي وقواعد الخسارة الزائدة",
+     "en": "Sufficient basis, at-risk rules, passive activity limits and excess business loss rules"
+    },
+    {
+     "ar": "موافقة بقية الشركاء",
+     "en": "Consent of other partners"
+    },
+    {
+     "ar": "تحقق ربح نقدي",
+     "en": "Cash profit realization"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم يمر بطبقات متتالية من الأساس والمخاطر والتصنيف السلبي، فأي طبقة غير مستوفاة تمنع أو تؤجل الخصم.",
+    "en": "Deduction passes successive layers of basis, at-risk and passive classification; a failed layer bars or defers the deduction."
+   },
+   "x": [
+    {
+     "ar": "الشروط موجودة.",
+     "en": "Conditions exist."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الموافقة ليست شرطًا ضريبيًا.",
+     "en": "Consent is not a tax condition."
+    },
+    {
+     "ar": "الربح النقدي ليس شرطًا.",
+     "en": "Cash profit is not required."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي ينهي الشراكة ضريبيًا؟",
+    "en": "What terminates a partnership for tax purposes?"
+   },
+   "o": [
+    {
+     "ar": "تغيير اسم الشراكة",
+     "en": "A name change"
+    },
+    {
+     "ar": "توقف الأعمال أو بيع جزء كبير من الحصص أو التوزيعات بحيث لا يبقى ما يكفي من الأعمال أو الأعضاء",
+     "en": "Cessation of business, or sales and distributions leaving insufficient business or partners"
+    },
+    {
+     "ar": "توزيع أرباح نقدية",
+     "en": "A cash profit distribution"
+    },
+    {
+     "ar": "انتهاء السنة المالية",
+     "en": "Fiscal year end"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإنهاء الضريبي يحدث عند فقدان جوهر الشراكة: النشاط أو الأعضاء، لا بتغيير الشكل أو انتهاء السنة.",
+    "en": "Tax termination occurs when the substance of partnership is lost, through business or members, not by renaming or year end."
+   },
+   "x": [
+    {
+     "ar": "الاسم لا يؤثر.",
+     "en": "A name change is irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التوزيع لا ينهي الشراكة.",
+     "en": "A distribution does not terminate."
+    },
+    {
+     "ar": "انتهاء السنة ليس إنهاءً.",
+     "en": "Year end is not termination."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما أثر ضريبة الشركة على قرار اختيار شكل الكيان؟",
+    "en": "How does entity-level tax affect entity choice?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "ازدواج الضريبة المحتمل يوازن مع مزايا المسؤولية المحدودة وجمع رأس المال والتوزيع المؤجل",
+     "en": "Possible double tax is weighed against limited liability, capital raising and deferred distributions"
+    },
+    {
+     "ar": "الشركة المساهمة أرخص دائمًا",
+     "en": "C corporations are always cheaper"
+    },
+    {
+     "ar": "الشفافية تمنع النمو",
+     "en": "Transparency prevents growth"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القرار متعدد العوامل: الضريبة عامل مهم لكنه ليس وحده، فالمسؤولية والتمويل والتوزيع واستمرارية الكيان تُوزن معه.",
+    "en": "The decision is multi-factor: tax matters but competes with liability, financing, distribution timing and entity continuity."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأرخص يختلف بحسب الحالة.",
+     "en": "Cheapest varies by facts."
+    },
+    {
+     "ar": "الشفافية لا تمنع النمو.",
+     "en": "Transparency does not bar growth."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "كيف تُعالج تصفية الشركة المساهمة للمساهمين؟",
+    "en": "How is a C corporation liquidation treated for shareholders?"
+   },
+   "o": [
+    {
+     "ar": "بلا أثر ضريبي",
+     "en": "No tax effect"
+    },
+    {
+     "ar": "يُعترف بربح أو خسارة للمساهم بمقدار ما يستلمه فوق أساس أسهمه، والشركة تُعترف بالربح على توزيع أصولها",
+     "en": "Shareholder recognizes gain or loss on amounts received over stock basis, and the corporation recognizes gain on distributing property"
+    },
+    {
+     "ar": "يُعترف بربح للمساهم فقط",
+     "en": "Only shareholder gain arises"
+    },
+    {
+     "ar": "تُعالج كتوزيع أرباح عادي",
+     "en": "Treated as an ordinary dividend"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصفية حدث مزدوج: الشركة تبيع أو توزع أصولًا وقد تُعترف بالربح، والمساهم يبادل أسهمه بمتحصلات فيُعترف بالفرق.",
+    "en": "Liquidation is a dual event: the corporation may recognize gain on assets, and the shareholder exchanges shares for proceeds with gain or loss."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشركة أيضًا قد تُعترف.",
+     "en": "The corporation may recognize too."
+    },
+    {
+     "ar": "التوزيع العادي حالة أخرى.",
+     "en": "Ordinary dividends are different."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما قيد «الخسائر السلبية» على شركة شفافة كانت شركة مساهمة سابقًا؟",
+    "en": "What limits apply to built-in gains for a former C corporation?"
+   },
+   "o": [
+    {
+     "ar": "لا قيود",
+     "en": "No limits"
+    },
+    {
+     "ar": "قد تُفرض ضريبة على الأرباح الكامنة عند بيع الأصول خلال فترة محددة بعد التحول",
+     "en": "Tax may apply to built-in gain realized on asset sales within a set period after conversion"
+    },
+    {
+     "ar": "تُعفى كل الأرباح",
+     "en": "All gains are exempt"
+    },
+    {
+     "ar": "تُضاعف الضريبة",
+     "en": "Tax doubles"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيد يمنع استخدام التحول إلى الشفافية للتهرب من ضريبة الأرباح الكامنة التي نشأت في ظل الشركة المساهمة.",
+    "en": "The rule prevents using conversion to avoid tax on built-in gain that accrued while the entity was a C corporation."
+   },
+   "x": [
+    {
+     "ar": "القيود موجودة.",
+     "en": "Limits exist."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإعفاء الكامل غير صحيح.",
+     "en": "Full exemption is wrong."
+    },
+    {
+     "ar": "المضاعفة غير دقيقة.",
+     "en": "Doubling is inaccurate."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما الذي يحدد معالجة الدخل لشركة ذات عضو واحد (single-member LLC)؟",
+    "en": "What determines tax treatment of a single-member LLC?"
+   },
+   "o": [
+    {
+     "ar": "الاسم التجاري",
+     "en": "Its trade name"
+    },
+    {
+     "ar": "تصنيفها الضريبي المختار، فتُعامل افتراضيًا كتجاهل للكيان ما لم تُختر الشركة",
+     "en": "Its elected tax classification, disregarded by default unless corporate treatment is elected"
+    },
+    {
+     "ar": "عدد الموظفين",
+     "en": "Employee count"
+    },
+    {
+     "ar": "حجم الإيراد",
+     "en": "Revenue size"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الكيان ذو العضو الواحد لا يُنشئ تلقائيًا كيانًا ضريبيًا منفصلًا، والاختيار هو ما يحدد المعالجة والالتزامات.",
+    "en": "A single-member entity does not automatically create a separate taxpayer; the election determines treatment and obligations."
+   },
+   "x": [
+    {
+     "ar": "الاسم لا يحدد المعالجة.",
+     "en": "The name does not determine it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد الموظفين غير ذي صلة.",
+     "en": "Headcount is irrelevant."
+    },
+    {
+     "ar": "الحجم غير ذي صلة.",
+     "en": "Size is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "ما أثر التوزيعات العينية على أرباح الشركة المتراكمة؟",
+    "en": "How do property distributions affect corporate earnings and profits?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "تُعدل الأرباح المتراكمة بقيمة التوزيع وأثره الضريبي على الشركة",
+     "en": "Earnings and profits are adjusted for the distribution and its tax effect on the corporation"
+    },
+    {
+     "ar": "تُلغى الأرباح",
+     "en": "Earnings are eliminated"
+    },
+    {
+     "ar": "تُحوّل إلى رأس مال",
+     "en": "Converted to capital"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأرباح المتراكمة مقياس للقدرة على التوزيع كأرباح، فتتأثر بالتوزيع وبالضريبة الناتجة عنه لتبقى مقياسًا صحيحًا.",
+    "en": "Earnings and profits measure dividend capacity, so they adjust for the distribution and its tax effect to stay a valid measure."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء غير صحيح.",
+     "en": "Elimination is wrong."
+    },
+    {
+     "ar": "التحويل إلى رأس مال غير صحيح.",
+     "en": "Conversion to capital is wrong."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-06",
+   "d": {
+    "ar": "الشركات المساهمة والشركات الشفافة والشراكات",
+    "en": "C corporations, S corporations and partnerships"
+   },
+   "q": {
+    "ar": "لماذا يُشترط دفع أجر معقول للمساهم العامل في شركة شفافة؟",
+    "en": "Why must an S corporation pay reasonable compensation to a working shareholder?"
+   },
+   "o": [
+    {
+     "ar": "لتقليل الضريبة",
+     "en": "To reduce tax"
+    },
+    {
+     "ar": "لمنع تحويل الأجر إلى توزيعات لتجنب ضرائب العمل، فالأجر المعقول مطلب ضريبي",
+     "en": "To prevent disguising wages as distributions to avoid payroll taxes, so reasonable pay is required"
+    },
+    {
+     "ar": "لأن القانون التجاري يفرضه",
+     "en": "Because commercial law requires it"
+    },
+    {
+     "ar": "لأن المساهمين يطلبونه",
+     "en": "Because shareholders request it"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأجر يخضع لضرائب العمل والتوزيع لا، فتحويل الأجر إلى توزيع يخفض الإيراد الضريبي للحكومة، ولذا يُشترط أجر معقول.",
+    "en": "Wages bear payroll tax while distributions do not, so recharacterizing pay as distributions erodes revenue; hence reasonable compensation is required."
+   },
+   "x": [
+    {
+     "ar": "الغرض منع التهرب لا التقليل المشروع.",
+     "en": "The aim is preventing avoidance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس شرطًا تجاريًا.",
+     "en": "It is not a commercial law rule."
+    },
+    {
+     "ar": "ليس طلبًا من المساهمين.",
+     "en": "It is not a shareholder request."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
