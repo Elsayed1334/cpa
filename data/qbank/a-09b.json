@@ -1,0 +1,511 @@
+{
+ "topic": "a-09",
+ "questions": [
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الغرض من «مراجعة الأحداث اللاحقة» قبل إصدار التقرير؟",
+    "en": "Why review subsequent events before issuing the report?"
+   },
+   "o": [
+    {
+     "ar": "تحديد الأتعاب",
+     "en": "Setting fees"
+    },
+    {
+     "ar": "التأكد من أن القوائم تعكس المعلومات المتاحة حتى تاريخ التقرير",
+     "en": "Confirming the statements reflect information available up to the report date"
+    },
+    {
+     "ar": "تقييم الإدارة",
+     "en": "Assessing management"
+    },
+    {
+     "ar": "تحديث الموازنة",
+     "en": "Updating the budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير يتحدث عن حالة في تاريخه، فالمراجعة تكشف أحداثًا تستدعي تعديلًا أو إفصاحًا قبل الإصدار.",
+    "en": "The report speaks to a position at its date, so the review identifies events requiring adjustment or disclosure before issuance."
+   },
+   "x": [
+    {
+     "ar": "الأتعاب غير ذات صلة.",
+     "en": "Fees are unrelated."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقييم الإدارة ليس الغرض.",
+     "en": "Assessing management is not the aim."
+    },
+    {
+     "ar": "الموازنة غير ذات صلة.",
+     "en": "The budget is unrelated."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الفرق بين حدث لاحق يستدعي تعديلًا وحدث يستدعي إفصاحًا؟",
+    "en": "What distinguishes a subsequent event requiring adjustment from one requiring disclosure?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "المعدِّل يوفر دليلًا على ظروف كانت قائمة في تاريخ القوائم، والمُفصَح عنه ينشأ بعده",
+     "en": "An adjusting event provides evidence of conditions existing at the statement date, while a disclosable one arises afterwards"
+    },
+    {
+     "ar": "المعدِّل يخص النقد فقط",
+     "en": "Adjusting events concern cash only"
+    },
+    {
+     "ar": "المُفصَح عنه لا يُذكر",
+     "en": "Disclosable events are omitted"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصنيف يتبع توقيت الظرف لا توقيت العلم به، فتعديل الأرقام يخص ما كان قائمًا، والإفصاح يخص ما نشأ لاحقًا وأثره جوهري.",
+    "en": "Classification follows when the condition existed rather than when learned; adjustment covers pre-existing conditions and disclosure covers later material events."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس مقصورًا على النقد.",
+     "en": "It is not cash-specific."
+    },
+    {
+     "ar": "المُفصَح عنه يُذكر.",
+     "en": "Disclosable events are disclosed."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المدقق إذا أصبحت مشكلة الاستمرارية معروفة بعد تاريخ التقرير وقبل إصداره؟",
+    "en": "What should the auditor do if a going concern issue becomes known after the report date but before issuance?"
+   },
+   "o": [
+    {
+     "ar": "تجاهلها",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "تقييم أثرها وتحديث العمل والتقرير قبل الإصدار",
+     "en": "Assess the effect and update the work and report before issuance"
+    },
+    {
+     "ar": "إصدار التقرير كما هو",
+     "en": "Issue as is"
+    },
+    {
+     "ar": "سحب القوائم بلا نقاش",
+     "en": "Withdraw the statements without discussion"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعلومة الجوهرية قبل الإصدار تُعالج قبل الإصدار، لأن التقرير يمثل الحالة عند تاريخه الفعلي.",
+    "en": "Material information before issuance is addressed before issuance, since the report speaks to the position at its actual date."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يضلل المستخدم.",
+     "en": "Ignoring misleads users."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإصدار كما هو يخالف المسؤولية.",
+     "en": "Issuing as is breaches duty."
+    },
+    {
+     "ar": "السحب المباشر متسرع.",
+     "en": "Immediate withdrawal is hasty."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الذي يشير إلى شك جوهري في الاستمرارية؟",
+    "en": "What indicates substantial doubt about going concern?"
+   },
+   "o": [
+    {
+     "ar": "انخفاض مبيعات شهر",
+     "en": "One month of lower sales"
+    },
+    {
+     "ar": "خسائر متكررة وتدفق نقدي سلبي وتعثر في السداد وخطابات دعم غير مؤكدة",
+     "en": "Recurring losses, negative cash flow, payment defaults and unsupported support letters"
+    },
+    {
+     "ar": "تغيير المحاسب",
+     "en": "A change of accountant"
+    },
+    {
+     "ar": "زيادة رأس المال",
+     "en": "A capital increase"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشك الجوهري ينتج عن مجموعة مؤشرات مالية وتشغيلية مستمرة تهدد القدرة على الوفاء بالالتزامات في المدى المنظور.",
+    "en": "Substantial doubt arises from a pattern of financial and operating indicators threatening ability to meet obligations in the foreseeable future."
+   },
+   "x": [
+    {
+     "ar": "شهر واحد ليس مؤشرًا.",
+     "en": "One month is not an indicator."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تغيير المحاسب ليس مؤشرًا.",
+     "en": "Changing accountant is not an indicator."
+    },
+    {
+     "ar": "زيادة رأس المال تدعم الاستمرارية.",
+     "en": "A capital increase supports continuity."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما أثر خطة إدارة مقنعة لمعالجة شك الاستمرارية؟",
+    "en": "What is the effect of convincing management plans addressing going concern doubt?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "قد تُخفف الشك إن كانت قابلة للتنفيذ ومدعومة بأدلة، ويبقى الإفصاح عن عدم اليقين",
+     "en": "The doubt may be alleviated if plans are feasible and supported by evidence, with uncertainty still disclosed"
+    },
+    {
+     "ar": "تُلغي الحاجة للإفصاح",
+     "en": "Removes the need for disclosure"
+    },
+    {
+     "ar": "تُغني عن الفحص",
+     "en": "Replaces testing"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطط تُقيَّم بأدلتها وقابليتها للتنفيذ؛ إن خففت الشك يبقى الإفصاح عن عدم اليقين الجوهري، وإن لم تكن مقنعة يستمر الشك.",
+    "en": "Plans are assessed on evidence and feasibility; if they alleviate the doubt, disclosure of material uncertainty remains, otherwise the doubt stands."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح يبقى.",
+     "en": "Disclosure remains."
+    },
+    {
+     "ar": "الفحص لا يُستبدل.",
+     "en": "Testing is not replaced."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما المطلوب عند وجود قضية قانونية لم تُحسم بعد تاريخ القوائم؟",
+    "en": "What is required for unresolved litigation after the statement date?"
+   },
+   "o": [
+    {
+     "ar": "تجاهلها",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "تقييم احتمال الخسارة وقابلية التقدير: اعتراف أو إفصاح مع متابعة التطورات",
+     "en": "Assess likelihood and estimability: recognize or disclose while monitoring developments"
+    },
+    {
+     "ar": "الاعتراف بالحد الأقصى دائمًا",
+     "en": "Always recognize the maximum"
+    },
+    {
+     "ar": "الإفصاح عن التفاصيل الاستراتيجية",
+     "en": "Disclose strategic detail"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعالجة تتبع احتمال الخسارة وقابلية القياس، والإفصاح يغطي عدم اليقين دون كشف ما يضر بموقف المنشأة.",
+    "en": "Treatment follows likelihood and estimability, with disclosure covering uncertainty without prejudicing the entity’s position."
+   },
+   "x": [
+    {
+     "ar": "الإهمال يخالف الاكتمال.",
+     "en": "Ignoring breaks completeness."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحد الأقصى ليس القاعدة.",
+     "en": "Maximum is not the rule."
+    },
+    {
+     "ar": "التفاصيل الاستراتيجية تضر.",
+     "en": "Strategic detail harms."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "ما الذي يجب توثيقه عند تقييم الاستمرارية؟",
+    "en": "What should be documented in the going concern assessment?"
+   },
+   "o": [
+    {
+     "ar": "الخلاصة فقط",
+     "en": "Only the conclusion"
+    },
+    {
+     "ar": "المؤشرات والخطط والأدلة والافتراضات والخلاصة وأساسها",
+     "en": "Indicators, plans, evidence, assumptions, the conclusion and its basis"
+    },
+    {
+     "ar": "رأي الإدارة فقط",
+     "en": "Only management’s view"
+    },
+    {
+     "ar": "الأرقام التاريخية فقط",
+     "en": "Only historical figures"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوثيق يمكّن من مراجعة الحكم والدفاع عنه، ويُظهر أن الخلاصة استندت إلى تحليل لا إلى انطباع.",
+    "en": "Documentation allows the judgment to be reviewed and defended and shows the conclusion rests on analysis rather than impression."
+   },
+   "x": [
+    {
+     "ar": "الخلاصة وحدها ناقصة.",
+     "en": "A conclusion alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "رأي الإدارة جزء.",
+     "en": "Management’s view is one input."
+    },
+    {
+     "ar": "التاريخية جزء.",
+     "en": "Historical figures are one input."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "ex": true,
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "شركة أعلنت في ١٥ يناير إفلاس أحد عملائها الرئيسيين (٢٥٪ من المدينين) وكانت مؤشرات تعثره ظاهرة قبل ٣١ ديسمبر. القوائم لم تُعدّل، وقالت الإدارة إن الحدث وقع بعد نهاية السنة. ما التقييم السليم؟",
+    "en": "On 15 January a company learned its main customer (25% of receivables) became insolvent, with distress evident before 31 December. The statements were not adjusted and management says the event occurred after year end. What is the sound assessment?"
+   },
+   "o": [
+    {
+     "ar": "الموقف صحيح لأنه بعد نهاية السنة",
+     "en": "Correct because it happened after year end"
+    },
+    {
+     "ar": "الظرف كان قائمًا في تاريخ القوائم، فالحدث معدِّل ويجب تعديل المخصص والمدينين",
+     "en": "The condition existed at the statement date, making the event adjusting and requiring adjustment of the allowance and receivables"
+    },
+    {
+     "ar": "يكفي الإفصاح فقط",
+     "en": "Disclosure alone suffices"
+    },
+    {
+     "ar": "تُلغى المبيعات كاملة",
+     "en": "Sales are fully reversed"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعيار هو وجود الظرف في تاريخ القوائم لا تاريخ العلم به. التعثر كان ظاهرًا قبل نهاية السنة، فالإفلاس يقدم دليلًا إضافيًا على تقدير المخصص ويستدعي تعديل الأرقام لا مجرد الإفصاح.",
+    "en": "The test is whether the condition existed at the statement date, not when learned. Distress was evident before year end, so the insolvency provides further evidence for the allowance and requires adjustment rather than disclosure only."
+   },
+   "x": [
+    {
+     "ar": "تاريخ العلم ليس المعيار.",
+     "en": "Date of knowledge is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح لا يصحح تقديرًا.",
+     "en": "Disclosure does not correct an estimate."
+    },
+    {
+     "ar": "إلغاء المبيعات مبالغة.",
+     "en": "Reversing sales is excessive."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-09",
+   "ex": true,
+   "d": {
+    "ar": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+    "en": "Engagement completion, going concern and subsequent events"
+   },
+   "q": {
+    "ar": "شركة لديها: نقد ٥٠٠,٠٠٠، قروض مستحقة خلال ٦ أشهر ٣,٠٠٠,٠٠٠، تدفق تشغيلي سلبي ١.٢ مليون سنويًا، وخطاب دعم من المالك بقيمة ١ مليون غير قابل للتنفيذ قانونيًا. ما الاستنتاج السليم؟",
+    "en": "A company has cash of 500,000, loans due within six months of 3,000,000, negative operating cash flow of 1.2m a year, and a letter of support from the owner for 1m that is not legally enforceable. What is the sound conclusion?"
+   },
+   "o": [
+    {
+     "ar": "لا شك في الاستمرارية",
+     "en": "No going concern doubt"
+    },
+    {
+     "ar": "شك جوهري قائم، لأن الموارد المتاحة وخطاب الدعم لا يغطيان الالتزامات القريبة",
+     "en": "Substantial doubt exists because available resources and the support letter cannot cover near-term obligations"
+    },
+    {
+     "ar": "خطاب الدعم يكفي",
+     "en": "The support letter suffices"
+    },
+    {
+     "ar": "المشكلة في النقد فقط",
+     "en": "The issue is cash only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المطلوب ٣ ملايين خلال ٦ أشهر، والمتاح ٥٠٠ ألف نقدًا + ١ مليون دعم غير قابل للتنفيذ = ١.٥ مليون، مع تدفق تشغيلي سلبي يزيد الفجوة. الشك الجوهري قائم ويستدعي خطة قابلة للتنفيذ أو إفصاحًا عن عدم اليقين.",
+    "en": "3m is due within six months while available resources are 500,000 cash plus 1m unenforceable support = 1.5m, with negative operating flow widening the gap. Substantial doubt exists, requiring a feasible plan or disclosure of material uncertainty."
+   },
+   "x": [
+    {
+     "ar": "الفجوة واضحة.",
+     "en": "The gap is clear."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدعم غير القابل للتنفيذ لا يُعتمد عليه.",
+     "en": "Unenforceable support cannot be relied on."
+    },
+    {
+     "ar": "المشكلة أوسع من النقد.",
+     "en": "The problem exceeds cash."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}

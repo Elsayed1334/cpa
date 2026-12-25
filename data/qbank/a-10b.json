@@ -1,0 +1,567 @@
+{
+ "topic": "a-10",
+ "questions": [
+  {
+   "p": 1,
+   "s": "a-10",
+   "d": {
+    "ar": "تقارير المدقق والرأي المعدل",
+    "en": "Audit reports and modified opinions"
+   },
+   "q": {
+    "ar": "ما الذي يحدد نوع التعديل في الاستنتاج؟",
+    "en": "What determines the type of modification?"
+   },
+   "o": [
+    {
+     "ar": "رغبة الإدارة",
+     "en": "Management preference"
+    },
+    {
+     "ar": "طبيعة المشكلة (تحريف أو نقص دليل) ومدى انتشارها",
+     "en": "The nature of the matter (misstatement or insufficient evidence) and its pervasiveness"
+    },
+    {
+     "ar": "حجم المنشأة",
+     "en": "Entity size"
+    },
+    {
+     "ar": "طول التقرير",
+     "en": "Report length"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المصفوفة بسيطة: تحريف جوهري يعطي رأيًا معدّلًا أو معاكسًا، ونقص دليل يعطي تحفظًا أو امتناعًا، والفاصل هو الانتشار.",
+    "en": "The matrix is simple: material misstatement gives qualified or adverse, insufficient evidence gives qualified or disclaimer, and pervasiveness decides which."
+   },
+   "x": [
+    {
+     "ar": "الإدارة لا تختار.",
+     "en": "Management does not choose."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحجم غير ذي صلة.",
+     "en": "Size is irrelevant."
+    },
+    {
+     "ar": "الطول غير ذي صلة.",
+     "en": "Length is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-10",
+   "d": {
+    "ar": "تقارير المدقق والرأي المعدل",
+    "en": "Audit reports and modified opinions"
+   },
+   "q": {
+    "ar": "متى يُستخدم «الامتناع عن إبداء رأي» بدلًا من «الرأي المتحفظ»؟",
+    "en": "When is a disclaimer used rather than a qualified opinion?"
+   },
+   "o": [
+    {
+     "ar": "عند وجود تحريف محدود",
+     "en": "For a limited misstatement"
+    },
+    {
+     "ar": "عندما يكون نقص الأدلة جوهريًا ومنتشرًا بحيث لا يمكن إبداء استنتاج",
+     "en": "Where insufficiency of evidence is material and pervasive so no conclusion can be expressed"
+    },
+    {
+     "ar": "عند وجود شك في الاستمرارية",
+     "en": "Where a going concern doubt exists"
+    },
+    {
+     "ar": "عند تغيير السياسات",
+     "en": "Where policies change"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الانتشار يمنع إبداء استنتاج على القوائم ككل، فيُستخدم الامتناع؛ التحفظ يبقى عندما يقتصر الأثر على بند محدد.",
+    "en": "Pervasiveness prevents any conclusion on the statements as a whole, requiring a disclaimer; a qualification remains where the effect is confined."
+   },
+   "x": [
+    {
+     "ar": "التحريف المحدود يعطي تحفظًا.",
+     "en": "Limited misstatement gives a qualification."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاستمرارية إشارة لا امتناع.",
+     "en": "Going concern is a reference, not a disclaimer."
+    },
+    {
+     "ar": "تغيير السياسات ليس سببًا.",
+     "en": "A policy change is not the cause."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-10",
+   "d": {
+    "ar": "تقارير المدقق والرأي المعدل",
+    "en": "Audit reports and modified opinions"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه تقرير الرأي المعاكس؟",
+    "en": "What must an adverse opinion report include?"
+   },
+   "o": [
+    {
+     "ar": "الرأي فقط",
+     "en": "The opinion only"
+    },
+    {
+     "ar": "وصف التحريف الجوهري وأثره الكمي على القوائم",
+     "en": "A description of the material misstatement and its quantified effect on the statements"
+    },
+    {
+     "ar": "أسماء المسؤولين",
+     "en": "Names of responsible staff"
+    },
+    {
+     "ar": "توصية بالتعيين",
+     "en": "A hiring recommendation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القارئ يحتاج معرفة ما هو التحريف وما مقداره ليقدّر الأثر، بلا أسماء ولا توصيات إدارية.",
+    "en": "Readers need to know what is misstated and by how much to judge the effect, without names or managerial recommendations."
+   },
+   "x": [
+    {
+     "ar": "الرأي وحده ناقص.",
+     "en": "The opinion alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأسماء غير مطلوبة.",
+     "en": "Names are not required."
+    },
+    {
+     "ar": "التوصيات الإدارية خارج نطاق التقرير.",
+     "en": "Managerial recommendations are out of scope."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-10",
+   "d": {
+    "ar": "تقارير المدقق والرأي المعدل",
+    "en": "Audit reports and modified opinions"
+   },
+   "q": {
+    "ar": "ما معنى «فقرة تأكيد» (emphasis of matter) في التقرير؟",
+    "en": "What is an emphasis of matter paragraph?"
+   },
+   "o": [
+    {
+     "ar": "تعديل للرأي",
+     "en": "A modification of the opinion"
+    },
+    {
+     "ar": "إبراز أمر مُفصح عنه في القوائم دون تعديل الاستنتاج",
+     "en": "Highlighting a matter properly disclosed in the statements without modifying the conclusion"
+    },
+    {
+     "ar": "إلغاء التقرير",
+     "en": "Cancelling the report"
+    },
+    {
+     "ar": "إفصاح جديد غير موجود في القوائم",
+     "en": "New disclosure absent from the statements"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفقرة توجّه الانتباه إلى ما أُفصح عنه أصلاً، ولا تغيّر الرأي ولا تُضيف إفصاحًا غير موجود.",
+    "en": "The paragraph directs attention to what is already disclosed; it neither changes the opinion nor adds new disclosure."
+   },
+   "x": [
+    {
+     "ar": "ليست تعديلًا.",
+     "en": "It is not a modification."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء غير صحيح.",
+     "en": "Cancellation is wrong."
+    },
+    {
+     "ar": "الإفصاح الجديد ليس من وظيفتها.",
+     "en": "New disclosure is not its function."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-10",
+   "d": {
+    "ar": "تقارير المدقق والرأي المعدل",
+    "en": "Audit reports and modified opinions"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يتضمنه التقرير عن مسؤولية المدقق؟",
+    "en": "What should the report say about the auditor’s responsibility?"
+   },
+   "o": [
+    {
+     "ar": "ضمان الدقة الكاملة",
+     "en": "Guaranteeing complete accuracy"
+    },
+    {
+     "ar": "إبداء استنتاج بناءً على عمل صُمم للحصول على تأكيد معقول، مع وصف حدود العمل",
+     "en": "Expressing a conclusion based on work designed to obtain reasonable assurance, describing the limits of that work"
+    },
+    {
+     "ar": "إعداد القوائم",
+     "en": "Preparing the statements"
+    },
+    {
+     "ar": "إدارة الضوابط",
+     "en": "Operating controls"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير يحدد ما يقوم به المدقق وحدود التأكيد، فيمنع التوقع الخاطئ بأن التقرير ضمان مطلق أو أنه إعداد للقوائم.",
+    "en": "The report sets out the auditor’s work and assurance limits, preventing wrong expectations of absolute guarantee or statement preparation."
+   },
+   "x": [
+    {
+     "ar": "الضمان المطلق غير ممكن.",
+     "en": "Absolute assurance is impossible."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإعداد مسؤولية الإدارة.",
+     "en": "Preparation is management’s."
+    },
+    {
+     "ar": "الضوابط مسؤولية الإدارة.",
+     "en": "Controls are management’s."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-10",
+   "d": {
+    "ar": "تقارير المدقق والرأي المعدل",
+    "en": "Audit reports and modified opinions"
+   },
+   "q": {
+    "ar": "ما الذي يحدث عند وجود قيد على النطاق يمنع الحصول على دليل كافٍ في بند جوهري غير منتشر؟",
+    "en": "What happens where a scope limitation prevents sufficient evidence on a material non-pervasive item?"
+   },
+   "o": [
+    {
+     "ar": "رأي غير معدل",
+     "en": "An unmodified opinion"
+    },
+    {
+     "ar": "رأي متحفظ مع وصف القيد وأثره المحتمل",
+     "en": "A qualified opinion describing the limitation and its possible effect"
+    },
+    {
+     "ar": "رأي معاكس",
+     "en": "An adverse opinion"
+    },
+    {
+     "ar": "لا تقرير",
+     "en": "No report"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "نقص الدليل في بند محدد غير منتشر يعطي تحفظًا يوضح ما لم يُفحص وأثره، بخلاف الامتناع عند الانتشار.",
+    "en": "Insufficient evidence on a specific non-pervasive item yields a qualification explaining what was not examined and its effect, unlike a disclaimer when pervasive."
+   },
+   "x": [
+    {
+     "ar": "غير المعدل يتجاهل القيد.",
+     "en": "Unmodified ignores the limitation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المعاكس يخص التحريف المنتشر.",
+     "en": "Adverse fits pervasive misstatement."
+    },
+    {
+     "ar": "التقرير مطلوب.",
+     "en": "A report is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-10",
+   "d": {
+    "ar": "تقارير المدقق والرأي المعدل",
+    "en": "Audit reports and modified opinions"
+   },
+   "q": {
+    "ar": "ما معالجة تغيير المدقق في التقرير الجديد؟",
+    "en": "How is a change of auditor addressed in the new report?"
+   },
+   "o": [
+    {
+     "ar": "يُذكر رأي المدقق السابق كبديل",
+     "en": "The predecessor’s opinion replaces the current one"
+    },
+    {
+     "ar": "يُذكر التغيير وأسبابه في الإفصاح، ويبقى الرأي مسؤولية المدقق الحالي",
+     "en": "The change and its reasons are disclosed while the opinion remains the current auditor’s responsibility"
+    },
+    {
+     "ar": "لا يُذكر شيء",
+     "en": "Nothing is mentioned"
+    },
+    {
+     "ar": "يُلغى التقرير السابق",
+     "en": "The prior report is voided"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المدقق الحالي مسؤول عن رأيه وعن عمله، ويُفصح عن التغيير وأسبابه ليفهم المستخدم السياق.",
+    "en": "The current auditor owns their opinion and work, with the change and reasons disclosed so users understand context."
+   },
+   "x": [
+    {
+     "ar": "رأي السابق لا يحل محل الحالي.",
+     "en": "The predecessor’s opinion does not replace the current one."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح مطلوب.",
+     "en": "Disclosure is required."
+    },
+    {
+     "ar": "الإلغاء غير صحيح.",
+     "en": "Voiding is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-10",
+   "d": {
+    "ar": "تقارير المدقق والرأي المعدل",
+    "en": "Audit reports and modified opinions"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله المدقق عند اكتشاف تحريف جوهري بعد إصدار التقرير؟",
+    "en": "What should the auditor do on discovering material misstatement after issuing the report?"
+   },
+   "o": [
+    {
+     "ar": "تجاهله",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "تقييم أثره وإبلاغ الحوكمة واتخاذ إجراء كتقرير مصحح أو إعادة إصدار",
+     "en": "Assess the effect, inform governance and act, for example a corrected or reissued report"
+    },
+    {
+     "ar": "حذف التقرير من السجلات",
+     "en": "Delete the report from records"
+    },
+    {
+     "ar": "إبلاغ الصحافة",
+     "en": "Notify the press"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير المنشور قد يبنى عليه قرار، فالتصحيح الموثق يحمي المستخدم ويحفظ سجلًا صحيحًا.",
+    "en": "A published report may support decisions, so documented correction protects users and preserves an accurate record."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يضلل المستخدم.",
+     "en": "Ignoring misleads users."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحذف انتهاك.",
+     "en": "Deletion is a breach."
+    },
+    {
+     "ar": "الإبلاغ الخارجي يخالف القنوات.",
+     "en": "External disclosure breaches channels."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-10",
+   "ex": true,
+   "d": {
+    "ar": "تقارير المدقق والرأي المعدل",
+    "en": "Audit reports and modified opinions"
+   },
+   "q": {
+    "ar": "أربع حالات: (١) تحريف جوهري في بند واحد غير منتشر، (٢) تحريف جوهري منتشر، (٣) نقص دليل جوهري في بند واحد، (٤) نقص دليل منتشر يمنع الحصول على أي تأكيد. ما الترتيب الصحيح للآراء؟",
+    "en": "Four situations: (1) material misstatement confined to one item, (2) pervasive material misstatement, (3) material insufficiency of evidence on one item, (4) pervasive insufficiency preventing any assurance. What is the correct sequence of opinions?"
+   },
+   "o": [
+    {
+     "ar": "معدّل، معاكس، متحفظ، امتناع",
+     "en": "Qualified, adverse, qualified, disclaimer"
+    },
+    {
+     "ar": "متحفظ، معاكس، متحفظ، امتناع",
+     "en": "Qualified, adverse, qualified, disclaimer"
+    },
+    {
+     "ar": "متحفظ، امتناع، معاكس، معدّل",
+     "en": "Qualified, disclaimer, adverse, unmodified"
+    },
+    {
+     "ar": "معاكس، متحفظ، امتناع، متحفظ",
+     "en": "Adverse, qualified, disclaimer, qualified"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحالتان (١) و(٣) غير منتشرتين فتعطيان تحفظًا، لكن (١) تحريف و(٣) نقص دليل وكلاهما يُسمى «متحفظ». (٢) تحريف منتشر يعطي معاكسًا، و(٤) نقص دليل منتشر يعطي امتناعًا. الترتيب: متحفظ، معاكس، متحفظ، امتناع.",
+    "en": "Cases (1) and (3) are non-pervasive giving qualified opinions (one for misstatement, one for evidence), (2) pervasive misstatement gives adverse and (4) pervasive insufficiency gives a disclaimer: qualified, adverse, qualified, disclaimer."
+   },
+   "x": [
+    {
+     "ar": "«معدّل» ليس رأيًا محددًا بل وصف عام.",
+     "en": "Unmodified is not one of the four."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الترتيب الثالث مقلوب.",
+     "en": "The third sequence is reversed."
+    },
+    {
+     "ar": "الترتيب الرابع مقلوب.",
+     "en": "The fourth sequence is reversed."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 1,
+   "s": "a-10",
+   "ex": true,
+   "d": {
+    "ar": "تقارير المدقق والرأي المعدل",
+    "en": "Audit reports and modified opinions"
+   },
+   "q": {
+    "ar": "شركة تعاني شكًا جوهريًا في الاستمرارية لكنها أفصحت إفصاحًا كافيًا، وقوائمها عادلة من جميع الجوانب الجوهرية. ما التقرير السليم؟",
+    "en": "A company faces substantial going concern doubt but discloses adequately, and its statements are fairly presented in all material respects. What is the appropriate report?"
+   },
+   "o": [
+    {
+     "ar": "رأي معاكس",
+     "en": "Adverse opinion"
+    },
+    {
+     "ar": "رأي غير معدل مع فقرة عن عدم اليقين الجوهري المتعلق بالاستمرارية",
+     "en": "An unmodified opinion with a paragraph on the material uncertainty related to going concern"
+    },
+    {
+     "ar": "امتناع عن الرأي",
+     "en": "Disclaimer"
+    },
+    {
+     "ar": "رأي متحفظ",
+     "en": "Qualified opinion"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإفصاح الكافي لا يغيّر عدالة القوائم، فالقوائم عادلة ويبقى الرأي غير معدل، مع فقرة تُبرز عدم اليقين الجوهري لأن المستخدم يحتاج تنبيهًا واضحًا.",
+    "en": "Adequate disclosure does not alter fair presentation, so the opinion stays unmodified with a paragraph highlighting the material uncertainty users need to see."
+   },
+   "x": [
+    {
+     "ar": "المعاكس يخص تحريفًا.",
+     "en": "Adverse requires misstatement."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الامتناع يخص نقص دليل.",
+     "en": "Disclaimer requires insufficient evidence."
+    },
+    {
+     "ar": "التحفظ يخص تحريفًا أو قيدًا.",
+     "en": "Qualification requires misstatement or limitation."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
