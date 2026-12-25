@@ -1,0 +1,1237 @@
+{
+ "topic": "b-03",
+ "questions": [
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما تعريف القيمة العادلة وفق معيار القياس؟",
+    "en": "How is fair value defined for measurement?"
+   },
+   "o": [
+    {
+     "ar": "التكلفة التاريخية",
+     "en": "Historical cost"
+    },
+    {
+     "ar": "سعر يُستلم لبيع أصل أو يُدفع لتحويل التزام في معاملة منظمة بين مشاركين في السوق بتاريخ القياس",
+     "en": "The price received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date"
+    },
+    {
+     "ar": "أعلى سعر دُفع تاريخيًا",
+     "en": "The highest price ever paid"
+    },
+    {
+     "ar": "القيمة الدفترية المعدلة",
+     "en": "Adjusted book value"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة العادلة مقياس خروجي من منظور مشارك في السوق لا من منظور المنشأة، ويشترط معاملة منظمة لا بيعًا اضطراريًا.",
+    "en": "Fair value is an exit measure from a market participant’s perspective, not the entity’s, requiring an orderly rather than forced transaction."
+   },
+   "x": [
+    {
+     "ar": "التكلفة أساس مختلف.",
+     "en": "Cost is a different basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السعر التاريخي ليس قياسًا حاليًا.",
+     "en": "A historic price is not a current measure."
+    },
+    {
+     "ar": "القيمة الدفترية ليست قيمة عادلة.",
+     "en": "Book value is not fair value."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما الفرق بين التحوط بالقيمة العادلة والتحوط بالتدفق النقدي؟",
+    "en": "What distinguishes a fair value hedge from a cash flow hedge?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الأول يغطي تغير قيمة أصل أو التزام مسجل، والثاني يغطي تقلب التدفقات المستقبلية",
+     "en": "The first offsets changes in a recognized asset or liability; the second offsets variability in future cash flows"
+    },
+    {
+     "ar": "الأول للعملات فقط",
+     "en": "The first is for currencies only"
+    },
+    {
+     "ar": "الثاني لا يُسجل",
+     "en": "The second is not recorded"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التمييز يحدد مكان الاعتراف: تغيرات القيمة العادلة قد تذهب للدخل، وتغيرات التحوط النقدي الفعالة تُؤجل في الدخل الشامل.",
+    "en": "The distinction sets recognition: fair value changes may hit income, while effective cash flow hedge changes are deferred in OCI."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأول ليس للعملات فقط.",
+     "en": "The first is not currency-only."
+    },
+    {
+     "ar": "الثاني يُسجل ويُفصح.",
+     "en": "The second is recorded and disclosed."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "كيف تُعالج تعويضات الأسهم الممنوحة للموظفين؟",
+    "en": "How is employee share-based compensation treated?"
+   },
+   "o": [
+    {
+     "ar": "لا تُسجل حتى الاستحقاق",
+     "en": "Not recorded until vesting"
+    },
+    {
+     "ar": "تُقاس بالقيمة العادلة عند المنح وتُعترف مصروفًا على مدة الاستحقاق",
+     "en": "Measured at grant-date fair value and expensed over the vesting period"
+    },
+    {
+     "ar": "تُسجل نقدًا عند المنح",
+     "en": "Recorded as cash at grant"
+    },
+    {
+     "ar": "تُسجل إيرادًا",
+     "en": "Recorded as revenue"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعويض مقابل خدمة تُستهلك على المدة، فيُعترف به مصروفًا تدريجيًا مقابل حقوق ملكية، دون أثر نقدي.",
+    "en": "Compensation pays for service consumed over time, so it is expensed progressively against equity with no cash effect."
+   },
+   "x": [
+    {
+     "ar": "التسجيل مطلوب تدريجيًا.",
+     "en": "Recording is required progressively."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست نقدية عادة.",
+     "en": "It is usually non-cash."
+    },
+    {
+     "ar": "ليست إيرادًا.",
+     "en": "It is not revenue."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما الذي يحدد العملة الوظيفية للعملية الأجنبية؟",
+    "en": "What determines the functional currency of a foreign operation?"
+   },
+   "o": [
+    {
+     "ar": "عملة الشركة الأم دائمًا",
+     "en": "Always the parent’s currency"
+    },
+    {
+     "ar": "العملة الأساسية لبيئتها الاقتصادية التي تحدد أسعارها وتكاليفها وتدفقاتها",
+     "en": "The currency of its primary economic environment, which drives its prices, costs and cash flows"
+    },
+    {
+     "ar": "عملة المساهمين",
+     "en": "The shareholders’ currency"
+    },
+    {
+     "ar": "أي عملة مختارة بلا معيار",
+     "en": "Any currency chosen freely"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العملة الوظيفية تعكس البيئة التي تعمل فيها العملية، ويحددها نمط التدفقات والأسعار لا اختيار إداري.",
+    "en": "The functional currency reflects the environment in which the operation works, determined by cash flow and pricing patterns rather than management choice."
+   },
+   "x": [
+    {
+     "ar": "ليست عملة الأم بالضرورة.",
+     "en": "Not necessarily the parent’s."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المساهمون ليسوا المعيار.",
+     "en": "Shareholders are not the test."
+    },
+    {
+     "ar": "الاختيار الحر غير صحيح.",
+     "en": "Free choice is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "كيف تُعالج فروق الترجمة عند استخدام العملة الوظيفية للعملية الأجنبية؟",
+    "en": "How are translation adjustments treated where the foreign operation’s functional currency is used?"
+   },
+   "o": [
+    {
+     "ar": "في الدخل مباشرة",
+     "en": "Directly in income"
+    },
+    {
+     "ar": "في الدخل الشامل الآخر وتُعاد إلى الدخل عند التخلص من العملية",
+     "en": "In OCI, recycled to income on disposal of the operation"
+    },
+    {
+     "ar": "في حقوق الملكية بلا إعادة تصنيف",
+     "en": "In equity with no reclassification"
+    },
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "فروق الترجمة أثر تراكمي غير محقق، فتُعرض في الدخل الشامل الآخر وتُعترف نهائيًا عند بيع العملية.",
+    "en": "Translation differences are unrealized accumulations, held in OCI and recognized finally when the operation is sold."
+   },
+   "x": [
+    {
+     "ar": "الدخل المباشر يخالف التأجيل.",
+     "en": "Direct income contradicts deferral."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إعادة التصنيف مطلوبة عند التخلص.",
+     "en": "Recycling occurs on disposal."
+    },
+    {
+     "ar": "الإهمال يخالف الاكتمال.",
+     "en": "Ignoring breaks completeness."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة إعادة القياس (remeasurement) عند استخدام عملة عرض بدل العملة الوظيفية؟",
+    "en": "How is remeasurement treated when a currency differs from the functional currency?"
+   },
+   "o": [
+    {
+     "ar": "في الدخل الشامل الآخر دائمًا",
+     "en": "Always in OCI"
+    },
+    {
+     "ar": "يُعترف بالأثر في الدخل لأنه تصحيح قياس للعملة الوظيفية",
+     "en": "The effect is recognized in income as a measurement correction into the functional currency"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "في حقوق الملكية",
+     "en": "In equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "إعادة القياس تُحوّل إلى العملة الوظيفية، وأثرها نتيجة تغير في القيمة لا ترجمة، فيذهب إلى الدخل.",
+    "en": "Remeasurement restates into the functional currency and its effect reflects value change rather than translation, so it goes to income."
+   },
+   "x": [
+    {
+     "ar": "الدخل الشامل للت translation.",
+     "en": "OCI applies to translation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة تكاليف إعادة الهيكلة (restructuring)؟",
+    "en": "How are restructuring costs treated?"
+   },
+   "o": [
+    {
+     "ar": "تُعترف عند نية الإدارة فقط",
+     "en": "Recognized on management intent alone"
+    },
+    {
+     "ar": "تُعترف عند وجود التزام فعلي وقياس موثوق مع توفر تفاصيل الخطة وشروط الإفصاح",
+     "en": "Recognized when a present obligation exists and can be measured reliably, with plan detail and communication conditions met"
+    },
+    {
+     "ar": "لا تُعترف",
+     "en": "Not recognized"
+    },
+    {
+     "ar": "تُرسمل كأصل",
+     "en": "Capitalized as an asset"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النية وحدها لا تُنشئ التزامًا. يلزم خطة ملزمة وتواصل ينشئ توقعًا مشروعًا لدى المتأثرين، وقدرة على القياس.",
+    "en": "Intent alone creates no obligation; a committed plan, communication creating a valid expectation and measurability are required."
+   },
+   "x": [
+    {
+     "ar": "النية ليست التزامًا.",
+     "en": "Intent is not obligation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الاعتراف مطلوب بشروط.",
+     "en": "Recognition is required with conditions."
+    },
+    {
+     "ar": "الرسملة غير مناسبة.",
+     "en": "Capitalization does not fit."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة تكاليف البحث والتطوير؟",
+    "en": "How are research and development costs treated?"
+   },
+   "o": [
+    {
+     "ar": "تُرسمل دائمًا",
+     "en": "Always capitalized"
+    },
+    {
+     "ar": "تُصرف عادة، مع استثناءات محددة كرسملة بعض تكاليف البرمجيات بعد إثبات الجدوى",
+     "en": "Generally expensed, with specific exceptions such as certain software costs after feasibility"
+    },
+    {
+     "ar": "تُعالج كشهرة",
+     "en": "Treated as goodwill"
+    },
+    {
+     "ar": "تُسجل في حقوق الملكية",
+     "en": "Recorded in equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "عدم اليقين في منفعة البحث يمنع رسملته عمومًا، مع استثناءات حيث يمكن إثبات الجدوى التقنية والتسويقية.",
+    "en": "Uncertainty about research benefit generally bars capitalization, with exceptions where technical and market feasibility is established."
+   },
+   "x": [
+    {
+     "ar": "الرسملة الدائمة تخالف التحفظ.",
+     "en": "Blanket capitalization breaks prudence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشهرة أصل مختلف.",
+     "en": "Goodwill is different."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما الكيان ذو المصلحة المتغيرة (VIE) ولماذا يُوحَّد؟",
+    "en": "What is a variable interest entity and why is it consolidated?"
+   },
+   "o": [
+    {
+     "ar": "كيان تُملك أغلبه بالأسهم",
+     "en": "An entity majority-owned by shares"
+    },
+    {
+     "ar": "كيان لا تكفيه حقوق الملكية لتمويل نشاطه، فيُوحَّد من يتحمل الخسائر أو المنافع الأكبر",
+     "en": "An entity whose equity is insufficient to finance activities, consolidated by the party absorbing most losses or benefits"
+    },
+    {
+     "ar": "كيان حكومي",
+     "en": "A governmental entity"
+    },
+    {
+     "ar": "كيان أجنبي",
+     "en": "A foreign entity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "السيطرة تُقاس بالمنافع والمخاطر لا بحقوق التصويت حين تكون حقوق الملكية هزيلة، فالتوحيد يعكس من يتحمل الأثر الاقتصادي.",
+    "en": "Control follows benefits and risks rather than votes when equity is thin, so consolidation reflects who bears the economics."
+   },
+   "x": [
+    {
+     "ar": "الملكية ليست المعيار هنا.",
+     "en": "Ownership is not the test here."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الطبيعة الحكومية غير ذات صلة.",
+     "en": "Government status is irrelevant."
+    },
+    {
+     "ar": "الطبيعة الأجنبية غير ذات صلة.",
+     "en": "Foreign status is irrelevant."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة عقد يحتوي على مشتقة مضمّنة (embedded derivative)؟",
+    "en": "How is a contract containing an embedded derivative treated?"
+   },
+   "o": [
+    {
+     "ar": "يُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "يُفصل ويُقاس بالقيمة العادلة إذا لم يكن مرتبطًا ارتباطًا وثيقًا بالعقد الأساسي",
+     "en": "Separated and measured at fair value where not closely related to the host contract"
+    },
+    {
+     "ar": "يُعالج كالتزام دائم",
+     "en": "Treated as a permanent liability"
+    },
+    {
+     "ar": "يُسجل إيرادًا",
+     "en": "Recorded as revenue"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المشتقة المضمّنة تغيّر مخاطر العقد الأساسي، فتُفصل لتُقاس بعدل عندما لا تكون مرتبطة به ارتباطًا وثيقًا.",
+    "en": "An embedded derivative alters the host contract’s risk profile, so it is separated and measured at fair value when not closely related."
+   },
+   "x": [
+    {
+     "ar": "الإهمال يشوّه القياس.",
+     "en": "Ignoring distorts measurement."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس التزامًا دائمًا.",
+     "en": "It is not a permanent liability."
+    },
+    {
+     "ar": "ليس إيرادًا.",
+     "en": "It is not revenue."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "كيف تُعالج خطة المعاشات المحددة المنافع في القوائم؟",
+    "en": "How is a defined benefit pension plan reflected in the statements?"
+   },
+   "o": [
+    {
+     "ar": "بلا التزام",
+     "en": "No liability"
+    },
+    {
+     "ar": "يُعترف بصافي مركز الخطة كأصل أو التزام، مع بنود تُعرض في الدخل الشامل الآخر",
+     "en": "The net funded status is recognized as an asset or liability, with certain items in OCI"
+    },
+    {
+     "ar": "تُعترف المساهمات فقط مصروفًا دائمًا",
+     "en": "Only contributions are expensed"
+    },
+    {
+     "ar": "يُعترف بها في حقوق الملكية",
+     "en": "Recognized in equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الالتزام الفعلي هو الفرق بين قيمة الالتزامات والأصول، فيُعرض صافي المركز، وتُعرض فروق إعادة القياس في الدخل الشامل الآخر.",
+    "en": "The real obligation is the gap between benefit obligations and plan assets, shown net, with remeasurement differences in OCI."
+   },
+   "x": [
+    {
+     "ar": "الالتزام قائم.",
+     "en": "A liability exists."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المساهمات ليست كل القصة.",
+     "en": "Contributions are not the whole story."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة أصل غير ملموس بعمر غير محدد؟",
+    "en": "How is an intangible asset with an indefinite life treated?"
+   },
+   "o": [
+    {
+     "ar": "يُهلك على عشر سنوات",
+     "en": "Amortized over ten years"
+    },
+    {
+     "ar": "لا يُطفأ، ويُختبر للاضمحلال سنويًا أو عند وجود مؤشرات",
+     "en": "Not amortized, tested for impairment annually or on indicators"
+    },
+    {
+     "ar": "يُشطب فورًا",
+     "en": "Written off immediately"
+    },
+    {
+     "ar": "يُقيَّم بالقيمة العادلة في كل فترة",
+     "en": "Remeasured at fair value each period"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "غياب عمر محدد يمنع الإطفاء المنتظم، ويُستبدل باختبار دوري لأن المنفعة لا تستهلك بجدول.",
+    "en": "Without a definite life, systematic amortization is inappropriate and periodic impairment testing replaces it."
+   },
+   "x": [
+    {
+     "ar": "الإطفاء لعمر محدد.",
+     "en": "Amortization fits definite lives."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشطب الفوري غير مبرر.",
+     "en": "Immediate write-off is unjustified."
+    },
+    {
+     "ar": "القيمة العادلة نموذج آخر.",
+     "en": "Fair value is another model."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة الأصول غير المتداولة المحتفظ بها للبيع؟",
+    "en": "How are noncurrent assets held for sale treated?"
+   },
+   "o": [
+    {
+     "ar": "تُهلك كالمعتاد",
+     "en": "Depreciated as usual"
+    },
+    {
+     "ar": "تُصنف منفصلة وتُقاس بالأقل بين القيمة الدفترية والقيمة العادلة ناقص تكاليف البيع، ويُوقف الإهلاك",
+     "en": "Classified separately, measured at the lower of carrying amount and fair value less costs to sell, with depreciation ceased"
+    },
+    {
+     "ar": "تُلغى من القوائم",
+     "en": "Removed from the statements"
+    },
+    {
+     "ar": "تُعاد تقييمها كل شهر",
+     "en": "Revalued monthly"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النية للبيع تغيّر أساس القياس: الأصل سيُحوّل إلى نقد قريبًا، فيُقاس بصافي القيمة المتوقعة ويتوقف استهلاكه.",
+    "en": "Sale intent changes the measurement basis: the asset will convert to cash soon, so it is measured at expected net value and stops depreciating."
+   },
+   "x": [
+    {
+     "ar": "الإهلاك يتوقف.",
+     "en": "Depreciation ceases."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء يخالف الاكتمال.",
+     "en": "Removal breaks completeness."
+    },
+    {
+     "ar": "التقييم الشهري غير مطلوب.",
+     "en": "Monthly revaluation is not required."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما الذي يميز «الالتزام المالي» عن «حق الملكية» في التصنيف؟",
+    "en": "What distinguishes a financial liability from equity?"
+   },
+   "o": [
+    {
+     "ar": "المدة",
+     "en": "Term"
+    },
+    {
+     "ar": "وجود التزام تعاقدي بتسليم نقد أو أصل مقابل، مقابل عدم وجود هذا الالتزام",
+     "en": "A contractual obligation to deliver cash or an asset versus no such obligation"
+    },
+    {
+     "ar": "العملة",
+     "en": "Currency"
+    },
+    {
+     "ar": "وجود ضمان",
+     "en": "Collateral"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الجوهر التعاقدي هو الفاصل، فقد يكون الأصل المسمى أسهمًا التزامًا إن أوجب سدادًا نقديًا مؤكدًا.",
+    "en": "Contractual substance is the divider; an instrument labelled equity may be a liability if it mandates cash settlement."
+   },
+   "x": [
+    {
+     "ar": "المدة ليست المعيار.",
+     "en": "Term is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العملة غير ذات صلة.",
+     "en": "Currency is irrelevant."
+    },
+    {
+     "ar": "الضمان ليس المعيار.",
+     "en": "Collateral is not the test."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة «الالتزام المشروط بعقد إيجار متغير» عند التقييم؟",
+    "en": "How are variable lease payments that depend on an index treated at measurement?"
+   },
+   "o": [
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُقاس باستخدام المؤشر عند البداية ثم تُعاد قياسها عند تغير المؤشر",
+     "en": "Measured using the index at commencement and remeasured when the index changes"
+    },
+    {
+     "ar": "تُقاس بالقيمة العادلة دائمًا",
+     "en": "Always at fair value"
+    },
+    {
+     "ar": "تُسجل عند الدفع فقط",
+     "en": "Recorded only when paid"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدفعات المرتبطة بمؤشر قابلة للقياس عند البداية بخلاف المرتبطة بالأداء، فتُدرج في الالتزام وتُحدَّث مع تغير المؤشر.",
+    "en": "Index-linked payments are measurable at commencement unlike performance-linked ones, so they enter the liability and update with the index."
+   },
+   "x": [
+    {
+     "ar": "الإهمال يخفض الالتزام.",
+     "en": "Ignoring understates the liability."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القيمة العادلة ليست الأساس.",
+     "en": "Fair value is not the basis."
+    },
+    {
+     "ar": "التسجيل عند الدفع يخالف الاستحقاق.",
+     "en": "Pay-as-paid breaks accrual."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة المصروفات المرتبطة بإصدار أسهم أو اقتراض؟",
+    "en": "How are costs of issuing shares or debt treated?"
+   },
+   "o": [
+    {
+     "ar": "تُصرف فورًا",
+     "en": "Expensed immediately"
+    },
+    {
+     "ar": "تُخصم من متحصلات الإصدار وتُوزع على مدة الدين في حالة القروض",
+     "en": "Deducted from issuance proceeds and amortized over the debt term for borrowings"
+    },
+    {
+     "ar": "تُرسمل كأصل غير ملموس",
+     "en": "Capitalized as an intangible"
+    },
+    {
+     "ar": "تُسجل إيرادًا",
+     "en": "Recorded as revenue"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تكاليف الإصدار جزء من تكلفة جمع التمويل، فتُخصم من المتحصلات وتُوزع على مدة التمويل لا تُصرف دفعة واحدة.",
+    "en": "Issuance costs are part of raising finance, deducted from proceeds and spread over the term rather than expensed at once."
+   },
+   "x": [
+    {
+     "ar": "الصرف الفوري يخالف المقابلة.",
+     "en": "Immediate expensing breaks matching."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست أصلًا غير ملموس.",
+     "en": "They are not an intangible."
+    },
+    {
+     "ar": "ليست إيرادًا.",
+     "en": "They are not revenue."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما الذي يجعل العقد عقد إيجار من منظور المحاسبة؟",
+    "en": "What makes a contract a lease for accounting purposes?"
+   },
+   "o": [
+    {
+     "ar": "تسميته إيجارًا",
+     "en": "Its label"
+    },
+    {
+     "ar": "أن ينقل حق السيطرة على استخدام أصل محدد لفترة مقابل مقابل مالي",
+     "en": "It conveys the right to control the use of an identified asset for a period for consideration"
+    },
+    {
+     "ar": "أن يكون شهريًا",
+     "en": "It is monthly"
+    },
+    {
+     "ar": "أن يكون مكتوبًا",
+     "en": "It is written"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعريف يعتمد على السيطرة على الاستخدام والمنافع، فقد يكون العقد إيجارًا حتى لو لم يُسمَّ كذلك.",
+    "en": "The definition turns on control of use and benefits, so a contract may be a lease regardless of its label."
+   },
+   "x": [
+    {
+     "ar": "التسمية ليست معيارًا.",
+     "en": "The label is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الدورية غير ذات صلة.",
+     "en": "Frequency is irrelevant."
+    },
+    {
+     "ar": "الكتابة ليست شرطًا.",
+     "en": "Writing is not required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة اتفاقية امتياز أو ترخيص بمنحة دفعة مقدمة كبيرة؟",
+    "en": "How is a large upfront payment under a license or franchise agreement treated?"
+   },
+   "o": [
+    {
+     "ar": "إيرادًا فوريًا",
+     "en": "Immediate revenue"
+    },
+    {
+     "ar": "التزامًا يُعترف بإيراده على مدى مدة الاتفاقية بحسب استيفاء الالتزامات",
+     "en": "A liability recognized as revenue over the agreement term as obligations are satisfied"
+    },
+    {
+     "ar": "أصلًا",
+     "en": "An asset"
+    },
+    {
+     "ar": "حق ملكية",
+     "en": "Equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الدفعة المقدمة مقابل خدمات مستمرة تُستوفى على المدة، فتُعرض التزامًا حتى تُؤدَّى الالتزامات.",
+    "en": "An upfront payment for continuing services is earned over time, so it is a liability until obligations are met."
+   },
+   "x": [
+    {
+     "ar": "الفوري يخالف الأداء.",
+     "en": "Immediate revenue contradicts performance."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس أصلًا للمستلم.",
+     "en": "It is not an asset to the recipient."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما أثر تخفيض قيمة العملة الأجنبية على مديونية بعملة أجنبية؟",
+    "en": "What is the effect of foreign currency depreciation on a payable denominated in that currency?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الالتزام",
+     "en": "The liability increases"
+    },
+    {
+     "ar": "انخفاض الالتزام وربح صرف عند السداد أو القياس",
+     "en": "The liability decreases, producing a foreign exchange gain on measurement or settlement"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "تحويله إلى حقوق ملكية",
+     "en": "Conversion to equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الالتزام بعملة أجنبية يُقاس بالعملة الوظيفية، فانخفاض العملة الأجنبية يخفض المبلغ المطلوب ويُنتج ربحًا.",
+    "en": "A foreign currency payable is measured in the functional currency, so depreciation lowers the amount owed and creates a gain."
+   },
+   "x": [
+    {
+     "ar": "الاتجاه معاكس.",
+     "en": "The direction is reversed."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "التحويل إلى حقوق الملكية خطأ.",
+     "en": "Conversion to equity is wrong."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة أصل مشتراة بدفعات مؤجلة دون فائدة معلنة؟",
+    "en": "How is an asset purchased with deferred payments and no stated interest measured?"
+   },
+   "o": [
+    {
+     "ar": "بإجمالي الدفعات",
+     "en": "Total payments"
+    },
+    {
+     "ar": "بالقيمة الحالية للدفعات، ويُعالج الفرق كفائدة على المدة",
+     "en": "At the present value of the payments, with the difference treated as interest over time"
+    },
+    {
+     "ar": "بلا تسجيل",
+     "en": "Not recorded"
+    },
+    {
+     "ar": "بالقيمة الاسمية",
+     "en": "At nominal value"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأجيل يمثل تمويلًا، فالقياس بالقيمة الحالية يعزل تكلفة الأصل عن تكلفة التمويل ويحقق المقابلة.",
+    "en": "Deferral is financing, so present value measurement separates asset cost from financing cost and matches them properly."
+   },
+   "x": [
+    {
+     "ar": "الإجمالي يخلط الفائدة بالتكلفة.",
+     "en": "Total payments mix interest with cost."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التسجيل مطلوب.",
+     "en": "Recording is required."
+    },
+    {
+     "ar": "القيمة الاسمية لا تعكس التمويل.",
+     "en": "Nominal value ignores financing."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما معالجة تغيير في تقدير مدة عقد الإيجار؟",
+    "en": "How is a change in the lease term estimate treated?"
+   },
+   "o": [
+    {
+     "ar": "تعديل رجعي كامل",
+     "en": "Full retrospective adjustment"
+    },
+    {
+     "ar": "إعادة قياس الالتزام وأصل حق الاستخدام عند تغير المدة ضمن شروط العقد",
+     "en": "Remeasurement of the liability and right-of-use asset where the term changes under contract conditions"
+    },
+    {
+     "ar": "لا تعديل",
+     "en": "No adjustment"
+    },
+    {
+     "ar": "إلغاء العقد",
+     "en": "Cancellation of the lease"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المدة جزء من قياس الالتزام، فتغيّرها يستدعي إعادة قياس بما يعكس الالتزام الجديد لا تعديل الماضي.",
+    "en": "Term drives the liability measurement, so a change requires remeasurement reflecting the new obligation rather than restating the past."
+   },
+   "x": [
+    {
+     "ar": "الرجعية غير مطلوبة هنا.",
+     "en": "Retrospective treatment is not required."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التعديل مطلوب.",
+     "en": "Adjustment is required."
+    },
+    {
+     "ar": "الإلغاء غير صحيح.",
+     "en": "Cancellation is wrong."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-03",
+   "d": {
+    "ar": "موضوعات محاسبية متقدمة",
+    "en": "Advanced technical accounting topics"
+   },
+   "q": {
+    "ar": "ما الغرض من اختبار التدفقات النقدية في تقييم الأصول؟",
+    "en": "Why are cash flow projections central to asset valuation?"
+   },
+   "o": [
+    {
+     "ar": "لتحديد الضريبة",
+     "en": "To determine tax"
+    },
+    {
+     "ar": "لأن القيمة تُشتق من المنافع النقدية المستقبلية المتوقعة مخفوضة بمعدل يعكس المخاطر",
+     "en": "Because value derives from expected future cash benefits discounted at a risk-reflecting rate"
+    },
+    {
+     "ar": "لتحديد السيولة",
+     "en": "To determine liquidity"
+    },
+    {
+     "ar": "لقياس المخزون",
+     "en": "To measure inventory"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقييم اقتصادي في جوهره: ما سيُحصَّل ومتى وبأي مخاطرة. لذلك التدفقات ومعدل الخصم هما جوهر التقييم.",
+    "en": "Valuation is economic at heart: what will be received, when and at what risk; cash flows and the discount rate are its core."
+   },
+   "x": [
+    {
+     "ar": "الضريبة نتيجة لا أساس.",
+     "en": "Tax is a result, not the basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السيولة مؤشر منفصل.",
+     "en": "Liquidity is separate."
+    },
+    {
+     "ar": "المخزون يقاس بقواعد خاصة.",
+     "en": "Inventory has its own rules."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}
