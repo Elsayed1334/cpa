@@ -1,0 +1,511 @@
+{
+ "topic": "f-02",
+ "questions": [
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما الذي يحدد ما إذا كانت السلعة «متميزة» (distinct)؟",
+    "en": "What determines whether a good is distinct?"
+   },
+   "o": [
+    {
+     "ar": "سعرها المرتفع",
+     "en": "Its high price"
+    },
+    {
+     "ar": "أن يستفيد العميل منها منفردة أو مع موارد متاحة، وأن تكون قابلة للتحديد منفصلة داخل العقد",
+     "en": "The customer can benefit from it alone or with readily available resources and it is separately identifiable in the contract"
+    },
+    {
+     "ar": "أن تُسلَّم أولًا",
+     "en": "It is delivered first"
+    },
+    {
+     "ar": "أن تكون مادية",
+     "en": "It is tangible"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التمييز شرطان: منفعة مستقلة وقابلية للتحديد منفصلًا. تحققهما يعني التزام أداء مستقل وتوقيت اعتراف خاص.",
+    "en": "Distinctness has two conditions: standalone benefit and separate identifiability, which create a separate performance obligation and recognition timing."
+   },
+   "x": [
+    {
+     "ar": "السعر ليس معيارًا.",
+     "en": "Price is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ترتيب التسليم غير ذي صلة.",
+     "en": "Delivery order is irrelevant."
+    },
+    {
+     "ar": "المادية ليست شرطًا.",
+     "en": "Tangibility is not required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما معالجة التكاليف المتكبدة لتحصيل عقد جديد؟",
+    "en": "How are costs incurred to obtain a new contract treated?"
+   },
+   "o": [
+    {
+     "ar": "تُصرف دائمًا",
+     "en": "Always expensed"
+    },
+    {
+     "ar": "تُرسمل إذا كانت قابلة للاسترداد وتُطفأ بما يتسق مع نقل المنفعة",
+     "en": "Capitalized if recoverable and amortized consistent with transfer of benefit"
+    },
+    {
+     "ar": "تُسجل في حقوق الملكية",
+     "en": "Recorded in equity"
+    },
+    {
+     "ar": "تُضاف إلى الإيراد",
+     "en": "Added to revenue"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "عمولة التحصيل مورد يخدم أداء مستقبلي، فتُرسمل بشرط الاسترداد وتُطفأ على مدة المنفعة، وإلا صُرفت.",
+    "en": "A sales commission is a resource serving future performance, capitalized where recoverable and amortized over the benefit period, otherwise expensed."
+   },
+   "x": [
+    {
+     "ar": "الصرف الفوري يخالف المقابلة.",
+     "en": "Immediate expensing breaks matching."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    },
+    {
+     "ar": "الإيراد لا يتحمل التكلفة.",
+     "en": "Revenue does not absorb cost."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "كيف يُعالج الخصم النقدي الممنوح للعميل؟",
+    "en": "How is a cash discount granted to a customer treated?"
+   },
+   "o": [
+    {
+     "ar": "مصروفًا بيعيًا",
+     "en": "A selling expense"
+    },
+    {
+     "ar": "تخفيضًا للإيراد لأنه يعدل سعر المعاملة",
+     "en": "A reduction of revenue as it adjusts the transaction price"
+    },
+    {
+     "ar": "إيرادًا آخر",
+     "en": "Other income"
+    },
+    {
+     "ar": "بلا معالجة",
+     "en": "No treatment"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم جزء من تسعير المعاملة لا تكلفة منفصلة، فيُعرض تخفيضًا للإيراد ليعكس صافي المقابل المتوقع.",
+    "en": "A discount is part of pricing rather than separate cost, shown as a revenue reduction to reflect expected net consideration."
+   },
+   "x": [
+    {
+     "ar": "ليس مصروفًا بيعيًا.",
+     "en": "It is not a selling expense."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس إيرادًا آخر.",
+     "en": "It is not other income."
+    },
+    {
+     "ar": "المعالجة مطلوبة.",
+     "en": "Treatment is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما الذي يحدد اعتبار العقد «قابلًا للتنفيذ»؟",
+    "en": "What makes a contract enforceable?"
+   },
+   "o": [
+    {
+     "ar": "توقيعه فقط",
+     "en": "Signature alone"
+    },
+    {
+     "ar": "وجود حقوق والتزامات قانونية قابلة للإنفاذ لأطرافه",
+     "en": "Legally enforceable rights and obligations for the parties"
+    },
+    {
+     "ar": "أن يكون مكتوبًا بالعربية",
+     "en": "Being written in Arabic"
+    },
+    {
+     "ar": "أن يكون نقديًا",
+     "en": "Being cash-based"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "بدون إنفاذ قانوني لا يوجد عقد بالمعنى المحاسبي، فلا يبدأ الاعتراف بالإيراد على أساس التزام غير ملزم.",
+    "en": "Without legal enforceability there is no contract in the accounting sense, so revenue recognition cannot rest on a non-binding promise."
+   },
+   "x": [
+    {
+     "ar": "التوقيع وحده لا يكفي.",
+     "en": "Signature alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "اللغة غير ذات صلة.",
+     "en": "Language is irrelevant."
+    },
+    {
+     "ar": "النقدية ليست شرطًا.",
+     "en": "Cash is not required."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما أثر توقع إرجاع نسبة من المبيعات؟",
+    "en": "What is the effect of expecting a proportion of sales to be returned?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "يُعترف بالإيراد بصافي المقابل المتوقع، مع التزام استرداد وأصل استرداد",
+     "en": "Revenue is recognized net of expected refunds with a refund liability and return asset"
+    },
+    {
+     "ar": "يُؤجل الإيراد كاملًا",
+     "en": "All revenue is deferred"
+    },
+    {
+     "ar": "يُسجل الإرجاع عند حدوثه فقط",
+     "en": "Returns are recorded only when they occur"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المقابل المتوقع استرداده ليس إيرادًا مكتسبًا، فيُعرض التزامًا، والبضاعة المتوقع عودتها أصلًا بتكلفتها.",
+    "en": "Consideration expected to be refunded is not earned revenue, so it is a liability while goods expected back are an asset at cost."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التأجيل الكامل يخالف الأداء.",
+     "en": "Full deferral contradicts performance."
+    },
+    {
+     "ar": "الانتظار يبالغ في الإيراد.",
+     "en": "Waiting overstates revenue."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما الذي يُفصح عنه عن التزامات الأداء المتبقية؟",
+    "en": "What is disclosed about remaining performance obligations?"
+   },
+   "o": [
+    {
+     "ar": "لا شيء",
+     "en": "Nothing"
+    },
+    {
+     "ar": "مبلغ المعاملة المخصص لها وتوقيت الاعتراف المتوقع",
+     "en": "Transaction price allocated and expected timing of recognition"
+    },
+    {
+     "ar": "أسماء العملاء",
+     "en": "Customer names"
+    },
+    {
+     "ar": "الهوامش لكل عقد",
+     "en": "Margins per contract"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإفصاح عن حجم العمل المتبقي وتوقيته يمكّن المستخدم من تقدير الإيراد المستقبلي دون كشف تفاصيل تجارية حساسة.",
+    "en": "Disclosure of remaining work and timing lets users estimate future revenue without sensitive commercial detail."
+   },
+   "x": [
+    {
+     "ar": "الإفصاح مطلوب.",
+     "en": "Disclosure is required."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأسماء غير مطلوبة.",
+     "en": "Names are not required."
+    },
+    {
+     "ar": "الهوامش غير مطلوبة.",
+     "en": "Margins are not required."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "ما معالجة التزام الأداء المُستوفى جزئيًا في نهاية الفترة؟",
+    "en": "How is a partially satisfied performance obligation treated at period end?"
+   },
+   "o": [
+    {
+     "ar": "يُعترف بالإيراد كاملًا",
+     "en": "Recognize all revenue"
+    },
+    {
+     "ar": "يُعترف بالإيراد بمقدار التقدم المُنجز ويُعرض الباقي التزام عقد",
+     "en": "Recognize revenue for progress achieved with the remainder as a contract liability"
+    },
+    {
+     "ar": "لا يُعترف بشيء",
+     "en": "Recognize nothing"
+    },
+    {
+     "ar": "يُعرض أصلًا بالكامل",
+     "en": "Present the whole amount as an asset"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتراف يتبع التقدم، فما أُنجز إيراد وما لم يُنجز التزام، وهذا هو أساس العرض في العقود طويلة الأجل.",
+    "en": "Recognition follows progress: what is done is revenue and what is not is a liability, the basis of long-term contract presentation."
+   },
+   "x": [
+    {
+     "ar": "الكامل يبالغ.",
+     "en": "Full recognition overstates."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العدم يخالف الأداء.",
+     "en": "Nothing contradicts performance."
+    },
+    {
+     "ar": "الأصل يخص ما تجاوز الفواتير.",
+     "en": "An asset fits costs exceeding billings."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "ex": true,
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "عقد بقيمة ٦٠٠,٠٠٠ لتركيب نظام وتدريب لمدة سنة: سعر التركيب المستقل ٤٥٠,٠٠٠ وسعر التدريب ٢٠٠,٠٠٠. أُنجز التركيب بالكامل في السنة الأولى ونصف التدريب. ما الإيراد المعترف به في السنة الأولى؟",
+    "en": "A 600,000 contract covers installation and a year of training: standalone prices are 450,000 for installation and 200,000 for training. Installation is complete in year one and half the training is delivered. What revenue is recognized in year one?"
+   },
+   "o": [
+    {
+     "ar": "٦٠٠,٠٠٠",
+     "en": "600,000"
+    },
+    {
+     "ar": "٥١٥,٣٨٥",
+     "en": "515,385"
+    },
+    {
+     "ar": "٣٠٠,٠٠٠",
+     "en": "300,000"
+    },
+    {
+     "ar": "٤٥٠,٠٠٠",
+     "en": "450,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع بنسبة الأسعار المستقلة: التركيب ٤٥٠ ÷ ٦٥٠ × ٦٠٠ = ٤١٥,٣٨٥، والتدريب ٢٠٠ ÷ ٦٥٠ × ٦٠٠ = ١٨٤,٦١٥. في السنة الأولى: ٤١٥,٣٨٥ + نصف ١٨٤,٦١٥ = ٥١٥,٣٨٥.",
+    "en": "Allocate by relative standalone prices: installation 450 ÷ 650 × 600 = 415,385 and training 200 ÷ 650 × 600 = 184,615. Year one recognizes 415,385 plus half of 184,615 = 515,385."
+   },
+   "x": [
+    {
+     "ar": "٦٠٠,٠٠٠ يتجاهل التقدم.",
+     "en": "600,000 ignores progress."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٣٠٠,٠٠٠ تقسيم متساوٍ خطأ.",
+     "en": "300,000 assumes equal split."
+    },
+    {
+     "ar": "٤٥٠,٠٠٠ يستخدم السعر المستقل لا المخصص.",
+     "en": "450,000 uses standalone not allocated price."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-02",
+   "ex": true,
+   "d": {
+    "ar": "الإيراد والعقود مع العملاء",
+    "en": "Revenue recognition and contracts with customers"
+   },
+   "q": {
+    "ar": "باعت شركة بضاعة بـ ٥٠٠,٠٠٠ مع حق إرجاع، وتتوقع إرجاع ٨٪، وتكلفة البضاعة ٦٠٪ من البيع. ما صافي أثر المعاملة على الإيراد والربح؟",
+    "en": "A company sold goods for 500,000 with a right of return, expects 8% returns, and cost of goods is 60% of sales. What is the net effect on revenue and profit?"
+   },
+   "o": [
+    {
+     "ar": "إيراد ٥٠٠,٠٠٠ وربح ٢٠٠,٠٠٠",
+     "en": "Revenue 500,000 and profit 200,000"
+    },
+    {
+     "ar": "إيراد ٤٦٠,٠٠٠ وربح ١٨٤,٠٠٠",
+     "en": "Revenue 460,000 and profit 184,000"
+    },
+    {
+     "ar": "إيراد ٤٦٠,٠٠٠ وربح ٢٠٠,٠٠٠",
+     "en": "Revenue 460,000 and profit 200,000"
+    },
+    {
+     "ar": "إيراد ٥٠٠,٠٠٠ وربح ١٨٤,٠٠٠",
+     "en": "Revenue 500,000 and profit 184,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإيراد الصافي = ٥٠٠,٠٠٠ × ٩٢٪ = ٤٦٠,٠٠٠. تكلفة المبيعات المقابلة = ٤٦٠,٠٠٠ × ٦٠٪ = ٢٧٦,٠٠٠. الربح = ١٨٤,٠٠٠، لأن البضاعة المتوقع عودتها تبقى أصلًا بتكلفتها.",
+    "en": "Net revenue = 500,000 × 92% = 460,000; matching cost = 460,000 × 60% = 276,000, giving profit of 184,000 since expected returns remain an asset at cost."
+   },
+   "x": [
+    {
+     "ar": "الخيار الأول يتجاهل الإرجاع.",
+     "en": "The first ignores returns."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الثالث يحتفظ بالتكلفة كاملة.",
+     "en": "The third keeps full cost."
+    },
+    {
+     "ar": "الرابع يحتفظ بالإيراد كاملًا.",
+     "en": "The fourth keeps full revenue."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}

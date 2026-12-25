@@ -1,0 +1,567 @@
+{
+ "topic": "f-03",
+ "questions": [
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الذي يحدد تصنيف استثمار قصير الأجل كمعادل نقدي؟",
+    "en": "What determines classification as a cash equivalent?"
+   },
+   "o": [
+    {
+     "ar": "العائد المرتفع",
+     "en": "High yield"
+    },
+    {
+     "ar": "قرب الاستحقاق من تاريخ الشراء مع انخفاض مخاطر القيمة وسهولة التحويل",
+     "en": "Short maturity from purchase date with low value risk and ready convertibility"
+    },
+    {
+     "ar": "إدراجه في سوق",
+     "en": "Being listed"
+    },
+    {
+     "ar": "ضمان رأس المال",
+     "en": "Capital guarantee"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعادل النقدي شبه نقد: استحقاق قصير من الشراء ومخاطر تغير قيمة ضئيلة وقابلية تحويل عالية.",
+    "en": "A cash equivalent is near-cash: short maturity from purchase, negligible value risk and high convertibility."
+   },
+   "x": [
+    {
+     "ar": "العائد ليس معيارًا.",
+     "en": "Yield is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإدراج غير ذي صلة.",
+     "en": "Listing is irrelevant."
+    },
+    {
+     "ar": "الضمان ليس شرطًا.",
+     "en": "Guarantee is not required."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الطريقة الأنسب لتقدير مخصص الديون المشكوك فيها؟",
+    "en": "What is the soundest basis for the doubtful debt allowance?"
+   },
+   "o": [
+    {
+     "ar": "نسبة ثابتة من المبيعات",
+     "en": "A fixed percentage of sales"
+    },
+    {
+     "ar": "تحليل أعمار الديون وخبرة التحصيل وظروف العملاء",
+     "en": "Ageing analysis with collection history and customer circumstances"
+    },
+    {
+     "ar": "رأي مدير المبيعات",
+     "en": "The sales manager’s view"
+    },
+    {
+     "ar": "عدد العملاء",
+     "en": "Customer count"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تحليل الأعمار يربط المخصص بمخاطر التحصيل الفعلية، فيعكس التقدير حالة المحفظة لا معدلًا تاريخيًا أعمى.",
+    "en": "Ageing analysis ties the allowance to actual collection risk, reflecting portfolio condition rather than a blind historical rate."
+   },
+   "x": [
+    {
+     "ar": "النسبة الثابتة تتجاهل التغير.",
+     "en": "A fixed rate ignores change."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "رأي المبيعات متحيز.",
+     "en": "Sales view is biased."
+    },
+    {
+     "ar": "عدد العملاء ليس معيارًا.",
+     "en": "Customer count is not the basis."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما معالجة تحصيل دين مشطوب سابقًا؟",
+    "en": "How is recovery of a previously written-off account treated?"
+   },
+   "o": [
+    {
+     "ar": "زيادة النقد فقط",
+     "en": "Increase cash only"
+    },
+    {
+     "ar": "إعادة إثبات المبلغ في الدخل أو المخصص ثم تسجيل التحصيل",
+     "en": "Reinstate the amount in income or the allowance, then record collection"
+    },
+    {
+     "ar": "لا تسجيل",
+     "en": "No entry"
+    },
+    {
+     "ar": "تسجيله في حقوق الملكية",
+     "en": "Recorded in equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التحصيل يعكس خسارة سابقة، فيُعاد الاعتراف به كإيراد أو تخفيض مخصص ثم يُقفل النقد مقابل المدين.",
+    "en": "Recovery reverses an earlier loss, recognized as income or an allowance reduction, then cash is recorded against the receivable."
+   },
+   "x": [
+    {
+     "ar": "النقد وحده لا يعكس الاسترداد.",
+     "en": "Cash alone misses the recovery."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "التسجيل مطلوب.",
+     "en": "Recording is required."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الذي يزيد خطر تقييم المخزون بالزيادة؟",
+    "en": "What increases the risk of overstated inventory?"
+   },
+   "o": [
+    {
+     "ar": "جرد مزدوج لعينة",
+     "en": "Double counting a sample"
+    },
+    {
+     "ar": "إدراج بضاعة في الطريق لم تنتقل ملكيتها أو بضاعة مؤجلة الشحن غير المملوكة",
+     "en": "Including goods in transit without title transfer or deferred-shipment goods not owned"
+    },
+    {
+     "ar": "استبعاد التالف",
+     "en": "Excluding damaged goods"
+    },
+    {
+     "ar": "استخدام تكلفة الاستبدال",
+     "en": "Using replacement cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "إدراج ما لا تملكه المنشأة يبالغ في الأصول والربح، ويُكشف بفحص شروط النقل والقطع الزمني.",
+    "en": "Including goods not owned overstates assets and profit, detected by examining shipping terms and cut-off."
+   },
+   "x": [
+    {
+     "ar": "العدّ المزدوج لعينة إجراء رقابي.",
+     "en": "Sample recounting is a control."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "استبعاد التالف يصحح التقييم.",
+     "en": "Excluding damage corrects valuation."
+    },
+    {
+     "ar": "تكلفة الاستبدال قد تكون أساس قياس.",
+     "en": "Replacement cost may be a measure."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما معالجة بيع المدينين مع حق الرجوع؟",
+    "en": "How is a sale of receivables with recourse treated?"
+   },
+   "o": [
+    {
+     "ar": "بيع دائمًا",
+     "en": "Always a sale"
+    },
+    {
+     "ar": "بيع مع الاعتراف بالتزام محتمل عن الرجوع، أو قرض إن لم تنتقل المخاطر",
+     "en": "A sale with a contingent liability for recourse, or a borrowing where risks have not transferred"
+    },
+    {
+     "ar": "قرض دائمًا",
+     "en": "Always a borrowing"
+    },
+    {
+     "ar": "بلا معالجة",
+     "en": "No treatment"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعالجة تتبع انتقال المخاطر والمنافع: إن انتقلت جوهريًا فهو بيع مع التزام محتمل، وإلا فهو تمويل مضمون.",
+    "en": "Treatment follows transfer of risks and rewards: substantially transferred means a sale with contingent liability, otherwise secured borrowing."
+   },
+   "x": [
+    {
+     "ar": "البيع المطلق غير دقيق.",
+     "en": "Always-sale is inaccurate."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القرض المطلق غير دقيق.",
+     "en": "Always-borrowing is inaccurate."
+    },
+    {
+     "ar": "المعالجة مطلوبة.",
+     "en": "Treatment is required."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما أثر خطأ المخزون النهائي بالزيادة على سنة لاحقة؟",
+    "en": "What is the effect of overstated ending inventory on the following year?"
+   },
+   "o": [
+    {
+     "ar": "زيادة الربح مرة أخرى",
+     "en": "Profit rises again"
+    },
+    {
+     "ar": "انخفاض الربح في السنة التالية لأن مخزون البداية يصبح أعلى",
+     "en": "Lower profit next year because opening inventory is higher"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "انخفاض الأصول",
+     "en": "Lower assets"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطأ يعكس نفسه: تكلفة مبيعات السنة التالية ترتفع بمقدار الزيادة، فينخفض ربحها ويصحح الأثر تراكميًا.",
+    "en": "The error reverses: next year’s cost of sales rises by the overstatement, lowering its profit and correcting the cumulative effect."
+   },
+   "x": [
+    {
+     "ar": "الاتجاه معاكس.",
+     "en": "The direction is reversed."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأثر مؤقت لكنه قائم.",
+     "en": "The effect is temporary but real."
+    },
+    {
+     "ar": "الأصول تنخفض لا ترتفع.",
+     "en": "Assets fall, not rise."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الغرض من المطابقة البنكية الشهرية؟",
+    "en": "What is the purpose of monthly bank reconciliation?"
+   },
+   "o": [
+    {
+     "ar": "زيادة النقد",
+     "en": "Increasing cash"
+    },
+    {
+     "ar": "كشف الفروق والأخطاء والتحويلات غير المسجلة قبل أن تتراكم",
+     "en": "Detecting differences, errors and unrecorded transfers before they accumulate"
+    },
+    {
+     "ar": "تقليل عدد الحسابات",
+     "en": "Reducing accounts"
+    },
+    {
+     "ar": "تحديد الأتعاب",
+     "en": "Setting fees"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المطابقة ضابط اكتشاف مبكر يكشف الخطأ أو الاختلاس في وقت قريب، وقيمتها في الانتظام لا في إعدادها مرة سنويًا.",
+    "en": "Reconciliation is an early detection control, valuable for its regularity rather than an annual exercise."
+   },
+   "x": [
+    {
+     "ar": "النقد لا يزيد بالمطابقة.",
+     "en": "Cash does not rise by reconciling."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحسابات لا تقل.",
+     "en": "Accounts do not shrink."
+    },
+    {
+     "ar": "الأتعاب غير ذات صلة.",
+     "en": "Fees are unrelated."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "ما الذي يبرر تخفيض قيمة المخزون إلى صافي القيمة القابلة للتحقق؟",
+    "en": "What justifies writing inventory down to net realizable value?"
+   },
+   "o": [
+    {
+     "ar": "انخفاض سعر الشراء مستقبلًا",
+     "en": "Expected lower purchase price"
+    },
+    {
+     "ar": "أن يتجاوز سعر البيع المتوقع ناقص تكاليف الإتمام والبيع التكلفة الدفترية هبوطًا",
+     "en": "Expected selling price less costs to complete and sell falling below carrying cost"
+    },
+    {
+     "ar": "زيادة المبيعات",
+     "en": "Rising sales"
+    },
+    {
+     "ar": "تغير طريقة التكلفة",
+     "en": "A change in cost method"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المخزون لا يُعرض بأعلى من قيمته القابلة للتحقق، فأي هبوط متوقع يُعترف به فورًا كخسارة.",
+    "en": "Inventory cannot exceed realizable value, so an expected decline is recognized immediately as a loss."
+   },
+   "x": [
+    {
+     "ar": "سعر الشراء لا يحدد التقييم.",
+     "en": "Purchase price does not set valuation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "زيادة المبيعات تخفض الخطر.",
+     "en": "Rising sales reduce risk."
+    },
+    {
+     "ar": "تغيير الطريقة ليس تخفيضًا.",
+     "en": "A method change is not a write-down."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "ex": true,
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "مدينون ٩٠٠,٠٠٠، منهم ٥٠,٠٠٠ مشكوك فيها بنسبة ٤٠٪، و٢٠٠,٠٠٠ متأخرة ٩٠ يومًا بنسبة ١٠٪، والباقي سليم بنسبة ١٪. المخصص الحالي ٣٠,٠٠٠. ما المخصص المطلوب والتعديل؟",
+    "en": "Receivables are 900,000: 50,000 doubtful at 40%, 200,000 over 90 days at 10%, and the rest sound at 1%. The existing allowance is 30,000. What allowance is required and what is the adjustment?"
+   },
+   "o": [
+    {
+     "ar": "٣٠,٠٠٠ بلا تعديل",
+     "en": "30,000 with no adjustment"
+    },
+    {
+     "ar": "٤٦,٥٠٠ والمطلوب زيادة ١٦,٥٠٠",
+     "en": "46,500 requiring a 16,500 increase"
+    },
+    {
+     "ar": "٢٠,٠٠٠ وتخفيض ١٠,٠٠٠",
+     "en": "20,000 with a 10,000 reduction"
+    },
+    {
+     "ar": "٧٦,٥٠٠ والمطلوب زيادة ٤٦,٥٠٠",
+     "en": "76,500 requiring a 46,500 increase"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "٥٠,٠٠٠ × ٤٠٪ = ٢٠,٠٠٠؛ ٢٠٠,٠٠٠ × ١٠٪ = ٢٠,٠٠٠؛ (٩٠٠,٠٠٠ − ٢٥٠,٠٠٠) × ١٪ = ٦,٥٠٠. الإجمالي ٤٦,٥٠٠، والمخصص الحالي ٣٠,٠٠٠ فالتعديل زيادة ١٦,٥٠٠.",
+    "en": "50,000 × 40% = 20,000; 200,000 × 10% = 20,000; (900,000 − 250,000) × 1% = 6,500. Total 46,500 against an existing 30,000, so a 16,500 increase."
+   },
+   "x": [
+    {
+     "ar": "الأول يهمل التحليل.",
+     "en": "The first ignores analysis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الثالث يخصم خطأً.",
+     "en": "The third deducts wrongly."
+    },
+    {
+     "ar": "الرابع يضيف المخصص الحالي مرتين.",
+     "en": "The fourth double counts the allowance."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-03",
+   "ex": true,
+   "d": {
+    "ar": "النقد والمدينون والمخزون",
+    "en": "Cash, receivables and inventory"
+   },
+   "q": {
+    "ar": "مخزون أول المدة ٢٠٠,٠٠٠، المشتريات ٨٠٠,٠٠٠، مخزون آخر المدة ٢٥٠,٠٠٠، لكن الجرد أهمل ٣٠,٠٠٠ بضاعة مستلمة ومسجلة كمشتريات. ما تكلفة المبيعات الصحيحة؟",
+    "en": "Opening inventory 200,000, purchases 800,000, closing inventory 250,000, but the count omitted 30,000 of goods received and recorded as purchases. What is the correct cost of sales?"
+   },
+   "o": [
+    {
+     "ar": "٧٥٠,٠٠٠",
+     "en": "750,000"
+    },
+    {
+     "ar": "٧٢٠,٠٠٠",
+     "en": "720,000"
+    },
+    {
+     "ar": "٧٨٠,٠٠٠",
+     "en": "780,000"
+    },
+    {
+     "ar": "٨٥٠,٠٠٠",
+     "en": "850,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المخزون الصحيح = ٢٥٠,٠٠٠ + ٣٠,٠٠٠ = ٢٨٠,٠٠٠. تكلفة المبيعات = ٢٠٠,٠٠٠ + ٨٠٠,٠٠٠ − ٢٨٠,٠٠٠ = ٧٢٠,٠٠٠.",
+    "en": "Correct closing inventory = 250,000 + 30,000 = 280,000; cost of sales = 200,000 + 800,000 − 280,000 = 720,000."
+   },
+   "x": [
+    {
+     "ar": "٧٥٠,٠٠٠ يستخدم الجرد الناقص.",
+     "en": "750,000 uses the incomplete count."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٧٨٠,٠٠٠ يخصم البضاعة خطأً.",
+     "en": "780,000 deducts the goods."
+    },
+    {
+     "ar": "٨٥٠,٠٠٠ يجمع بدل أن يطرح.",
+     "en": "850,000 adds instead of subtracting."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
