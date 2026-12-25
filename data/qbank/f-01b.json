@@ -1,0 +1,567 @@
+{
+ "topic": "f-01",
+ "questions": [
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and financial statement presentation"
+   },
+   "q": {
+    "ar": "ما الذي يحدد ترتيب بنود القوائم المالية؟",
+    "en": "What determines the order of items in financial statements?"
+   },
+   "o": [
+    {
+     "ar": "رغبة الإدارة",
+     "en": "Management preference"
+    },
+    {
+     "ar": "السيولة والاستحقاق وأهمية البند للمستخدم",
+     "en": "Liquidity, maturity and the item’s significance to users"
+    },
+    {
+     "ar": "الأبجدية",
+     "en": "Alphabetical order"
+    },
+    {
+     "ar": "تاريخ الالتزام",
+     "en": "Obligation date"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العرض يتبع منطق القارئ: الأصول والالتزامات تُرتب بحسب قربها من التحول إلى نقد أو الاستحقاق، مع إبراز البنود الجوهرية.",
+    "en": "Presentation follows reader logic: assets and liabilities are ordered by proximity to cash conversion or settlement, with material items highlighted."
+   },
+   "x": [
+    {
+     "ar": "الرغبة ليست معيارًا.",
+     "en": "Preference is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأبجدية لا تعبر عن الجوهر.",
+     "en": "Alphabetical order conveys nothing."
+    },
+    {
+     "ar": "تاريخ الالتزام عنصر واحد.",
+     "en": "Obligation date is one factor."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and financial statement presentation"
+   },
+   "q": {
+    "ar": "ما معنى «الاستمرارية» كافتراض محاسبي؟",
+    "en": "What does going concern mean as an accounting assumption?"
+   },
+   "o": [
+    {
+     "ar": "أن المنشأة ستنمو دائمًا",
+     "en": "The entity will always grow"
+    },
+    {
+     "ar": "أن المنشأة ستستمر في العمل في المدى المنظور، فتُقاس الأصول على أساس غير التصفية",
+     "en": "The entity will continue operating in the foreseeable future, so assets are measured on a basis other than liquidation"
+    },
+    {
+     "ar": "أن الأرباح مضمونة",
+     "en": "Profits are guaranteed"
+    },
+    {
+     "ar": "أن الديون ستُسدد فورًا",
+     "en": "Debts will be repaid immediately"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الافتراض يبرر القياس التاريخي وتوزيع التكاليف، وإذا انتفى يصبح أساس التصفية أنسب للقوائم.",
+    "en": "The assumption justifies historical measurement and cost allocation; if it fails, a liquidation basis becomes more appropriate."
+   },
+   "x": [
+    {
+     "ar": "النمو ليس شرطًا.",
+     "en": "Growth is not required."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضمان غير ممكن.",
+     "en": "Guarantee is impossible."
+    },
+    {
+     "ar": "السداد الفوري عكس الافتراض.",
+     "en": "Immediate repayment contradicts it."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and financial statement presentation"
+   },
+   "q": {
+    "ar": "ما الفرق بين «الإيراد» و«الربح من إعادة تقييم»؟",
+    "en": "What distinguishes revenue from a revaluation gain?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الإيراد من النشاط المعتاد، وإعادة التقييم تعديل قياس أصل أو التزام",
+     "en": "Revenue arises from ordinary activity while revaluation adjusts the measurement of an asset or liability"
+    },
+    {
+     "ar": "الإيراد يُسجل في حقوق الملكية",
+     "en": "Revenue is recorded in equity"
+    },
+    {
+     "ar": "إعادة التقييم تُسجل في المبيعات",
+     "en": "Revaluation is recorded in sales"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإيراد يعكس تدفق منفعة من العميل، وإعادة التقييم تغير قيمة قائمة، والعرض يفصل بينهما لأنهما مختلفان في الطبيعة والاستدامة.",
+    "en": "Revenue reflects a benefit flow from customers while revaluation changes an existing value; presentation separates them as their nature and sustainability differ."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإيراد في الدخل.",
+     "en": "Revenue is in income."
+    },
+    {
+     "ar": "إعادة التقييم ليست مبيعات.",
+     "en": "Revaluation is not sales."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and financial statement presentation"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يظهر في قائمة التغيرات في حقوق الملكية؟",
+    "en": "What must appear in the statement of changes in equity?"
+   },
+   "o": [
+    {
+     "ar": "الأرباح الموزعة فقط",
+     "en": "Only dividends"
+    },
+    {
+     "ar": "حركة كل مكوّن من الحقوق من الرصيد الافتتاحي إلى الإقفالي مع بنود الدخل الشامل والمعاملات مع المالكين",
+     "en": "Movement of each equity component from opening to closing including OCI items and owner transactions"
+    },
+    {
+     "ar": "قائمة الأصول",
+     "en": "A list of assets"
+    },
+    {
+     "ar": "تفاصيل الموظفين",
+     "en": "Staff details"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القائمة تشرح كيف تحركت الحقوق، وهي أساس فهم البنود التي لا تظهر في قائمة الدخل كالتوزيعات وإعادة التقييم.",
+    "en": "The statement explains how equity moved, key to understanding items absent from income such as distributions and revaluations."
+   },
+   "x": [
+    {
+     "ar": "التوزيعات جزء.",
+     "en": "Dividends are one part."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأصول ليست موضوعها.",
+     "en": "Assets are not its subject."
+    },
+    {
+     "ar": "الموظفون غير ذي صلة.",
+     "en": "Staff are irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and financial statement presentation"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الإفصاح الإضافي ضروريًا؟",
+    "en": "What makes additional disclosure necessary?"
+   },
+   "o": [
+    {
+     "ar": "طول التقرير",
+     "en": "Report length"
+    },
+    {
+     "ar": "عدم كفاية عرض الأرقام وحدها لفهم طبيعة المعاملة أو عدم يقينها",
+     "en": "Figures alone being insufficient to understand a transaction’s nature or uncertainty"
+    },
+    {
+     "ar": "طلب المنافسين",
+     "en": "Competitor requests"
+    },
+    {
+     "ar": "رغبة المدقق",
+     "en": "Auditor preference"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإفصاح يكمل الأرقام عندما تحتاج المعاملة أو التقدير إلى سياق: الطبيعة والشروط وعدم اليقين.",
+    "en": "Disclosure supplements figures where a transaction or estimate needs context: nature, terms and uncertainty."
+   },
+   "x": [
+    {
+     "ar": "الطول ليس معيارًا.",
+     "en": "Length is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المنافسون غير ذي صلة.",
+     "en": "Competitors are irrelevant."
+    },
+    {
+     "ar": "رغبة المدقق ليست الأساس.",
+     "en": "Auditor preference is not the basis."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and financial statement presentation"
+   },
+   "q": {
+    "ar": "ما أثر تغيير تصنيف بند في القوائم؟",
+    "en": "What is the effect of reclassifying an item?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "قد يتغير مجموع الفئات دون تغيير صافي الربح، وتُعاد المقارنة لتظل ذات معنى",
+     "en": "Subtotals may change without altering net profit, with comparatives restated to stay meaningful"
+    },
+    {
+     "ar": "يتغير صافي الربح",
+     "en": "Net profit changes"
+    },
+    {
+     "ar": "يُلغى البند",
+     "en": "The item is cancelled"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصنيف يغيّر مكان البند ومجاميعه لا قيمته، وإعادة عرض المقارنة تمنع تضليل القارئ بفروق شكلية.",
+    "en": "Classification changes location and subtotals rather than value, and restating comparatives prevents misleading presentation differences."
+   },
+   "x": [
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الربح لا يتغير بمجرد التصنيف.",
+     "en": "Profit does not change by classification."
+    },
+    {
+     "ar": "البند يبقى.",
+     "en": "The item remains."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and financial statement presentation"
+   },
+   "q": {
+    "ar": "ما معنى «الأهمية النسبية للعرض» (materiality of presentation)؟",
+    "en": "What does materiality of presentation mean?"
+   },
+   "o": [
+    {
+     "ar": "أن كل بند يجب أن يُعرض منفصلًا",
+     "en": "Every item must be shown separately"
+    },
+    {
+     "ar": "أن يُعرض البند منفصلًا إذا كان حجمه أو طبيعته يؤثر في قرار المستخدم، وإلا يُجمع",
+     "en": "An item is shown separately where its size or nature affects user decisions, otherwise aggregated"
+    },
+    {
+     "ar": "أن تُحذف البنود الصغيرة",
+     "en": "Small items are deleted"
+    },
+    {
+     "ar": "أن يُعرض كل شيء في الإفصاحات",
+     "en": "Everything goes to the notes"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الجمع والعرض المنفصل قراران متقابلان: التفصيل غير الضروري يشتت، والجمع الزائد يخفي معلومة مهمة.",
+    "en": "Aggregation and separation are paired decisions: needless detail distracts while excess aggregation hides relevant information."
+   },
+   "x": [
+    {
+     "ar": "العرض المنفصل للكل يشتت.",
+     "en": "Separating everything distracts."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحذف يخالف الاكتمال.",
+     "en": "Deletion breaks completeness."
+    },
+    {
+     "ar": "الإفصاح لا يستبدل العرض.",
+     "en": "Notes do not replace presentation."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and financial statement presentation"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «العرض العادل» للقوائم؟",
+    "en": "What does fair presentation of statements mean?"
+   },
+   "o": [
+    {
+     "ar": "أن تكون الأرقام دقيقة تمامًا",
+     "en": "Figures are exactly accurate"
+    },
+    {
+     "ar": "أن تعكس القوائم المعاملات والظروف بما يحقق التمثيل الصادق وفق الإطار المعمول به",
+     "en": "Statements reflect transactions and conditions to achieve faithful representation under the applicable framework"
+    },
+    {
+     "ar": "أن ترضي الإدارة",
+     "en": "Management is satisfied"
+    },
+    {
+     "ar": "أن تكون مدققة",
+     "en": "They are audited"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العدالة تتعلق بالتمثيل الصادق والاكتمال والحياد، لا بالدقة الحسابية وحدها ولا برضا الإدارة.",
+    "en": "Fairness concerns faithful representation, completeness and neutrality, not arithmetic precision alone or management satisfaction."
+   },
+   "x": [
+    {
+     "ar": "الدقة الحسابية ليست كافية.",
+     "en": "Arithmetic precision is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "رضا الإدارة ليس معيارًا.",
+     "en": "Management satisfaction is not the test."
+    },
+    {
+     "ar": "التدقيق يقيّم لا يخلق العدالة.",
+     "en": "Audit assesses rather than creates fairness."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "ex": true,
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and financial statement presentation"
+   },
+   "q": {
+    "ar": "شركة: مبيعات ١٠ مليون، تكلفة مبيعات ٦.٥، مصروفات إدارية ١.٢، خسارة بيع أصل ٠.٣، تعويض تأمين غير متكرر ٠.٥ ربحًا، إهلاك ٠.٨ داخل تكلفة المبيعات. ما هامش الربح التشغيلي بعد فصل البنود غير المتكررة؟",
+    "en": "A company has sales 10m, cost of sales 6.5m, administrative expenses 1.2m, loss on asset sale 0.3m, a non-recurring insurance recovery of 0.5m gain, and depreciation 0.8m included in cost of sales. What is the operating margin after separating non-recurring items?"
+   },
+   "o": [
+    {
+     "ar": "٢٣٪",
+     "en": "23%"
+    },
+    {
+     "ar": "٢٨٪",
+     "en": "28%"
+    },
+    {
+     "ar": "١٨٪",
+     "en": "18%"
+    },
+    {
+     "ar": "٣٣٪",
+     "en": "33%"
+    }
+   ],
+   "a": 2,
+   "w": {
+    "ar": "الربح التشغيلي = ١٠ − ٦.٥ − ١.٢ = ٢.٣ مليون. التعويض التأميني غير المتكرر ٠.٥ يُستبعد من الربح التشغيلي المعدّل فيصبح ١.٨ مليون، والهامش ١٨٪. خسارة بيع الأصل بند غير تشغيلي أصلاً، والإهلاك داخل تكلفة المبيعات فلا يُضاف مرة أخرى.",
+    "en": "Operating profit = 10 − 6.5 − 1.2 = 2.3m. Excluding the 0.5m non-recurring insurance recovery gives 1.8m, an 18% margin. The asset sale loss is already non-operating and depreciation sits inside cost of sales, so neither is added back."
+   },
+   "x": [
+    {
+     "ar": "٢٣٪ يشمل بندًا غير متكرر.",
+     "en": "23% includes a non-recurring item."
+    },
+    {
+     "ar": "٢٨٪ يضيف الإهلاك خطأً.",
+     "en": "28% adds back depreciation wrongly."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٣٣٪ يستبعد أكثر من اللازم.",
+     "en": "33% removes too much."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-01",
+   "ex": true,
+   "d": {
+    "ar": "الإطار المفاهيمي والمعايير وعرض القوائم",
+    "en": "Conceptual framework, standards and financial statement presentation"
+   },
+   "q": {
+    "ar": "شركة أصدرت قوائمها في ٢٠ مارس. في ١٠ فبراير باعت فرعًا يمثل ٣٠٪ من الإيراد، وفي ٥ يناير اكتشفت خطأً جوهريًا في مخزون السنة السابقة. ما المعالجة السليمة؟",
+    "en": "A company issued statements on 20 March. On 10 February it sold a division representing 30% of revenue, and on 5 January it discovered a material prior-year inventory error. What is the correct treatment?"
+   },
+   "o": [
+    {
+     "ar": "تعديل القوائم للحدثين",
+     "en": "Adjust for both events"
+    },
+    {
+     "ar": "تعديل الخطأ بأثر رجعي، وعرض بيع الفرع كعملية متوقفة إن استوفت الشروط",
+     "en": "Correct the error retrospectively and present the division sale as discontinued operations if the criteria are met"
+    },
+    {
+     "ar": "الإفصاح فقط عن الحدثين",
+     "en": "Disclose only"
+    },
+    {
+     "ar": "تجاهل الخطأ لأنه اكتُشف بعد السنة",
+     "en": "Ignore the error as found after year end"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطأ يخص فترة سابقة فيُصحح بأثر رجعي لأنه معلومة عن ظرف قائم. بيع الفرع حدث لاحق غير معدِّل، لكنه يستدعي عرض العملية المتوقفة والإفصاح إذا كان جوهريًا.",
+    "en": "The error concerns a prior period and is corrected retrospectively as it reflects an existing condition. The division sale is a non-adjusting subsequent event requiring discontinued operations presentation and disclosure if material."
+   },
+   "x": [
+    {
+     "ar": "الحدثان مختلفان في الطبيعة.",
+     "en": "The events differ in nature."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإفصاح لا يصحح خطأً.",
+     "en": "Disclosure does not correct an error."
+    },
+    {
+     "ar": "الخطأ يُصحح بأثر رجعي.",
+     "en": "Errors are corrected retrospectively."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
