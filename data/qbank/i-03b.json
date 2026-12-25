@@ -1,0 +1,567 @@
+{
+ "topic": "i-03",
+ "questions": [
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الفرق بين تقرير SOC 1 وSOC 2؟",
+    "en": "What is the difference between a SOC 1 and a SOC 2 report?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "SOC 1 يخص الرقابة على التقارير المالية، وSOC 2 يخص الثقة والخدمات كالأمن والتوافر",
+     "en": "SOC 1 covers controls relevant to financial reporting; SOC 2 covers trust services such as security and availability"
+    },
+    {
+     "ar": "SOC 2 يخص الضرائب",
+     "en": "SOC 2 covers tax"
+    },
+    {
+     "ar": "SOC 1 للعميل فقط",
+     "en": "SOC 1 is for customers only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اختيار التقرير يتبع غرض المستخدم: مدققو القوائم يحتاجون SOC 1، والعملاء يحتاجون SOC 2 لضوابط الثقة.",
+    "en": "The report follows the user’s purpose: financial statement auditors need SOC 1, while customers need SOC 2 for trust services controls."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is real."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضرائب ليست موضوع SOC 2.",
+     "en": "Tax is not SOC 2’s subject."
+    },
+    {
+     "ar": "SOC 1 لمستخدمي التقارير المالية.",
+     "en": "SOC 1 serves financial statement users."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الفرق بين تقرير النوع الأول والنوع الثاني في مهمة SOC؟",
+    "en": "What distinguishes a type 1 from a type 2 SOC report?"
+   },
+   "o": [
+    {
+     "ar": "النوع الأول يشمل فترة والنوع الثاني لا",
+     "en": "Type 1 covers a period; type 2 does not"
+    },
+    {
+     "ar": "النوع الأول يصف ملاءمة التصميم في تاريخ محدد، والنوع الثاني يختبر الفاعلية خلال فترة",
+     "en": "Type 1 addresses design suitability at a date; type 2 tests operating effectiveness over a period"
+    },
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "النوع الثاني للتصميم فقط",
+     "en": "Type 2 covers design only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النوع الأول لقطة تصميم في تاريخ، والنوع الثاني يضيف اختبار التشغيل على فترة، فهو أقوى دليلًا.",
+    "en": "Type 1 is a design snapshot at a date while type 2 adds operating effectiveness testing over a period, making it stronger evidence."
+   },
+   "x": [
+    {
+     "ar": "العكس هو الصحيح.",
+     "en": "The reverse is correct."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is real."
+    },
+    {
+     "ar": "النوع الثاني أوسع من التصميم.",
+     "en": "Type 2 goes beyond design."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفعله مدقق الخدمة عند وجود خدمات مقدمة من جهات أخرى؟",
+    "en": "What must a service auditor do about subservice organizations?"
+   },
+   "o": [
+    {
+     "ar": "تجاهلها",
+     "en": "Ignore them"
+    },
+    {
+     "ar": "الإفصاح عن طريقة معالجتها: إما استبعادها مع وصف الضوابط أو استخدام أسلوب الشمول",
+     "en": "Disclose the treatment: carve-out with described complementary controls, or inclusive approach"
+    },
+    {
+     "ar": "ضمها دون ذكرها",
+     "en": "Include them without disclosure"
+    },
+    {
+     "ar": "إلغاء التقرير",
+     "en": "Cancel the report"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المستخدم يحتاج معرفة حدود التقرير، فأسلوب الاستبعاد أو الشمول يجب أن يُفصح عنه بوضوح مع ضوابط المستخدم التكميلية.",
+    "en": "Users need the report’s boundaries, so the carve-out or inclusive method must be disclosed along with complementary user entity controls."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يضلل المستخدم.",
+     "en": "Ignoring misleads users."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الضم بلا إفصاح يخالف الشفافية.",
+     "en": "Silent inclusion breaches transparency."
+    },
+    {
+     "ar": "الإلغاء مبالغة.",
+     "en": "Cancelling overstates."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما ضابط التغيير الفعال في بيئة تقنية المعلومات؟",
+    "en": "What is an effective IT change control?"
+   },
+   "o": [
+    {
+     "ar": "التنفيذ المباشر في الإنتاج",
+     "en": "Direct deployment to production"
+    },
+    {
+     "ar": "طلب مصرح واختبار وموافقة وفصل بيئة الاختبار عن الإنتاج",
+     "en": "Authorized request, testing, approval and separation of test from production"
+    },
+    {
+     "ar": "إبلاغ بعد التنفيذ فقط",
+     "en": "Notification after deployment only"
+    },
+    {
+     "ar": "تغيير بلا توثيق",
+     "en": "Undocumented change"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "ضابط التغيير يمنع التعديل غير المصرح ويضمن أن ما يُنشر مختبر ومصرح، وأن الفصل بين البيئات يحمي بيانات الإنتاج.",
+    "en": "Change control prevents unauthorized modification, ensures what is deployed is tested and approved, and keeps production data separate."
+   },
+   "x": [
+    {
+     "ar": "التنفيذ المباشر يتجاوز الضوابط.",
+     "en": "Direct deployment bypasses controls."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإبلاغ اللاحق لا يمنع الخطأ.",
+     "en": "After-the-fact notice prevents nothing."
+    },
+    {
+     "ar": "غياب التوثيق يمنع المتابعة.",
+     "en": "No documentation prevents follow-up."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه اختبار الفاعلية التشغيلية لضابط آلي؟",
+    "en": "What does testing operating effectiveness of an automated control involve?"
+   },
+   "o": [
+    {
+     "ar": "قراءة الوصف فقط",
+     "en": "Reading the description"
+    },
+    {
+     "ar": "التحقق من إعداد الضابط واختبار حالة أو أكثر وإعادة الأداء إن أمكن",
+     "en": "Inspecting configuration and testing one or more instances, with reperformance where possible"
+    },
+    {
+     "ar": "مقابلة الإدارة",
+     "en": "Interviewing management"
+    },
+    {
+     "ar": "مراجعة الميزانية",
+     "en": "Reviewing the budget"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الضابط الآلي يُختبر بالتحقق من إعداده وسلامة منطقه ثم اختبار حالات فعلية، لأن الوصف وحده لا يثبت التشغيل.",
+    "en": "An automated control is tested by verifying its configuration and logic and then testing actual instances, since description alone proves nothing."
+   },
+   "x": [
+    {
+     "ar": "الوصف ليس دليلًا.",
+     "en": "Description is not evidence."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المقابلة وحدها ضعيفة.",
+     "en": "Interviews alone are weak."
+    },
+    {
+     "ar": "الميزانية غير ذات صلة.",
+     "en": "Budget is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما مضمون ضوابط النسخ الاحتياطي والاستعادة؟",
+    "en": "What do backup and recovery controls ensure?"
+   },
+   "o": [
+    {
+     "ar": "حفظ البيانات فقط",
+     "en": "Only that data is stored"
+    },
+    {
+     "ar": "إمكانية استعادة البيانات ضمن زمن مستهدف مع اختبار دوري للاستعادة",
+     "en": "Data can be restored within a target time, with periodic restoration testing"
+    },
+    {
+     "ar": "زيادة المساحة",
+     "en": "More storage"
+    },
+    {
+     "ar": "تقليل عدد الخوادم",
+     "en": "Fewer servers"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النسخة التي لم تُختبر استعادتها غير مضمونة، فالضابط يشمل النسخ والاستعادة والاختبار والتخزين خارج الموقع.",
+    "en": "An untested backup is unproven, so the control covers backup, restoration, testing and offsite storage."
+   },
+   "x": [
+    {
+     "ar": "الحفظ وحده لا يكفي.",
+     "en": "Storage alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المساحة ليست الضابط.",
+     "en": "Capacity is not the control."
+    },
+    {
+     "ar": "عدد الخوادم غير ذي صلة.",
+     "en": "Server count is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "كيف يستخدم مدقق القوائم تقرير SOC 1 لمزود خدمة؟",
+    "en": "How does a financial statement auditor use a service organization’s SOC 1 report?"
+   },
+   "o": [
+    {
+     "ar": "يقبله دون تقييم",
+     "en": "Accept it without evaluation"
+    },
+    {
+     "ar": "يقيّم الملاءمة والتغطية والفترة والاستثناءات قبل الاعتماد عليه",
+     "en": "Assess suitability, scope, period and exceptions before relying on it"
+    },
+    {
+     "ar": "يستخدمه للامتثال الضريبي فقط",
+     "en": "Use it only for tax compliance"
+    },
+    {
+     "ar": "يستبدله بتقرير داخلي",
+     "en": "Replace it with an internal memo"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التقرير دليل من طرف ثالث لا بديل عن الحكم المهني، فيُقيّم نطاقه وفترته واستثناءاته ومدى تغطيته للضوابط المهمة.",
+    "en": "The report is third-party evidence rather than a substitute for judgment, so scope, period, exceptions and coverage are evaluated."
+   },
+   "x": [
+    {
+     "ar": "القبول دون تقييم يخالف المعايير.",
+     "en": "Uncritical acceptance breaches standards."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الغرض أوسع من الضريبة.",
+     "en": "The purpose is broader than tax."
+    },
+    {
+     "ar": "المذكرة الداخلية ليست بديلًا.",
+     "en": "An internal memo is no substitute."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "ex": true,
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "مزود خدمة أجرى ٢٥٠ تغييرًا خلال الفترة، واختُبر ٦٠ منها فوجد انحراف واحد. ما الاستنتاج الأنسب عند تقييم الانحراف؟",
+    "en": "A service provider made 250 changes in the period; 60 were tested and one deviation was found. What is the most appropriate conclusion about the deviation?"
+   },
+   "o": [
+    {
+     "ar": "تجاهله لأنه واحد فقط",
+     "en": "Ignore it as only one"
+    },
+    {
+     "ar": "تقييم طبيعته وأثره وسبب حدوثه وما إذا كان يشير إلى ضعف في الضابط",
+     "en": "Assess its nature, effect and cause and whether it indicates a control deficiency"
+    },
+    {
+     "ar": "إلغاء التقرير",
+     "en": "Cancel the report"
+    },
+    {
+     "ar": "توسيع العينة تلقائيًا إلى كل التغييرات",
+     "en": "Automatically expand to every change"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الانحراف الواحد لا يُعمم ولا يُهمل، بل يُقيّم بحسب طبيعته وأثره على تقارير المستخدم وما إذا كان معزولًا أو مؤشرًا على ضعف.",
+    "en": "A single deviation is neither generalized nor ignored; its nature, effect on user reports and whether it is isolated or indicative of deficiency are assessed."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يخالف التقييم المهني.",
+     "en": "Ignoring skips professional evaluation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإلغاء رد فعل مبالغ.",
+     "en": "Cancelling is an overreaction."
+    },
+    {
+     "ar": "التوسيع التلقائي ليس قاعدة.",
+     "en": "Automatic expansion is not a rule."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "ex": true,
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "شركة تعتمد على مزود خدمة لمعالجة ٨٠٪ من معاملاتها، وتقرير SOC 1 يغطي ٩ أشهر من السنة فقط. ما الإجراء الأنسب؟",
+    "en": "A company relies on a provider processing 80% of its transactions, and the SOC 1 report covers only nine months of the year. What is the most appropriate action?"
+   },
+   "o": [
+    {
+     "ar": "الاعتماد على التقرير للسنة كلها",
+     "en": "Rely on it for the full year"
+    },
+    {
+     "ar": "تغطية الفترة المتبقية بإجراءات إضافية مثل استفسارات وتقارير المزود واختبارات بديلة",
+     "en": "Cover the remaining period with additional procedures such as inquiries, provider reports and alternative testing"
+    },
+    {
+     "ar": "إهمال الفترة غير المغطاة",
+     "en": "Ignore the uncovered period"
+    },
+    {
+     "ar": "إصدار رأي معدل تلقائيًا",
+     "en": "Issue a modified opinion automatically"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الفجوة الزمنية في التقرير تُعالج بإجراءات إضافية تغطي الفترة المتبقية، لأن التقرير لا يثبت ضوابط فترة لم يغطها.",
+    "en": "A gap in the report’s period is closed with additional procedures for the uncovered months, as the report proves nothing about that period."
+   },
+   "x": [
+    {
+     "ar": "الاعتماد الكامل يخالف التغطية.",
+     "en": "Full reliance exceeds coverage."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإهمال يخالف العناية.",
+     "en": "Ignoring breaches diligence."
+    },
+    {
+     "ar": "الرأي المعدل ليس النتيجة التلقائية.",
+     "en": "A modified opinion is not automatic."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-03",
+   "d": {
+    "ar": "تقارير SOC وضوابط التغيير والتشغيل",
+    "en": "SOC engagements and change and operations controls"
+   },
+   "q": {
+    "ar": "ما الذي تتضمنه ضوابط العمليات اليومية؟",
+    "en": "What do IT operations controls include?"
+   },
+   "o": [
+    {
+     "ar": "إعداد الميزانية",
+     "en": "Budget preparation"
+    },
+    {
+     "ar": "جدولة المهام ومراقبة الأداء ومعالجة الأخطاء وإدارة الحوادث",
+     "en": "Job scheduling, performance monitoring, error handling and incident management"
+    },
+    {
+     "ar": "تعيين المدقق",
+     "en": "Auditor appointment"
+    },
+    {
+     "ar": "تسعير المنتجات",
+     "en": "Product pricing"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "ضوابط العمليات تضمن أن المعالجة تجري في وقتها وبشكل صحيح وأن الأخطاء والحوادث تُكتشف وتُعالج.",
+    "en": "Operations controls ensure processing runs on time and correctly, with errors and incidents detected and resolved."
+   },
+   "x": [
+    {
+     "ar": "الميزانية عمل إداري.",
+     "en": "Budgeting is administrative."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تعيين المدقق حوكمة.",
+     "en": "Auditor appointment is governance."
+    },
+    {
+     "ar": "التسعير عمل تجاري.",
+     "en": "Pricing is commercial."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}

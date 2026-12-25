@@ -1,0 +1,567 @@
+{
+ "topic": "i-01",
+ "questions": [
+  {
+   "p": 5,
+   "s": "i-01",
+   "d": {
+    "ar": "حوكمة تقنية المعلومات وإدارة البيانات",
+    "en": "IT governance and data management"
+   },
+   "q": {
+    "ar": "ما الهدف الأساسي من حوكمة تقنية المعلومات؟",
+    "en": "What is the primary objective of IT governance?"
+   },
+   "o": [
+    {
+     "ar": "تقليل عدد الأجهزة",
+     "en": "Reducing device count"
+    },
+    {
+     "ar": "مواءمة تقنية المعلومات مع أهداف المنشأة وإدارة مخاطرها",
+     "en": "Aligning IT with entity objectives and managing its risks"
+    },
+    {
+     "ar": "زيادة الإعلانات",
+     "en": "Increasing advertising"
+    },
+    {
+     "ar": "تسريع الشراء",
+     "en": "Speeding up procurement"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحوكمة تضبط من يقرر وكيف تُدار المخاطر، فتضمن أن استثمارات التقنية تخدم الأهداف وتخضع للرقابة.",
+    "en": "Governance sets who decides and how risk is managed, ensuring IT investment serves objectives and stays controlled."
+   },
+   "x": [
+    {
+     "ar": "عدد الأجهزة مؤشر تشغيلي.",
+     "en": "Device count is operational."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإعلانات غير ذات صلة.",
+     "en": "Advertising is irrelevant."
+    },
+    {
+     "ar": "سرعة الشراء ليست الهدف.",
+     "en": "Procurement speed is not the aim."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-01",
+   "d": {
+    "ar": "حوكمة تقنية المعلومات وإدارة البيانات",
+    "en": "IT governance and data management"
+   },
+   "q": {
+    "ar": "ما الذي يميز البيانات الرئيسية (Master data) عن بيانات المعاملات؟",
+    "en": "What distinguishes master data from transaction data?"
+   },
+   "o": [
+    {
+     "ar": "الحجم فقط",
+     "en": "Volume only"
+    },
+    {
+     "ar": "البيانات الرئيسية تصف الكيانات المرجعية الثابتة نسبيًا كالعملاء والأصناف",
+     "en": "Master data describes relatively stable reference entities such as customers and items"
+    },
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "بيانات المعاملات تُحفظ فقط",
+     "en": "Only transaction data is stored"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البيانات الرئيسية مرجع مشترك يُستخدم في كل المعاملات، وأي خطأ فيها يتكرر في كل السجلات.",
+    "en": "Master data is a shared reference used across transactions, so errors propagate to every record."
+   },
+   "x": [
+    {
+     "ar": "الحجم ليس المعيار.",
+     "en": "Volume is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is real."
+    },
+    {
+     "ar": "الاثنان يُحفظان.",
+     "en": "Both are stored."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-01",
+   "d": {
+    "ar": "حوكمة تقنية المعلومات وإدارة البيانات",
+    "en": "IT governance and data management"
+   },
+   "q": {
+    "ar": "ما مخاطر الاعتماد على مورد حوسبة سحابية واحد؟",
+    "en": "What is the risk of relying on a single cloud provider?"
+   },
+   "o": [
+    {
+     "ar": "لا مخاطر",
+     "en": "No risk"
+    },
+    {
+     "ar": "تركّز المخاطر وفقدان السيطرة على البيانات واستمرارية الخدمة",
+     "en": "Concentration risk, loss of data control and service continuity exposure"
+    },
+    {
+     "ar": "زيادة الأصول الثابتة",
+     "en": "Higher fixed assets"
+    },
+    {
+     "ar": "انخفاض التكلفة دائمًا",
+     "en": "Always lower cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاعتماد على مورد واحد يجمع المخاطر في نقطة واحدة، فيلزم تقييم ضوابط المورد وخطط الخروج والنسخ الاحتياطي.",
+    "en": "Single-provider dependence concentrates risk, requiring assessment of provider controls, exit plans and backups."
+   },
+   "x": [
+    {
+     "ar": "نفي المخاطر خطأ.",
+     "en": "Denying risk is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الأصول الثابتة تنخفض عادة.",
+     "en": "Fixed assets typically fall."
+    },
+    {
+     "ar": "انخفاض التكلفة ليس مضمونًا.",
+     "en": "Lower cost is not assured."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-01",
+   "d": {
+    "ar": "حوكمة تقنية المعلومات وإدارة البيانات",
+    "en": "IT governance and data management"
+   },
+   "q": {
+    "ar": "ما مضمون خطة استمرارية العمل؟",
+    "en": "What does a business continuity plan cover?"
+   },
+   "o": [
+    {
+     "ar": "الاحتفاظ بالسجلات فقط",
+     "en": "Record retention only"
+    },
+    {
+     "ar": "استمرار العمليات الحرجة أثناء الانقطاع واستعادة الخدمة بزمن محدد",
+     "en": "Continued critical operations during disruption and service recovery within a target time"
+    },
+    {
+     "ar": "إصلاح الأجهزة",
+     "en": "Hardware repair"
+    },
+    {
+     "ar": "تدريب الموظفين فقط",
+     "en": "Staff training only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخطة تحدد العمليات الحرجة وأهداف زمن الاستعادة والتعافي، وتُختبر دوريًا لتثبت فاعليتها.",
+    "en": "The plan defines critical operations, recovery time and recovery point objectives, and is tested periodically for effectiveness."
+   },
+   "x": [
+    {
+     "ar": "السجلات جزء صغير.",
+     "en": "Records are a small part."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإصلاح تفصيل تشغيلي.",
+     "en": "Repair is an operational detail."
+    },
+    {
+     "ar": "التدريب عنصر مساند.",
+     "en": "Training is supporting."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-01",
+   "d": {
+    "ar": "حوكمة تقنية المعلومات وإدارة البيانات",
+    "en": "IT governance and data management"
+   },
+   "q": {
+    "ar": "ما الذي يجعل التطبيقات القديمة (Legacy) خطرًا على الرقابة؟",
+    "en": "What makes legacy systems a control risk?"
+   },
+   "o": [
+    {
+     "ar": "كثرة مستخدميها",
+     "en": "Many users"
+    },
+    {
+     "ar": "ضعف الدعم والتوثيق وندرة من يعرف إعداداتها",
+     "en": "Weak support and documentation with few staff knowing their configuration"
+    },
+    {
+     "ar": "سرعة معالجتها",
+     "en": "Processing speed"
+    },
+    {
+     "ar": "قِدم الشاشات",
+     "en": "Old screens"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الأنظمة القديمة تعتمد على معرفة فردية وغير موثقة، فيصعب تقييم الضوابط واستمرار الدعم والاستعادة.",
+    "en": "Legacy systems rely on undocumented individual knowledge, making controls, support and recovery hard to assure."
+   },
+   "x": [
+    {
+     "ar": "عدد المستخدمين ليس الخطر.",
+     "en": "User count is not the risk."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السرعة ليست الخطر.",
+     "en": "Speed is not the risk."
+    },
+    {
+     "ar": "شكل الشاشة غير ذي صلة.",
+     "en": "Screen age is irrelevant."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-01",
+   "d": {
+    "ar": "حوكمة تقنية المعلومات وإدارة البيانات",
+    "en": "IT governance and data management"
+   },
+   "q": {
+    "ar": "ما الغرض من فصل المهام في بيئة تقنية المعلومات؟",
+    "en": "What is the purpose of segregation of duties in IT?"
+   },
+   "o": [
+    {
+     "ar": "تقليل التكلفة",
+     "en": "Lower cost"
+    },
+    {
+     "ar": "منع شخص واحد من تطوير التغيير وتنفيذه والموافقة عليه معًا",
+     "en": "Preventing one person from developing, deploying and approving a change"
+    },
+    {
+     "ar": "زيادة السرعة",
+     "en": "Faster processing"
+    },
+    {
+     "ar": "تحسين الواجهة",
+     "en": "Better interface"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "فصل المهام يقلل خطر التغيير غير المصرح به أو التلاعب، ويمنع تركيز القدرة على تعديل البيانات والضوابط في يد واحدة.",
+    "en": "Segregation prevents unauthorized change or manipulation by keeping the power to alter data and controls out of one person’s hands."
+   },
+   "x": [
+    {
+     "ar": "التكلفة قد ترتفع.",
+     "en": "Cost may rise."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السرعة ليست الغرض.",
+     "en": "Speed is not the aim."
+    },
+    {
+     "ar": "الواجهة غير ذات صلة.",
+     "en": "Interfaces are irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-01",
+   "d": {
+    "ar": "حوكمة تقنية المعلومات وإدارة البيانات",
+    "en": "IT governance and data management"
+   },
+   "q": {
+    "ar": "ما مضمون ضوابط جودة البيانات؟",
+    "en": "What do data quality controls address?"
+   },
+   "o": [
+    {
+     "ar": "سرعة الشبكة",
+     "en": "Network speed"
+    },
+    {
+     "ar": "الاكتمال والدقة والتوقيت والصلاحية والتفرد",
+     "en": "Completeness, accuracy, timeliness, validity and uniqueness"
+    },
+    {
+     "ar": "عدد الخوادم",
+     "en": "Server count"
+    },
+    {
+     "ar": "سعر التراخيص",
+     "en": "Licence price"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "جودة البيانات تُقاس بأبعاد محددة كالاكتمال والدقة والصلاحية، وكل بُعد يحتاج ضابط تحقق.",
+    "en": "Data quality is measured on defined dimensions such as completeness, accuracy and validity, each needing validation controls."
+   },
+   "x": [
+    {
+     "ar": "سرعة الشبكة تشغيلية.",
+     "en": "Network speed is operational."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد الخوادم غير ذي صلة.",
+     "en": "Server count is irrelevant."
+    },
+    {
+     "ar": "سعر الترخيص غير ذي صلة.",
+     "en": "Licence price is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-01",
+   "ex": true,
+   "d": {
+    "ar": "حوكمة تقنية المعلومات وإدارة البيانات",
+    "en": "IT governance and data management"
+   },
+   "q": {
+    "ar": "انقطاع خدمة لمدة ٦ ساعات كلف المنشأة ١٨٠,٠٠٠. استثمار ٩٠,٠٠٠ في ضوابط يقلل احتمال الانقطاع من ٣ مرات إلى مرة سنويًا. ما الوفر المتوقع في السنة الأولى؟",
+    "en": "A six-hour outage costs 180,000. A 90,000 control investment cuts outage frequency from three to one a year. What is the expected first-year saving?"
+   },
+   "o": [
+    {
+     "ar": "٤٥٠,٠٠٠",
+     "en": "450,000"
+    },
+    {
+     "ar": "٢٧٠,٠٠٠",
+     "en": "270,000"
+    },
+    {
+     "ar": "١٨٠,٠٠٠",
+     "en": "180,000"
+    },
+    {
+     "ar": "٣٦٠,٠٠٠",
+     "en": "360,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تكلفة الوضع الحالي = ٣ × ١٨٠,٠٠٠ = ٥٤٠,٠٠٠، وبعد الضابط = ١٨٠,٠٠٠ + ٩٠,٠٠٠ = ٢٧٠,٠٠٠، فالوفر = ٥٤٠,٠٠٠ − ٢٧٠,٠٠٠ = ٢٧٠,٠٠٠.",
+    "en": "Current cost = 3 × 180,000 = 540,000; after the control = 180,000 + 90,000 = 270,000, so the saving is 270,000."
+   },
+   "x": [
+    {
+     "ar": "٤٥٠,٠٠٠ يهمل تكلفة الضابط.",
+     "en": "450,000 omits the control cost."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "١٨٠,٠٠٠ هو تكلفة انقطاع واحد.",
+     "en": "180,000 is a single outage."
+    },
+    {
+     "ar": "٣٦٠,٠٠٠ يخطئ في عدد الانقطاعات.",
+     "en": "360,000 misstates the frequency."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-01",
+   "ex": true,
+   "d": {
+    "ar": "حوكمة تقنية المعلومات وإدارة البيانات",
+    "en": "IT governance and data management"
+   },
+   "q": {
+    "ar": "شركة تخطط لترحيل بيانات العملاء إلى السحابة، وأغلب البيانات تحتوي معلومات شخصية وبيانات مالية. ما أهم إجراء حوكمي قبل الترحيل؟",
+    "en": "A company plans to migrate customer data including personal and financial information to the cloud. What governance step matters most before migration?"
+   },
+   "o": [
+    {
+     "ar": "اختيار أرخص مزود",
+     "en": "Choosing the cheapest provider"
+    },
+    {
+     "ar": "تصنيف البيانات وتقييم مخاطر المزود والالتزامات النظامية قبل الترحيل",
+     "en": "Classifying data and assessing provider risk and legal obligations before migrating"
+    },
+    {
+     "ar": "البدء بالترحيل ثم التقييم",
+     "en": "Migrate first, assess later"
+    },
+    {
+     "ar": "إبلاغ الموظفين فقط",
+     "en": "Informing staff only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تصنيف البيانات يحدد ما يجوز نقله وأين، وتقييم المزود والالتزامات النظامية يسبق الترحيل لأن التصحيح بعده مكلف وقد يكون مستحيلًا.",
+    "en": "Classification determines what may move and where, and provider and legal assessment precede migration because fixing it afterwards is costly or impossible."
+   },
+   "x": [
+    {
+     "ar": "أرخص مزود ليس معيارًا حوكميًا.",
+     "en": "Cheapest is not a governance test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الترحيل أولًا يعرض البيانات للخطر.",
+     "en": "Migrating first exposes the data."
+    },
+    {
+     "ar": "الإبلاغ وحده لا يكفي.",
+     "en": "Informing alone is insufficient."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-01",
+   "d": {
+    "ar": "حوكمة تقنية المعلومات وإدارة البيانات",
+    "en": "IT governance and data management"
+   },
+   "q": {
+    "ar": "ما دور لجنة التدقيق في حوكمة تقنية المعلومات؟",
+    "en": "What is the audit committee’s role in IT governance?"
+   },
+   "o": [
+    {
+     "ar": "تشغيل الأنظمة",
+     "en": "Operating systems"
+    },
+    {
+     "ar": "الإشراف على مخاطر التقنية وضوابطها ومتابعة خطط الاستمرارية",
+     "en": "Overseeing IT risk and controls and monitoring continuity plans"
+    },
+    {
+     "ar": "كتابة الأكواد",
+     "en": "Writing code"
+    },
+    {
+     "ar": "شراء التراخيص",
+     "en": "Buying licences"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "اللجنة تراقب ولا تشغّل، فتشرف على إدارة المخاطر والضوابط وتستفسر عن الحوادث والخطط.",
+    "en": "The committee oversees rather than operates, monitoring risk management, controls, incidents and plans."
+   },
+   "x": [
+    {
+     "ar": "التشغيل عمل الإدارة.",
+     "en": "Operation is management’s job."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "كتابة الأكواد عمل تقني.",
+     "en": "Coding is technical work."
+    },
+    {
+     "ar": "الشراء عمل إداري.",
+     "en": "Procurement is administrative."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
+ ]
+}

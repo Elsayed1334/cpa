@@ -1,0 +1,567 @@
+{
+ "topic": "i-02",
+ "questions": [
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الهدف من مصادقة متعددة العوامل؟",
+    "en": "What is the purpose of multifactor authentication?"
+   },
+   "o": [
+    {
+     "ar": "تسريع الدخول",
+     "en": "Faster logon"
+    },
+    {
+     "ar": "منع الوصول بكلمة مرور مسروقة وحدها",
+     "en": "Preventing access with a stolen password alone"
+    },
+    {
+     "ar": "تقليل عدد المستخدمين",
+     "en": "Reducing user count"
+    },
+    {
+     "ar": "إلغاء الحاجة للتشفير",
+     "en": "Removing the need for encryption"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "تعدد العوامل يجمع ما يعرفه المستخدم مع ما يملكه أو ما هو عليه، فيفشل الهجوم بكلمة مرور مسروقة وحدها.",
+    "en": "Multifactor authentication combines something known with something held or inherent, defeating attacks that rely on a stolen password alone."
+   },
+   "x": [
+    {
+     "ar": "التسريع ليس الغرض.",
+     "en": "Speed is not the aim."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "عدد المستخدمين غير ذي صلة.",
+     "en": "User count is irrelevant."
+    },
+    {
+     "ar": "التشفير يبقى ضروريًا.",
+     "en": "Encryption remains necessary."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الفرق بين السرية والخصوصية؟",
+    "en": "What is the difference between confidentiality and privacy?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "No difference"
+    },
+    {
+     "ar": "السرية حماية المعلومات من الإفصاح، والخصوصية حق الأفراد في التحكم ببياناتهم الشخصية",
+     "en": "Confidentiality protects information from disclosure; privacy is an individual’s right to control personal data"
+    },
+    {
+     "ar": "الخصوصية تخص الأجهزة",
+     "en": "Privacy concerns devices"
+    },
+    {
+     "ar": "السرية تخص الضرائب فقط",
+     "en": "Confidentiality concerns tax only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصوصية حق شخصي ينظم جمع البيانات واستخدامها، والسرية واجب حماية المعلومات بغض النظر عن نوعها.",
+    "en": "Privacy is a personal right governing collection and use of data, while confidentiality is a duty to protect information regardless of type."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is real."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصوصية أوسع من الأجهزة.",
+     "en": "Privacy is broader than devices."
+    },
+    {
+     "ar": "السرية أوسع من الضرائب.",
+     "en": "Confidentiality is broader than tax."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما التصرف الصحيح عند اكتشاف تسرب بيانات؟",
+    "en": "What is the right response to a discovered data breach?"
+   },
+   "o": [
+    {
+     "ar": "إخفاء الحادث",
+     "en": "Conceal the incident"
+    },
+    {
+     "ar": "احتواء الحادث وتقييم الأثر والإبلاغ وفق الالتزامات النظامية",
+     "en": "Contain the incident, assess impact and notify as required by law"
+    },
+    {
+     "ar": "حذف السجلات",
+     "en": "Delete the logs"
+    },
+    {
+     "ar": "إعادة تشغيل الأنظمة فقط",
+     "en": "Only reboot the systems"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "خطة الاستجابة تبدأ بالاحتواء ثم التقييم ثم الإبلاغ، وحذف السجلات يعطل التحقيق ويزيد المسؤولية.",
+    "en": "The response plan contains, assesses and then notifies, while deleting logs obstructs investigation and increases liability."
+   },
+   "x": [
+    {
+     "ar": "الإخفاء يخالف الالتزامات.",
+     "en": "Concealment breaches obligations."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حذف السجلات يعطل التحقيق.",
+     "en": "Deleting logs obstructs investigation."
+    },
+    {
+     "ar": "إعادة التشغيل وحدها لا تكفي.",
+     "en": "A reboot alone is insufficient."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما مضمون مبدأ أقل صلاحية؟",
+    "en": "What does least privilege mean?"
+   },
+   "o": [
+    {
+     "ar": "منح كل المستخدمين صلاحية إدارية",
+     "en": "Give every user admin rights"
+    },
+    {
+     "ar": "منح المستخدم أقل صلاحية تكفي لعمله فقط",
+     "en": "Granting users only the access their work requires"
+    },
+    {
+     "ar": "إلغاء كل الصلاحيات",
+     "en": "Revoking all access"
+    },
+    {
+     "ar": "صلاحية دائمة بلا مراجعة",
+     "en": "Permanent unreviewed access"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "أقل صلاحية تحد من أثر الحساب المخترق أو الخطأ البشري، وتحتاج مراجعة دورية للصلاحيات.",
+    "en": "Least privilege limits the impact of a compromised account or human error and requires periodic access reviews."
+   },
+   "x": [
+    {
+     "ar": "الصلاحية الإدارية للجميع تبالغ.",
+     "en": "Universal admin is excessive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إلغاء الكل يعطل العمل.",
+     "en": "Revoking all blocks work."
+    },
+    {
+     "ar": "الدوام بلا مراجعة يخالف المبدأ.",
+     "en": "Unreviewed permanence contradicts the principle."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما خطر التصيّد الاحتيالي على الرقابة الداخلية؟",
+    "en": "What is the control risk from phishing?"
+   },
+   "o": [
+    {
+     "ar": "خطر منخفض",
+     "en": "Low risk"
+    },
+    {
+     "ar": "اختراق بيانات الدخول والاحتيال على المدفوعات وتجاوز الضوابط",
+     "en": "Credential theft, payment fraud and circumvention of controls"
+    },
+    {
+     "ar": "زيادة المخزون",
+     "en": "Higher inventory"
+    },
+    {
+     "ar": "خطأ في الجرد",
+     "en": "Count errors"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التصيد يستهدف الإنسان لا النظام، فيُستخدم لسرقة بيانات الدخول أو توجيه مدفوعات إلى حساب آخر، ويحتاج تدريبًا وضوابط تحقق.",
+    "en": "Phishing targets people rather than systems, stealing credentials or diverting payments, so training and verification controls are needed."
+   },
+   "x": [
+    {
+     "ar": "التصنيف المنخفض يخالف الواقع.",
+     "en": "Low risk contradicts experience."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المخزون غير ذي صلة.",
+     "en": "Inventory is unrelated."
+    },
+    {
+     "ar": "الجرد غير ذي صلة.",
+     "en": "Counts are unrelated."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "كيف تُحمى البيانات أثناء النقل والتخزين؟",
+    "en": "How is data protected in transit and at rest?"
+   },
+   "o": [
+    {
+     "ar": "بكلمة مرور فقط",
+     "en": "With a password only"
+    },
+    {
+     "ar": "بالتشفير مع إدارة مفاتيح سليمة وضوابط وصول",
+     "en": "Encryption with sound key management and access controls"
+    },
+    {
+     "ar": "بنسخ احتياطي فقط",
+     "en": "With backups only"
+    },
+    {
+     "ar": "بإخفاء اسم الملف",
+     "en": "By hiding file names"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التشفير يحمي المحتوى لكنه يعتمد على إدارة المفاتيح، وبدون ضوابط وصول تبقى البيانات معرضة للاستخدام غير المصرح.",
+    "en": "Encryption protects content but depends on key management, and without access controls the data remains exposed to misuse."
+   },
+   "x": [
+    {
+     "ar": "كلمة المرور وحدها لا تحمي المحتوى.",
+     "en": "A password alone does not protect content."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "النسخ الاحتياطي يحمي التوافر لا السرية.",
+     "en": "Backups protect availability, not confidentiality."
+    },
+    {
+     "ar": "إخفاء الاسم لا يحمي البيانات.",
+     "en": "Hiding names does not protect data."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما الذي يجعل اختبار الاختراق مفيدًا للرقابة؟",
+    "en": "What makes penetration testing useful as a control?"
+   },
+   "o": [
+    {
+     "ar": "تنفيذه مرة واحدة",
+     "en": "Running it once"
+    },
+    {
+     "ar": "تنفيذه دوريًا وبمعرفة إدارة معتمدة ومعالجة النتائج",
+     "en": "Running it periodically with approved scope and follow-up on findings"
+    },
+    {
+     "ar": "إخفاء النتائج عن الإدارة",
+     "en": "Hiding results from management"
+    },
+    {
+     "ar": "الاكتفاء بالأدوات الآلية بلا تحليل",
+     "en": "Relying on tools without analysis"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاختبار قيمة إذا كان دوريًا ومصرحًا ونتجت عنه معالجة، وإلا فهو مجرد إجراء شكلي.",
+    "en": "Testing adds value when periodic, authorized and acted upon; otherwise it is a formality."
+   },
+   "x": [
+    {
+     "ar": "المرة الواحدة لا تعكس التغير.",
+     "en": "One run does not reflect change."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "إخفاء النتائج يعطل المعالجة.",
+     "en": "Hiding results blocks remediation."
+    },
+    {
+     "ar": "الأدوات بلا تحليل ناقصة.",
+     "en": "Tools without analysis are insufficient."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "ex": true,
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "شركة لديها ٤,٠٠٠ حساب، ٦٠٠ منها بلا مراجعة صلاحيات، و١٥٪ منها بصلاحية إدارية. تقرر مراجعة كل الحسابات وتخفيض الصلاحيات الإدارية إلى ٥٪. ما عدد الحسابات التي ستُخفض صلاحيتها الإدارية؟",
+    "en": "A company has 4,000 accounts, 600 of which are unreviewed and 15% of which hold admin rights. It reviews all accounts and cuts admin rights to 5%. How many accounts lose admin rights?"
+   },
+   "o": [
+    {
+     "ar": "٤٠٠",
+     "en": "400"
+    },
+    {
+     "ar": "٦٠٠",
+     "en": "600"
+    },
+    {
+     "ar": "٢٠٠",
+     "en": "200"
+    },
+    {
+     "ar": "٩٠٠",
+     "en": "900"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "الحسابات الإدارية = ٤,٠٠٠ × ١٥٪ = ٦٠٠، والمستهدف = ٤,٠٠٠ × ٥٪ = ٢٠٠، فتُخفض الصلاحية عن ٤٠٠ حساب.",
+    "en": "Admin accounts = 4,000 × 15% = 600 against a 4,000 × 5% = 200 target, so 400 accounts lose admin rights."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٦٠٠ هو العدد الحالي كله.",
+     "en": "600 is the current total."
+    },
+    {
+     "ar": "٢٠٠ هو العدد المستهدف.",
+     "en": "200 is the retained target."
+    },
+    {
+     "ar": "٩٠٠ يخلط المراجعة بالصلاحية.",
+     "en": "900 mixes reviews with rights."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "ex": true,
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "تسرب ١٠,٠٠٠ سجل عميل بتكلفة ٤ للسجل، مع ٢٥,٠٠٠ تحقيق و١٠,٠٠٠ غرامة. ضابط بتكلفة ٣٠,٠٠٠ كان سيمنع ٧٠٪ من تكلفة السجلات. ما صافي التكلفة لو طُبق الضابط؟",
+    "en": "A breach exposes 10,000 customer records at 4 each, with 25,000 investigation and a 10,000 fine. A 30,000 control would have prevented 70% of the records cost. What is the net cost had the control been in place?"
+   },
+   "o": [
+    {
+     "ar": "٧٧,٠٠٠",
+     "en": "77,000"
+    },
+    {
+     "ar": "٧٥,٠٠٠",
+     "en": "75,000"
+    },
+    {
+     "ar": "١٠٥,٠٠٠",
+     "en": "105,000"
+    },
+    {
+     "ar": "٤٥,٠٠٠",
+     "en": "45,000"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "تكلفة السجلات = ١٠,٠٠٠ × ٤ = ٤٠,٠٠٠، والضابط يمنع ٧٠٪ منها = ٢٨,٠٠٠. التكلفة الكلية بدون الضابط = ٤٠,٠٠٠ + ٢٥,٠٠٠ + ١٠,٠٠٠ = ٧٥,٠٠٠، ومع الضابط = (٧٥,٠٠٠ − ٢٨,٠٠٠) + ٣٠,٠٠٠ = ٧٧,٠٠٠، فالضابط هنا لا يستحق ماليًا لأنه أعلى من الوفر.",
+    "en": "Records cost = 10,000 × 4 = 40,000, of which the control prevents 70% = 28,000. Without the control the total is 75,000; with it, (75,000 − 28,000) + 30,000 = 77,000, so the control does not pay for itself."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "٧٥,٠٠٠ يتجاهل الضابط.",
+     "en": "75,000 ignores the control."
+    },
+    {
+     "ar": "١٠٥,٠٠٠ يجمع الوفر بدل طرحه.",
+     "en": "105,000 adds the saving."
+    },
+    {
+     "ar": "٤٥,٠٠٠ يطرح الغرامة والتحقيق.",
+     "en": "45,000 drops investigation and fine."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 5,
+   "s": "i-02",
+   "d": {
+    "ar": "الأمن السيبراني والسرية والخصوصية",
+    "en": "Cybersecurity, confidentiality and privacy"
+   },
+   "q": {
+    "ar": "ما مضمون مبدأ الاحتفاظ بالبيانات؟",
+    "en": "What does a data retention principle require?"
+   },
+   "o": [
+    {
+     "ar": "الاحتفاظ بكل البيانات للأبد",
+     "en": "Retaining all data forever"
+    },
+    {
+     "ar": "الاحتفاظ بالقدر اللازم للمدة النظامية وحذف ما زاد بأمان",
+     "en": "Keeping only what is needed for the required period and securely deleting the rest"
+    },
+    {
+     "ar": "حذف كل شيء فورًا",
+     "en": "Deleting everything immediately"
+    },
+    {
+     "ar": "الاحتفاظ بالبيانات الشخصية فقط",
+     "en": "Retaining personal data only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الاحتفاظ المفرط يوسع المخاطر والتكاليف، والحذف الفوري يخالف التزامات الاحتفاظ، فالمطلوب سياسة مدة محددة وحذف آمن.",
+    "en": "Over-retention widens risk and cost while immediate deletion breaches retention duties, so a defined-period policy with secure disposal is required."
+   },
+   "x": [
+    {
+     "ar": "الاحتفاظ الدائم يخالف التقليل.",
+     "en": "Permanent retention breaches minimization."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الحذف الفوري يخالف الالتزام.",
+     "en": "Immediate deletion breaches obligations."
+    },
+    {
+     "ar": "تحديد النوع لا يكفي.",
+     "en": "Type alone is insufficient."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
