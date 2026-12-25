@@ -169,4 +169,12 @@ if __name__ == '__main__':
     import sys
     files = sys.argv[1:] or sorted(glob.glob(os.path.join(ROOT, 'data', '*.json')))
     for f in files:
+        try:
+            d = json.load(open(f, encoding='utf-8'))
+        except Exception as e:
+            print('skip', f, e)
+            continue
+        if not isinstance(d, dict) or 'slug' not in d or 'sections' not in d:
+            print('skip (not a topic file)', f)
+            continue
         build_topic(f)
