@@ -93,6 +93,22 @@ def block(b, lang):
         return '<ul class="tree">%s</ul>' % ''.join(node(n) for n in b['items'])
     return ''
 
+def read_mark(slug):
+    return ('<div class="note" id="rdbar" data-slug="%s" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">'
+            '<span id="rdtxt"><span class="ar">حالة الموضوع: غير مقروء</span><span class="en">Topic status: not marked read</span></span>'
+            '<button class="chip" id="rdbtn" type="button"><span class="ar">علّم كمقروء</span><span class="en">Mark as read</span></button>'
+            '<a class="chip" href="progress.html"><span class="ar">تقدمي</span><span class="en">My progress</span></a></div>'
+            '<script>(function(){var K="cpa-read",S=document.getElementById("rdbar").getAttribute("data-slug");'
+            'function m(){try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}}'
+            'function st(){var o=m(),b=document.getElementById("rdbtn"),t=document.getElementById("rdtxt"),'
+            'ar=t.querySelector(".ar"),en=t.querySelector(".en");'
+            'if(o[S]){ar.textContent="حالة الموضوع: مقروء \u2713";en.textContent="Topic status: marked read \u2713";'
+            'b.querySelector(".ar").textContent="إلغاء التعليم";b.querySelector(".en").textContent="Unmark";}'
+            'else{ar.textContent="حالة الموضوع: غير مقروء";en.textContent="Topic status: not marked read";'
+            'b.querySelector(".ar").textContent="علّم كمقروء";b.querySelector(".en").textContent="Mark as read";}}'
+            'document.getElementById("rdbtn").onclick=function(){var o=m();if(o[S]){delete o[S]}else{o[S]=Date.now()}'
+            'try{localStorage.setItem(K,JSON.stringify(o))}catch(e){}st();};st();})();</script>' % slug)
+
 def render_topic(d):
     out = []
     slug = d['slug']
@@ -130,6 +146,7 @@ def render_topic(d):
                     % (j, esc(q['q']), opts, 'ABCD'[q['a']], esc(q['why'])))
     out.append('<section class="sec" id="q"><h2><span class="ar">أسئلة الفصل</span><span class="en">Chapter questions</span></h2>'
                '<div class="ar">%s</div><div class="en">%s</div></section>' % (''.join(q_ar), ''.join(q_en)))
+    out.append(read_mark(slug))
     out.append('<div class="printfoot"><span class="ar">إتقان CPA — من إعداد شبكة إتقان — المحاسب: السيد إبراهيم</span>'
                '<span class="en">Itqan CPA — prepared by Itqan Network — Accountant: Elsayed Ibrahim</span></div>')
     return page('%s — إتقان CPA' % ar['title'], ar['sub'], '%s/%s.html' % (SITE, slug), ''.join(out))

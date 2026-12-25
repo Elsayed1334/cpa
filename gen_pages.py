@@ -196,7 +196,7 @@ def gen_misc():
     open(os.path.join(ROOT, 'assets', 'logo.svg'), 'w', encoding='utf-8').write(logo)
     open(os.path.join(ROOT, 'CNAME'), 'w').write('cpa.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
-    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/disc.html', '/part4.html', '/part5.html', '/part6.html', '/plan.html', '/exams.html', '/mock.html']
+    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/disc.html', '/part4.html', '/part5.html', '/part6.html', '/plan.html', '/exams.html', '/mock.html', '/progress.html']
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
