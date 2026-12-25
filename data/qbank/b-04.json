@@ -1176,6 +1176,62 @@
    "lv": 2,
    "df": "medium",
    "src": "qbank"
+  },
+  {
+   "p": 4,
+   "s": "b-04",
+   "d": {
+    "ar": "محاسبة وتقارير الحكومات المحلية",
+    "en": "State and local government accounting and reporting"
+   },
+   "q": {
+    "ar": "لماذا لا تُعرض الصناديق الائتمانية في القوائم الحكومية الشاملة؟",
+    "en": "Why are fiduciary funds not reported in government-wide statements?"
+   },
+   "o": [
+    {
+     "ar": "لأنها صغيرة",
+     "en": "Because they are small"
+    },
+    {
+     "ar": "لأن مواردها ليست ملكًا للحكومة بل أمانة لجهات أخرى",
+     "en": "Because their resources belong to others rather than the government"
+    },
+    {
+     "ar": "لأنها غير مدققة",
+     "en": "Because they are unaudited"
+    },
+    {
+     "ar": "لأنها نقدية فقط",
+     "en": "Because they are cash only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القوائم الشاملة تعرض موارد الحكومة والتزاماتها، والصناديق الائتمانية أمانة للغير فلا تُدرج ضمن مركز الحكومة المالي.",
+    "en": "Government-wide statements present the government’s own resources and obligations; fiduciary resources held for others are not part of its position."
+   },
+   "x": [
+    {
+     "ar": "الحجم ليس السبب.",
+     "en": "Size is not the reason."
+    },
+    {
+     "ar": "التدقيق لا يحدد العرض.",
+     "en": "Audit does not determine presentation."
+    },
+    {
+     "ar": "الطبيعة النقدية ليست السبب.",
+     "en": "Cash nature is not the reason."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
   }
  ]
 }
