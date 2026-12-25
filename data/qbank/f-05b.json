@@ -1,0 +1,511 @@
+{
+ "topic": "f-05",
+ "questions": [
+  {
+   "p": 2,
+   "s": "f-05",
+   "d": {
+    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
+    "en": "Liabilities, provisions and subsequent events"
+   },
+   "q": {
+    "ar": "ما شرط الاعتراف بالمخصص؟",
+    "en": "What condition supports recognizing a provision?"
+   },
+   "o": [
+    {
+     "ar": "نية الإدارة فقط",
+     "en": "Management intention alone"
+    },
+    {
+     "ar": "التزام حالي ناتج عن حدث سابق مع احتمال تدفق خارجي وقابلية تقدير معقولة",
+     "en": "A present obligation from a past event with probable outflow and a reliable estimate"
+    },
+    {
+     "ar": "توقع خسارة محتملة بلا التزام",
+     "en": "A possible loss expectation without an obligation"
+    },
+    {
+     "ar": "قرار مجلس الإدارة",
+     "en": "A board resolution"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المخصص يجمع ثلاثة شروط معًا: التزام حالي، احتمال تدفق، وتقدير معقول. غياب أحدها يجعله التزامًا محتملًا يُفصح عنه فقط.",
+    "en": "A provision requires all three: a present obligation, probable outflow and a reliable estimate. Missing one makes it a contingent liability for disclosure only."
+   },
+   "x": [
+    {
+     "ar": "النية لا تخلق التزامًا.",
+     "en": "Intention creates no obligation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "قرار المجلس قد يخلق التزامًا إن أوجد توقعًا ملزمًا.",
+     "en": "A resolution may create one only if it creates a valid expectation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-05",
+   "d": {
+    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
+    "en": "Liabilities, provisions and subsequent events"
+   },
+   "q": {
+    "ar": "كيف يُقاس المخصص عند الاعتراف؟",
+    "en": "How is a provision measured at recognition?"
+   },
+   "o": [
+    {
+     "ar": "بالحد الأعلى للتقدير",
+     "en": "At the high end of the estimate"
+    },
+    {
+     "ar": "بأفضل تقدير للمبلغ المطلوب لتسوية الالتزام في تاريخ التقرير",
+     "en": "At the best estimate of the amount required to settle at the reporting date"
+    },
+    {
+     "ar": "بالصفر حتى الحكم",
+     "en": "At zero until judgment"
+    },
+    {
+     "ar": "بمتوسط التكاليف التاريخية",
+     "en": "At average historical cost"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المخصص يُقاس بأفضل تقدير للتسوية، ويُخصم إن كان أثر الزمن جوهريًا.",
+    "en": "A provision is measured at the best estimate of settlement, discounted when the time effect is material."
+   },
+   "x": [
+    {
+     "ar": "الحد الأعلى يبالغ.",
+     "en": "The high end overstates."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المتوسط التاريخي لا يعكس الالتزام.",
+     "en": "Historical average does not reflect the obligation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-05",
+   "d": {
+    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
+    "en": "Liabilities, provisions and subsequent events"
+   },
+   "q": {
+    "ar": "متى يُعترف بالتعويض من طرف ثالث عن مخصص؟",
+    "en": "When is a third-party reimbursement of a provision recognized?"
+   },
+   "o": [
+    {
+     "ar": "عند الاعتراف بالمخصص دائمًا",
+     "en": "Always with the provision"
+    },
+    {
+     "ar": "عندما يكون استلامه مؤكدًا فعليًا، ويُعرض منفصلًا",
+     "en": "When receipt is virtually certain, and presented separately"
+    },
+    {
+     "ar": "أبدًا",
+     "en": "Never"
+    },
+    {
+     "ar": "في حقوق الملكية",
+     "en": "In equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التعويض أصل منفصل لا يُقاصّ المخصص، ويُعترف به عند التأكد الفعلي فقط.",
+    "en": "A reimbursement is a separate asset not offset against the provision, recognized only when virtually certain."
+   },
+   "x": [
+    {
+     "ar": "الاعتراف المتزامن يتجاهل شرط التأكد.",
+     "en": "Simultaneous recognition ignores the certainty condition."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-05",
+   "d": {
+    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
+    "en": "Liabilities, provisions and subsequent events"
+   },
+   "q": {
+    "ar": "ما معالجة إعادة هيكلة أعلنتها الإدارة قبل تاريخ التقرير دون التزام فعلي؟",
+    "en": "How is a restructuring announced before the reporting date without an actual obligation treated?"
+   },
+   "o": [
+    {
+     "ar": "مخصص كامل",
+     "en": "A full provision"
+    },
+    {
+     "ar": "لا مخصص، مع الإفصاح عند الحاجة",
+     "en": "No provision, with disclosure as needed"
+    },
+    {
+     "ar": "خسارة تشغيلية",
+     "en": "An operating loss"
+    },
+    {
+     "ar": "تخفيض رأس المال",
+     "en": "Capital reduction"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإعلان وحده لا ينشئ التزامًا ملزمًا؛ يلزم وجود التزام فعلي لا يمكن التراجع عنه قبل تاريخ التقرير.",
+    "en": "Announcement alone creates no binding obligation; a non-retractable commitment must exist before the reporting date."
+   },
+   "x": [
+    {
+     "ar": "المخصص الكامل يسبق الالتزام.",
+     "en": "A full provision precedes the obligation."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تخفيض رأس المال غير ذي صلة.",
+     "en": "Capital reduction is unrelated."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-05",
+   "d": {
+    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
+    "en": "Liabilities, provisions and subsequent events"
+   },
+   "q": {
+    "ar": "ما الذي يميز الحدث اللاحق المعدل من غير المعدل؟",
+    "en": "What distinguishes an adjusting subsequent event from a non-adjusting one?"
+   },
+   "o": [
+    {
+     "ar": "حجم المبلغ",
+     "en": "The amount involved"
+    },
+    {
+     "ar": "هل يوفر دليلًا على ظروف كانت قائمة في تاريخ التقرير",
+     "en": "Whether it provides evidence of conditions existing at the reporting date"
+    },
+    {
+     "ar": "توقيت الإعلان",
+     "en": "Timing of announcement"
+    },
+    {
+     "ar": "رأي الإدارة",
+     "en": "Management view"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعدل يكشف ظرفًا قائمًا في تاريخ التقرير فيُعدل، وغير المعدل ينشأ بعده فيُفصح عنه فقط.",
+    "en": "An adjusting event reveals a condition existing at the reporting date and is adjusted; a non-adjusting one arises later and is disclosed only."
+   },
+   "x": [
+    {
+     "ar": "الحجم ليس المعيار.",
+     "en": "Size is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "رأي الإدارة ليس المعيار.",
+     "en": "Management view is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-05",
+   "d": {
+    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
+    "en": "Liabilities, provisions and subsequent events"
+   },
+   "q": {
+    "ar": "ما إجراء المدقق عند اكتشاف حدث لاحق جوهري غير معدل قبل إصدار التقرير؟",
+    "en": "What does the auditor do about a material non-adjusting subsequent event found before issuing the report?"
+   },
+   "o": [
+    {
+     "ar": "تجاهله",
+     "en": "Ignore it"
+    },
+    {
+     "ar": "التأكد من الإفصاح الكافي ومناقشة الأمر مع الإدارة",
+     "en": "Ensure adequate disclosure and discuss with management"
+    },
+    {
+     "ar": "تعديل الأرقام دائمًا",
+     "en": "Always adjust the figures"
+    },
+    {
+     "ar": "سحب التقرير مباشرة",
+     "en": "Withdraw the report immediately"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "غير المعدل لا يعدل الأرقام، فيُتحقق من الإفصاح ثم يُقيم أثره على التقرير.",
+    "en": "A non-adjusting event does not change the numbers, so disclosure is verified and its effect on the report assessed."
+   },
+   "x": [
+    {
+     "ar": "التجاهل يخالف مسؤولية المدقق.",
+     "en": "Ignoring breaches auditor duty."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "السحب المباشر يسبق التقييم.",
+     "en": "Immediate withdrawal precedes assessment."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-05",
+   "d": {
+    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
+    "en": "Liabilities, provisions and subsequent events"
+   },
+   "q": {
+    "ar": "ما الذي يرفع خطر المخصصات المفرطة؟",
+    "en": "What raises the risk of excessive provisions?"
+   },
+   "o": [
+    {
+     "ar": "كثرة الأحكام والتقديرات اليدوية",
+     "en": "Many manual judgments and estimates"
+    },
+    {
+     "ar": "المعاملات الآلية",
+     "en": "Automated transactions"
+    },
+    {
+     "ar": "تقادم المخزون",
+     "en": "Inventory ageing"
+    },
+    {
+     "ar": "زيادة النقد",
+     "en": "Cash increase"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "المخصصات تقديرات ذاتية، فيرتفع خطر التلاعب بها لتسوية الأرباح بين السنوات.",
+    "en": "Provisions are subjective estimates, so the risk of manipulating them to smooth results rises."
+   },
+   "x": [
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "تقادم المخزون موضوع آخر.",
+     "en": "Inventory ageing is another matter."
+    },
+    {
+     "ar": "زيادة النقد لا علاقة لها.",
+     "en": "Cash increase is unrelated."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-05",
+   "ex": true,
+   "d": {
+    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
+    "en": "Liabilities, provisions and subsequent events"
+   },
+   "q": {
+    "ar": "دعوى قضائية: ٤٠٪ احتمال خسارة ٣٠٠,٠٠٠، ٦٠٪ احتمال خسارة ١٠٠,٠٠٠، والمحامي يرجّح الخسارة. ما المخصص المطلوب؟",
+    "en": "Litigation: 40% chance of a 300,000 loss and 60% chance of a 100,000 loss; counsel considers a loss probable. What provision is required?"
+   },
+   "o": [
+    {
+     "ar": "١٨٠,٠٠٠",
+     "en": "180,000"
+    },
+    {
+     "ar": "٣٠٠,٠٠٠",
+     "en": "300,000"
+    },
+    {
+     "ar": "١٠٠,٠٠٠",
+     "en": "100,000"
+    },
+    {
+     "ar": "صفر",
+     "en": "Zero"
+    }
+   ],
+   "a": 2,
+   "w": {
+    "ar": "الالتزام المفرد يُقاس بأفضل تقدير للنتيجة، وهو الخسارة الأكثر احتمالًا ١٠٠,٠٠٠ بنسبة ٦٠٪. التوقع المرجح (١٨٠,٠٠٠) يُستخدم عند قياس محفظة حالات متشابهة لا التزام مفرد.",
+    "en": "A single obligation is measured at the best estimate of the outcome, which is the most likely 100,000 at 60%. The expected value of 180,000 applies to a portfolio of similar items, not a single obligation."
+   },
+   "x": [
+    {
+     "ar": "١٨٠,٠٠٠ توقع مرجح يخص المحفظة.",
+     "en": "180,000 is a portfolio expected value."
+    },
+    {
+     "ar": "٣٠٠,٠٠٠ يأخذ الحد الأعلى.",
+     "en": "300,000 takes the high end."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الصفر يخالف ترجيح الخسارة.",
+     "en": "Zero contradicts a probable loss."
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-05",
+   "ex": true,
+   "d": {
+    "ar": "الالتزامات والمخصصات والأحداث اللاحقة",
+    "en": "Liabilities, provisions and subsequent events"
+   },
+   "q": {
+    "ar": "أُصدرت القوائم في ٢٠ مارس. في ٥ مارس صدر حكم قضائي بقيمة ٢٠٠,٠٠٠ عن نزاع قائم في تاريخ التقرير. في ٢٥ مارس احترق مستودع بقيمة ٥٠٠,٠٠٠. ما المعالجة؟",
+    "en": "Statements are issued 20 March. On 5 March a judgment of 200,000 is issued on a dispute existing at the reporting date. On 25 March a warehouse worth 500,000 burns. How are they treated?"
+   },
+   "o": [
+    {
+     "ar": "الاثنان معدلان",
+     "en": "Both adjusting"
+    },
+    {
+     "ar": "الحكم معدل يُعترف به، والحريق غير معدل يُفصح عنه إن كان جوهريًا",
+     "en": "The judgment is adjusting and recognized; the fire is non-adjusting and disclosed if material"
+    },
+    {
+     "ar": "الاثنان غير معدلين",
+     "en": "Both non-adjusting"
+    },
+    {
+     "ar": "الحريق معدل والحكم غير معدل",
+     "en": "Fire adjusting, judgment non-adjusting"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحكم يثبت ظرفًا قائمًا في تاريخ التقرير فيُعدل، والحريق نشأ بعد التاريخ فلا يُعدل ويُفصح عنه لأنه جوهري.",
+    "en": "The judgment confirms a condition existing at the reporting date and is adjusted; the fire arose after it, so it is disclosed rather than adjusted."
+   },
+   "x": [
+    {
+     "ar": "تصنيف واحد للاثنين خطأ.",
+     "en": "One classification for both is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "العكس يخالف التصنيف.",
+     "en": "The reverse misclassifies."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}

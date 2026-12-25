@@ -1,0 +1,511 @@
+{
+ "topic": "f-04",
+ "questions": [
+  {
+   "p": 2,
+   "s": "f-04",
+   "d": {
+    "ar": "الأصول الثابتة والأصول غير الملموسة والاضمحلال",
+    "en": "Property, plant and equipment, intangibles and impairment"
+   },
+   "q": {
+    "ar": "ما الذي يحدد بداية الإهلاك؟",
+    "en": "What determines when depreciation begins?"
+   },
+   "o": [
+    {
+     "ar": "تاريخ الدفع",
+     "en": "Payment date"
+    },
+    {
+     "ar": "عندما يصبح الأصل جاهزًا للاستخدام المقصود",
+     "en": "When the asset is available for its intended use"
+    },
+    {
+     "ar": "تاريخ الفاتورة",
+     "en": "Invoice date"
+    },
+    {
+     "ar": "نهاية السنة",
+     "en": "Year end"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإهلاك يقيس استهلاك المنفعة، فيبدأ عند الجاهزية لا عند الدفع أو الفاتورة.",
+    "en": "Depreciation measures benefit consumption, so it starts at readiness rather than payment or invoicing."
+   },
+   "x": [
+    {
+     "ar": "الدفع ليس معيارًا.",
+     "en": "Payment is not the test."
+    },
+    {
+     "ar": "الفاتورة ليست معيارًا.",
+     "en": "Invoice is not the test."
+    },
+    {
+     "ar": "نهاية السنة ليست البداية.",
+     "en": "Year end is not the start."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-04",
+   "d": {
+    "ar": "الأصول الثابتة والأصول غير الملموسة والاضمحلال",
+    "en": "Property, plant and equipment, intangibles and impairment"
+   },
+   "q": {
+    "ar": "ما معالجة التكاليف المتكبدة بعد جاهزية الأصل؟",
+    "en": "How are costs incurred after an asset is ready for use treated?"
+   },
+   "o": [
+    {
+     "ar": "تُرسمل دائمًا",
+     "en": "Always capitalized"
+    },
+    {
+     "ar": "تُصرف عادة، إلا إذا زادت المنفعة المستقبلية أو مددت العمر",
+     "en": "Generally expensed unless they add future benefit or extend life"
+    },
+    {
+     "ar": "تُضاف إلى الشهرة",
+     "en": "Added to goodwill"
+    },
+    {
+     "ar": "تُسجل في حقوق الملكية",
+     "en": "Recorded in equity"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الرسملة بعد الجاهزية تحتاج منفعة إضافية مثبتة، وإلا فهي صيانة تُصرف في الفترة.",
+    "en": "Post-readiness capitalization requires demonstrated added benefit; otherwise it is maintenance expensed in the period."
+   },
+   "x": [
+    {
+     "ar": "الرسملة الدائمة تبالغ.",
+     "en": "Blanket capitalization overstates."
+    },
+    {
+     "ar": "الشهرة غير ذات صلة.",
+     "en": "Goodwill is unrelated."
+    },
+    {
+     "ar": "حقوق الملكية ليست المكان.",
+     "en": "Equity is not the place."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-04",
+   "d": {
+    "ar": "الأصول الثابتة والأصول غير الملموسة والاضمحلال",
+    "en": "Property, plant and equipment, intangibles and impairment"
+   },
+   "q": {
+    "ar": "ما معنى «القيمة المتبقية» في حساب الإهلاك؟",
+    "en": "What is residual value in depreciation?"
+   },
+   "o": [
+    {
+     "ar": "قيمة البيع الحالية",
+     "en": "Current selling price"
+    },
+    {
+     "ar": "المبلغ المتوقع الحصول عليه عند التخلص في نهاية العمر ناقص تكاليف التخلص",
+     "en": "The amount expected on disposal at end of life less disposal costs"
+    },
+    {
+     "ar": "القيمة الدفترية",
+     "en": "Book value"
+    },
+    {
+     "ar": "قيمة التأمين",
+     "en": "Insurance value"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيمة المتبقية تُستبعد من الأساس القابل للإهلاك لأنها تُسترد عند التخلص لا بالاستخدام.",
+    "en": "Residual value is excluded from the depreciable base as it is recovered on disposal rather than use."
+   },
+   "x": [
+    {
+     "ar": "قيمة البيع الحالية ليست المتبقية.",
+     "en": "Current price is not residual."
+    },
+    {
+     "ar": "القيمة الدفترية ليست المتبقية.",
+     "en": "Book value is not residual."
+    },
+    {
+     "ar": "قيمة التأمين ليست المتبقية.",
+     "en": "Insurance value is not residual."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-04",
+   "d": {
+    "ar": "الأصول الثابتة والأصول غير الملموسة والاضمحلال",
+    "en": "Property, plant and equipment, intangibles and impairment"
+   },
+   "q": {
+    "ar": "ما الذي يجب أن يفحصه المدقق في تكلفة أصل مبني داخليًا؟",
+    "en": "What should be tested in the cost of a self-constructed asset?"
+   },
+   "o": [
+    {
+     "ar": "عدد العمال فقط",
+     "en": "Only worker count"
+    },
+    {
+     "ar": "تخصيص التكاليف المباشرة والفائدة المؤهلة واستبعاد المصروفات غير المؤهلة",
+     "en": "Allocation of direct costs and qualifying interest while excluding ineligible costs"
+    },
+    {
+     "ar": "سعر السوق فقط",
+     "en": "Only market price"
+    },
+    {
+     "ar": "تاريخ البدء",
+     "en": "Start date"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "البناء الداخلي يعرض خطر رسملة ما لا يجوز، فيُفحص التخصيص والتكاليف المؤهلة والاستبعاد الصحيح.",
+    "en": "Self-construction carries capitalization risk, so allocation, eligible costs and proper exclusions are tested."
+   },
+   "x": [
+    {
+     "ar": "عدد العمال ليس كافيًا.",
+     "en": "Worker count is insufficient."
+    },
+    {
+     "ar": "سعر السوق ليس التكلفة.",
+     "en": "Market price is not cost."
+    },
+    {
+     "ar": "تاريخ البدء عنصر واحد.",
+     "en": "Start date is one element."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-04",
+   "d": {
+    "ar": "الأصول الثابتة والأصول غير الملموسة والاضمحلال",
+    "en": "Property, plant and equipment, intangibles and impairment"
+   },
+   "q": {
+    "ar": "ما الذي يحدد العمر الإنتاجي للأصل؟",
+    "en": "What determines an asset’s useful life?"
+   },
+   "o": [
+    {
+     "ar": "العمر الضريبي دائمًا",
+     "en": "Always the tax life"
+    },
+    {
+     "ar": "الفترة المتوقعة للاستفادة الاقتصادية مع مراعاة الاستخدام والتقادم والقيود",
+     "en": "The expected period of economic benefit considering usage, obsolescence and restrictions"
+    },
+    {
+     "ar": "سعر الشراء",
+     "en": "Purchase price"
+    },
+    {
+     "ar": "رأي المورد",
+     "en": "Supplier’s opinion"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "العمر الإنتاجي تقدير اقتصادي لا ضريبي، ويأخذ في الحسبان الاستهلاك والتقادم والحدود التعاقدية.",
+    "en": "Useful life is an economic estimate rather than a tax one, considering consumption, obsolescence and contractual limits."
+   },
+   "x": [
+    {
+     "ar": "العمر الضريبي يخص الضريبة.",
+     "en": "Tax life is for tax."
+    },
+    {
+     "ar": "السعر ليس معيارًا.",
+     "en": "Price is not the test."
+    },
+    {
+     "ar": "رأي المورد متحيز.",
+     "en": "Supplier view is biased."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-04",
+   "d": {
+    "ar": "الأصول الثابتة والأصول غير الملموسة والاضمحلال",
+    "en": "Property, plant and equipment, intangibles and impairment"
+   },
+   "q": {
+    "ar": "ما معالجة إعادة التقييم بالانخفاض في نموذج التكلفة؟",
+    "en": "How is a valuation decline treated under the cost model?"
+   },
+   "o": [
+    {
+     "ar": "تُعترف كخسارة اضمحلال عند استيفاء شرطها",
+     "en": "Recognized as impairment loss when the condition is met"
+    },
+    {
+     "ar": "تُعرض في حقوق الملكية دائمًا",
+     "en": "Always presented in equity"
+    },
+    {
+     "ar": "تُهمل",
+     "en": "Ignored"
+    },
+    {
+     "ar": "تُضاف إلى التكلفة",
+     "en": "Added to cost"
+    }
+   ],
+   "a": 0,
+   "w": {
+    "ar": "نموذج التكلفة لا يعيد التقييم صعودًا، والانخفاض يُعالج كاضمحلال بعد اختبار الاسترداد لا كتعديل قيمة دوري.",
+    "en": "The cost model does not revalue upward; declines are handled as impairment after a recoverability test rather than periodic revaluation."
+   },
+   "x": [
+    {
+     "ar": "حقوق الملكية تخص إعادة التقييم.",
+     "en": "Equity fits revaluation."
+    },
+    {
+     "ar": "الإهمال يخالف التحفظ.",
+     "en": "Ignoring breaches prudence."
+    },
+    {
+     "ar": "الإضافة إلى التكلفة تبالغ.",
+     "en": "Adding to cost overstates."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-04",
+   "d": {
+    "ar": "الأصول الثابتة والأصول غير الملموسة والاضمحلال",
+    "en": "Property, plant and equipment, intangibles and impairment"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الشهرة معرضة للاضمحلال؟",
+    "en": "What makes goodwill susceptible to impairment?"
+   },
+   "o": [
+    {
+     "ar": "ارتفاع الأرباح",
+     "en": "Rising profits"
+    },
+    {
+     "ar": "تراجع الأداء المتوقع للوحدة أو تغير في السوق أو فقدان عميل رئيسي",
+     "en": "Declining expected unit performance, market change or loss of a key customer"
+    },
+    {
+     "ar": "تغيير المدقق",
+     "en": "Change of auditor"
+    },
+    {
+     "ar": "زيادة رأس المال",
+     "en": "Capital increase"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الشهرة قيمة مستقبلية متوقعة، فأي تراجع في التوقعات أو ظروف الوحدة يهدد استردادها ويستدعي اختبارًا.",
+    "en": "Goodwill is expected future value, so any decline in expectations or unit conditions threatens recovery and prompts testing."
+   },
+   "x": [
+    {
+     "ar": "ارتفاع الأرباح يدعم القيمة.",
+     "en": "Rising profits support value."
+    },
+    {
+     "ar": "تغيير المدقق ليس مؤشرًا.",
+     "en": "Auditor change is not an indicator."
+    },
+    {
+     "ar": "زيادة رأس المال ليست مؤشرًا.",
+     "en": "Capital increase is not an indicator."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-04",
+   "ex": true,
+   "d": {
+    "ar": "الأصول الثابتة والأصول غير الملموسة والاضمحلال",
+    "en": "Property, plant and equipment, intangibles and impairment"
+   },
+   "q": {
+    "ar": "أصل تكلفته ٥٠٠,٠٠٠، قيمة متبقية ٥٠,٠٠٠، عمر ٥ سنوات. بعد ٣ سنوات بالقسط الثابت، تغير التقدير إلى عمر إجمالي ٦ سنوات. ما مصروف إهلاك السنة الرابعة؟",
+    "en": "An asset costs 500,000 with 50,000 residual value and a 5-year life. After three years of straight-line depreciation, the estimate changes to a total life of six years. What is year-four depreciation?"
+   },
+   "o": [
+    {
+     "ar": "٩٠,٠٠٠",
+     "en": "90,000"
+    },
+    {
+     "ar": "٦٠,٠٠٠",
+     "en": "60,000"
+    },
+    {
+     "ar": "٧٥,٠٠٠",
+     "en": "75,000"
+    },
+    {
+     "ar": "٤٥,٠٠٠",
+     "en": "45,000"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإهلاك الأصلي = (٥٠٠,٠٠٠ − ٥٠,٠٠٠) ÷ ٥ = ٩٠,٠٠٠ سنويًا. بعد ٣ سنوات تصبح القيمة الدفترية ٥٠٠,٠٠٠ − ٢٧٠,٠٠٠ = ٢٣٠,٠٠٠، ويتبقى ٣ سنوات من العمر الجديد. الإهلاك الجديد = (٢٣٠,٠٠٠ − ٥٠,٠٠٠) ÷ ٣ = ٦٠,٠٠٠، ويُطبق مستقبليًا لأن العمر تقدير.",
+    "en": "Original depreciation = (500,000 − 50,000) ÷ 5 = 90,000 a year. After three years carrying amount is 230,000 with three years left under the new life, so the charge is (230,000 − 50,000) ÷ 3 = 60,000, applied prospectively as life is an estimate."
+   },
+   "x": [
+    {
+     "ar": "٩٠,٠٠٠ يتجاهل التغير.",
+     "en": "90,000 ignores the change."
+    },
+    {
+     "ar": "٧٥,٠٠٠ لا يطرح القيمة المتبقية.",
+     "en": "75,000 omits residual value."
+    },
+    {
+     "ar": "٤٥,٠٠٠ يقسم خطأً.",
+     "en": "45,000 divides incorrectly."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-04",
+   "ex": true,
+   "d": {
+    "ar": "الأصول الثابتة والأصول غير الملموسة والاضمحلال",
+    "en": "Property, plant and equipment, intangibles and impairment"
+   },
+   "q": {
+    "ar": "قيمة دفترية لأصل ٤٠٠,٠٠٠، تدفقات نقدية غير مخصومة متوقعة ٤٢٠,٠٠٠، قيمة عادلة ٣٦٠,٠٠٠، تكاليف بيع ١٠,٠٠٠. ما خسارة الاضمحلال؟",
+    "en": "An asset’s carrying amount is 400,000, expected undiscounted cash flows are 420,000, fair value is 360,000 and costs to sell are 10,000. What is the impairment loss?"
+   },
+   "o": [
+    {
+     "ar": "٤٠,٠٠٠",
+     "en": "40,000"
+    },
+    {
+     "ar": "٥٠,٠٠٠",
+     "en": "50,000"
+    },
+    {
+     "ar": "صفر",
+     "en": "Zero"
+    },
+    {
+     "ar": "٢٠,٠٠٠",
+     "en": "20,000"
+    }
+   ],
+   "a": 2,
+   "w": {
+    "ar": "التدفقات غير المخصومة ٤٢٠,٠٠٠ تتجاوز القيمة الدفترية ٤٠٠,٠٠٠، فاختبار الاسترداد يُظهر عدم وجود اضمحلال، فلا تُعترف خسارة رغم انخفاض القيمة العادلة.",
+    "en": "Undiscounted flows of 420,000 exceed the 400,000 carrying amount, so the recoverability test shows no impairment and no loss is recognized despite the lower fair value."
+   },
+   "x": [
+    {
+     "ar": "٤٠,٠٠٠ يقارن بالقيمة العادلة مباشرة.",
+     "en": "40,000 compares directly with fair value."
+    },
+    {
+     "ar": "٥٠,٠٠٠ يخصم تكاليف البيع قبل الاختبار.",
+     "en": "50,000 deducts selling costs first."
+    },
+    {
+     "ar": "٢٠,٠٠٠ لا يتسق مع الحساب.",
+     "en": "20,000 does not follow."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  }
+ ]
+}
