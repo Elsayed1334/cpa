@@ -1,361 +1,1237 @@
 {
  "topic": "f-06",
  "questions": [
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما الفرق بين الأسهم العادية والأسهم الممتازة؟",
-         "en": "What distinguishes common from preferred shares?"},
-   "o": [{"ar": "لا فرق", "en": "There is no difference"},
-         {"ar": "العادية تحمل حق التصويت وربحًا متغيرًا، والممتازة لها أولوية في التوزيعات وأحيانًا حق تحويل أو استدعاء", "en": "Common carries voting and variable return; preferred has priority in distributions and sometimes conversion or call features"},
-         {"ar": "الممتازة تُصدر بلا حقوق", "en": "Preferred has no rights"},
-         {"ar": "العادية مضمونة الربح", "en": "Common has guaranteed return"}],
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما الفرق بين الأسهم العادية والأسهم الممتازة؟",
+    "en": "What distinguishes common from preferred shares?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "العادية تحمل حق التصويت وربحًا متغيرًا، والممتازة لها أولوية في التوزيعات وأحيانًا حق تحويل أو استدعاء",
+     "en": "Common carries voting and variable return; preferred has priority in distributions and sometimes conversion or call features"
+    },
+    {
+     "ar": "الممتازة تُصدر بلا حقوق",
+     "en": "Preferred has no rights"
+    },
+    {
+     "ar": "العادية مضمونة الربح",
+     "en": "Common has guaranteed return"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الأولوية والتصويت هما الفارق الجوهري، والأسهم الممتازة تقع بين الدين وحقوق الملكية بحسب شروطها.",
-         "en": "Priority and voting are the core difference; preferred sits between debt and equity depending on its terms."},
-   "x": [{"ar": "الفرق قائم.", "en": "There is a difference."},
-         {"ar": "الممتازة لها حقوق.", "en": "Preferred has rights."},
-         {"ar": "العادية غير مضمونة.", "en": "Common is not guaranteed."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما أثر إصدار أسهم بقيمة أعلى من القيمة الاسمية؟",
-         "en": "What is the effect of issuing shares above par value?"},
-   "o": [{"ar": "يُسجل الفرق إيرادًا", "en": "The excess is revenue"},
-         {"ar": "يُسجل الفرق في رأس المال المدفوع الزائد عن القيمة الاسمية", "en": "The excess is recorded in paid-in capital in excess of par"},
-         {"ar": "يُسجل الفرق التزامًا", "en": "The excess is a liability"},
-         {"ar": "يُهمل الفرق", "en": "The excess is ignored"}],
+   "w": {
+    "ar": "الأولوية والتصويت هما الفارق الجوهري، والأسهم الممتازة تقع بين الدين وحقوق الملكية بحسب شروطها.",
+    "en": "Priority and voting are the core difference; preferred sits between debt and equity depending on its terms."
+   },
+   "x": [
+    {
+     "ar": "الفرق قائم.",
+     "en": "There is a difference."
+    },
+    {
+     "ar": "الممتازة لها حقوق.",
+     "en": "Preferred has rights."
+    },
+    {
+     "ar": "العادية غير مضمونة.",
+     "en": "Common is not guaranteed."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما أثر إصدار أسهم بقيمة أعلى من القيمة الاسمية؟",
+    "en": "What is the effect of issuing shares above par value?"
+   },
+   "o": [
+    {
+     "ar": "يُسجل الفرق إيرادًا",
+     "en": "The excess is revenue"
+    },
+    {
+     "ar": "يُسجل الفرق في رأس المال المدفوع الزائد عن القيمة الاسمية",
+     "en": "The excess is recorded in paid-in capital in excess of par"
+    },
+    {
+     "ar": "يُسجل الفرق التزامًا",
+     "en": "The excess is a liability"
+    },
+    {
+     "ar": "يُهمل الفرق",
+     "en": "The excess is ignored"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "إصدار الأسهم ليس بيع سلع، فلا إيراد. القيمة الاسمية تذهب لرأس المال، والزيادة لحساب علاوة الإصدار.",
-         "en": "Issuing shares is not selling goods, so there is no revenue; par goes to share capital and the excess to additional paid-in capital."},
-   "x": [{"ar": "ليس إيرادًا.", "en": "It is not revenue."},
-         {"ar": "ليس التزامًا.", "en": "It is not a liability."},
-         {"ar": "الإهمال يخالف الاكتمال.", "en": "Ignoring breaks completeness."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "كيف تؤثر إعادة شراء الأسهم (treasury stock) على حقوق الملكية؟",
-         "en": "How does treasury stock affect equity?"},
-   "o": [{"ar": "تزيدها", "en": "It increases it"},
-         {"ar": "تخفضها بمقدار التكلفة، وتُعرض حسابًا مقابلًا لا أصلًا", "en": "It reduces it by the cost, presented as a contra account rather than an asset"},
-         {"ar": "لا أثر", "en": "No effect"},
-         {"ar": "تسجل إيرادًا", "en": "Recorded as revenue"}],
+   "w": {
+    "ar": "إصدار الأسهم ليس بيع سلع، فلا إيراد. القيمة الاسمية تذهب لرأس المال، والزيادة لحساب علاوة الإصدار.",
+    "en": "Issuing shares is not selling goods, so there is no revenue; par goes to share capital and the excess to additional paid-in capital."
+   },
+   "x": [
+    {
+     "ar": "ليس إيرادًا.",
+     "en": "It is not revenue."
+    },
+    {
+     "ar": "ليس التزامًا.",
+     "en": "It is not a liability."
+    },
+    {
+     "ar": "الإهمال يخالف الاكتمال.",
+     "en": "Ignoring breaks completeness."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "كيف تؤثر إعادة شراء الأسهم (treasury stock) على حقوق الملكية؟",
+    "en": "How does treasury stock affect equity?"
+   },
+   "o": [
+    {
+     "ar": "تزيدها",
+     "en": "It increases it"
+    },
+    {
+     "ar": "تخفضها بمقدار التكلفة، وتُعرض حسابًا مقابلًا لا أصلًا",
+     "en": "It reduces it by the cost, presented as a contra account rather than an asset"
+    },
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "تسجل إيرادًا",
+     "en": "Recorded as revenue"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الأسهم المعاد شراؤها ليست أصلًا لأن المنشأة لا تملك حقًا اقتصاديًا في نفسها، فتُعرض خصمًا في حقوق الملكية.",
-         "en": "Repurchased shares are not an asset since the entity has no economic right in itself, so they are shown as an equity deduction."},
-   "x": [{"ar": "التكلفة تُخفض الحقوق.", "en": "Cost reduces equity."},
-         {"ar": "الأثر قائم.", "en": "There is an effect."},
-         {"ar": "ليس إيرادًا.", "en": "It is not revenue."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "صافي الدخل 500,000، أسهم عادية 100,000، وأسهم ممتازة 20,000 بتوزيعات 2 للسهم. ما ربحية السهم الأساسية؟",
-         "en": "Net income 500,000, 100,000 common shares, 20,000 preferred shares with 2 per share dividends. What is basic EPS?"},
-   "o": [{"ar": "5.00", "en": "5.00"},
-         {"ar": "4.60", "en": "4.60"},
-         {"ar": "4.80", "en": "4.80"},
-         {"ar": "3.00", "en": "3.00"}],
+   "w": {
+    "ar": "الأسهم المعاد شراؤها ليست أصلًا لأن المنشأة لا تملك حقًا اقتصاديًا في نفسها، فتُعرض خصمًا في حقوق الملكية.",
+    "en": "Repurchased shares are not an asset since the entity has no economic right in itself, so they are shown as an equity deduction."
+   },
+   "x": [
+    {
+     "ar": "التكلفة تُخفض الحقوق.",
+     "en": "Cost reduces equity."
+    },
+    {
+     "ar": "الأثر قائم.",
+     "en": "There is an effect."
+    },
+    {
+     "ar": "ليس إيرادًا.",
+     "en": "It is not revenue."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "صافي الدخل 500,000، أسهم عادية 100,000، وأسهم ممتازة 20,000 بتوزيعات 2 للسهم. ما ربحية السهم الأساسية؟",
+    "en": "Net income 500,000, 100,000 common shares, 20,000 preferred shares with 2 per share dividends. What is basic EPS?"
+   },
+   "o": [
+    {
+     "ar": "5.00",
+     "en": "5.00"
+    },
+    {
+     "ar": "4.60",
+     "en": "4.60"
+    },
+    {
+     "ar": "4.80",
+     "en": "4.80"
+    },
+    {
+     "ar": "3.00",
+     "en": "3.00"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "توزيعات الأسهم الممتازة = 20,000 × 2 = 40,000. الدخل المتاح للعادية = 500,000 − 40,000 = 460,000. ربحية السهم = 460,000 ÷ 100,000 = 4.60.",
-         "en": "Preferred dividends = 20,000 × 2 = 40,000. Income to common = 500,000 − 40,000 = 460,000. EPS = 460,000 ÷ 100,000 = 4.60."},
-   "x": [{"ar": "5.00 يهمل توزيعات الممتازة.", "en": "5.00 ignores preferred dividends."},
-         {"ar": "4.80 لا يتسق مع الحساب.", "en": "4.80 does not follow."},
-         {"ar": "3.00 يخصم خطأً أكبر.", "en": "3.00 deducts too much."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "متى تُستخدم ربحية السهم المخففة (diluted EPS)؟",
-         "en": "When is diluted EPS used?"},
-   "o": [{"ar": "عندما لا توجد أدوات قابلة للتحويل", "en": "When no convertible instruments exist"},
-         {"ar": "عندما توجد أدوات قد تزيد عدد الأسهم مثل الخيارات أو السندات القابلة للتحويل", "en": "When instruments such as options or convertible bonds could increase the share count"},
-         {"ar": "عندما تكون الشركة خاسرة دائمًا", "en": "When the company always loses money"},
-         {"ar": "لا تُستخدم أبدًا", "en": "Never"}],
+   "w": {
+    "ar": "توزيعات الأسهم الممتازة = 20,000 × 2 = 40,000. الدخل المتاح للعادية = 500,000 − 40,000 = 460,000. ربحية السهم = 460,000 ÷ 100,000 = 4.60.",
+    "en": "Preferred dividends = 20,000 × 2 = 40,000. Income to common = 500,000 − 40,000 = 460,000. EPS = 460,000 ÷ 100,000 = 4.60."
+   },
+   "x": [
+    {
+     "ar": "5.00 يهمل توزيعات الممتازة.",
+     "en": "5.00 ignores preferred dividends."
+    },
+    {
+     "ar": "4.80 لا يتسق مع الحساب.",
+     "en": "4.80 does not follow."
+    },
+    {
+     "ar": "3.00 يخصم خطأً أكبر.",
+     "en": "3.00 deducts too much."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "متى تُستخدم ربحية السهم المخففة (diluted EPS)؟",
+    "en": "When is diluted EPS used?"
+   },
+   "o": [
+    {
+     "ar": "عندما لا توجد أدوات قابلة للتحويل",
+     "en": "When no convertible instruments exist"
+    },
+    {
+     "ar": "عندما توجد أدوات قد تزيد عدد الأسهم مثل الخيارات أو السندات القابلة للتحويل",
+     "en": "When instruments such as options or convertible bonds could increase the share count"
+    },
+    {
+     "ar": "عندما تكون الشركة خاسرة دائمًا",
+     "en": "When the company always loses money"
+    },
+    {
+     "ar": "لا تُستخدم أبدًا",
+     "en": "Never"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التخفيف يقيس أثر الأدوات التي قد تصبح أسهمًا، فيعرض أسوأ حالة لعدد الأسهم ويحمي المستخدم من المبالغة في ربحية السهم.",
-         "en": "Dilution measures instruments that may become shares, showing a worst case share count and preventing overstated EPS."},
-   "x": [{"ar": "غياب الأدوات يعني عدم التخفيف.", "en": "No instruments means no dilution."},
-         {"ar": "الخسارة ليست معيارًا.", "en": "Losses are not the criterion."},
-         {"ar": "تُستخدم عند الحاجة.", "en": "It is used when relevant."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما أثر تقسيم السهم (stock split) على ربحية السهم؟",
-         "en": "What is the effect of a stock split on EPS?"},
-   "o": [{"ar": "لا أثر", "en": "No effect"},
-         {"ar": "تنخفض ربحية السهم تناسبًا مع زيادة عدد الأسهم، وتُعدّل الفترات السابقة للمقارنة", "en": "EPS falls in proportion to the higher share count, with prior periods restated for comparability"},
-         {"ar": "ترتفع ربحية السهم", "en": "EPS rises"},
-         {"ar": "تُلغى ربحية السهم", "en": "EPS is cancelled"}],
+   "w": {
+    "ar": "التخفيف يقيس أثر الأدوات التي قد تصبح أسهمًا، فيعرض أسوأ حالة لعدد الأسهم ويحمي المستخدم من المبالغة في ربحية السهم.",
+    "en": "Dilution measures instruments that may become shares, showing a worst case share count and preventing overstated EPS."
+   },
+   "x": [
+    {
+     "ar": "غياب الأدوات يعني عدم التخفيف.",
+     "en": "No instruments means no dilution."
+    },
+    {
+     "ar": "الخسارة ليست معيارًا.",
+     "en": "Losses are not the criterion."
+    },
+    {
+     "ar": "تُستخدم عند الحاجة.",
+     "en": "It is used when relevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما أثر تقسيم السهم (stock split) على ربحية السهم؟",
+    "en": "What is the effect of a stock split on EPS?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "تنخفض ربحية السهم تناسبًا مع زيادة عدد الأسهم، وتُعدّل الفترات السابقة للمقارنة",
+     "en": "EPS falls in proportion to the higher share count, with prior periods restated for comparability"
+    },
+    {
+     "ar": "ترتفع ربحية السهم",
+     "en": "EPS rises"
+    },
+    {
+     "ar": "تُلغى ربحية السهم",
+     "en": "EPS is cancelled"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التقسيم لا يغيّر قيمة المنشأة لكنه يضاعف الأسهم، فتنخفض ربحية السهم، وتُعدّل الفترات السابقة لأن التقسيم لا يعكس تغيرًا اقتصاديًا.",
-         "en": "A split does not change entity value but multiplies shares, lowering EPS; prior periods are restated because a split is not an economic change."},
-   "x": [{"ar": "الأثر حسابي واضح.", "en": "The arithmetic effect is clear."},
-         {"ar": "لا ترتفع بل تنخفض.", "en": "It falls, not rises."},
-         {"ar": "لا تُلغى.", "en": "It is not cancelled."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما أصل الضريبة المؤجلة؟",
-         "en": "What is a deferred tax asset?"},
-   "o": [{"ar": "ضريبة دُفعت زائدة عن المستحق", "en": "Tax paid above what was due"},
-         {"ar": "مبلغ ضريبة قابل للاسترداد في المستقبل نتيجة فروق مؤقتة أو خسائر مرحّلة", "en": "Tax recoverable in future periods from temporary differences or carryforwards"},
-         {"ar": "التزام تجاه المصلحة", "en": "A liability to the tax authority"},
-         {"ar": "إيراد مؤجل", "en": "Deferred revenue"}],
+   "w": {
+    "ar": "التقسيم لا يغيّر قيمة المنشأة لكنه يضاعف الأسهم، فتنخفض ربحية السهم، وتُعدّل الفترات السابقة لأن التقسيم لا يعكس تغيرًا اقتصاديًا.",
+    "en": "A split does not change entity value but multiplies shares, lowering EPS; prior periods are restated because a split is not an economic change."
+   },
+   "x": [
+    {
+     "ar": "الأثر حسابي واضح.",
+     "en": "The arithmetic effect is clear."
+    },
+    {
+     "ar": "لا ترتفع بل تنخفض.",
+     "en": "It falls, not rises."
+    },
+    {
+     "ar": "لا تُلغى.",
+     "en": "It is not cancelled."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما أصل الضريبة المؤجلة؟",
+    "en": "What is a deferred tax asset?"
+   },
+   "o": [
+    {
+     "ar": "ضريبة دُفعت زائدة عن المستحق",
+     "en": "Tax paid above what was due"
+    },
+    {
+     "ar": "مبلغ ضريبة قابل للاسترداد في المستقبل نتيجة فروق مؤقتة أو خسائر مرحّلة",
+     "en": "Tax recoverable in future periods from temporary differences or carryforwards"
+    },
+    {
+     "ar": "التزام تجاه المصلحة",
+     "en": "A liability to the tax authority"
+    },
+    {
+     "ar": "إيراد مؤجل",
+     "en": "Deferred revenue"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الأصل المؤجل ينشأ حين تكون الضريبة الدفترية أعلى من المستحقة الآن، فالفارق يعود في المستقبل إن كان استرداده محتملًا.",
-         "en": "A deferred asset arises where book tax exceeds current tax due, reversing later if recovery is probable."},
-   "x": [{"ar": "الدفع الزائد شيء آخر.", "en": "An overpayment is different."},
-         {"ar": "الالتزام عكس الأصل.", "en": "A liability is the opposite."},
-         {"ar": "الإيراد المؤجل ليس ضريبة.", "en": "Deferred revenue is not tax."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما سبب تكوين مخصص تقييم لأصل الضريبة المؤجلة؟",
-         "en": "Why is a valuation allowance recorded against a deferred tax asset?"},
-   "o": [{"ar": "لزيادة الأصول", "en": "To increase assets"},
-         {"ar": "لأن استرداد جزء من الأصل ليس مرجحًا بما يكفي", "en": "Because recovery of part of the asset is not more likely than not"},
-         {"ar": "لأن القانون يفرضه دائمًا", "en": "Because law always requires it"},
-         {"ar": "لتخفيض الإيراد", "en": "To reduce revenue"}],
+   "w": {
+    "ar": "الأصل المؤجل ينشأ حين تكون الضريبة الدفترية أعلى من المستحقة الآن، فالفارق يعود في المستقبل إن كان استرداده محتملًا.",
+    "en": "A deferred asset arises where book tax exceeds current tax due, reversing later if recovery is probable."
+   },
+   "x": [
+    {
+     "ar": "الدفع الزائد شيء آخر.",
+     "en": "An overpayment is different."
+    },
+    {
+     "ar": "الالتزام عكس الأصل.",
+     "en": "A liability is the opposite."
+    },
+    {
+     "ar": "الإيراد المؤجل ليس ضريبة.",
+     "en": "Deferred revenue is not tax."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما سبب تكوين مخصص تقييم لأصل الضريبة المؤجلة؟",
+    "en": "Why is a valuation allowance recorded against a deferred tax asset?"
+   },
+   "o": [
+    {
+     "ar": "لزيادة الأصول",
+     "en": "To increase assets"
+    },
+    {
+     "ar": "لأن استرداد جزء من الأصل ليس مرجحًا بما يكفي",
+     "en": "Because recovery of part of the asset is not more likely than not"
+    },
+    {
+     "ar": "لأن القانون يفرضه دائمًا",
+     "en": "Because law always requires it"
+    },
+    {
+     "ar": "لتخفيض الإيراد",
+     "en": "To reduce revenue"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الأصل المؤجل لا قيمة له إن لم يكن هناك ربح مستقبلي يستوعب الفروق، فيُخفض بمخصص تقييم عند ضعف احتمال الاسترداد.",
-         "en": "A deferred asset is worthless without future profit to absorb differences, so a valuation allowance reduces it where recovery is uncertain."},
-   "x": [{"ar": "المخصص يخفض لا يزيد.", "en": "The allowance reduces, not increases."},
-         {"ar": "ليس إلزامًا دائمًا.", "en": "It is not always required."},
-         {"ar": "الإيراد غير ذي صلة.", "en": "Revenue is irrelevant."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "أي مما يلي يُعد فرقًا مؤقتًا (temporary difference)؟",
-         "en": "Which is a temporary difference?"},
-   "o": [{"ar": "غرامة ضريبية غير قابلة للخصم", "en": "A non-deductible tax penalty"},
-         {"ar": "إهلاك ضريبي أسرع من الإهلاك الدفتري", "en": "Tax depreciation faster than book depreciation"},
-         {"ar": "فوائد سندات بلدية معفاة", "en": "Tax-exempt municipal bond interest"},
-         {"ar": "توزيعات أرباح مدفوعة", "en": "Dividends paid"}],
+   "w": {
+    "ar": "الأصل المؤجل لا قيمة له إن لم يكن هناك ربح مستقبلي يستوعب الفروق، فيُخفض بمخصص تقييم عند ضعف احتمال الاسترداد.",
+    "en": "A deferred asset is worthless without future profit to absorb differences, so a valuation allowance reduces it where recovery is uncertain."
+   },
+   "x": [
+    {
+     "ar": "المخصص يخفض لا يزيد.",
+     "en": "The allowance reduces, not increases."
+    },
+    {
+     "ar": "ليس إلزامًا دائمًا.",
+     "en": "It is not always required."
+    },
+    {
+     "ar": "الإيراد غير ذي صلة.",
+     "en": "Revenue is irrelevant."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "أي مما يلي يُعد فرقًا مؤقتًا (temporary difference)؟",
+    "en": "Which is a temporary difference?"
+   },
+   "o": [
+    {
+     "ar": "غرامة ضريبية غير قابلة للخصم",
+     "en": "A non-deductible tax penalty"
+    },
+    {
+     "ar": "إهلاك ضريبي أسرع من الإهلاك الدفتري",
+     "en": "Tax depreciation faster than book depreciation"
+    },
+    {
+     "ar": "فوائد سندات بلدية معفاة",
+     "en": "Tax-exempt municipal bond interest"
+    },
+    {
+     "ar": "توزيعات أرباح مدفوعة",
+     "en": "Dividends paid"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الفرق المؤقت ينشأ من توقيت مختلف بين المحاسبة والضريبة وينعكس لاحقًا، بخلاف الفروق الدائمة التي لا تنعكس.",
-         "en": "A temporary difference arises from differing timing and reverses later, unlike permanent differences which never reverse."},
-   "x": [{"ar": "الغرامة فرق دائم.", "en": "A penalty is permanent."},
-         {"ar": "الفوائد المعفاة فرق دائم.", "en": "Exempt interest is permanent."},
-         {"ar": "التوزيعات ليست فرقًا ضريبيًا للشركة.", "en": "Dividends are not a corporate tax difference."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "كيف يُعالج التغير في معدل الضريبة على أرصدة الضريبة المؤجلة؟",
-         "en": "How is a change in tax rate applied to deferred tax balances?"},
-   "o": [{"ar": "لا يُعالج", "en": "Not adjusted"},
-         {"ar": "تُعدّل الأرصدة بالمعدل الجديد المتوقع عند الانعكاس مع أثر في الدخل أو الدخل الشامل بحسب مصدرها", "en": "Balances are remeasured at the expected rate on reversal, with the effect in income or OCI according to origin"},
-         {"ar": "تُلغى الأرصدة", "en": "Balances are cancelled"},
-         {"ar": "تُحوّل إلى حقوق الملكية دائمًا", "en": "Always moved to equity"}],
+   "w": {
+    "ar": "الفرق المؤقت ينشأ من توقيت مختلف بين المحاسبة والضريبة وينعكس لاحقًا، بخلاف الفروق الدائمة التي لا تنعكس.",
+    "en": "A temporary difference arises from differing timing and reverses later, unlike permanent differences which never reverse."
+   },
+   "x": [
+    {
+     "ar": "الغرامة فرق دائم.",
+     "en": "A penalty is permanent."
+    },
+    {
+     "ar": "الفوائد المعفاة فرق دائم.",
+     "en": "Exempt interest is permanent."
+    },
+    {
+     "ar": "التوزيعات ليست فرقًا ضريبيًا للشركة.",
+     "en": "Dividends are not a corporate tax difference."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "كيف يُعالج التغير في معدل الضريبة على أرصدة الضريبة المؤجلة؟",
+    "en": "How is a change in tax rate applied to deferred tax balances?"
+   },
+   "o": [
+    {
+     "ar": "لا يُعالج",
+     "en": "Not adjusted"
+    },
+    {
+     "ar": "تُعدّل الأرصدة بالمعدل الجديد المتوقع عند الانعكاس مع أثر في الدخل أو الدخل الشامل بحسب مصدرها",
+     "en": "Balances are remeasured at the expected rate on reversal, with the effect in income or OCI according to origin"
+    },
+    {
+     "ar": "تُلغى الأرصدة",
+     "en": "Balances are cancelled"
+    },
+    {
+     "ar": "تُحوّل إلى حقوق الملكية دائمًا",
+     "en": "Always moved to equity"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الضريبة المؤجلة تُقاس بالمعدل المتوقع عند الانعكاس، فتغير المعدل يستدعي إعادة قياس، ويتبع الأثر مكان الاعتراف الأصلي.",
-         "en": "Deferred tax is measured at the rate expected on reversal, so a rate change requires remeasurement, following the original recognition location."},
-   "x": [{"ar": "التعديل مطلوب.", "en": "Adjustment is required."},
-         {"ar": "الإلغاء يخالف القياس.", "en": "Cancellation misstates."},
-         {"ar": "حقوق الملكية ليست دائمًا.", "en": "Equity is not always the place."},
-         {"ar": "", "en": ""}],
-   "lv": 3, "df": "hard", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما معالجة توزيعات الأسهم (stock dividend) للمستثمر؟",
-         "en": "How are stock dividends treated by the investor?"},
-   "o": [{"ar": "إيرادًا بقيمة السوق", "en": "Revenue at market value"},
-         {"ar": "لا إيراد، بل تعديل عدد الأسهم وتكلفتها للسهم", "en": "No income; the share count and cost per share are adjusted"},
-         {"ar": "خسارة", "en": "A loss"},
-         {"ar": "لا أثر على عدد الأسهم", "en": "No change in share count"}],
+   "w": {
+    "ar": "الضريبة المؤجلة تُقاس بالمعدل المتوقع عند الانعكاس، فتغير المعدل يستدعي إعادة قياس، ويتبع الأثر مكان الاعتراف الأصلي.",
+    "en": "Deferred tax is measured at the rate expected on reversal, so a rate change requires remeasurement, following the original recognition location."
+   },
+   "x": [
+    {
+     "ar": "التعديل مطلوب.",
+     "en": "Adjustment is required."
+    },
+    {
+     "ar": "الإلغاء يخالف القياس.",
+     "en": "Cancellation misstates."
+    },
+    {
+     "ar": "حقوق الملكية ليست دائمًا.",
+     "en": "Equity is not always the place."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 3,
+   "df": "hard",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما معالجة توزيعات الأسهم (stock dividend) للمستثمر؟",
+    "en": "How are stock dividends treated by the investor?"
+   },
+   "o": [
+    {
+     "ar": "إيرادًا بقيمة السوق",
+     "en": "Revenue at market value"
+    },
+    {
+     "ar": "لا إيراد، بل تعديل عدد الأسهم وتكلفتها للسهم",
+     "en": "No income; the share count and cost per share are adjusted"
+    },
+    {
+     "ar": "خسارة",
+     "en": "A loss"
+    },
+    {
+     "ar": "لا أثر على عدد الأسهم",
+     "en": "No change in share count"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "توزيع الأسهم لا يزيد ثروة المستثمر، فتُعدل الكلفة للسهم وعدد الأسهم فقط دون اعتراف بإيراد.",
-         "en": "A stock dividend does not increase the investor’s wealth, so only the share count and per-share cost are adjusted."},
-   "x": [{"ar": "ليس إيرادًا.", "en": "It is not income."},
-         {"ar": "ليست خسارة.", "en": "It is not a loss."},
-         {"ar": "العدد يتغير.", "en": "The count changes."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما الذي يعنيه «رأس المال المدفوع» مقابل «الأرباح المحتجزة»؟",
-         "en": "What distinguishes paid-in capital from retained earnings?"},
-   "o": [{"ar": "لا فرق", "en": "There is no difference"},
-         {"ar": "المدفوع من المساهمين عند الإصدار، والمحتجز أرباح النشاط غير الموزعة", "en": "Paid-in comes from shareholders on issuance; retained earnings are undistributed profits"},
-         {"ar": "المدفوع من الأرباح", "en": "Paid-in comes from profits"},
-         {"ar": "المحتجز من القروض", "en": "Retained comes from loans"}],
+   "w": {
+    "ar": "توزيع الأسهم لا يزيد ثروة المستثمر، فتُعدل الكلفة للسهم وعدد الأسهم فقط دون اعتراف بإيراد.",
+    "en": "A stock dividend does not increase the investor’s wealth, so only the share count and per-share cost are adjusted."
+   },
+   "x": [
+    {
+     "ar": "ليس إيرادًا.",
+     "en": "It is not income."
+    },
+    {
+     "ar": "ليست خسارة.",
+     "en": "It is not a loss."
+    },
+    {
+     "ar": "العدد يتغير.",
+     "en": "The count changes."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما الذي يعنيه «رأس المال المدفوع» مقابل «الأرباح المحتجزة»؟",
+    "en": "What distinguishes paid-in capital from retained earnings?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "المدفوع من المساهمين عند الإصدار، والمحتجز أرباح النشاط غير الموزعة",
+     "en": "Paid-in comes from shareholders on issuance; retained earnings are undistributed profits"
+    },
+    {
+     "ar": "المدفوع من الأرباح",
+     "en": "Paid-in comes from profits"
+    },
+    {
+     "ar": "المحتجز من القروض",
+     "en": "Retained comes from loans"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المصدر مختلف: رأس مال مقدم من المالكين مقابل أرباح أعادت المنشأة استثمارها، ويظهر الفرق في القيود المحاسبية.",
-         "en": "The sources differ: capital contributed by owners versus profits reinvested, which shows up in the entries."},
-   "x": [{"ar": "الفرق جوهري.", "en": "The difference is substantive."},
-         {"ar": "المدفوع من الإصدار.", "en": "Paid-in comes from issuance."},
-         {"ar": "المحتجز من الأرباح.", "en": "Retained comes from profits."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "كيف يُعالج تحويل السندات القابلة للتحويل إلى أسهم؟",
-         "en": "How is conversion of convertible bonds into shares treated?"},
-   "o": [{"ar": "يُعترف بربح", "en": "A gain is recognized"},
-         {"ar": "تُلغى القيمة الدفترية للسندات وتُضاف إلى حقوق الملكية بلا ربح أو خسارة", "en": "The bond carrying amount is removed and added to equity with no gain or loss"},
-         {"ar": "يُعترف بخسارة", "en": "A loss is recognized"},
-         {"ar": "يبقى الالتزام قائمًا", "en": "The liability remains"}],
+   "w": {
+    "ar": "المصدر مختلف: رأس مال مقدم من المالكين مقابل أرباح أعادت المنشأة استثمارها، ويظهر الفرق في القيود المحاسبية.",
+    "en": "The sources differ: capital contributed by owners versus profits reinvested, which shows up in the entries."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "المدفوع من الإصدار.",
+     "en": "Paid-in comes from issuance."
+    },
+    {
+     "ar": "المحتجز من الأرباح.",
+     "en": "Retained comes from profits."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "كيف يُعالج تحويل السندات القابلة للتحويل إلى أسهم؟",
+    "en": "How is conversion of convertible bonds into shares treated?"
+   },
+   "o": [
+    {
+     "ar": "يُعترف بربح",
+     "en": "A gain is recognized"
+    },
+    {
+     "ar": "تُلغى القيمة الدفترية للسندات وتُضاف إلى حقوق الملكية بلا ربح أو خسارة",
+     "en": "The bond carrying amount is removed and added to equity with no gain or loss"
+    },
+    {
+     "ar": "يُعترف بخسارة",
+     "en": "A loss is recognized"
+    },
+    {
+     "ar": "يبقى الالتزام قائمًا",
+     "en": "The liability remains"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "التحويل معاملة مع المالكين، فلا ربح ولا خسارة، بل نقل القيمة الدفترية من الالتزام إلى حقوق الملكية.",
-         "en": "Conversion is a transaction with owners, so no gain or loss arises; book value moves from liability to equity."},
-   "x": [{"ar": "لا ربح.", "en": "No gain."},
-         {"ar": "لا خسارة.", "en": "No loss."},
-         {"ar": "الالتزام يُلغى.", "en": "The liability is removed."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما أثر شراء الأسهم بالتكلفة (cost method) في قائمة حقوق الملكية؟",
-         "en": "Under the cost method, treasury stock appears in the equity section as:"},
-   "o": [{"ar": "زيادة", "en": "An addition"},
-         {"ar": "خصمًا بالتكلفة دون تغيير عدد الأسهم القائمة", "en": "A deduction at cost without changing the shares outstanding count"},
-         {"ar": "بلا عرض", "en": "Not presented"},
-         {"ar": "أصلًا", "en": "An asset"}],
+   "w": {
+    "ar": "التحويل معاملة مع المالكين، فلا ربح ولا خسارة، بل نقل القيمة الدفترية من الالتزام إلى حقوق الملكية.",
+    "en": "Conversion is a transaction with owners, so no gain or loss arises; book value moves from liability to equity."
+   },
+   "x": [
+    {
+     "ar": "لا ربح.",
+     "en": "No gain."
+    },
+    {
+     "ar": "لا خسارة.",
+     "en": "No loss."
+    },
+    {
+     "ar": "الالتزام يُلغى.",
+     "en": "The liability is removed."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما أثر شراء الأسهم بالتكلفة (cost method) في قائمة حقوق الملكية؟",
+    "en": "Under the cost method, treasury stock appears in the equity section as:"
+   },
+   "o": [
+    {
+     "ar": "زيادة",
+     "en": "An addition"
+    },
+    {
+     "ar": "خصمًا بالتكلفة دون تغيير عدد الأسهم القائمة",
+     "en": "A deduction at cost without changing the shares outstanding count"
+    },
+    {
+     "ar": "بلا عرض",
+     "en": "Not presented"
+    },
+    {
+     "ar": "أصلًا",
+     "en": "An asset"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الأسهم المعاد شراؤها تُعرض خصمًا بتكلفتها، ولا تُحسب ضمن الأسهم القائمة، ولا تُعترف بربح أو خسارة عند شرائها.",
-         "en": "Repurchased shares are deducted at cost, excluded from shares outstanding, and no gain or loss arises on repurchase."},
-   "x": [{"ar": "تُخفض لا تزيد.", "en": "It deducts, not adds."},
-         {"ar": "العرض مطلوب.", "en": "Presentation is required."},
-         {"ar": "ليست أصلًا.", "en": "It is not an asset."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "كيف تُعالج خيارات الأسهم للموظفين عند المنح؟",
-         "en": "How are employee share options treated at grant?"},
-   "o": [{"ar": "لا تُسجل", "en": "Not recorded"},
-         {"ar": "تُقاس بالقيمة العادلة وتُعترف مصروفًا على مدة الاستحقاق مقابل حقوق ملكية", "en": "Measured at fair value and expensed over the vesting period against equity"},
-         {"ar": "تُسجل نقدًا", "en": "Recorded as cash"},
-         {"ar": "تُسجل إيرادًا", "en": "Recorded as revenue"}],
+   "w": {
+    "ar": "الأسهم المعاد شراؤها تُعرض خصمًا بتكلفتها، ولا تُحسب ضمن الأسهم القائمة، ولا تُعترف بربح أو خسارة عند شرائها.",
+    "en": "Repurchased shares are deducted at cost, excluded from shares outstanding, and no gain or loss arises on repurchase."
+   },
+   "x": [
+    {
+     "ar": "تُخفض لا تزيد.",
+     "en": "It deducts, not adds."
+    },
+    {
+     "ar": "العرض مطلوب.",
+     "en": "Presentation is required."
+    },
+    {
+     "ar": "ليست أصلًا.",
+     "en": "It is not an asset."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "كيف تُعالج خيارات الأسهم للموظفين عند المنح؟",
+    "en": "How are employee share options treated at grant?"
+   },
+   "o": [
+    {
+     "ar": "لا تُسجل",
+     "en": "Not recorded"
+    },
+    {
+     "ar": "تُقاس بالقيمة العادلة وتُعترف مصروفًا على مدة الاستحقاق مقابل حقوق ملكية",
+     "en": "Measured at fair value and expensed over the vesting period against equity"
+    },
+    {
+     "ar": "تُسجل نقدًا",
+     "en": "Recorded as cash"
+    },
+    {
+     "ar": "تُسجل إيرادًا",
+     "en": "Recorded as revenue"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الخيارات تعويض للموظف له قيمة، فيُعترف به مصروفًا على مدة الاستحقاق لأن الخدمة تُستهلك خلالها.",
-         "en": "Options are compensation with value, recognized as expense over vesting because service is consumed during that period."},
-   "x": [{"ar": "التسجيل مطلوب.", "en": "Recording is required."},
-         {"ar": "ليست نقدًا.", "en": "They are not cash."},
-         {"ar": "ليست إيرادًا.", "en": "They are not revenue."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما المعالجة الضريبية للفوائد المكتسبة على سندات بلدية معفاة؟",
-         "en": "How is interest on tax-exempt municipal bonds treated for tax accounting?"},
-   "o": [{"ar": "فرق مؤقت", "en": "A temporary difference"},
-         {"ar": "فرق دائم لا ينشئ ضريبة مؤجلة", "en": "A permanent difference creating no deferred tax"},
-         {"ar": "التزام مؤجل", "en": "A deferred liability"},
-         {"ar": "يُستبعد من الدخل الدفتري", "en": "Excluded from book income"}],
+   "w": {
+    "ar": "الخيارات تعويض للموظف له قيمة، فيُعترف به مصروفًا على مدة الاستحقاق لأن الخدمة تُستهلك خلالها.",
+    "en": "Options are compensation with value, recognized as expense over vesting because service is consumed during that period."
+   },
+   "x": [
+    {
+     "ar": "التسجيل مطلوب.",
+     "en": "Recording is required."
+    },
+    {
+     "ar": "ليست نقدًا.",
+     "en": "They are not cash."
+    },
+    {
+     "ar": "ليست إيرادًا.",
+     "en": "They are not revenue."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما المعالجة الضريبية للفوائد المكتسبة على سندات بلدية معفاة؟",
+    "en": "How is interest on tax-exempt municipal bonds treated for tax accounting?"
+   },
+   "o": [
+    {
+     "ar": "فرق مؤقت",
+     "en": "A temporary difference"
+    },
+    {
+     "ar": "فرق دائم لا ينشئ ضريبة مؤجلة",
+     "en": "A permanent difference creating no deferred tax"
+    },
+    {
+     "ar": "التزام مؤجل",
+     "en": "A deferred liability"
+    },
+    {
+     "ar": "يُستبعد من الدخل الدفتري",
+     "en": "Excluded from book income"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "الإعفاء لا ينعكس في المستقبل، فهو فرق دائم يخفض الضريبة الفعلية دون أثر مؤجل.",
-         "en": "The exemption never reverses, so it is permanent, lowering the effective rate with no deferred effect."},
-   "x": [{"ar": "لا انعكاس فلا مؤجل.", "en": "No reversal, no deferral."},
-         {"ar": "ليس التزامًا.", "en": "It is not a liability."},
-         {"ar": "يُدرج في الدخل الدفتري.", "en": "It is in book income."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "أي مما يلي يزيد عدد الأسهم القائمة دون تدفق نقدي؟",
-         "en": "Which increases shares outstanding with no cash inflow?"},
-   "o": [{"ar": "إصدار أسهم نقدي", "en": "A cash share issue"},
-         {"ar": "توزيع أسهم (stock dividend)", "en": "A stock dividend"},
-         {"ar": "إعادة شراء أسهم", "en": "A share buyback"},
-         {"ar": "سداد قرض", "en": "Loan repayment"}],
+   "w": {
+    "ar": "الإعفاء لا ينعكس في المستقبل، فهو فرق دائم يخفض الضريبة الفعلية دون أثر مؤجل.",
+    "en": "The exemption never reverses, so it is permanent, lowering the effective rate with no deferred effect."
+   },
+   "x": [
+    {
+     "ar": "لا انعكاس فلا مؤجل.",
+     "en": "No reversal, no deferral."
+    },
+    {
+     "ar": "ليس التزامًا.",
+     "en": "It is not a liability."
+    },
+    {
+     "ar": "يُدرج في الدخل الدفتري.",
+     "en": "It is in book income."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "أي مما يلي يزيد عدد الأسهم القائمة دون تدفق نقدي؟",
+    "en": "Which increases shares outstanding with no cash inflow?"
+   },
+   "o": [
+    {
+     "ar": "إصدار أسهم نقدي",
+     "en": "A cash share issue"
+    },
+    {
+     "ar": "توزيع أسهم (stock dividend)",
+     "en": "A stock dividend"
+    },
+    {
+     "ar": "إعادة شراء أسهم",
+     "en": "A share buyback"
+    },
+    {
+     "ar": "سداد قرض",
+     "en": "Loan repayment"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "توزيع الأسهم يعيد تصنيف أرباح محتجزة إلى رأس مال ويزيد الأسهم بلا نقد، بخلاف الإصدار النقدي أو إعادة الشراء.",
-         "en": "A stock dividend reclassifies retained earnings to capital and adds shares without cash, unlike a cash issue or buyback."},
-   "x": [{"ar": "الإصدار النقدي يجلب نقدًا.", "en": "A cash issue brings cash."},
-         {"ar": "إعادة الشراء تخفض الأسهم.", "en": "A buyback reduces shares."},
-         {"ar": "سداد القرض لا يخص الأسهم.", "en": "Repayment does not affect shares."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما معنى «الضريبة الفعلية» (effective tax rate) ولماذا تختلف عن المعدل القانوني؟",
-         "en": "What is the effective tax rate and why does it differ from the statutory rate?"},
-   "o": [{"ar": "هي المعدل القانوني دائمًا", "en": "It always equals the statutory rate"},
-         {"ar": "مصروف الضريبة مقسومًا على الدخل قبل الضريبة، ويختلف بسبب الفروق الدائمة والائتمانات ومعدلات jurisdictions", "en": "Tax expense over pretax income, differing due to permanent differences, credits and multiple jurisdictions"},
-         {"ar": "نسبة الضريبة المؤجلة فقط", "en": "Only the deferred portion"},
-         {"ar": "معدل الضريبة على التوزيعات", "en": "The rate on dividends"}],
+   "w": {
+    "ar": "توزيع الأسهم يعيد تصنيف أرباح محتجزة إلى رأس مال ويزيد الأسهم بلا نقد، بخلاف الإصدار النقدي أو إعادة الشراء.",
+    "en": "A stock dividend reclassifies retained earnings to capital and adds shares without cash, unlike a cash issue or buyback."
+   },
+   "x": [
+    {
+     "ar": "الإصدار النقدي يجلب نقدًا.",
+     "en": "A cash issue brings cash."
+    },
+    {
+     "ar": "إعادة الشراء تخفض الأسهم.",
+     "en": "A buyback reduces shares."
+    },
+    {
+     "ar": "سداد القرض لا يخص الأسهم.",
+     "en": "Repayment does not affect shares."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما معنى «الضريبة الفعلية» (effective tax rate) ولماذا تختلف عن المعدل القانوني؟",
+    "en": "What is the effective tax rate and why does it differ from the statutory rate?"
+   },
+   "o": [
+    {
+     "ar": "هي المعدل القانوني دائمًا",
+     "en": "It always equals the statutory rate"
+    },
+    {
+     "ar": "مصروف الضريبة مقسومًا على الدخل قبل الضريبة، ويختلف بسبب الفروق الدائمة والائتمانات ومعدلات jurisdictions",
+     "en": "Tax expense over pretax income, differing due to permanent differences, credits and multiple jurisdictions"
+    },
+    {
+     "ar": "نسبة الضريبة المؤجلة فقط",
+     "en": "Only the deferred portion"
+    },
+    {
+     "ar": "معدل الضريبة على التوزيعات",
+     "en": "The rate on dividends"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "المعدل الفعلي يعكس كل ما يعدل الضريبة المستحقة عن المعدل القانوني، وهو ما يهم المستخدم في تقييم العبء الضريبي.",
-         "en": "The effective rate reflects everything adjusting tax from the statutory rate, which is what matters for assessing the tax burden."},
-   "x": [{"ar": "الاختلاف هو القاعدة.", "en": "Difference is the norm."},
-         {"ar": "المؤجلة جزء فقط.", "en": "Deferred is only part."},
-         {"ar": "التوزيعات ليست الأساس.", "en": "Dividends are not the basis."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما الأثر على ربحية السهم عند إصدار أسهم جديدة في منتصف السنة؟",
-         "en": "What is the EPS effect of issuing shares mid-year?"},
-   "o": [{"ar": "تُحسب الأسهم الجديدة لكامل السنة", "en": "New shares count for the full year"},
-         {"ar": "تُحسب بمتوسط مرجح بعدد أشهر الإصدار", "en": "They are weighted for the months outstanding"},
-         {"ar": "تُستبعد تمامًا", "en": "They are excluded"},
-         {"ar": "تُحسب نصفها دائمًا", "en": "Always counted at half"}],
+   "w": {
+    "ar": "المعدل الفعلي يعكس كل ما يعدل الضريبة المستحقة عن المعدل القانوني، وهو ما يهم المستخدم في تقييم العبء الضريبي.",
+    "en": "The effective rate reflects everything adjusting tax from the statutory rate, which is what matters for assessing the tax burden."
+   },
+   "x": [
+    {
+     "ar": "الاختلاف هو القاعدة.",
+     "en": "Difference is the norm."
+    },
+    {
+     "ar": "المؤجلة جزء فقط.",
+     "en": "Deferred is only part."
+    },
+    {
+     "ar": "التوزيعات ليست الأساس.",
+     "en": "Dividends are not the basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما الأثر على ربحية السهم عند إصدار أسهم جديدة في منتصف السنة؟",
+    "en": "What is the EPS effect of issuing shares mid-year?"
+   },
+   "o": [
+    {
+     "ar": "تُحسب الأسهم الجديدة لكامل السنة",
+     "en": "New shares count for the full year"
+    },
+    {
+     "ar": "تُحسب بمتوسط مرجح بعدد أشهر الإصدار",
+     "en": "They are weighted for the months outstanding"
+    },
+    {
+     "ar": "تُستبعد تمامًا",
+     "en": "They are excluded"
+    },
+    {
+     "ar": "تُحسب نصفها دائمًا",
+     "en": "Always counted at half"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "ربحية السهم تقيس الربح مقابل الأسهم المتاحة خلال الفترة، فالأسهم الجديدة تُرجّح زمنيًا لا تُحسب كاملة.",
-         "en": "EPS measures profit against shares available during the period, so new shares are time-weighted, not counted in full."},
-   "x": [{"ar": "الحساب الكامل يخفض ربحية السهم خطأً.", "en": "Full-year counting understates EPS."},
-         {"ar": "الاستبعاد يبالغ.", "en": "Exclusion overstates."},
-         {"ar": "قاعدة النصف غير موجودة.", "en": "There is no half rule."},
-         {"ar": "", "en": ""}],
-   "lv": 2, "df": "medium", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما الذي يجب الإفصاح عنه في قائمة التغيرات في حقوق الملكية؟",
-         "en": "What must be disclosed in the statement of changes in equity?"},
-   "o": [{"ar": "أسماء المساهمين", "en": "Shareholder names"},
-         {"ar": "حركة كل بند من الأرصدة الافتتاحية إلى الإقفالية مع بنود الدخل الشامل والتوزيعات", "en": "Movement of each component from opening to closing balances including OCI items and distributions"},
-         {"ar": "تفاصيل الميزانية", "en": "Budget detail"},
-         {"ar": "أسعار السوق اليومية", "en": "Daily market prices"}],
+   "w": {
+    "ar": "ربحية السهم تقيس الربح مقابل الأسهم المتاحة خلال الفترة، فالأسهم الجديدة تُرجّح زمنيًا لا تُحسب كاملة.",
+    "en": "EPS measures profit against shares available during the period, so new shares are time-weighted, not counted in full."
+   },
+   "x": [
+    {
+     "ar": "الحساب الكامل يخفض ربحية السهم خطأً.",
+     "en": "Full-year counting understates EPS."
+    },
+    {
+     "ar": "الاستبعاد يبالغ.",
+     "en": "Exclusion overstates."
+    },
+    {
+     "ar": "قاعدة النصف غير موجودة.",
+     "en": "There is no half rule."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما الذي يجب الإفصاح عنه في قائمة التغيرات في حقوق الملكية؟",
+    "en": "What must be disclosed in the statement of changes in equity?"
+   },
+   "o": [
+    {
+     "ar": "أسماء المساهمين",
+     "en": "Shareholder names"
+    },
+    {
+     "ar": "حركة كل بند من الأرصدة الافتتاحية إلى الإقفالية مع بنود الدخل الشامل والتوزيعات",
+     "en": "Movement of each component from opening to closing balances including OCI items and distributions"
+    },
+    {
+     "ar": "تفاصيل الميزانية",
+     "en": "Budget detail"
+    },
+    {
+     "ar": "أسعار السوق اليومية",
+     "en": "Daily market prices"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "القائمة تشرح كيف تحرك كل مكوّن من حقوق الملكية، وهي أساس فهم التغيرات التي لا تظهر في قائمة الدخل.",
-         "en": "The statement explains how each equity component moved, which is key to understanding changes not shown in income."},
-   "x": [{"ar": "الأسماء ليست مطلوبة.", "en": "Names are not required."},
-         {"ar": "الميزانية غير ذات صلة.", "en": "Budgets are irrelevant."},
-         {"ar": "الأسعار اليومية ليست مطلوبة.", "en": "Daily prices are not required."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"},
-
-  {"p": 2, "s": "f-06",
-   "d": {"ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة", "en": "Equity, earnings per share and deferred taxes"},
-   "q": {"ar": "ما الذي يجعل الأرباح المحتجزة سالبة (عجز تراكمي)؟",
-         "en": "What makes retained earnings negative (accumulated deficit)?"},
-   "o": [{"ar": "زيادة رأس المال", "en": "A capital increase"},
-         {"ar": "تجاوز الخسائر والتوزيعات للأرباح المتراكمة عبر السنين", "en": "Losses and distributions exceeding cumulative profits over years"},
-         {"ar": "شراء أصل ثابت", "en": "Buying a fixed asset"},
-         {"ar": "إصدار أسهم", "en": "Issuing shares"}],
+   "w": {
+    "ar": "القائمة تشرح كيف تحرك كل مكوّن من حقوق الملكية، وهي أساس فهم التغيرات التي لا تظهر في قائمة الدخل.",
+    "en": "The statement explains how each equity component moved, which is key to understanding changes not shown in income."
+   },
+   "x": [
+    {
+     "ar": "الأسماء ليست مطلوبة.",
+     "en": "Names are not required."
+    },
+    {
+     "ar": "الميزانية غير ذات صلة.",
+     "en": "Budgets are irrelevant."
+    },
+    {
+     "ar": "الأسعار اليومية ليست مطلوبة.",
+     "en": "Daily prices are not required."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما الذي يجعل الأرباح المحتجزة سالبة (عجز تراكمي)؟",
+    "en": "What makes retained earnings negative (accumulated deficit)?"
+   },
+   "o": [
+    {
+     "ar": "زيادة رأس المال",
+     "en": "A capital increase"
+    },
+    {
+     "ar": "تجاوز الخسائر والتوزيعات للأرباح المتراكمة عبر السنين",
+     "en": "Losses and distributions exceeding cumulative profits over years"
+    },
+    {
+     "ar": "شراء أصل ثابت",
+     "en": "Buying a fixed asset"
+    },
+    {
+     "ar": "إصدار أسهم",
+     "en": "Issuing shares"
+    }
+   ],
    "a": 1,
-   "w": {"ar": "العجز ينتج عن تراكم الخسائر والتوزيعات بما يفوق الأرباح المحتجزة، ويُعرض ضمن حقوق الملكية بالسالب.",
-         "en": "A deficit results when cumulative losses and distributions exceed retained profits and is shown as a negative equity component."},
-   "x": [{"ar": "زيادة رأس المال لا تنشئ عجزًا.", "en": "A capital increase does not create a deficit."},
-         {"ar": "شراء أصل لا يؤثر في الأرباح المحتجزة مباشرة.", "en": "Asset purchases do not hit retained earnings directly."},
-         {"ar": "إصدار الأسهم يزيد رأس المال.", "en": "Issuance increases capital."},
-         {"ar": "", "en": ""}],
-   "lv": 1, "df": "easy", "src": "qbank"}
+   "w": {
+    "ar": "العجز ينتج عن تراكم الخسائر والتوزيعات بما يفوق الأرباح المحتجزة، ويُعرض ضمن حقوق الملكية بالسالب.",
+    "en": "A deficit results when cumulative losses and distributions exceed retained profits and is shown as a negative equity component."
+   },
+   "x": [
+    {
+     "ar": "زيادة رأس المال لا تنشئ عجزًا.",
+     "en": "A capital increase does not create a deficit."
+    },
+    {
+     "ar": "شراء أصل لا يؤثر في الأرباح المحتجزة مباشرة.",
+     "en": "Asset purchases do not hit retained earnings directly."
+    },
+    {
+     "ar": "إصدار الأسهم يزيد رأس المال.",
+     "en": "Issuance increases capital."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 2,
+   "s": "f-06",
+   "d": {
+    "ar": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+    "en": "Equity, earnings per share and deferred taxes"
+   },
+   "q": {
+    "ar": "ما أثر سداد توزيعات أرباح نقدية على حقوق الملكية؟",
+    "en": "What is the effect of paying a cash dividend on equity?"
+   },
+   "o": [
+    {
+     "ar": "لا أثر",
+     "en": "No effect"
+    },
+    {
+     "ar": "تخفض الأرباح المحتجزة والنقد معًا",
+     "en": "It reduces both retained earnings and cash"
+    },
+    {
+     "ar": "ترفع حقوق الملكية",
+     "en": "It increases equity"
+    },
+    {
+     "ar": "تحولها إلى التزام دائم",
+     "en": "It converts equity into a permanent liability"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التوزيع إخراج نقد مقابل تخفيض الأرباح المحتجزة، فلا تغيّر مجموع الأصول والالتزامات إلا بالنقص المتساوي، وتُعرض في قائمة التغيرات في حقوق الملكية.",
+    "en": "A dividend pays out cash against retained earnings, so equity and assets fall equally and it appears in the statement of changes in equity."
+   },
+   "x": [
+    {
+     "ar": "الأثر واضح على النقد والحقوق.",
+     "en": "Cash and equity both change."
+    },
+    {
+     "ar": "التوزيع يخفض لا يرفع.",
+     "en": "It reduces, not raises."
+    },
+    {
+     "ar": "ليس التزامًا دائمًا.",
+     "en": "It is not a permanent liability."
+    },
+    {
+     "ar": "",
+     "en": ""
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  }
  ]
 }
