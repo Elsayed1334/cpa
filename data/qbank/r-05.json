@@ -1,0 +1,1293 @@
+{
+ "topic": "r-05",
+ "questions": [
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما القاعدة العامة لتحديد الدخل الشامل (gross income)؟",
+    "en": "What is the general rule for gross income?"
+   },
+   "o": [
+    {
+     "ar": "كل ما يُستلم نقدًا فقط",
+     "en": "Only cash received"
+    },
+    {
+     "ar": "كل دخل من أي مصدر ما لم يعفُه القانون صراحة",
+     "en": "All income from whatever source unless specifically excluded by law"
+    },
+    {
+     "ar": "الدخل من العمل فقط",
+     "en": "Only earned income"
+    },
+    {
+     "ar": "الدخل المسجل في القوائم المالية",
+     "en": "Only book income"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القاعدة واسعة: كل زيادة في الثروة تُعد دخلًا إلا ما استثناه النص، فيقع عبء الإعفاء على من يدعيه.",
+    "en": "The rule is broad: every accession to wealth is income unless specifically excluded, placing the burden on whoever claims exclusion."
+   },
+   "x": [
+    {
+     "ar": "الدخل العيني داخل أيضًا.",
+     "en": "Non-cash income is included."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس مقصورًا على العمل.",
+     "en": "It is not limited to wages."
+    },
+    {
+     "ar": "المحاسبة المالية ليست الأساس الضريبي.",
+     "en": "Book accounting is not the tax base."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "أي مما يلي يُستثنى عادة من الدخل الخاضع للضريبة؟",
+    "en": "Which is generally excluded from taxable income?"
+   },
+   "o": [
+    {
+     "ar": "الأجور والمكافآت",
+     "en": "Wages and bonuses"
+    },
+    {
+     "ar": "الهدايا والميراث",
+     "en": "Gifts and inheritances"
+    },
+    {
+     "ar": "فوائد الودائع",
+     "en": "Interest on deposits"
+    },
+    {
+     "ar": "إيراد الإيجار",
+     "en": "Rental income"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الهدية والميراث تحويل ثروة بين أشخاص لا دخلًا جديدًا، فيُستثنيان من دخل المستلم مع اعتبارات خاصة للمتبرع.",
+    "en": "Gifts and inheritances shift existing wealth rather than create income, so they are excluded to the recipient, with separate rules for the donor."
+   },
+   "x": [
+    {
+     "ar": "الأجور دخل خاضع.",
+     "en": "Wages are taxable."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الفوائد دخل خاضع.",
+     "en": "Interest is taxable."
+    },
+    {
+     "ar": "الإيجار دخل خاضع.",
+     "en": "Rent is taxable."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "كيف تُعالج فوائد السندات البلدية (municipal bond interest) ضريبيًا؟",
+    "en": "How is municipal bond interest treated for tax?"
+   },
+   "o": [
+    {
+     "ar": "خاضعة للضريبة الاتحادية",
+     "en": "Taxable federally"
+    },
+    {
+     "ar": "معفاة عادة من الضريبة الاتحادية مع احتمالات ضريبية على مستوى الولاية",
+     "en": "Generally exempt from federal tax, with possible state-level tax"
+    },
+    {
+     "ar": "تُعالج كهدية",
+     "en": "Treated as a gift"
+    },
+    {
+     "ar": "غير قابلة للتقييم",
+     "en": "Not measurable"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإعفاء يخص الضريبة الاتحادية فقط، ويبقى للولاية حكمها، وقد يُضاف الفائدة المعفاة عند حساب بعض البنود الأخرى.",
+    "en": "The exemption is federal only; states set their own rule, and tax-exempt interest may still matter in other computations."
+   },
+   "x": [
+    {
+     "ar": "الإعفاء الاتحادي هو القاعدة.",
+     "en": "Federal exemption is the rule."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الهدية تصنيف مختلف.",
+     "en": "A gift is a different classification."
+    },
+    {
+     "ar": "الفائدة قابلة للقياس.",
+     "en": "Interest is measurable."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما معالجة عائدات التأمين على الحياة عند الوفاة للمستفيد؟",
+    "en": "How are life insurance proceeds received on death treated for the beneficiary?"
+   },
+   "o": [
+    {
+     "ar": "دخل عادي خاضع",
+     "en": "Taxable ordinary income"
+    },
+    {
+     "ar": "معفاة عادة، مع فرق إذا استُلمت على أقساط تحتوي عنصر فائدة",
+     "en": "Generally excluded, with an interest element taxable where taken in installments"
+    },
+    {
+     "ar": "رأسمالية خاضعة",
+     "en": "Taxable capital"
+    },
+    {
+     "ar": "تُحسب هدية للمستفيد",
+     "en": "Treated as a gift to the beneficiary"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المتحصلات تعويض عن خسارة لا دخلًا، فتُعفى، لكن الفائدة التي تُحقق على أقساط ممتدة دخل خاضع.",
+    "en": "Proceeds replace a loss rather than create income, so they are excluded, though interest earned on installment payouts is taxable."
+   },
+   "x": [
+    {
+     "ar": "الإعفاء هو القاعدة.",
+     "en": "Exclusion is the rule."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست رأسمالية.",
+     "en": "It is not capital."
+    },
+    {
+     "ar": "الهدية تصنيف آخر.",
+     "en": "Gift is another classification."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما شرط خصم المصروفات في النشاط التجاري؟",
+    "en": "What condition applies to deducting business expenses?"
+   },
+   "o": [
+    {
+     "ar": "أي مصروف مهما كان",
+     "en": "Any expense at all"
+    },
+    {
+     "ar": "أن يكون عاديًا وضروريًا في النشاط، وموثقًا ومحددًا",
+     "en": "Ordinary and necessary in the business, substantiated and determinate"
+    },
+    {
+     "ar": "أن يوافق عليه الشريك",
+     "en": "Partner approval"
+    },
+    {
+     "ar": "أن يكون نقديًا فقط",
+     "en": "Cash only"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم مشروط بالعادية والضرورة والتوثيق، فلا تُخصم المصروفات الشخصية ولا غير الموثقة ولا غير المحددة المبلغ.",
+    "en": "Deduction requires ordinary, necessary, substantiated and determinable amounts; personal, undocumented or indefinite costs are not allowed."
+   },
+   "x": [
+    {
+     "ar": "الإطلاق يفتح باب التلاعب.",
+     "en": "Unrestricted deduction invites abuse."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشراكة لا تحدد الخصم.",
+     "en": "Partners do not decide deductibility."
+    },
+    {
+     "ar": "الاستحقاق يُخصم أيضًا.",
+     "en": "Accrued amounts may qualify."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما الفرق بين الخصم «أعلى الخط» والخصم المفصّل؟",
+    "en": "What distinguishes an above-the-line deduction from an itemized deduction?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الأول يُخصم قبل الوصول إلى الدخل المعدل، والثاني يُخصم من الدخل المعدل ويخضع لقيود",
+     "en": "The first reduces income before adjusted gross income; the second applies after it and is subject to limits"
+    },
+    {
+     "ar": "الثاني للشركات فقط",
+     "en": "The second is corporate only"
+    },
+    {
+     "ar": "الأول اختياري",
+     "en": "The first is optional"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "موضع الخصم يحدد أثره: خصم أعلى الخط يخفض الدخل المعدل فيؤثر في بنود مرتبطة به، والمفصّل يأتي بعده بقيود خاصة.",
+    "en": "Placement determines effect: above-the-line deductions lower adjusted gross income and thereby related items, while itemized ones apply after with their own limits."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري في الموضع.",
+     "en": "The difference is placement."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المفصّل للأفراد.",
+     "en": "Itemized fits individuals."
+    },
+    {
+     "ar": "الأول ليس اختياريًا.",
+     "en": "The first is not optional."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما الذي يحدد اختيار الخصم المعياري بدلًا من المفصّل؟",
+    "en": "What determines choosing the standard deduction over itemizing?"
+   },
+   "o": [
+    {
+     "ar": "رغبة المكلف فقط",
+     "en": "The taxpayer’s preference alone"
+    },
+    {
+     "ar": "مقارنة مبلغ الخصم المعياري بمجموع الخصومات المفصلة المسموحة",
+     "en": "Comparing the standard amount with total allowable itemized deductions"
+    },
+    {
+     "ar": "حجم الدخل",
+     "en": "Income size"
+    },
+    {
+     "ar": "نوع النشاط",
+     "en": "Business type"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المكلف يختار الأكبر نفعًا، إلا في حالات تُلزم بالمفصّل أو تكون فيها معفاة من الاختيار بحسب الحالة.",
+    "en": "The taxpayer chooses the more favorable amount, except where itemizing is required or the choice is constrained by status."
+   },
+   "x": [
+    {
+     "ar": "المقارنة هي المعيار.",
+     "en": "Comparison is the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "حجم الدخل ليس المعيار المباشر.",
+     "en": "Income size is not the direct test."
+    },
+    {
+     "ar": "نوع النشاط غير ذي صلة.",
+     "en": "Business type is irrelevant."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما القيد العام على خصم التبرعات الخيرية؟",
+    "en": "What limit generally applies to charitable contribution deductions?"
+   },
+   "o": [
+    {
+     "ar": "بلا حد",
+     "en": "No limit"
+    },
+    {
+     "ar": "نسبة من الدخل المعدل بحسب نوع المنظمة والممتلكات الممنوحة، مع اشتراط إثبات",
+     "en": "A percentage of adjusted gross income depending on the recipient and property type, with substantiation"
+    },
+    {
+     "ar": "مبلغ ثابت لكل مكلف",
+     "en": "A flat amount per taxpayer"
+    },
+    {
+     "ar": "خصم التبرعات ممنوع",
+     "en": "Contributions are not deductible"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم محدود بنسبة من الدخل وبقواعد إثبات، لأن السماح بلا حد يفتح باب التحويل والتلاعب.",
+    "en": "The deduction is capped as a share of income with substantiation rules, since unlimited deduction invites shifting and abuse."
+   },
+   "x": [
+    {
+     "ar": "الحد موجود.",
+     "en": "A limit exists."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليس مبلغًا ثابتًا.",
+     "en": "It is not a flat amount."
+    },
+    {
+     "ar": "الخصم مسموح بقيود.",
+     "en": "Deduction is allowed with limits."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما معالجة خسارة السرقة أو الكارثة على الممتلكات الشخصية؟",
+    "en": "How is a casualty or theft loss on personal property treated?"
+   },
+   "o": [
+    {
+     "ar": "تُخصم بالكامل دائمًا",
+     "en": "Always fully deductible"
+    },
+    {
+     "ar": "تُخصم في حدود وبشروط محددة وبعد تخفيضات إلزامية، وقد تكون مقيدة بحسب نوع الحدث",
+     "en": "Deductible within limits and conditions after required reductions, sometimes restricted by the type of event"
+    },
+    {
+     "ar": "لا تُخصم أبدًا",
+     "en": "Never deductible"
+    },
+    {
+     "ar": "تُعالج كخسارة رأسمالية",
+     "en": "Treated as capital loss"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخسارة المفاجئة على الممتلكات الشخصية ليست مصروفًا عاديًا، فتُقيد بشروط وتخفيضات تحدد المبلغ المقبول.",
+    "en": "A sudden personal property loss is not an ordinary expense, so conditions and reductions define the allowable amount."
+   },
+   "x": [
+    {
+     "ar": "الإطلاق غير دقيق.",
+     "en": "Unlimited is inaccurate."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصم موجود بقيود.",
+     "en": "Deduction exists with limits."
+    },
+    {
+     "ar": "ليست خسارة رأسمالية عادة.",
+     "en": "It is usually not capital."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما الذي يميز «النشاط غير الهادف للربح» (hobby) عن النشاط التجاري؟",
+    "en": "What distinguishes a hobby from a business?"
+   },
+   "o": [
+    {
+     "ar": "حجم الإيراد",
+     "en": "Revenue size"
+    },
+    {
+     "ar": "وجود نية معقولة لتحقيق الربح واستمرارية الجهد وطرق إدارته",
+     "en": "A reasonable profit motive, continuity of effort and businesslike management"
+    },
+    {
+     "ar": "شكل الكيان",
+     "en": "Entity form"
+    },
+    {
+     "ar": "عدد الموظفين",
+     "en": "Number of employees"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "النية والجدية في إدارة النشاط تحدد التصنيف، وأثر التصنيف كبير لأن خصم مصروفات الهواية محدود بقواعد خاصة.",
+    "en": "Motive and businesslike conduct determine classification, which matters because hobby expense deductions are specially limited."
+   },
+   "x": [
+    {
+     "ar": "الحجم ليس معيارًا.",
+     "en": "Size is not the test."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الشكل ليس معيارًا.",
+     "en": "Form is not the test."
+    },
+    {
+     "ar": "عدد الموظفين ليس معيارًا.",
+     "en": "Headcount is not the test."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما قيود «النشاط السلبي» (passive activity losses)؟",
+    "en": "What limits apply to passive activity losses?"
+   },
+   "o": [
+    {
+     "ar": "لا قيود",
+     "en": "None"
+    },
+    {
+     "ar": "لا تُخصم الخسائر السلبية من الدخل النشط عادة، بل تُرحّل، مع استثناءات محددة",
+     "en": "Passive losses generally cannot offset active income and are carried forward, with defined exceptions"
+    },
+    {
+     "ar": "تُخصم دائمًا بالكامل",
+     "en": "Always fully deductible"
+    },
+    {
+     "ar": "تُعالج كتبرع",
+     "en": "Treated as a contribution"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "القيود تمنع تمويل الاستثمارات المرفوعة بالخسائر من دخل العمل، فتُطابق الخسارة السلبية بالدخل السلبي مع استثناءات.",
+    "en": "The limits prevent tax-motivated shelters from offsetting earned income, matching passive losses to passive income with exceptions."
+   },
+   "x": [
+    {
+     "ar": "القيود موجودة.",
+     "en": "Limits exist."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصم الكامل غير صحيح.",
+     "en": "Full deduction is wrong."
+    },
+    {
+     "ar": "ليست تبرعًا.",
+     "en": "It is not a contribution."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما معالجة المزايا العينية المقدمة للموظف؟",
+    "en": "How are fringe benefits to employees treated?"
+   },
+   "o": [
+    {
+     "ar": "معفاة دائمًا",
+     "en": "Always excluded"
+    },
+    {
+     "ar": "دخل خاضع عادة إلا ما استُثني صراحة كالتأمين الصحي والتأمين الجماعي بشروط",
+     "en": "Generally taxable unless specifically excluded, such as health coverage and group-term insurance within conditions"
+    },
+    {
+     "ar": "دخل رأسمالي",
+     "en": "Capital income"
+    },
+    {
+     "ar": "لا تُسجل",
+     "en": "Not recorded"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المبدأ أن المزايا جزء من التعويض فتخضع للضريبة، ويُستثنى منها ما حدده القانون بشروط وحدود.",
+    "en": "Benefits are compensation and generally taxable, with statutory exclusions carrying conditions and limits."
+   },
+   "x": [
+    {
+     "ar": "الإعفاء الكامل غير صحيح.",
+     "en": "Blanket exclusion is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست رأسمالية.",
+     "en": "It is not capital."
+    },
+    {
+     "ar": "التسجيل مطلوب.",
+     "en": "Recording is required."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "كيف تُعالج المنحة الدراسية المستخدمة للرسوم؟",
+    "en": "How is a scholarship used for tuition treated?"
+   },
+   "o": [
+    {
+     "ar": "دخل خاضع كامل",
+     "en": "Fully taxable"
+    },
+    {
+     "ar": "معفاة إذا استُخدمت لرسوم ومستلزمات دراسية إلزامية، ويُخضع ما يغطي السكن والمعيشة",
+     "en": "Excluded when used for tuition and required course materials, while amounts covering room and board are taxable"
+    },
+    {
+     "ar": "معفاة بلا شروط",
+     "en": "Excluded without conditions"
+    },
+    {
+     "ar": "تُعالج كقرض",
+     "en": "Treated as a loan"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المنحة تُعفى بمقدار ما تُنفق على التعليم الإلزامي، وأي جزء للمعيشة دخل خاضع لأنه لا يخدم التعليم مباشرة.",
+    "en": "A scholarship is excluded to the extent spent on required education, while living-cost portions are taxable as they do not serve education directly."
+   },
+   "x": [
+    {
+     "ar": "الإخضاع الكامل غير دقيق.",
+     "en": "Full taxation is inaccurate."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الإعفاء مشروط بالغرض.",
+     "en": "Exclusion depends on purpose."
+    },
+    {
+     "ar": "ليست قرضًا.",
+     "en": "It is not a loan."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما أثر المساهمة في خطة تقاعد مؤهلة عبر خصم من الراتب؟",
+    "en": "What is the effect of contributing to a qualified retirement plan through payroll deferral?"
+   },
+   "o": [
+    {
+     "ar": "دخل خاضع فورًا",
+     "en": "Taxable immediately"
+    },
+    {
+     "ar": "مستثناة من الدخل الحالي ضمن الحدود، وتُفرض الضريبة عند التوزيع",
+     "en": "Excluded from current income within limits, taxed on distribution"
+    },
+    {
+     "ar": "تُخصم من الضريبة المستحقة",
+     "en": "Reduces tax payable directly"
+    },
+    {
+     "ar": "معفاة نهائيًا",
+     "en": "Permanently exempt"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "التأجيل الضريبي هو جوهر الخطط المؤهلة: لا ضريبة الآن، بل عند السحب، مع حدود على المساهمة.",
+    "en": "Deferral is the essence of qualified plans: no tax now, tax on withdrawal, with contribution limits."
+   },
+   "x": [
+    {
+     "ar": "الخضوع الفوري يلغي الميزة.",
+     "en": "Immediate taxation removes the benefit."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست خصمًا مباشرًا من الضريبة.",
+     "en": "It is not a direct tax credit."
+    },
+    {
+     "ar": "الإعفاء الدائم غير دقيق.",
+     "en": "Permanent exemption is inaccurate."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما الذي يحدد إمكان خصم النفقة (alimony) للمكلف؟",
+    "en": "What determines whether alimony is deductible?"
+   },
+   "o": [
+    {
+     "ar": "أي اتفاق بين الطرفين",
+     "en": "Any agreement between the parties"
+    },
+    {
+     "ar": "تاريخ أمر الطلاق أو الاتفاق والقانون المطبق في ذلك الوقت",
+     "en": "The date of the divorce instrument and the law in effect at that time"
+    },
+    {
+     "ar": "مبلغ الدفعة",
+     "en": "The payment amount"
+    },
+    {
+     "ar": "عدد الأطفال",
+     "en": "The number of children"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعالجة تعتمد على تاريخ الوثيقة لأن القانون تغير، فالخصم والإدراج يتبعان الأحكام السارية عند إصدار الأمر.",
+    "en": "Treatment depends on the instrument date because the law changed; deduction and inclusion follow the rules in force when it issued."
+   },
+   "x": [
+    {
+     "ar": "الاتفاق لا يكفي بلا نظر للتاريخ.",
+     "en": "Agreement alone is insufficient."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "المبلغ ليس المعيار.",
+     "en": "Amount is not the test."
+    },
+    {
+     "ar": "الأطفال ليسوا المعيار.",
+     "en": "Children are not the test."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما شرط خصم الفوائد على قرض سكني؟",
+    "en": "What condition applies to deducting home mortgage interest?"
+   },
+   "o": [
+    {
+     "ar": "أي قرض مهما كان غرضه",
+     "en": "Any loan whatever its purpose"
+    },
+    {
+     "ar": "أن يكون القرض مضمونًا بعقار مؤهل ويُستخدم في شرائه أو تحسينه ضمن الحدود",
+     "en": "The loan is secured by a qualifying residence and used to buy or improve it, within limits"
+    },
+    {
+     "ar": "أن يكون القرض تجاريًا",
+     "en": "The loan must be commercial"
+    },
+    {
+     "ar": "لا خصم للفوائد",
+     "en": "No interest is deductible"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم مرتبط بالعقار المؤهل والحدود المقررة، ولا يمتد لكل أنواع الفوائد الشخصية.",
+    "en": "The deduction ties to a qualifying residence and statutory limits; it does not extend to all personal interest."
+   },
+   "x": [
+    {
+     "ar": "الإطلاق غير دقيق.",
+     "en": "Unlimited is inaccurate."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الطابع التجاري ليس شرطًا.",
+     "en": "Commercial nature is not required."
+    },
+    {
+     "ar": "الخصم موجود بقيود.",
+     "en": "Deduction exists with limits."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "كيف تُعالج المصروفات الطبية للأفراد؟",
+    "en": "How are individual medical expenses treated?"
+   },
+   "o": [
+    {
+     "ar": "تُخصم بالكامل",
+     "en": "Fully deductible"
+    },
+    {
+     "ar": "تُخصم كبند مفصّل بحد أدنى من الدخل، مع اشتراط أن تكون غير معوّضة",
+     "en": "Deductible as an itemized item above a floor of income, provided unreimbursed"
+    },
+    {
+     "ar": "لا تُخصم",
+     "en": "Not deductible"
+    },
+    {
+     "ar": "تُعالج كتبرع",
+     "en": "Treated as a contribution"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الحد الأدنى يستبعد المصروفات المعتادة الصغيرة، والشرط أن تكون غير مغطاة بتأمين أو تعويض.",
+    "en": "The floor excludes routine small costs, and the expenses must not be covered by insurance or reimbursement."
+   },
+   "x": [
+    {
+     "ar": "الخصم الكامل غير صحيح.",
+     "en": "Full deduction is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الخصم موجود.",
+     "en": "Deduction exists."
+    },
+    {
+     "ar": "ليست تبرعًا.",
+     "en": "It is not a contribution."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما معالجة ضريبة الدخل المدفوعة للولاية في الإقرار الاتحادي؟",
+    "en": "How are state income taxes treated on the federal return?"
+   },
+   "o": [
+    {
+     "ar": "تُخصم بلا حد",
+     "en": "Deductible without limit"
+    },
+    {
+     "ar": "تُخصم كبند مفصّل ضمن سقف إجمالي لضرائب الولايات والمحليات، مع خيار المبيعات",
+     "en": "Deductible as an itemized item within an aggregate cap for state and local taxes, with a sales tax option"
+    },
+    {
+     "ar": "تُعالج كائتمان كامل",
+     "en": "Treated as a full credit"
+    },
+    {
+     "ar": "لا تُخصم",
+     "en": "Not deductible"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم مقيد بسقف إجمالي، ويُختار بين ضريبة الدخل وضريبة المبيعات، فلا يجوز خصم الاثنين معًا.",
+    "en": "The deduction is capped in aggregate and the taxpayer elects income or sales tax, not both."
+   },
+   "x": [
+    {
+     "ar": "السقف قائم.",
+     "en": "A cap applies."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست ائتمانًا كاملًا.",
+     "en": "It is not a full credit."
+    },
+    {
+     "ar": "الخصم موجود بقيود.",
+     "en": "Deduction exists with limits."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما الفرق بين الخصم والائتمان الضريبي؟",
+    "en": "What distinguishes a deduction from a tax credit?"
+   },
+   "o": [
+    {
+     "ar": "لا فرق",
+     "en": "There is no difference"
+    },
+    {
+     "ar": "الخصم يخفض الدخل الخاضع، والائتمان يخفض الضريبة المستحقة مباشرة",
+     "en": "A deduction reduces taxable income; a credit reduces tax due directly"
+    },
+    {
+     "ar": "الائتمان يخفض الدخل",
+     "en": "A credit reduces income"
+    },
+    {
+     "ar": "الخصم يخفض الضريبة مباشرة",
+     "en": "A deduction reduces tax directly"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الائتمان أقوى أثره لأنه يخصم من الضريبة لا من الوعاء، ولذلك تُقيّد الائتمانات بشروط وأولويات.",
+    "en": "A credit is more valuable because it reduces tax rather than the base, which is why credits carry conditions and ordering rules."
+   },
+   "x": [
+    {
+     "ar": "الفرق جوهري.",
+     "en": "The difference is substantive."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الائتمان لا يخفض الدخل.",
+     "en": "A credit does not reduce income."
+    },
+    {
+     "ar": "الخصم لا يخفض الضريبة مباشرة.",
+     "en": "A deduction does not reduce tax directly."
+    }
+   ],
+   "lv": 1,
+   "df": "easy",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما الذي يجعل مصروف الترفيه والوجبات قابلاً للخصم جزئيًا؟",
+    "en": "What makes entertainment and meal expenses partially deductible?"
+   },
+   "o": [
+    {
+     "ar": "أي ترفيه مسموح",
+     "en": "All entertainment qualifies"
+    },
+    {
+     "ar": "أن يكون مرتبطًا مباشرة بمناقشة عمل أو مؤتمر مهني مع إثبات وتقييد بنسبة",
+     "en": "A direct business discussion or professional conference with substantiation and a percentage limit"
+    },
+    {
+     "ar": "أن يكون فاخرًا",
+     "en": "It is luxurious"
+    },
+    {
+     "ar": "أن يكون في الخارج",
+     "en": "It is abroad"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "المعيار هو الصلة المباشرة بالنشاط والإثبات، مع تقييد النسبة، لا نوع المكان أو الفخامة.",
+    "en": "The test is direct business connection and substantiation with a percentage limit, not venue or luxury."
+   },
+   "x": [
+    {
+     "ar": "الإطلاق غير صحيح.",
+     "en": "Unrestricted is wrong."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "الفخامة ليست معيارًا.",
+     "en": "Luxury is not a test."
+    },
+    {
+     "ar": "المكان ليس معيارًا.",
+     "en": "Location is not a test."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما معالجة إسقاط دين (cancellation of debt) على المدين؟",
+    "en": "How is cancellation of debt income treated?"
+   },
+   "o": [
+    {
+     "ar": "لا دخل",
+     "en": "No income"
+    },
+    {
+     "ar": "دخل خاضع عادة، مع استثناءات كالإفلاس أو الإعسار ضمن حدود",
+     "en": "Generally taxable income, with exclusions such as bankruptcy or insolvency within limits"
+    },
+    {
+     "ar": "خسارة رأسمالية",
+     "en": "Capital loss"
+    },
+    {
+     "ar": "هدية معفاة",
+     "en": "An excluded gift"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإعفاء من الدين يزيد ثروة المدين، فيُعد دخلًا إلا في حالات كالإفلاس أو الإعسار حيث يقتضي القانون تخفيفًا.",
+    "en": "Debt forgiveness increases the debtor’s wealth and is income, except in cases such as bankruptcy or insolvency where relief is provided."
+   },
+   "x": [
+    {
+     "ar": "الدخل موجود عادة.",
+     "en": "Income generally arises."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "ليست خسارة.",
+     "en": "It is not a loss."
+    },
+    {
+     "ar": "ليست هدية.",
+     "en": "It is not a gift."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "ما أساس خصم الإهلاك الضريبي للأصول المستخدمة في النشاط؟",
+    "en": "What basis applies to tax depreciation of business assets?"
+   },
+   "o": [
+    {
+     "ar": "القيمة السوقية",
+     "en": "Market value"
+    },
+    {
+     "ar": "الأساس المعدل وطريقة الإهلاك المسموحة والعمر المحدد قانونًا",
+     "en": "Adjusted basis with the permitted method and statutory life"
+    },
+    {
+     "ar": "سعر البيع المتوقع",
+     "en": "Expected selling price"
+    },
+    {
+     "ar": "لا إهلاك ضريبي",
+     "en": "No tax depreciation"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الإهلاك الضريبي يتبع قواعد محددة لا تقدير المنشأة، فالمبلغ المسموح قد يختلف عن الإهلاك الدفتري وينشئ فرقًا مؤقتًا.",
+    "en": "Tax depreciation follows prescribed rules rather than management estimate, so it may differ from book depreciation and create a temporary difference."
+   },
+   "x": [
+    {
+     "ar": "القيمة السوقية ليست الأساس.",
+     "en": "Market value is not the basis."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "سعر البيع المتوقع ليس أساسًا.",
+     "en": "Expected price is not basis."
+    },
+    {
+     "ar": "الإهلاك الضريبي موجود.",
+     "en": "Tax depreciation exists."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  },
+  {
+   "p": 3,
+   "s": "r-05",
+   "d": {
+    "ar": "الدخل الشامل والاستثناءات والخصومات",
+    "en": "Gross income, exclusions and deductions"
+   },
+   "q": {
+    "ar": "أي مما يلي يزيد خطر رفض خصم مصروف؟",
+    "en": "Which increases the risk a deduction is disallowed?"
+   },
+   "o": [
+    {
+     "ar": "وجود فاتورة باسم المنشأة",
+     "en": "An invoice in the business name"
+    },
+    {
+     "ar": "مصروف شخصي مختلط بلا تخصيص واضح ولا سند",
+     "en": "A mixed personal expense with no clear allocation or support"
+    },
+    {
+     "ar": "تسجيل المصروف في دفتر الأستاذ",
+     "en": "Recording the expense in the ledger"
+    },
+    {
+     "ar": "دفع المصروف بتحويل بنكي",
+     "en": "Paying by bank transfer"
+    }
+   ],
+   "a": 1,
+   "w": {
+    "ar": "الخصم يحتاج إثبات الصلة بالنشاط والمبلغ، والمصروف الشخصي المختلط بلا تخصيص معرض للرفض.",
+    "en": "Deduction needs proof of business connection and amount; an unallocated mixed personal expense risks disallowance."
+   },
+   "x": [
+    {
+     "ar": "الفاتورة تدعم الخصم.",
+     "en": "An invoice supports it."
+    },
+    {
+     "ar": "",
+     "en": ""
+    },
+    {
+     "ar": "القيد المحاسبي وحده لا يكفي.",
+     "en": "A book entry alone is insufficient."
+    },
+    {
+     "ar": "التحويل البنكي دليل دفع.",
+     "en": "A transfer is proof of payment."
+    }
+   ],
+   "lv": 2,
+   "df": "medium",
+   "src": "qbank"
+  }
+ ]
+}
