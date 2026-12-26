@@ -1,0 +1,472 @@
+{
+ "sections": [
+  {
+   "h_ar": "الاستقلالية: الحالات الحدّية وكيف تُحكم",
+   "h_en": "Independence: borderline cases and how they are judged",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستقلالية ليست «هل أنا مستقل؟» بل «هل يرى طرف ثالث مطلع كل الحقائق أنني مستقل؟». الاختبار إذن خارجي: لا يكفي أن تكون نيتك سليمة، بل يجب ألا يبقى في الملف ما يجعل الشك معقولًا."
+    },
+    {
+     "type": "p",
+     "t": "والحالات الحدّية هي ما يُسأل عنه في الامتحان وفي الواقع: مصلحة صغيرة غير مباشرة، قريب من الدرجة الأولى يعمل في العميل، شريك سابق انتقل للعميل، عميل يمثل نسبة كبيرة من أتعاب المكتب، قرض بين المكتب والعميل، هدية، خدمة مسموحة تحوّلت إلى إدارة فعليّة."
+    },
+    {
+     "type": "table",
+     "title": "حالات حدّية وحكمها",
+     "head": [
+      "الحالة",
+      "هل تمنع؟",
+      "السبب والضمان"
+     ],
+     "rows": [
+      [
+       "مصلحة مالية مباشرة صغيرة (أسهم)",
+       "تمنع",
+       "لا أهمية للمبلغ: المصلحة المباشرة تمنع دائمًا"
+      ],
+      [
+       "مصلحة غير مباشرة جوهرية في صندوق يستثمر في العميل",
+       "تمنع",
+       "الجوهرية تُقاس بقدرتها على التأثير في قرار المدقق"
+      ],
+      [
+       "مصلحة غير مباشرة تافهة في صندوق متنوع",
+       "لا تمنع",
+       "لا تأثير على الحكم، مع توثيق التقييم"
+      ],
+      [
+       "قريب من الدرجة الأولى محاسب في العميل بوظيفة غير مؤثرة",
+       "لا تمنع",
+       "يُقيَّم تأثيره؛ يُعزل من المهمة إن كان مؤثرًا"
+      ],
+      [
+       "قريب من الدرجة الأولى مدير مالي للعميل",
+       "تمنع",
+       "تأثير مباشر على الأرقام التي يراجعها"
+      ],
+      [
+       "شريك سابق بالمعاش انتقل للعميل في وظيفة مؤثرة",
+       "تمنع",
+       "العلاقة السابقة تخلق تحيّزًا في الحكم"
+      ],
+      [
+       "أتعاب عميل واحد تمثل نسبة كبيرة من دخل المكتب",
+       "تمنع أو تستوجب ضمانات",
+       "تقييم الاعتماد المالي + مراجعة جودة خارجية للمهمة"
+      ],
+      [
+       "قرض شخصي بضمان رهن عقاري من بنك عميل",
+       "لا يمنع",
+       "شروط مصرفية عادية في سياق العمل"
+      ],
+      [
+       "هدية رمزية من العميل في نهاية المهمة",
+       "لا تمنع",
+       "إن كانت تافهة وليست نقدًا؛ النقد يمنع دائمًا"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "كيف يُدار الحكم في الحالة الحدّية"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "حدد التهديد: مصلحة مالية، مراجعة ذاتية، مناصرة، ألفة، تخويف.",
+      "قيّم شدته: هل يمكن أن يؤثر في الحكم في هذه المهمة تحديدًا؟",
+      "طبّق ضمانة تزيل التهديد أو تخفّضه لمستوى مقبول (عزل من المهمة، مراجعة جودة، استقالة من المصلحة).",
+      "إن لم توجد ضمانة كافية، فالخيار الوحيد: رفض المهمة أو التخلص من العلاقة.",
+      "وثّق: من قرر، ومتى، وعلى أي أساس. التوثيق هو ما يحمي القرار لاحقًا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحسم: إن كان الجواب يحتاج إلى «يمكن أن يُفسَّر» فقد تجاوزت الحد. الاستقلالية تُقاس بما يظهر لا بما تُضمر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Independence is not 'am I independent?' but 'would an informed third party, knowing all the facts, see me as independent?'. The test is external: good intent is not enough, and nothing left in the file may make doubt reasonable."
+    },
+    {
+     "type": "p",
+     "t": "Borderline cases are what gets asked in the exam and met in practice: a small indirect interest, a first-degree relative employed by the client, a former partner who joined the client, one client forming a large share of firm revenue, a loan between firm and client, a gift, or a permitted service that has slid into management."
+    },
+    {
+     "type": "table",
+     "title": "Borderline cases and their treatment",
+     "head": [
+      "Case",
+      "Prohibited?",
+      "Reason and safeguard"
+     ],
+     "rows": [
+      [
+       "Small direct financial interest (shares)",
+       "Yes",
+       "Size is irrelevant: a direct interest is always prohibited"
+      ],
+      [
+       "Material indirect interest in a fund that holds the client",
+       "Yes",
+       "Materiality is judged by its capacity to influence the auditor's judgement"
+      ],
+      [
+       "Trivial indirect interest in a diversified fund",
+       "No",
+       "No effect on judgement, with the assessment documented"
+      ],
+      [
+       "First-degree relative in a non-influential accounting role at the client",
+       "No",
+       "Assess influence; remove from the engagement if influential"
+      ],
+      [
+       "First-degree relative who is the client's CFO",
+       "Yes",
+       "Direct influence over the figures being audited"
+      ],
+      [
+       "Retired former partner now in an influential role at the client",
+       "Yes",
+       "The prior relationship creates bias in judgement"
+      ],
+      [
+       "One client is a large share of firm revenue",
+       "Yes, or safeguards required",
+       "Assess financial dependence plus an external quality review of the engagement"
+      ],
+      [
+       "Personal loan secured by a mortgage from a client bank",
+       "No",
+       "Normal commercial lending terms in the ordinary course"
+      ],
+      [
+       "Token gift from the client at engagement close",
+       "No",
+       "If trivial and not cash; cash is always prohibited"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "How judgement is applied to a borderline case"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Identify the threat: financial self-interest, self-review, advocacy, familiarity, intimidation.",
+      "Assess its level: could it affect judgement in this specific engagement?",
+      "Apply a safeguard that eliminates it or reduces it to an acceptable level (remove from the team, quality review, dispose of the interest).",
+      "If no adequate safeguard exists, the only route is to decline the engagement or end the relationship.",
+      "Document who decided, when, and on what basis. The documentation is what protects the decision later."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Decisive rule: if the answer needs the phrase 'could be interpreted as', you have crossed the line. Independence is measured by appearances, not intentions."
+    }
+   ]
+  },
+  {
+   "h_ar": "الموضوعية دائمًا، والاستقلالية حيث تلزم",
+   "h_en": "Objectivity always, independence where required",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الموضوعية شرط في كل خدمة: ضريبية، استشارية، تدقيق. الاستقلالية شرط إضافي في مهمات التأكيد (تدقيق ومراجعة وخدمات تأكيد أخرى). الخلط بينهما خطأ شائع: من يقول «هذه مهمة ضريبية فالاستقلالية غير مطلوبة» يصيب في النصف الأول ويخطئ في النصف الثاني إن كانت نفس المنشأة عميل تدقيق."
+    },
+    {
+     "type": "table",
+     "title": "من يلزمه ماذا",
+     "head": [
+      "الخدمة",
+      "الموضوعية",
+      "الاستقلالية"
+     ],
+     "rows": [
+      [
+       "تدقيق القوائم المالية",
+       "مطلوبة",
+       "مطلوبة (في الواقع والمظهر)"
+      ],
+      [
+       "مراجعة محدودة (Review)",
+       "مطلوبة",
+       "مطلوبة"
+      ],
+      [
+       "خدمات تأكيد أخرى",
+       "مطلوبة",
+       "مطلوبة"
+      ],
+      [
+       "إعداد القوائم أو مسك الدفاتر",
+       "مطلوبة",
+       "مسموحة لغير عملاء التأكيد بشروط"
+      ],
+      [
+       "استشارات ضريبية",
+       "مطلوبة",
+       "مسموحة إن لم تصل إلى قرارات إدارية"
+      ],
+      [
+       "تقييم داخلي أو إدارة مخاطر للعميل",
+       "مطلوبة",
+       "تمنع لعميل التدقيق: مراجعة ذاتية"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاث علامات على أن خدمة «مسموحة» خرجت عن حدودها"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "صار المكتب يتخذ قرارًا بدل العميل (اعتماد قيد، اختيار مورّد، توقيع إقرار).",
+      "صار المكتب يراجع عمل نفسه في التدقيق (أعدّ الرقم ثم أكّده).",
+      "صار المكتب يمثل العميل أمام جهة تنظيمية في موضوع جوهري يراجعه.",
+      "أي علامة من الثلاث تمنع الخدمة أو تمنع المهمة كلها، ولا تُعالج بضمانة شكلية."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: أتعاب واعتماد مالي",
+     "lines": [
+      [
+       "إجمالي أتعاب المكتب ٥ ملايين، أتعاب عميل واحد ١٫٢ مليون = ٢٤٪",
+       "اعتماد"
+      ],
+      [
+       "٢٤٪ اعتماد كبير: يُقيَّم سنويًا ويُوثَّق، مع مراجعة جودة خارجية للمهمة",
+       "إجراء"
+      ],
+      [
+       "لو كان العميل شركة مساهمة عامة: الإفصاح عن الأتعاب مطلوب في التقرير",
+       "إفصاح"
+      ],
+      [
+       "قرار: استمرار مع ضمانات، أو تخفيف الاعتماد بتوسيع قاعدة العملاء",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات تُفرّق بين الشرطين: الموضوعية حالة ذهنية، والاستقلالية حالة علاقة، والثانية تُثبت للآخرين لا للنفس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Objectivity is required in every service: tax, advisory, audit. Independence is an additional requirement for assurance engagements (audit, review, other assurance). Confusing the two is a common error: saying 'this is tax work, so independence is not required' is right about the first half and wrong about the second when the same entity is an audit client."
+    },
+    {
+     "type": "table",
+     "title": "Who needs what",
+     "head": [
+      "Service",
+      "Objectivity",
+      "Independence"
+     ],
+     "rows": [
+      [
+       "Audit of financial statements",
+       "Required",
+       "Required (in fact and appearance)"
+      ],
+      [
+       "Review engagement",
+       "Required",
+       "Required"
+      ],
+      [
+       "Other assurance services",
+       "Required",
+       "Required"
+      ],
+      [
+       "Bookkeeping or statement preparation",
+       "Required",
+       "Permitted for non-assurance clients under conditions"
+      ],
+      [
+       "Tax advisory",
+       "Required",
+       "Permitted if it does not become a management decision"
+      ],
+      [
+       "Internal audit or risk management for the client",
+       "Required",
+       "Prohibited for an audit client: self-review"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three signs a 'permitted' service has crossed the line"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The firm now makes the decision instead of the client (approving a journal entry, choosing a vendor, signing a representation).",
+      "The firm is auditing its own work (prepared the number, then opined on it).",
+      "The firm now advocates for the client before a regulator on a matter it audits.",
+      "Any of the three bars the service or the whole engagement; a cosmetic safeguard does not fix it."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: fees and financial dependence",
+     "lines": [
+      [
+       "Firm revenue 5m, one client 1.2m = 24%",
+       "Dependence"
+      ],
+      [
+       "24% is significant dependence: assessed annually, documented, with an external quality review of the engagement",
+       "Action"
+      ],
+      [
+       "For a public company client, fee disclosure in the report is required",
+       "Disclosure"
+      ],
+      [
+       "Decision: continue with safeguards, or reduce dependence by broadening the client base",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words separate the conditions: objectivity is a state of mind, independence is a state of relationship, and the second must be provable to others, not to yourself."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "اختبارات عملية",
+     "lines": [
+      [
+       "اعتماد الأتعاب = أتعاب العميل ÷ إجمالي أتعاب المكتب",
+       "تركيز"
+      ],
+      [
+       "أهمية المصلحة = قيمة المصلحة ÷ صافي ثروة المدقق (أو دخله)",
+       "جوهرية"
+      ],
+      [
+       "عدد المهام المتتالية = سنوات ارتباط الشريك بالعميل",
+       "ألفة"
+      ],
+      [
+       "اختبار الطرف الثالث = هل يعلم المطلع بكل الحقائق ويقبل؟",
+       "مظهر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "المصلحة المالية المباشرة تمنع دائمًا ولو بمبلغ صغير",
+       "قاعدة"
+      ],
+      [
+       "الاستقلالية مطلوبة في التأكيد، والموضوعية في كل خدمة",
+       "قاعدة"
+      ],
+      [
+       "الضمانة تُزيل التهديد أو تخفّضه، ولا تُجمّله",
+       "قاعدة"
+      ],
+      [
+       "العميل الذي يقرر بدلًا عنك ليس عميلًا مستقلًا عنه",
+       "قاعدة"
+      ],
+      [
+       "كل قرار استقلالية يُوثَّق باسم من قرر وتاريخه",
+       "قاعدة"
+      ],
+      [
+       "حين لا تكفي الضمانة: الانسحاب خيار مهني لا فشل",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "احفظ الترتيب: تهديد، شدة، ضمانة، قرار، توثيق. أي قفز فوق خطوة يعني حكمًا بلا أساس."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Practical tests",
+     "lines": [
+      [
+       "Fee dependence = client fees / total firm fees",
+       "Concentration"
+      ],
+      [
+       "Interest materiality = interest value / auditor's net worth (or income)",
+       "Materiality"
+      ],
+      [
+       "Successive engagements = years the partner has served the client",
+       "Familiarity"
+      ],
+      [
+       "Third-party test = would an informed observer, knowing the facts, accept it?",
+       "Appearance"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A direct financial interest is always prohibited, however small",
+       "Rule"
+      ],
+      [
+       "Independence is required for assurance; objectivity in every service",
+       "Rule"
+      ],
+      [
+       "A safeguard eliminates or reduces a threat; it does not decorate it",
+       "Rule"
+      ],
+      [
+       "A client who decides for you is not a client you are independent of",
+       "Rule"
+      ],
+      [
+       "Every independence decision records who decided and when",
+       "Rule"
+      ],
+      [
+       "When no safeguard suffices, withdrawal is a professional choice, not a failure",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Memorise the order: threat, level, safeguard, decision, documentation. Skipping a step means a judgement with no foundation."
+    }
+   ]
+  }
+ ]
+}

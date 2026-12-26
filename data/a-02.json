@@ -2,117 +2,1422 @@
  "slug": "a-02",
  "crumb_ar": "الجزء الأول · القسم أ · الموضوع ٢",
  "crumb_en": "Part 1 · Section A · Topic 2",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "نظام إدارة الجودة: من السياسة إلى الدليل",
+   "The quality management system: from policy to evidence"
+  ],
+  [
+   "قبول العميل: اختبار النزاهة وحدود الاستمرار",
+   "Client acceptance: the integrity test and the limits of continuance"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"قبل أن يُنظر في أي رقم، هناك سؤالان إداريان: هل يملك المكتب نظامًا يضمن جودة العمل في كل مهمة، وهل ينبغي أن يقبل هذه المهمة أصلًا؟ الأول يُسمى إدارة الجودة (Quality Management)، والثاني قبول واستمرار العملاء (Acceptance and Continuance). الفشل في أي منهما لا يظهر في القوائم المالية، بل يظهر في دعوى قضائية بعد سنتين."},
-        {"type":"p","t":"نظام الجودة الحديث ليس ملفًا في خزانة، بل نظام قائم على المخاطر: المكتب يحدد مخاطر الجودة التي تواجهه، ويصمم استجابات، ثم يراقب النتائج ويصحح. المعيار الحالي في AICPA هو SQMS 1 الذي حل محل معيار ضبط الجودة SQCS 8، ومعه SQMS 2 لتقييمات الجودة على مستوى المهمة."},
-        {"type":"note","t":"قاعدة القرار: لا تُقبل مهمة إلا إذا تحقق ثلاثة معًا: الكفاءة والقدرة (بمن فيهم الخبراء)، والاستقلالية والنزاهة، والقدرة على أداء العمل بالموارد والوقت. إن غاب أحدها، فالخيار ليس «نبذل جهدًا أكبر» بل الرفض أو تعديل النطاق."}],
-   "en":[{"type":"p","t":"Before any figure is looked at, two management questions exist: does the firm have a system that makes quality reliable across every engagement, and should this engagement be accepted at all? The first is quality management; the second is acceptance and continuance. Failure in either does not show in the financial statements; it shows in a lawsuit two years later."},
-        {"type":"p","t":"A modern quality system is not a file in a cabinet but a risk-based system: the firm identifies the quality risks it faces, designs responses, then monitors results and remediates. In the AICPA framework the current standard is SQMS 1, which replaced the quality control standard SQCS 8, with SQMS 2 covering engagement quality reviews."},
-        {"type":"note","t":"Decision rule: accept an engagement only when three things hold together: competence and capability (including specialists), independence and integrity, and the ability to do the work with the resources and time available. If one is missing, the answer is declining or changing the scope, not trying harder."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبل أن يُنظر في أي رقم، هناك سؤالان إداريان: هل يملك المكتب نظامًا يضمن جودة العمل في كل مهمة، وهل ينبغي أن يقبل هذه المهمة أصلًا؟ الأول يُسمى إدارة الجودة (Quality Management)، والثاني قبول واستمرار العملاء (Acceptance and Continuance). الفشل في أي منهما لا يظهر في القوائم المالية، بل يظهر في دعوى قضائية بعد سنتين."
+    },
+    {
+     "type": "p",
+     "t": "نظام الجودة الحديث ليس ملفًا في خزانة، بل نظام قائم على المخاطر: المكتب يحدد مخاطر الجودة التي تواجهه، ويصمم استجابات، ثم يراقب النتائج ويصحح. المعيار الحالي في AICPA هو SQMS 1 الذي حل محل معيار ضبط الجودة SQCS 8، ومعه SQMS 2 لتقييمات الجودة على مستوى المهمة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: لا تُقبل مهمة إلا إذا تحقق ثلاثة معًا: الكفاءة والقدرة (بمن فيهم الخبراء)، والاستقلالية والنزاهة، والقدرة على أداء العمل بالموارد والوقت. إن غاب أحدها، فالخيار ليس «نبذل جهدًا أكبر» بل الرفض أو تعديل النطاق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before any figure is looked at, two management questions exist: does the firm have a system that makes quality reliable across every engagement, and should this engagement be accepted at all? The first is quality management; the second is acceptance and continuance. Failure in either does not show in the financial statements; it shows in a lawsuit two years later."
+    },
+    {
+     "type": "p",
+     "t": "A modern quality system is not a file in a cabinet but a risk-based system: the firm identifies the quality risks it faces, designs responses, then monitors results and remediates. In the AICPA framework the current standard is SQMS 1, which replaced the quality control standard SQCS 8, with SQMS 2 covering engagement quality reviews."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: accept an engagement only when three things hold together: competence and capability (including specialists), independence and integrity, and the ability to do the work with the resources and time available. If one is missing, the answer is declining or changing the scope, not trying harder."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"مكونات نظام إدارة الجودة الثمانية"},
-        {"type":"ol","items":["عملية تقييم المخاطر في المكتب: تحديد مخاطر الجودة وتصميم الاستجابات.","الحوكمة والقيادة: من يملك المسؤولية النهائية عن الجودة.","المتطلبات الأخلاقية ذات الصلة: الاستقلالية والموضوعية والنزاهة.","القبول والاستمرار: تقييم العميل والمهمة قبل القبول وبعده.","أداء المهمة: الإشراف والمراجعة والتوثيق واستشارة الخبراء.","الموارد: بشرية وتقنية وفكرية (منهجيات وأدوات).","المعلومات والتواصل: تدفق المعلومات داخل المكتب ومع العملاء.","المتابعة والمعالجة: فحص الملفات، وتصحيح الأخطاء، ومنع تكرارها."]},
-        {"type":"p","t":"نقطة يُخطئ فيها كثيرون: نظام الجودة مسؤولية المكتب كله وليس «مسؤول الجودة». الشريك المسؤول عن المهمة يبقى مسؤولًا عن الجودة في مهمته، ويُقيَّم أداؤه عليها."},
-        {"type":"h","t":"قبول المهمة والاستمرار"},
-        {"type":"ul","items":["نزاهة العميل: سمعة الإدارة، دوافعها، موقفها من الضوابط، وأي مؤشرات على غش أو تجاوز.","الكفاءة: هل يملك الفريق الخبرة في القطاع وفي المعيار المطبق؟","الاستقلالية: هل توجد مصالح أو علاقات تمنع؟","القدرة: ساعات متاحة، مواعيد، خبراء، ووصول إلى المعلومات.","التواصل مع المدقق السابق: بموافقة العميل، تُسأل عن الخلافات والغش وسبب التغيير."]},
-        {"type":"h","t":"المعايير التي تحكم العمل"},
-        {"type":"table","title":"مستويات المعايير في الولايات المتحدة","head":["المستوى","المعنى","يُطبق على"],"rows":[["GAAS (SAS)","معايير التدقيق المقبولة عمومًا","تدقيق القوائم المالية لمنشآت غير عامة"],["SSAE","معايير مهام التأكيد والارتباطات ذات الصلة","مهام التأكيد مثل مراجعة الرقابة الداخلية"],["SSARS","معايير المراجعة والمهام غير التأكيدية للمنشآت غير العامة","إعداد القوائم والمراجعة المحدودة"],["PCAOB","معايير مجلس الرقابة على المحاسبة العامة","تدقيق الشركات العامة"]]},
-        {"type":"h","t":"ثلاثة مستويات خدمة لا تُخلط"},
-        {"type":"ul","items":["التدقيق: تأكيد معقول، رأي إيجابي على القوائم.","المراجعة المحدودة (review): تأكيد محدود عبر الاستفسار والإجراءات التحليلية، وتأكيد سلبي.","إعداد القوائم (compilation): خدمة محاسبية بلا أي تأكيد."]},
-        {"type":"h","t":"الشك المهني والعناية الواجبة"},
-        {"type":"p","t":"الشك المهني عقليّة سائلة: التساؤل المستمر، والحذر من الظروف التي قد تشير إلى تحريف بسبب غش أو خطأ. العناية الواجبة تعني بذل ما يبذله مدقق حكيم في الظروف نفسها، لا ضمانًا مطلقًا ولا كمالًا."},
-        {"type":"h","t":"الاستعانة بالخبراء"},
-        {"type":"p","t":"الخبير يُستخدم عندما يتجاوز الموضوع كفاءة الفريق: تقييمات عقارية، أنظمة معلومات، تأمين اكتواري. المدقق يقيّم كفاءة الخبير وموضوعيته، ويحدد كفاية عمله، لكنه لا يتحول إلى خبير ولا يفوّض رأيه."}],
-   "en":[{"type":"h","t":"The eight components of quality management"},
-        {"type":"ol","items":["The firm’s risk assessment process: identifying quality risks and designing responses.","Governance and leadership: who owns ultimate responsibility for quality.","Relevant ethical requirements: independence, objectivity, integrity.","Acceptance and continuance: assessing client and engagement before and after acceptance.","Engagement performance: supervision, review, documentation, consultation.","Resources: human, technological and intellectual (methodologies and tools).","Information and communication: information flow inside the firm and with clients.","Monitoring and remediation: inspecting files, fixing defects, preventing recurrence."]},
-        {"type":"p","t":"A common error: quality is the whole firm’s responsibility, not the “quality partner’s”. The engagement partner stays responsible for quality on that engagement and is evaluated on it."},
-        {"type":"h","t":"Acceptance and continuance"},
-        {"type":"ul","items":["Client integrity: management’s reputation, motives, attitude to controls, and any sign of fraud or override.","Competence: does the team have the industry and standard-specific experience?","Independence: any interest or relationship that bars the work?","Capability: available hours, deadlines, specialists, access to information.","Communication with the predecessor auditor: with client permission, ask about disagreements, fraud and why the auditor changed."]},
-        {"type":"h","t":"The standards that govern the work"},
-        {"type":"table","title":"Standard-setting levels in the United States","head":["Level","Meaning","Applies to"],"rows":[["GAAS (SAS)","Generally accepted auditing standards","Audits of nonissuer financial statements"],["SSAE","Attestation standards","Attestation engagements such as internal control examinations"],["SSARS","Compilation, review and other nonattest services","Compilations and reviews of nonissuers"],["PCAOB","PCAOB auditing standards","Audits of public companies"]]},
-        {"type":"h","t":"Three service levels, never blurred"},
-        {"type":"ul","items":["Audit: reasonable assurance, a positive opinion on the statements.","Review: limited assurance from inquiry and analytical procedures, expressed negatively.","Compilation: an accounting service with no assurance at all."]},
-        {"type":"h","t":"Professional scepticism and due care"},
-        {"type":"p","t":"Scepticism is a questioning mind and alertness to conditions that may indicate misstatement from fraud or error. Due care means the care a prudent auditor would exercise in the same circumstances; it is neither a guarantee nor perfection."},
-        {"type":"h","t":"Using specialists"},
-        {"type":"p","t":"A specialist is used when the subject exceeds the team’s competence: valuations, information systems, actuarial reserves. The auditor assesses the specialist’s competence and objectivity and the adequacy of the work, but neither becomes the specialist nor delegates the opinion."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "مكونات نظام إدارة الجودة الثمانية"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "عملية تقييم المخاطر في المكتب: تحديد مخاطر الجودة وتصميم الاستجابات.",
+      "الحوكمة والقيادة: من يملك المسؤولية النهائية عن الجودة.",
+      "المتطلبات الأخلاقية ذات الصلة: الاستقلالية والموضوعية والنزاهة.",
+      "القبول والاستمرار: تقييم العميل والمهمة قبل القبول وبعده.",
+      "أداء المهمة: الإشراف والمراجعة والتوثيق واستشارة الخبراء.",
+      "الموارد: بشرية وتقنية وفكرية (منهجيات وأدوات).",
+      "المعلومات والتواصل: تدفق المعلومات داخل المكتب ومع العملاء.",
+      "المتابعة والمعالجة: فحص الملفات، وتصحيح الأخطاء، ومنع تكرارها."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "نقطة يُخطئ فيها كثيرون: نظام الجودة مسؤولية المكتب كله وليس «مسؤول الجودة». الشريك المسؤول عن المهمة يبقى مسؤولًا عن الجودة في مهمته، ويُقيَّم أداؤه عليها."
+    },
+    {
+     "type": "h",
+     "t": "قبول المهمة والاستمرار"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "نزاهة العميل: سمعة الإدارة، دوافعها، موقفها من الضوابط، وأي مؤشرات على غش أو تجاوز.",
+      "الكفاءة: هل يملك الفريق الخبرة في القطاع وفي المعيار المطبق؟",
+      "الاستقلالية: هل توجد مصالح أو علاقات تمنع؟",
+      "القدرة: ساعات متاحة، مواعيد، خبراء، ووصول إلى المعلومات.",
+      "التواصل مع المدقق السابق: بموافقة العميل، تُسأل عن الخلافات والغش وسبب التغيير."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "المعايير التي تحكم العمل"
+    },
+    {
+     "type": "table",
+     "title": "مستويات المعايير في الولايات المتحدة",
+     "head": [
+      "المستوى",
+      "المعنى",
+      "يُطبق على"
+     ],
+     "rows": [
+      [
+       "GAAS (SAS)",
+       "معايير التدقيق المقبولة عمومًا",
+       "تدقيق القوائم المالية لمنشآت غير عامة"
+      ],
+      [
+       "SSAE",
+       "معايير مهام التأكيد والارتباطات ذات الصلة",
+       "مهام التأكيد مثل مراجعة الرقابة الداخلية"
+      ],
+      [
+       "SSARS",
+       "معايير المراجعة والمهام غير التأكيدية للمنشآت غير العامة",
+       "إعداد القوائم والمراجعة المحدودة"
+      ],
+      [
+       "PCAOB",
+       "معايير مجلس الرقابة على المحاسبة العامة",
+       "تدقيق الشركات العامة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاثة مستويات خدمة لا تُخلط"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "التدقيق: تأكيد معقول، رأي إيجابي على القوائم.",
+      "المراجعة المحدودة (review): تأكيد محدود عبر الاستفسار والإجراءات التحليلية، وتأكيد سلبي.",
+      "إعداد القوائم (compilation): خدمة محاسبية بلا أي تأكيد."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الشك المهني والعناية الواجبة"
+    },
+    {
+     "type": "p",
+     "t": "الشك المهني عقليّة سائلة: التساؤل المستمر، والحذر من الظروف التي قد تشير إلى تحريف بسبب غش أو خطأ. العناية الواجبة تعني بذل ما يبذله مدقق حكيم في الظروف نفسها، لا ضمانًا مطلقًا ولا كمالًا."
+    },
+    {
+     "type": "h",
+     "t": "الاستعانة بالخبراء"
+    },
+    {
+     "type": "p",
+     "t": "الخبير يُستخدم عندما يتجاوز الموضوع كفاءة الفريق: تقييمات عقارية، أنظمة معلومات، تأمين اكتواري. المدقق يقيّم كفاءة الخبير وموضوعيته، ويحدد كفاية عمله، لكنه لا يتحول إلى خبير ولا يفوّض رأيه."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "The eight components of quality management"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "The firm’s risk assessment process: identifying quality risks and designing responses.",
+      "Governance and leadership: who owns ultimate responsibility for quality.",
+      "Relevant ethical requirements: independence, objectivity, integrity.",
+      "Acceptance and continuance: assessing client and engagement before and after acceptance.",
+      "Engagement performance: supervision, review, documentation, consultation.",
+      "Resources: human, technological and intellectual (methodologies and tools).",
+      "Information and communication: information flow inside the firm and with clients.",
+      "Monitoring and remediation: inspecting files, fixing defects, preventing recurrence."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A common error: quality is the whole firm’s responsibility, not the “quality partner’s”. The engagement partner stays responsible for quality on that engagement and is evaluated on it."
+    },
+    {
+     "type": "h",
+     "t": "Acceptance and continuance"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Client integrity: management’s reputation, motives, attitude to controls, and any sign of fraud or override.",
+      "Competence: does the team have the industry and standard-specific experience?",
+      "Independence: any interest or relationship that bars the work?",
+      "Capability: available hours, deadlines, specialists, access to information.",
+      "Communication with the predecessor auditor: with client permission, ask about disagreements, fraud and why the auditor changed."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "The standards that govern the work"
+    },
+    {
+     "type": "table",
+     "title": "Standard-setting levels in the United States",
+     "head": [
+      "Level",
+      "Meaning",
+      "Applies to"
+     ],
+     "rows": [
+      [
+       "GAAS (SAS)",
+       "Generally accepted auditing standards",
+       "Audits of nonissuer financial statements"
+      ],
+      [
+       "SSAE",
+       "Attestation standards",
+       "Attestation engagements such as internal control examinations"
+      ],
+      [
+       "SSARS",
+       "Compilation, review and other nonattest services",
+       "Compilations and reviews of nonissuers"
+      ],
+      [
+       "PCAOB",
+       "PCAOB auditing standards",
+       "Audits of public companies"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three service levels, never blurred"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Audit: reasonable assurance, a positive opinion on the statements.",
+      "Review: limited assurance from inquiry and analytical procedures, expressed negatively.",
+      "Compilation: an accounting service with no assurance at all."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Professional scepticism and due care"
+    },
+    {
+     "type": "p",
+     "t": "Scepticism is a questioning mind and alertness to conditions that may indicate misstatement from fraud or error. Due care means the care a prudent auditor would exercise in the same circumstances; it is neither a guarantee nor perfection."
+    },
+    {
+     "type": "h",
+     "t": "Using specialists"
+    },
+    {
+     "type": "p",
+     "t": "A specialist is used when the subject exceeds the team’s competence: valuations, information systems, actuarial reserves. The auditor assesses the specialist’s competence and objectivity and the adequacy of the work, but neither becomes the specialist nor delegates the opinion."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"في الممارسة، يظهر نظام الجودة في أربع لحظات ملموسة: عند القبول (نموذج تقييم موقّع)، وعند التخطيط (هل نستعين بخبير؟)، وأثناء التنفيذ (مراجعة المشرف وتوثيق الاستشارة)، وعند الإغلاق (فحص ما قبل الإصدار). إن لم تُترك أثرًا في الملف، فالنظام غير موجود في نظر مفتش الجودة."},
-        {"type":"p","t":"الاستشارة ليست ضعفًا: المعايير تتوقع من الفريق أن يستشير داخل المكتب أو خارجه في الموضوعات الصعبة، وأن يوثّق طبيعة الاستشارة ونتيجتها وكيف غيّرت الاستنتاج. أكبر مشكلة في ملفات المراجعة ليست نقص الخبرة بل استشارة جرت شفهيًا بلا أثر."},
-        {"type":"p","t":"أما قبول العميل، فأشهر خطأ عملي هو الاستمرار بحكم العادة: عميل قديم، ملف كبير، أتعاب منتظمة، فلا أحد يسأل سنويًا: هل تغيّرت الإدارة؟ هل ظهرت مؤشرات غش؟ هل ما زلنا قادرين على تقديم العمل بالجودة نفسها؟"},
-        {"type":"note","t":"قاعدة عملية: عند كل قبول أو استمرار، اكتب جملة واحدة: «قبلنا/رفضنا لأن…». إن لم تستطع كتابتها بوقائع، فالقرار عادة لا يستند إلى شيء."}],
-   "en":[{"type":"p","t":"In practice the quality system shows up at four concrete moments: at acceptance (a signed evaluation), at planning (do we need a specialist?), during fieldwork (supervisor review and documented consultation), and at completion (pre-issue review). If no trace is left in the file, the system does not exist as far as an inspector is concerned."},
-        {"type":"p","t":"Consultation is not weakness: the standards expect teams to consult internally or externally on difficult matters and to document the nature of the consultation, its conclusion and how it changed the outcome. The biggest weakness in audit files is not lack of expertise but a consultation that happened orally and left nothing behind."},
-        {"type":"p","t":"On client acceptance, the most common failure is inertia: an old client, a large file, regular fees, and nobody asks each year whether management changed, whether fraud indicators appeared, and whether the firm can still deliver the same quality."},
-        {"type":"note","t":"A workable habit: for every acceptance or continuance decision, write one sentence starting “We accepted/declined because…”. If you cannot finish it with facts, the decision usually rests on nothing."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الممارسة، يظهر نظام الجودة في أربع لحظات ملموسة: عند القبول (نموذج تقييم موقّع)، وعند التخطيط (هل نستعين بخبير؟)، وأثناء التنفيذ (مراجعة المشرف وتوثيق الاستشارة)، وعند الإغلاق (فحص ما قبل الإصدار). إن لم تُترك أثرًا في الملف، فالنظام غير موجود في نظر مفتش الجودة."
+    },
+    {
+     "type": "p",
+     "t": "الاستشارة ليست ضعفًا: المعايير تتوقع من الفريق أن يستشير داخل المكتب أو خارجه في الموضوعات الصعبة، وأن يوثّق طبيعة الاستشارة ونتيجتها وكيف غيّرت الاستنتاج. أكبر مشكلة في ملفات المراجعة ليست نقص الخبرة بل استشارة جرت شفهيًا بلا أثر."
+    },
+    {
+     "type": "p",
+     "t": "أما قبول العميل، فأشهر خطأ عملي هو الاستمرار بحكم العادة: عميل قديم، ملف كبير، أتعاب منتظمة، فلا أحد يسأل سنويًا: هل تغيّرت الإدارة؟ هل ظهرت مؤشرات غش؟ هل ما زلنا قادرين على تقديم العمل بالجودة نفسها؟"
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: عند كل قبول أو استمرار، اكتب جملة واحدة: «قبلنا/رفضنا لأن…». إن لم تستطع كتابتها بوقائع، فالقرار عادة لا يستند إلى شيء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice the quality system shows up at four concrete moments: at acceptance (a signed evaluation), at planning (do we need a specialist?), during fieldwork (supervisor review and documented consultation), and at completion (pre-issue review). If no trace is left in the file, the system does not exist as far as an inspector is concerned."
+    },
+    {
+     "type": "p",
+     "t": "Consultation is not weakness: the standards expect teams to consult internally or externally on difficult matters and to document the nature of the consultation, its conclusion and how it changed the outcome. The biggest weakness in audit files is not lack of expertise but a consultation that happened orally and left nothing behind."
+    },
+    {
+     "type": "p",
+     "t": "On client acceptance, the most common failure is inertia: an old client, a large file, regular fees, and nobody asks each year whether management changed, whether fraud indicators appeared, and whether the firm can still deliver the same quality."
+    },
+    {
+     "type": "note",
+     "t": "A workable habit: for every acceptance or continuance decision, write one sentence starting “We accepted/declined because…”. If you cannot finish it with facts, the decision usually rests on nothing."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"مكتب متوسط يفكر في قبول تدقيق شركة تجزئة. المهمة تحتاج ٩٠٠ ساعة، والمتاح من الفريق ٧٨٠ ساعة فقط. متوسط تكلفة الساعة ١٦٠ ريالًا، وأتعاب المهمة المعروضة ١٨٠٫٠٠٠ ريال. الحل المقترح: استئجار متعاقد ١٢٠ ساعة بسعر ٢٦٠ ريالًا للساعة. المتعاقد كان المدير المالي لهذا العميل نفسه حتى ثمانية أشهر."},
-        {"type":"calc","title":"الحساب قبل القرار","lines":[["الإيراد لكل ساعة","١٨٠٫٠٠٠ ÷ ٩٠٠ = ٢٠٠ ريال"],["تكلفة الفريق الداخلي","٧٨٠ × ١٦٠ = ١٢٤٫٨٠٠ ريال"],["تكلفة المتعاقد","١٢٠ × ٢٦٠ = ٣١٫٢٠٠ ريال"],["الهامش بعد التكاليف","١٨٠٫٠٠٠ − ١٥٦٫٠٠٠ = ٢٤٫٠٠٠ ريال (١٣٪)"]]},
-        {"type":"ol","items":["اقتصاديًا المهمة مقبولة بهامش ١٣٪، لكن القرار ليس اقتصاديًا فقط.","المتعاقد كان المدير المالي للعميل قبل ثمانية أشهر: وجوده في الفريق يخلق تهديد مراجعة ذاتية وألفة، وهو في وظيفة مؤثرة سابقًا، فالحل ليس «وضعه في جزء آخر» بل استبعاده من هذه المهمة.","البديل: متعاقد آخر بخبرة تجزئة، أو تقليص النطاق، أو طلب تمديد الموعد.","إن لم يتوفر بديل ولا تمديد، فالقرار الصحيح هو الاعتذار عن المهمة، لا القبول بفريق ناقص.","التوثيق: سبب استبعاد المتعاقد، والبديل المختار، وأثر ذلك على الساعات والموعد."]},
-        {"type":"p","t":"هذه هي بنية أسئلة القسم أ: رقم يجعل القرار يبدو ممكنًا، ثم واقعة استقلالية تقلب القرار. من يبدأ بالحساب ولا يقرأ العلاقات يختار الإجابة الخاطئة."}],
-   "en":[{"type":"p","t":"A mid-sized firm considers auditing a retailer. The engagement needs 900 hours and the team has only 780 available. The average cost per hour is SAR 160 and the proposed fee is SAR 180,000. The suggested fix: contract 120 hours at SAR 260 an hour. The contractor was the client’s own CFO until eight months ago."},
-        {"type":"calc","title":"The arithmetic before the decision","lines":[["Revenue per hour","180,000 ÷ 900 = SAR 200"],["Internal team cost","780 × 160 = SAR 124,800"],["Contractor cost","120 × 260 = SAR 31,200"],["Margin after costs","180,000 − 156,000 = SAR 24,000 (13%)"]]},
-        {"type":"ol","items":["Economically the engagement works at a 13% margin, but the decision is not only economic.","The contractor was the client’s CFO eight months ago: putting them on the team creates self-review and familiarity threats in a role that shaped the figures, so the fix is exclusion from this engagement, not moving them to another section.","Alternatives: a different contractor with retail experience, a reduced scope, or a later deadline.","If neither an alternative nor an extension exists, the right answer is declining, not accepting with a short team.","Document why the contractor was excluded, which alternative was chosen, and the effect on hours and timing."]},
-        {"type":"p","t":"That is the shape of Section A questions: numbers that make acceptance look sensible, then an independence fact that reverses it. Start with the arithmetic and skip the relationships and you pick the wrong answer."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مكتب متوسط يفكر في قبول تدقيق شركة تجزئة. المهمة تحتاج ٩٠٠ ساعة، والمتاح من الفريق ٧٨٠ ساعة فقط. متوسط تكلفة الساعة ١٦٠ ريالًا، وأتعاب المهمة المعروضة ١٨٠٫٠٠٠ ريال. الحل المقترح: استئجار متعاقد ١٢٠ ساعة بسعر ٢٦٠ ريالًا للساعة. المتعاقد كان المدير المالي لهذا العميل نفسه حتى ثمانية أشهر."
+    },
+    {
+     "type": "calc",
+     "title": "الحساب قبل القرار",
+     "lines": [
+      [
+       "الإيراد لكل ساعة",
+       "١٨٠٫٠٠٠ ÷ ٩٠٠ = ٢٠٠ ريال"
+      ],
+      [
+       "تكلفة الفريق الداخلي",
+       "٧٨٠ × ١٦٠ = ١٢٤٫٨٠٠ ريال"
+      ],
+      [
+       "تكلفة المتعاقد",
+       "١٢٠ × ٢٦٠ = ٣١٫٢٠٠ ريال"
+      ],
+      [
+       "الهامش بعد التكاليف",
+       "١٨٠٫٠٠٠ − ١٥٦٫٠٠٠ = ٢٤٫٠٠٠ ريال (١٣٪)"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "اقتصاديًا المهمة مقبولة بهامش ١٣٪، لكن القرار ليس اقتصاديًا فقط.",
+      "المتعاقد كان المدير المالي للعميل قبل ثمانية أشهر: وجوده في الفريق يخلق تهديد مراجعة ذاتية وألفة، وهو في وظيفة مؤثرة سابقًا، فالحل ليس «وضعه في جزء آخر» بل استبعاده من هذه المهمة.",
+      "البديل: متعاقد آخر بخبرة تجزئة، أو تقليص النطاق، أو طلب تمديد الموعد.",
+      "إن لم يتوفر بديل ولا تمديد، فالقرار الصحيح هو الاعتذار عن المهمة، لا القبول بفريق ناقص.",
+      "التوثيق: سبب استبعاد المتعاقد، والبديل المختار، وأثر ذلك على الساعات والموعد."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "هذه هي بنية أسئلة القسم أ: رقم يجعل القرار يبدو ممكنًا، ثم واقعة استقلالية تقلب القرار. من يبدأ بالحساب ولا يقرأ العلاقات يختار الإجابة الخاطئة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A mid-sized firm considers auditing a retailer. The engagement needs 900 hours and the team has only 780 available. The average cost per hour is SAR 160 and the proposed fee is SAR 180,000. The suggested fix: contract 120 hours at SAR 260 an hour. The contractor was the client’s own CFO until eight months ago."
+    },
+    {
+     "type": "calc",
+     "title": "The arithmetic before the decision",
+     "lines": [
+      [
+       "Revenue per hour",
+       "180,000 ÷ 900 = SAR 200"
+      ],
+      [
+       "Internal team cost",
+       "780 × 160 = SAR 124,800"
+      ],
+      [
+       "Contractor cost",
+       "120 × 260 = SAR 31,200"
+      ],
+      [
+       "Margin after costs",
+       "180,000 − 156,000 = SAR 24,000 (13%)"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Economically the engagement works at a 13% margin, but the decision is not only economic.",
+      "The contractor was the client’s CFO eight months ago: putting them on the team creates self-review and familiarity threats in a role that shaped the figures, so the fix is exclusion from this engagement, not moving them to another section.",
+      "Alternatives: a different contractor with retail experience, a reduced scope, or a later deadline.",
+      "If neither an alternative nor an extension exists, the right answer is declining, not accepting with a short team.",
+      "Document why the contractor was excluded, which alternative was chosen, and the effect on hours and timing."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "That is the shape of Section A questions: numbers that make acceptance look sensible, then an independence fact that reverses it. Start with the arithmetic and skip the relationships and you pick the wrong answer."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["مكونات نظام الجودة الثمانية: تقييم المخاطر، الحوكمة والقيادة، المتطلبات الأخلاقية، القبول والاستمرار، أداء المهمة، الموارد، المعلومات والتواصل، المتابعة والمعالجة.","SQMS 1 هو معيار إدارة الجودة الحالي وقد حل محل SQCS 8؛ SQMS 2 يخص تقييم الجودة على مستوى المهمة.","التدقيق = تأكيد معقول ورأي إيجابي؛ المراجعة المحدودة = تأكيد محدود وتأكيد سلبي؛ الإعداد = بلا تأكيد.","SSARS للمنشآت غير العامة، SSAE لمهام التأكيد، PCAOB للشركات العامة.","التواصل مع المدقق السابق يتم بموافقة العميل.","الشك المهني عقليّة، والعناية الواجبة معيار سلوك، ولا يُضمن أي منهما نتيجة صحيحة."]},
-        {"type":"ul","items":["خطأ شائع: اعتبار نظام الجودة مسؤولية شخص واحد. المسؤولية على المكتب وعلى شريك المهمة.","خطأ شائع: قبول مهمة لأن الهامش جيد مع نقص ساعات. نقص القدرة خطر جودة لا يُعالج بالتفاؤل.","خطأ شائع: الاستعانة بمتعاقد كان موظفًا في العميل دون تقييم الفترة والوظيفة السابقة.","خطأ شائع: الخلط بين المراجعة المحدودة والتأكيد السلبي: المراجعة تعطي تأكيدًا محدودًا، لا معدومًا.","خطأ شائع: استشارة شفهية بلا توثيق — تُعد غير موجودة في مراجعة الجودة."]},
-        {"type":"note","t":"سؤال متكرر: «ما الإجراء الذي كان يجب اتخاذه قبل القبول؟» الإجابة دائمًا واحدة من ثلاثة: تقييم نزاهة العميل، تقييم الكفاءة والموارد، أو التواصل مع المدقق السابق."}],
-   "en":[{"type":"ul","items":["The eight components: risk assessment, governance and leadership, ethical requirements, acceptance and continuance, engagement performance, resources, information and communication, monitoring and remediation.","SQMS 1 is the current quality management standard and replaced SQCS 8; SQMS 2 covers engagement quality reviews.","Audit = reasonable assurance and a positive opinion; review = limited assurance and negative assurance; compilation = no assurance.","SSARS for nonissuers, SSAE for attestation, PCAOB for public companies.","Communication with the predecessor auditor happens with client permission.","Scepticism is an attitude and due care is a standard of conduct; neither guarantees a correct answer."]},
-        {"type":"ul","items":["Common mistake: treating quality as one person’s job. Responsibility sits with the firm and with the engagement partner.","Common mistake: accepting an engagement on a good margin despite an hour shortfall. A capability gap is a quality risk, not a mood problem.","Common mistake: using a contractor who recently worked for the client without weighing the prior role and timing.","Common mistake: confusing a review with no assurance. A review gives limited assurance, not zero.","Common mistake: consulting orally with no record, which counts as not consulting at all in an inspection."]},
-        {"type":"note","t":"A recurring question asks what should have happened before acceptance. The answer is always one of three: assess client integrity, assess competence and resources, or communicate with the predecessor auditor."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "مكونات نظام الجودة الثمانية: تقييم المخاطر، الحوكمة والقيادة، المتطلبات الأخلاقية، القبول والاستمرار، أداء المهمة، الموارد، المعلومات والتواصل، المتابعة والمعالجة.",
+      "SQMS 1 هو معيار إدارة الجودة الحالي وقد حل محل SQCS 8؛ SQMS 2 يخص تقييم الجودة على مستوى المهمة.",
+      "التدقيق = تأكيد معقول ورأي إيجابي؛ المراجعة المحدودة = تأكيد محدود وتأكيد سلبي؛ الإعداد = بلا تأكيد.",
+      "SSARS للمنشآت غير العامة، SSAE لمهام التأكيد، PCAOB للشركات العامة.",
+      "التواصل مع المدقق السابق يتم بموافقة العميل.",
+      "الشك المهني عقليّة، والعناية الواجبة معيار سلوك، ولا يُضمن أي منهما نتيجة صحيحة."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: اعتبار نظام الجودة مسؤولية شخص واحد. المسؤولية على المكتب وعلى شريك المهمة.",
+      "خطأ شائع: قبول مهمة لأن الهامش جيد مع نقص ساعات. نقص القدرة خطر جودة لا يُعالج بالتفاؤل.",
+      "خطأ شائع: الاستعانة بمتعاقد كان موظفًا في العميل دون تقييم الفترة والوظيفة السابقة.",
+      "خطأ شائع: الخلط بين المراجعة المحدودة والتأكيد السلبي: المراجعة تعطي تأكيدًا محدودًا، لا معدومًا.",
+      "خطأ شائع: استشارة شفهية بلا توثيق — تُعد غير موجودة في مراجعة الجودة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «ما الإجراء الذي كان يجب اتخاذه قبل القبول؟» الإجابة دائمًا واحدة من ثلاثة: تقييم نزاهة العميل، تقييم الكفاءة والموارد، أو التواصل مع المدقق السابق."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The eight components: risk assessment, governance and leadership, ethical requirements, acceptance and continuance, engagement performance, resources, information and communication, monitoring and remediation.",
+      "SQMS 1 is the current quality management standard and replaced SQCS 8; SQMS 2 covers engagement quality reviews.",
+      "Audit = reasonable assurance and a positive opinion; review = limited assurance and negative assurance; compilation = no assurance.",
+      "SSARS for nonissuers, SSAE for attestation, PCAOB for public companies.",
+      "Communication with the predecessor auditor happens with client permission.",
+      "Scepticism is an attitude and due care is a standard of conduct; neither guarantees a correct answer."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: treating quality as one person’s job. Responsibility sits with the firm and with the engagement partner.",
+      "Common mistake: accepting an engagement on a good margin despite an hour shortfall. A capability gap is a quality risk, not a mood problem.",
+      "Common mistake: using a contractor who recently worked for the client without weighing the prior role and timing.",
+      "Common mistake: confusing a review with no assurance. A review gives limited assurance, not zero.",
+      "Common mistake: consulting orally with no record, which counts as not consulting at all in an inspection."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks what should have happened before acceptance. The answer is always one of three: assess client integrity, assess competence and resources, or communicate with the predecessor auditor."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"الجودة في مكتب التدقيق نظام مبني على المخاطر بثمانية مكونات، يقوده المكتب ويُقاس بالمتابعة والمعالجة. قبول المهمة قرار موثّق يوازن نزاهة العميل والكفاءة والاستقلالية والقدرة، ويشمل التواصل مع المدقق السابق بموافقة العميل. العمل يخضع لمعايير متدرجة: GAAS/SAS للمنشآت غير العامة، SSAE للتأكيد، SSARS للإعداد والمراجعة المحدودة، وPCAOB للشركات العامة. مستويات الخدمة ثلاثة: تدقيق بتأكيد معقول، مراجعة بتأكيد محدود، إعداد بلا تأكيد. الشك المهني والعناية الواجبة يحددان سلوك الفريق، والاستعانة بالخبير لا تنقل المسؤولية."},
-        {"type":"p","t":"القاعدة الجامعة: أي مهمة لا يستطيع المكتب أداءها بالموارد والاستقلالية والكفاءة المطلوبة، تُرفض أو يُعدّل نطاقها قبل التوقيع لا بعده."}],
-   "en":[{"type":"p","t":"Quality in an audit firm is a risk-based system with eight components, owned by the firm and measured through monitoring and remediation. Acceptance is a documented decision balancing client integrity, competence, independence and capability, including communication with the predecessor auditor with client permission. Work is governed by layered standards: GAAS/SAS for nonissuers, SSAE for attestation, SSARS for compilations and reviews, and PCAOB standards for public companies. There are three service levels: an audit with reasonable assurance, a review with limited assurance, and a compilation with none. Scepticism and due care set the team’s conduct, and using a specialist does not transfer responsibility."},
-        {"type":"p","t":"The unifying rule: an engagement the firm cannot perform with the required resources, independence and competence is declined or rescoped before signing, not after."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الجودة في مكتب التدقيق نظام مبني على المخاطر بثمانية مكونات، يقوده المكتب ويُقاس بالمتابعة والمعالجة. قبول المهمة قرار موثّق يوازن نزاهة العميل والكفاءة والاستقلالية والقدرة، ويشمل التواصل مع المدقق السابق بموافقة العميل. العمل يخضع لمعايير متدرجة: GAAS/SAS للمنشآت غير العامة، SSAE للتأكيد، SSARS للإعداد والمراجعة المحدودة، وPCAOB للشركات العامة. مستويات الخدمة ثلاثة: تدقيق بتأكيد معقول، مراجعة بتأكيد محدود، إعداد بلا تأكيد. الشك المهني والعناية الواجبة يحددان سلوك الفريق، والاستعانة بالخبير لا تنقل المسؤولية."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: أي مهمة لا يستطيع المكتب أداءها بالموارد والاستقلالية والكفاءة المطلوبة، تُرفض أو يُعدّل نطاقها قبل التوقيع لا بعده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Quality in an audit firm is a risk-based system with eight components, owned by the firm and measured through monitoring and remediation. Acceptance is a documented decision balancing client integrity, competence, independence and capability, including communication with the predecessor auditor with client permission. Work is governed by layered standards: GAAS/SAS for nonissuers, SSAE for attestation, SSARS for compilations and reviews, and PCAOB standards for public companies. There are three service levels: an audit with reasonable assurance, a review with limited assurance, and a compilation with none. Scepticism and due care set the team’s conduct, and using a specialist does not transfer responsibility."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: an engagement the firm cannot perform with the required resources, independence and competence is declined or rescoped before signing, not after."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"table","title":"مقارنة مستويات الخدمة","head":["الخدمة","مستوى التأكيد","الأدلة","النتيجة"],"rows":[["تدقيق","معقول","فحص ومراقبة وتأكيدات وإجراءات تحليلية","رأي إيجابي"],["مراجعة محدودة","محدود","استفسارات وإجراءات تحليلية أساسًا","تأكيد سلبي"],["إعداد","لا يوجد","لا إجراءات تحقق","لا رأي"],["مهمة تأكيد","حسب الاتفاق","حسب المعيار المطبق (SSAE)","استنتاج أو رأي"]]},
-        {"type":"table","title":"عناصر خطاب المهمة","head":["العنصر","السؤال الذي يجيب عنه"],"rows":[["الهدف والنطاق","ماذا نعمل وما لا نعمله"],["مسؤوليات المدقق","ما يتوقعه العميل منا"],["مسؤوليات الإدارة","القوائم والسجلات والإقرارات"],["القيود المتأصلة","لماذا لا ضمان مطلق"],["الإطار المطبق","أي معايير محاسبية"],["شكل التقرير المتوقع","ماذا سيستلم العميل"],["الأتعاب والوصول","كيف تُحتسب وما حق الوصول"]]},
-        {"type":"calc","title":"حسابات القبول","lines":[["الإيراد لكل ساعة","إجمالي الأتعاب ÷ الساعات المخططة"],["الهامش","الأتعاب − (ساعات الفريق × التكلفة + ساعات المتعاقد × سعره)"],["الفجوة في القدرة","الساعات المطلوبة − الساعات المتاحة"]]}],
-   "en":[{"type":"table","title":"Service levels compared","head":["Service","Assurance","Evidence","Output"],"rows":[["Audit","Reasonable","Inspection, observation, confirmations, analytics","Positive opinion"],["Review","Limited","Mainly inquiry and analytical procedures","Negative assurance"],["Compilation","None","No verification procedures","No opinion"],["Attestation","As agreed","Per the applicable SSAE","Conclusion or opinion"]]},
-        {"type":"table","title":"Engagement letter elements","head":["Element","The question it answers"],"rows":[["Objective and scope","What we do and do not do"],["Auditor responsibilities","What the client should expect from us"],["Management responsibilities","Statements, records, representations"],["Inherent limitations","Why there is no absolute assurance"],["Applicable framework","Which accounting standards"],["Expected report form","What the client receives"],["Fees and access","How fees are set and what access we have"]]},
-        {"type":"calc","title":"Acceptance arithmetic","lines":[["Revenue per hour","total fee ÷ planned hours"],["Margin","fee − (team hours × cost + contractor hours × rate)"],["Capability gap","hours required − hours available"]]}]
+  {
+   "h_ar": "نظام إدارة الجودة: من السياسة إلى الدليل",
+   "h_en": "The quality management system: from policy to evidence",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نظام إدارة الجودة ليس ملفًا في خزانة، بل مجموعة عمليات تعمل: تقييم المخاطر التي تهدد الجودة، الحوكمة والقيادة، الأخلاقيات والاستقلالية، القبول والاستمرار، أداء المهام، الموارد، المعلومات والتواصل، والمتابعة والمعالجة. والامتحان يسأل عادة: أي مكوّن يعالج هذه الحالة؟"
+    },
+    {
+     "type": "table",
+     "title": "المكوّن وما يُثبت أنه يعمل",
+     "head": [
+      "المكوّن",
+      "السؤال العملي",
+      "الدليل"
+     ],
+     "rows": [
+      [
+       "تقييم مخاطر الجودة",
+       "ما الذي قد يفسد جودة العمل هنا؟",
+       "سجل مخاطر محدث بخطوات معالجة"
+      ],
+      [
+       "الحوكمة والقيادة",
+       "من المسؤول عن الجودة؟",
+       "هيكل واضح ومسؤوليات مكتوبة"
+      ],
+      [
+       "الأخلاقيات والاستقلالية",
+       "كيف نكتشف تعارضًا قبل أن يقع؟",
+       "إقرارات سنوية وسجل تقييم"
+      ],
+      [
+       "القبول والاستمرار",
+       "كيف نرفض عميلًا خطرًا؟",
+       "نموذج قبول موثق مع مبررات"
+      ],
+      [
+       "أداء المهام",
+       "كيف يُراجع العمل قبل التوقيع؟",
+       "مراجعة موثقة واعتماد شريك"
+      ],
+      [
+       "الموارد",
+       "هل لدينا المهارة والوقت؟",
+       "خطة ساعات ومصفوفة مهارات"
+      ],
+      [
+       "المعلومات والتواصل",
+       "هل تصل المعلومة لمن يحتاجها؟",
+       "قنوات موثقة وسجلات"
+      ],
+      [
+       "المتابعة والمعالجة",
+       "هل نكتشف أخطاءنا ونصلحها؟",
+       "نتائج تفتيش وإجراءات مغلقة"
+      ]
+     ],
+     "note": "السؤال الذهبي في الامتحان: «أي مكوّن؟» ابحث عن الفعل: توظيف مهارة = موارد، رفض عميل = قبول، خطأ اكتُشف لاحقًا = متابعة ومعالجة."
+    },
+    {
+     "type": "h",
+     "t": "ما يميّز نظامًا حقيقيًا عن نظام على الورق"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "النظام الحقيقي يكتشف أخطاء فعلية. النظام الورقي لا يجد شيئًا أبدًا.",
+      "المتابعة تُغلق الحلقات: كل ملاحظة تفتيش لها إجراء وتاريخ ومسؤول ودليل إغلاق.",
+      "القائد هو من يحمل مسؤولية الجودة، لا من يفوضها إلى «قسم الجودة».",
+      "الموارد تُقاس بالساعات المتاحة مقابل المهام المقبولة، لا بالوعود."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث علامات على نظام ضعيف: لا يرفض عميلًا أبدًا، ولا يجد خطأً أبدًا، ولا يغلق ملاحظة في وقتها أبدًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A quality management system is not a file in a cabinet but a set of operating processes: assessing the risks to quality, governance and leadership, ethics and independence, acceptance and continuance, engagement performance, resources, information and communication, and monitoring and remediation. Exams usually ask: which component addresses this situation?"
+    },
+    {
+     "type": "table",
+     "title": "Component and evidence it works",
+     "head": [
+      "Component",
+      "Practical question",
+      "Evidence"
+     ],
+     "rows": [
+      [
+       "Quality risk assessment",
+       "What could damage quality here?",
+       "A current risk log with responses"
+      ],
+      [
+       "Governance and leadership",
+       "Who is accountable for quality?",
+       "A clear structure with written responsibilities"
+      ],
+      [
+       "Ethics and independence",
+       "How do we detect a conflict before it happens?",
+       "Annual confirmations and an assessment log"
+      ],
+      [
+       "Acceptance and continuance",
+       "How do we refuse a risky client?",
+       "A documented acceptance form with reasons"
+      ],
+      [
+       "Engagement performance",
+       "How is work reviewed before sign-off?",
+       "Documented review and partner approval"
+      ],
+      [
+       "Resources",
+       "Do we have the skill and the time?",
+       "An hours plan and a skills matrix"
+      ],
+      [
+       "Information and communication",
+       "Does information reach who needs it?",
+       "Documented channels and records"
+      ],
+      [
+       "Monitoring and remediation",
+       "Do we find our own errors and fix them?",
+       "Inspection results and closed actions"
+      ]
+     ],
+     "note": "The exam's golden question is 'which component?'. Look at the verb: hiring a skill is resources, declining a client is acceptance, an error found later is monitoring and remediation."
+    },
+    {
+     "type": "h",
+     "t": "What separates a real system from a paper one"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A real system finds real errors. A paper system never finds anything.",
+      "Monitoring closes loops: every inspection finding has an action, a date, an owner and closure evidence.",
+      "The leader carries quality responsibility, rather than delegating it to a 'quality department'.",
+      "Resources are measured in available hours against accepted work, not in promises."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three signs of a weak system: it never declines a client, never finds an error, and never closes a finding on time."
+    }
+   ]
+  },
+  {
+   "h_ar": "قبول العميل: اختبار النزاهة وحدود الاستمرار",
+   "h_en": "Client acceptance: the integrity test and the limits of continuance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبول العميل قرار مخاطرة قبل أن يكون قرار عمل. ثلاثة أسئلة تكفي: هل الإدارة نزيهة؟ هل نستطيع أداء العمل بكفاءة (مهارة ووقت واستقلالية)؟ هل المخاطر التي يحملها العميل أكبر من العائد؟ ومن يجيب بـ«نعم» على الثلاثة بلا فحص فقد قرر قبل أن يعرف."
+    },
+    {
+     "type": "table",
+     "title": "إشارات خطر في قبول العميل",
+     "head": [
+      "الإشارة",
+      "ما تعنيه",
+      "الإجراء"
+     ],
+     "rows": [
+      [
+       "إدارة تتغير سنويًا أو مدير مالي استقال قبل التعاقد",
+       "ضعف حوكمة أو خلاف على الممارسات",
+       "تعميق الفحص قبل القبول"
+      ],
+      [
+       "ضغط لتقليل العمل أو تسريع الموعد قبل البدء",
+       "توقع رأي لا توقع تدقيق",
+       "رفض أو توضيح مكتوب للتوقعات"
+      ],
+      [
+       "عميل سابق لمكتب آخر بسبب خلاف على المعالجة",
+       "احتمال تكرار الخلاف",
+       "سؤال المكتب السابق بإذن العميل"
+      ],
+      [
+       "أنشطة نقدية كثيفة أو عمليات في ولايات قضائية معقدة",
+       "مخاطر غش وتنظيم أعلى",
+       "تقييم قدرة الفريق قبل القبول"
+      ],
+      [
+       "أتعاب تعتمد على نتيجة المهمة",
+       "تهديد مصلحة مالية مباشر",
+       "ممنوعة في مهمات التأكيد"
+      ],
+      [
+       "رفض الإدارة منح إقرارات مكتوبة",
+       "حد أساسي على نطاق العمل",
+       "رفض المهمة أو رأي معدل بحسب الحالة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الاتصال بالمكتب السابق"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "يُطلب إذن العميل كتابةً قبل الاتصال بالمدقق السابق.",
+      "السؤال عن: أسباب التغيير، الخلافات على المبادئ أو النطاق، وجود تحريفات لم تُصحَّح.",
+      "رفض المكتب السابق الإجابة ليس إشارة خطر بذاته، لكنه يترك فراغًا يجب أن يُعالج بفحص إضافي.",
+      "كل ما يُقال يُوثَّق في ملف القبول."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: قرار استمرار",
+     "lines": [
+      [
+       "العميل يمثل ١٨٪ من أتعاب المكتب، وخسرنا ٣ عملاء هذا العام",
+       "اعتماد مالي"
+      ],
+      [
+       "المخاطر: اعتماد مالي + ضغط على الأتعاب + تعقيد محاسبي جديد",
+       "تقييم"
+      ],
+      [
+       "الضمانات: مراجعة جودة خارجية للمهمة + شريك ثانٍ + خطة ساعات واقعية",
+       "إجراء"
+      ],
+      [
+       "القرار: استمرار بشروط موثقة، ومراجعة القرار في منتصف العام",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القبول ليس مرة واحدة: يُعاد كل عام، وكل تغيّر جوهري في الإدارة أو النشاط يستدعي إعادة تقييم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Client acceptance is a risk decision before it is a business decision. Three questions suffice: is management honest? can we do the work competently (skill, time, independence)? do the client's risks exceed the return? Anyone answering yes to all three without checking decided before knowing."
+    },
+    {
+     "type": "table",
+     "title": "Red flags in client acceptance",
+     "head": [
+      "Signal",
+      "What it means",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Management changes yearly, or the CFO resigned before contracting",
+       "Weak governance or a dispute over practices",
+       "Deepen the review before accepting"
+      ],
+      [
+       "Pressure to reduce work or move the deadline before starting",
+       "Expects an opinion, not an audit",
+       "Decline, or set expectations in writing"
+      ],
+      [
+       "A prior firm lost over a disagreement on accounting",
+       "Likely to recur",
+       "Ask the predecessor with the client's permission"
+      ],
+      [
+       "Cash-intensive activity or complex jurisdictions",
+       "Higher fraud and regulatory risk",
+       "Assess team capability before accepting"
+      ],
+      [
+       "Fees contingent on the outcome",
+       "A direct self-interest threat",
+       "Prohibited in assurance work"
+      ],
+      [
+       "Management refuses written representations",
+       "A fundamental scope limit",
+       "Decline, or a modified opinion as the case requires"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Communication with the predecessor"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Obtain the client's written permission before contacting the predecessor.",
+      "Ask about: reasons for the change, disagreements on principles or scope, any uncorrected misstatements.",
+      "A refusal to answer is not itself a red flag, but it leaves a gap that additional procedures must fill.",
+      "Everything said is documented in the acceptance file."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a continuance decision",
+     "lines": [
+      [
+       "The client is 18% of firm fees and we lost three clients this year",
+       "Dependence"
+      ],
+      [
+       "Risks: financial dependence, fee pressure, new accounting complexity",
+       "Assessment"
+      ],
+      [
+       "Safeguards: external quality review, a second partner, a realistic hours plan",
+       "Action"
+      ],
+      [
+       "Decision: continue on documented conditions, and revisit at mid-year",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Acceptance is not a one-off: it is repeated every year, and any material change in management or activity triggers a fresh assessment."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "اختبارات القبول",
+     "lines": [
+      [
+       "اعتماد العميل = أتعاب العميل ÷ إجمالي أتعاب المكتب",
+       "تركيز"
+      ],
+      [
+       "ربحية المهمة = الأتعاب − (ساعات × تكلفة الساعة)",
+       "جدوى"
+      ],
+      [
+       "الساعات المطلوبة = نطاق العمل ÷ معدل الإنجاز التاريخي",
+       "تخطيط"
+      ],
+      [
+       "قرار القبول = نزاهة + كفاءة + استقلالية − مخاطر",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا قبول بلا فحص نزاهة موثق",
+       "قاعدة"
+      ],
+      [
+       "لا اتصال بالمكتب السابق بلا إذن مكتوب",
+       "قاعدة"
+      ],
+      [
+       "أي خدمة تصبح قرارًا إداريًا تخرج من نطاق المسموح",
+       "قاعدة"
+      ],
+      [
+       "الأتعاب المشروطة بالنتيجة ممنوعة في التأكيد",
+       "قاعدة"
+      ],
+      [
+       "الاستمرار يُعاد تقييمه سنويًا",
+       "قاعدة"
+      ],
+      [
+       "رفض العميل قرار مهني، ويُوثَّق سببه",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القبول الجيد يوفّر على المكتب سنوات من الألم. والقبول السيئ يُكلّف أكثر من الأتعاب التي جلبها."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Acceptance tests",
+     "lines": [
+      [
+       "Client dependence = client fees / total firm fees",
+       "Concentration"
+      ],
+      [
+       "Engagement margin = fees - (hours x cost per hour)",
+       "Viability"
+      ],
+      [
+       "Hours required = scope of work / historical completion rate",
+       "Planning"
+      ],
+      [
+       "Acceptance decision = integrity + competence + independence - risk",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No acceptance without a documented integrity check",
+       "Rule"
+      ],
+      [
+       "No contact with the predecessor without written permission",
+       "Rule"
+      ],
+      [
+       "Any service that becomes a management decision leaves the permitted range",
+       "Rule"
+      ],
+      [
+       "Contingent fees are prohibited in assurance work",
+       "Rule"
+      ],
+      [
+       "Continuance is reassessed annually",
+       "Rule"
+      ],
+      [
+       "Declining a client is a professional decision, documented with its reason",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Good acceptance saves a firm years of pain. Bad acceptance costs more than the fees it brought in."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "table",
+     "title": "مقارنة مستويات الخدمة",
+     "head": [
+      "الخدمة",
+      "مستوى التأكيد",
+      "الأدلة",
+      "النتيجة"
+     ],
+     "rows": [
+      [
+       "تدقيق",
+       "معقول",
+       "فحص ومراقبة وتأكيدات وإجراءات تحليلية",
+       "رأي إيجابي"
+      ],
+      [
+       "مراجعة محدودة",
+       "محدود",
+       "استفسارات وإجراءات تحليلية أساسًا",
+       "تأكيد سلبي"
+      ],
+      [
+       "إعداد",
+       "لا يوجد",
+       "لا إجراءات تحقق",
+       "لا رأي"
+      ],
+      [
+       "مهمة تأكيد",
+       "حسب الاتفاق",
+       "حسب المعيار المطبق (SSAE)",
+       "استنتاج أو رأي"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "عناصر خطاب المهمة",
+     "head": [
+      "العنصر",
+      "السؤال الذي يجيب عنه"
+     ],
+     "rows": [
+      [
+       "الهدف والنطاق",
+       "ماذا نعمل وما لا نعمله"
+      ],
+      [
+       "مسؤوليات المدقق",
+       "ما يتوقعه العميل منا"
+      ],
+      [
+       "مسؤوليات الإدارة",
+       "القوائم والسجلات والإقرارات"
+      ],
+      [
+       "القيود المتأصلة",
+       "لماذا لا ضمان مطلق"
+      ],
+      [
+       "الإطار المطبق",
+       "أي معايير محاسبية"
+      ],
+      [
+       "شكل التقرير المتوقع",
+       "ماذا سيستلم العميل"
+      ],
+      [
+       "الأتعاب والوصول",
+       "كيف تُحتسب وما حق الوصول"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "حسابات القبول",
+     "lines": [
+      [
+       "الإيراد لكل ساعة",
+       "إجمالي الأتعاب ÷ الساعات المخططة"
+      ],
+      [
+       "الهامش",
+       "الأتعاب − (ساعات الفريق × التكلفة + ساعات المتعاقد × سعره)"
+      ],
+      [
+       "الفجوة في القدرة",
+       "الساعات المطلوبة − الساعات المتاحة"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Service levels compared",
+     "head": [
+      "Service",
+      "Assurance",
+      "Evidence",
+      "Output"
+     ],
+     "rows": [
+      [
+       "Audit",
+       "Reasonable",
+       "Inspection, observation, confirmations, analytics",
+       "Positive opinion"
+      ],
+      [
+       "Review",
+       "Limited",
+       "Mainly inquiry and analytical procedures",
+       "Negative assurance"
+      ],
+      [
+       "Compilation",
+       "None",
+       "No verification procedures",
+       "No opinion"
+      ],
+      [
+       "Attestation",
+       "As agreed",
+       "Per the applicable SSAE",
+       "Conclusion or opinion"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Engagement letter elements",
+     "head": [
+      "Element",
+      "The question it answers"
+     ],
+     "rows": [
+      [
+       "Objective and scope",
+       "What we do and do not do"
+      ],
+      [
+       "Auditor responsibilities",
+       "What the client should expect from us"
+      ],
+      [
+       "Management responsibilities",
+       "Statements, records, representations"
+      ],
+      [
+       "Inherent limitations",
+       "Why there is no absolute assurance"
+      ],
+      [
+       "Applicable framework",
+       "Which accounting standards"
+      ],
+      [
+       "Expected report form",
+       "What the client receives"
+      ],
+      [
+       "Fees and access",
+       "How fees are set and what access we have"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Acceptance arithmetic",
+     "lines": [
+      [
+       "Revenue per hour",
+       "total fee ÷ planned hours"
+      ],
+      [
+       "Margin",
+       "fee − (team hours × cost + contractor hours × rate)"
+      ],
+      [
+       "Capability gap",
+       "hours required − hours available"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"إدارة الجودة وقبول المهمة ومعايير التدقيق","sub":"الجزء الأول · القسم أ — كيف يضمن المكتب الجودة، وكيف يقرر قبول عميل أو رفضه، وأي معيار يحكم أي خدمة",
-   "tree":[{"t":"نظام إدارة الجودة","kids":["المكونات الثمانية","الحوكمة والقيادة","الموارد","المتابعة والمعالجة"]},
-           {"t":"القبول والاستمرار","kids":["نزاهة العميل","الكفاءة","الاستقلالية","القدرة","المدقق السابق"]},
-           {"t":"المعايير","kids":["GAAS/SAS","SSAE","SSARS","PCAOB"]},
-           {"t":"مستويات الخدمة","kids":["تدقيق","مراجعة محدودة","إعداد"]},
-           {"t":"السلوك المهني","kids":["الشك المهني","العناية الواجبة","الاستعانة بالخبير","التوثيق"]}],
-   "mcq":[
-    {"q":"أي مما يلي ليس من مكونات نظام إدارة الجودة الثمانية؟","opts":["الحوكمة والقيادة","المتابعة والمعالجة","تسعير الأتعاب بالسوق","الموارد البشرية والتقنية"],"a":2,"why":"التسعير سياسة تجارية وليس مكونًا من مكونات نظام الجودة؛ المكونات تشمل الحوكمة والموارد والمتابعة والمعالجة."},
-    {"q":"قبل قبول عميل تدقيق جديد، أي إجراء يُطلب أولًا؟","opts":["إعداد خطاب المهمة وتوقيعه","تقييم نزاهة العميل والكفاءة والاستقلالية والقدرة","بدء العمل الميداني لجمع معلومات","تحديد الأتعاب النهائية"],"a":1,"why":"القبول يسبق التوقيع، ويقوم على تقييم النزاهة والكفاءة والاستقلالية والقدرة."},
-    {"q":"التواصل مع المدقق السابق بشأن عميل جديد:","opts":["ممنوع لأنه يخالف السرية","مطلوب دائمًا بلا استئذان","يجوز بموافقة العميل","يقتصر على الأسئلة المالية"],"a":2,"why":"التواصل مسموح ويُتوقع، لكنه يتطلب موافقة العميل قبل الاتصال بالمدقق السابق."},
-    {"q":"أي خدمة تعطي تأكيدًا محدودًا؟","opts":["التدقيق الكامل","المراجعة المحدودة (review)","إعداد القوائم المالية","مهمة استشارية"],"a":1,"why":"المراجعة المحدودة تعتمد على الاستفسار والإجراءات التحليلية وتقدم تأكيدًا محدودًا بصيغة سلبية."},
-    {"q":"مكتب يحتاج ٩٠٠ ساعة ولديه ٧٨٠ ساعة، والعميل يرفض تمديد الموعد. القرار المهني الأنسب:","opts":["قبول المهمة والعمل ساعات إضافية","قبول المهمة مع تقليل الإجراءات","رفض المهمة أو تعديل النطاق","قبول المهمة والاستعانة بأي متعاقد متاح"],"a":2,"why":"نقص القدرة خطر جودة لا يُحل بتقليل الإجراءات أو بساعات إضافية غير واقعية؛ الحل تعديل النطاق أو الاعتذار."},
-    {"q":"أي معيار يحكم إعداد القوائم المالية لمنشأة غير عامة؟","opts":["SAS","SSAE","SSARS","PCAOB"],"a":2,"why":"SSARS هي معايير الإعداد والمراجعة المحدودة للمنشآت غير العامة."},
-    {"q":"ما الذي يعنيه الشك المهني في التدقيق؟","opts":["افتراض الغش دائمًا","عقلية متسائلة وحذر من مؤشرات التحريف","عدم الثقة في كل ما تقدمه الإدارة","الاعتماد على الخبرة السابقة"],"a":1,"why":"الشك المهني عقلية متسائلة مع تنبّه لمؤشرات التحريف، لا افتراض سوء النية ولا رفض كل الأدلة."},
-    {"q":"استعان المدقق بخبير تقييم عقاري. المسؤولية عن كفاية عمل الخبير:","opts":["على الخبير وحده","على المدقق في تقييم كفاية العمل","على الإدارة","لا مسؤولية على أحد"],"a":1,"why":"الاستعانة بخبير لا تنقل المسؤولية؛ المدقق يقيم كفاءة الخبير وكفاية عمله."}
-   ]},
- "en": {"title":"Quality management, engagement acceptance and auditing standards","sub":"Part 1 · Section A — how a firm makes quality reliable, how it decides to accept or decline a client, and which standard governs which service",
-   "tree":[{"t":"Quality management","kids":["Eight components","Governance and leadership","Resources","Monitoring and remediation"]},
-           {"t":"Acceptance and continuance","kids":["Client integrity","Competence","Independence","Capability","Predecessor auditor"]},
-           {"t":"Standards","kids":["GAAS/SAS","SSAE","SSARS","PCAOB"]},
-           {"t":"Service levels","kids":["Audit","Review","Compilation"]},
-           {"t":"Professional conduct","kids":["Scepticism","Due care","Specialists","Documentation"]}],
-   "mcq":[
-    {"q":"Which is not one of the eight components of quality management?","opts":["Governance and leadership","Monitoring and remediation","Pricing fees to the market","Human and technological resources"],"a":2,"why":"Pricing is a commercial policy, not a component; the components include governance, resources, and monitoring and remediation."},
-    {"q":"Before accepting a new audit client, which step comes first?","opts":["Prepare and sign the engagement letter","Assess client integrity, competence, independence and capability","Start fieldwork to gather information","Fix the final fee"],"a":1,"why":"Acceptance precedes signing and rests on integrity, competence, independence and capability."},
-    {"q":"Communicating with the predecessor auditor about a new client is:","opts":["Prohibited as a breach of confidentiality","Always required without permission","Permitted with the client’s permission","Limited to financial questions"],"a":2,"why":"The communication is expected but requires the client’s permission before contact."},
-    {"q":"Which service provides limited assurance?","opts":["A full audit","A review","A compilation","A consulting engagement"],"a":1,"why":"A review relies on inquiry and analytics and expresses limited assurance in negative form."},
-    {"q":"A firm needs 900 hours and has 780, and the client refuses an extension. The right professional response is:","opts":["Accept and work extra hours","Accept and cut procedures","Decline or rescope the engagement","Accept and use any available contractor"],"a":2,"why":"A capability shortfall is a quality risk; cutting procedures or assuming heroic hours does not fix it."},
-    {"q":"Which standard governs a compilation for a nonissuer?","opts":["SAS","SSAE","SSARS","PCAOB"],"a":2,"why":"SSARS covers compilations and reviews of nonissuers."},
-    {"q":"What does professional scepticism mean?","opts":["Assuming fraud every time","A questioning mind alert to signs of misstatement","Distrusting everything management says","Relying on prior experience"],"a":1,"why":"Scepticism is a questioning mind alert to misstatement indicators, not an assumption of bad faith."},
-    {"q":"The auditor used a valuation specialist. Responsibility for the adequacy of that work:","opts":["Rests with the specialist alone","Rests with the auditor, who assesses adequacy","Rests with management","Rests with nobody"],"a":1,"why":"Using a specialist does not transfer responsibility; the auditor evaluates the specialist and the work."}
-   ]}
+ "ar": {
+  "title": "إدارة الجودة وقبول المهمة ومعايير التدقيق",
+  "sub": "الجزء الأول · القسم أ — كيف يضمن المكتب الجودة، وكيف يقرر قبول عميل أو رفضه، وأي معيار يحكم أي خدمة",
+  "tree": [
+   {
+    "t": "نظام إدارة الجودة",
+    "kids": [
+     "المكونات الثمانية",
+     "الحوكمة والقيادة",
+     "الموارد",
+     "المتابعة والمعالجة"
+    ]
+   },
+   {
+    "t": "القبول والاستمرار",
+    "kids": [
+     "نزاهة العميل",
+     "الكفاءة",
+     "الاستقلالية",
+     "القدرة",
+     "المدقق السابق"
+    ]
+   },
+   {
+    "t": "المعايير",
+    "kids": [
+     "GAAS/SAS",
+     "SSAE",
+     "SSARS",
+     "PCAOB"
+    ]
+   },
+   {
+    "t": "مستويات الخدمة",
+    "kids": [
+     "تدقيق",
+     "مراجعة محدودة",
+     "إعداد"
+    ]
+   },
+   {
+    "t": "السلوك المهني",
+    "kids": [
+     "الشك المهني",
+     "العناية الواجبة",
+     "الاستعانة بالخبير",
+     "التوثيق"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أي مما يلي ليس من مكونات نظام إدارة الجودة الثمانية؟",
+    "opts": [
+     "الحوكمة والقيادة",
+     "المتابعة والمعالجة",
+     "تسعير الأتعاب بالسوق",
+     "الموارد البشرية والتقنية"
+    ],
+    "a": 2,
+    "why": "التسعير سياسة تجارية وليس مكونًا من مكونات نظام الجودة؛ المكونات تشمل الحوكمة والموارد والمتابعة والمعالجة."
+   },
+   {
+    "q": "قبل قبول عميل تدقيق جديد، أي إجراء يُطلب أولًا؟",
+    "opts": [
+     "إعداد خطاب المهمة وتوقيعه",
+     "تقييم نزاهة العميل والكفاءة والاستقلالية والقدرة",
+     "بدء العمل الميداني لجمع معلومات",
+     "تحديد الأتعاب النهائية"
+    ],
+    "a": 1,
+    "why": "القبول يسبق التوقيع، ويقوم على تقييم النزاهة والكفاءة والاستقلالية والقدرة."
+   },
+   {
+    "q": "التواصل مع المدقق السابق بشأن عميل جديد:",
+    "opts": [
+     "ممنوع لأنه يخالف السرية",
+     "مطلوب دائمًا بلا استئذان",
+     "يجوز بموافقة العميل",
+     "يقتصر على الأسئلة المالية"
+    ],
+    "a": 2,
+    "why": "التواصل مسموح ويُتوقع، لكنه يتطلب موافقة العميل قبل الاتصال بالمدقق السابق."
+   },
+   {
+    "q": "أي خدمة تعطي تأكيدًا محدودًا؟",
+    "opts": [
+     "التدقيق الكامل",
+     "المراجعة المحدودة (review)",
+     "إعداد القوائم المالية",
+     "مهمة استشارية"
+    ],
+    "a": 1,
+    "why": "المراجعة المحدودة تعتمد على الاستفسار والإجراءات التحليلية وتقدم تأكيدًا محدودًا بصيغة سلبية."
+   },
+   {
+    "q": "مكتب يحتاج ٩٠٠ ساعة ولديه ٧٨٠ ساعة، والعميل يرفض تمديد الموعد. القرار المهني الأنسب:",
+    "opts": [
+     "قبول المهمة والعمل ساعات إضافية",
+     "قبول المهمة مع تقليل الإجراءات",
+     "رفض المهمة أو تعديل النطاق",
+     "قبول المهمة والاستعانة بأي متعاقد متاح"
+    ],
+    "a": 2,
+    "why": "نقص القدرة خطر جودة لا يُحل بتقليل الإجراءات أو بساعات إضافية غير واقعية؛ الحل تعديل النطاق أو الاعتذار."
+   },
+   {
+    "q": "أي معيار يحكم إعداد القوائم المالية لمنشأة غير عامة؟",
+    "opts": [
+     "SAS",
+     "SSAE",
+     "SSARS",
+     "PCAOB"
+    ],
+    "a": 2,
+    "why": "SSARS هي معايير الإعداد والمراجعة المحدودة للمنشآت غير العامة."
+   },
+   {
+    "q": "ما الذي يعنيه الشك المهني في التدقيق؟",
+    "opts": [
+     "افتراض الغش دائمًا",
+     "عقلية متسائلة وحذر من مؤشرات التحريف",
+     "عدم الثقة في كل ما تقدمه الإدارة",
+     "الاعتماد على الخبرة السابقة"
+    ],
+    "a": 1,
+    "why": "الشك المهني عقلية متسائلة مع تنبّه لمؤشرات التحريف، لا افتراض سوء النية ولا رفض كل الأدلة."
+   },
+   {
+    "q": "استعان المدقق بخبير تقييم عقاري. المسؤولية عن كفاية عمل الخبير:",
+    "opts": [
+     "على الخبير وحده",
+     "على المدقق في تقييم كفاية العمل",
+     "على الإدارة",
+     "لا مسؤولية على أحد"
+    ],
+    "a": 1,
+    "why": "الاستعانة بخبير لا تنقل المسؤولية؛ المدقق يقيم كفاءة الخبير وكفاية عمله."
+   }
+  ]
+ },
+ "en": {
+  "title": "Quality management, engagement acceptance and auditing standards",
+  "sub": "Part 1 · Section A — how a firm makes quality reliable, how it decides to accept or decline a client, and which standard governs which service",
+  "tree": [
+   {
+    "t": "Quality management",
+    "kids": [
+     "Eight components",
+     "Governance and leadership",
+     "Resources",
+     "Monitoring and remediation"
+    ]
+   },
+   {
+    "t": "Acceptance and continuance",
+    "kids": [
+     "Client integrity",
+     "Competence",
+     "Independence",
+     "Capability",
+     "Predecessor auditor"
+    ]
+   },
+   {
+    "t": "Standards",
+    "kids": [
+     "GAAS/SAS",
+     "SSAE",
+     "SSARS",
+     "PCAOB"
+    ]
+   },
+   {
+    "t": "Service levels",
+    "kids": [
+     "Audit",
+     "Review",
+     "Compilation"
+    ]
+   },
+   {
+    "t": "Professional conduct",
+    "kids": [
+     "Scepticism",
+     "Due care",
+     "Specialists",
+     "Documentation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Which is not one of the eight components of quality management?",
+    "opts": [
+     "Governance and leadership",
+     "Monitoring and remediation",
+     "Pricing fees to the market",
+     "Human and technological resources"
+    ],
+    "a": 2,
+    "why": "Pricing is a commercial policy, not a component; the components include governance, resources, and monitoring and remediation."
+   },
+   {
+    "q": "Before accepting a new audit client, which step comes first?",
+    "opts": [
+     "Prepare and sign the engagement letter",
+     "Assess client integrity, competence, independence and capability",
+     "Start fieldwork to gather information",
+     "Fix the final fee"
+    ],
+    "a": 1,
+    "why": "Acceptance precedes signing and rests on integrity, competence, independence and capability."
+   },
+   {
+    "q": "Communicating with the predecessor auditor about a new client is:",
+    "opts": [
+     "Prohibited as a breach of confidentiality",
+     "Always required without permission",
+     "Permitted with the client’s permission",
+     "Limited to financial questions"
+    ],
+    "a": 2,
+    "why": "The communication is expected but requires the client’s permission before contact."
+   },
+   {
+    "q": "Which service provides limited assurance?",
+    "opts": [
+     "A full audit",
+     "A review",
+     "A compilation",
+     "A consulting engagement"
+    ],
+    "a": 1,
+    "why": "A review relies on inquiry and analytics and expresses limited assurance in negative form."
+   },
+   {
+    "q": "A firm needs 900 hours and has 780, and the client refuses an extension. The right professional response is:",
+    "opts": [
+     "Accept and work extra hours",
+     "Accept and cut procedures",
+     "Decline or rescope the engagement",
+     "Accept and use any available contractor"
+    ],
+    "a": 2,
+    "why": "A capability shortfall is a quality risk; cutting procedures or assuming heroic hours does not fix it."
+   },
+   {
+    "q": "Which standard governs a compilation for a nonissuer?",
+    "opts": [
+     "SAS",
+     "SSAE",
+     "SSARS",
+     "PCAOB"
+    ],
+    "a": 2,
+    "why": "SSARS covers compilations and reviews of nonissuers."
+   },
+   {
+    "q": "What does professional scepticism mean?",
+    "opts": [
+     "Assuming fraud every time",
+     "A questioning mind alert to signs of misstatement",
+     "Distrusting everything management says",
+     "Relying on prior experience"
+    ],
+    "a": 1,
+    "why": "Scepticism is a questioning mind alert to misstatement indicators, not an assumption of bad faith."
+   },
+   {
+    "q": "The auditor used a valuation specialist. Responsibility for the adequacy of that work:",
+    "opts": [
+     "Rests with the specialist alone",
+     "Rests with the auditor, who assesses adequacy",
+     "Rests with management",
+     "Rests with nobody"
+    ],
+    "a": 1,
+    "why": "Using a specialist does not transfer responsibility; the auditor evaluates the specialist and the work."
+   }
+  ]
+ }
 }

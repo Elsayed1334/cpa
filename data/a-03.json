@@ -2,113 +2,1360 @@
  "slug": "a-03",
  "crumb_ar": "الجزء الأول · القسم ب · الموضوع ٣",
  "crumb_en": "Part 1 · Section B · Topic 3",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "من فهم المنشأة إلى مصفوفة مخاطر قابلة للاختبار",
+   "From understanding the entity to a testable risk matrix"
+  ],
+  [
+   "نموذج مخاطر التدقيق: كيف تتحول الأرقام إلى ساعات عمل",
+   "The audit risk model: how numbers become hours"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"التدقيق ليس فحصًا عشوائيًا لكل قيد، بل توجيه جهد محدود إلى حيث يمكن أن يوجد تحريف جوهري. لذلك يبدأ كل شيء بفهم المنشأة: كيف تربح، ومن يقرر فيها، وأي معيار محاسبي تحكم به نفسها، وأين تنكسر هذه السلسلة عادةً في قطاعها."},
-        {"type":"p","t":"الفهم يُترجم إلى مخاطر، والمخاطر تُترجم إلى إجراءات. حلقة الفشل المعروفة في قضايا التدقيق ليست «لم نرَ الرقم» بل «رأينا الرقم ولم نربطه بخطر». نموذج مخاطر التدقيق يجعل هذا الربط حسابيًا: مخاطر التدقيق = مخاطر كامنة × مخاطر رقابة × مخاطر اكتشاف."},
-        {"type":"note","t":"قاعدة القرار: كل خطر تكتبه يجب أن يقابله إجراء مكتوب، وكل إجراء يجب أن يُشير إلى الخطر الذي يعالجه. أي إجراء بلا خطر هو وقت ضائع، وأي خطر بلا إجراء هو ثغرة."}],
-   "en":[{"type":"p","t":"An audit is not an indiscriminate sweep of every entry; it directs limited effort to where a material misstatement can exist. That is why everything starts with understanding the entity: how it earns money, who decides, which accounting standard it applies to itself, and where that chain usually breaks in its industry."},
-        {"type":"p","t":"Understanding becomes risk, and risk becomes procedures. The familiar failure in audit cases is not “we never saw the number” but “we saw the number and never connected it to a risk”. The audit risk model makes the connection arithmetic: audit risk = inherent risk × control risk × detection risk."},
-        {"type":"note","t":"Decision rule: every risk you write needs a procedure written against it, and every procedure should point to the risk it addresses. A procedure with no risk is wasted time; a risk with no procedure is a hole."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التدقيق ليس فحصًا عشوائيًا لكل قيد، بل توجيه جهد محدود إلى حيث يمكن أن يوجد تحريف جوهري. لذلك يبدأ كل شيء بفهم المنشأة: كيف تربح، ومن يقرر فيها، وأي معيار محاسبي تحكم به نفسها، وأين تنكسر هذه السلسلة عادةً في قطاعها."
+    },
+    {
+     "type": "p",
+     "t": "الفهم يُترجم إلى مخاطر، والمخاطر تُترجم إلى إجراءات. حلقة الفشل المعروفة في قضايا التدقيق ليست «لم نرَ الرقم» بل «رأينا الرقم ولم نربطه بخطر». نموذج مخاطر التدقيق يجعل هذا الربط حسابيًا: مخاطر التدقيق = مخاطر كامنة × مخاطر رقابة × مخاطر اكتشاف."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: كل خطر تكتبه يجب أن يقابله إجراء مكتوب، وكل إجراء يجب أن يُشير إلى الخطر الذي يعالجه. أي إجراء بلا خطر هو وقت ضائع، وأي خطر بلا إجراء هو ثغرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An audit is not an indiscriminate sweep of every entry; it directs limited effort to where a material misstatement can exist. That is why everything starts with understanding the entity: how it earns money, who decides, which accounting standard it applies to itself, and where that chain usually breaks in its industry."
+    },
+    {
+     "type": "p",
+     "t": "Understanding becomes risk, and risk becomes procedures. The familiar failure in audit cases is not “we never saw the number” but “we saw the number and never connected it to a risk”. The audit risk model makes the connection arithmetic: audit risk = inherent risk × control risk × detection risk."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: every risk you write needs a procedure written against it, and every procedure should point to the risk it addresses. A procedure with no risk is wasted time; a risk with no procedure is a hole."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"ما الذي يجب فهمه عن المنشأة"},
-        {"type":"ul","items":["القطاع والبيئة التنظيمية: من يراقبها، وأي قوانين تُغيّر أرقامها.","نموذج العمل: كيف تُنتج الإيراد، ومن عملاؤها، وما دورة التشغيل.","الأهداف والاستراتيجيات والمخاطر التجارية التي تنشأ عنها.","الحوكمة وهيكل الملكية والإدارة: من يقرر، ومن يراقب.","السياسات المحاسبية واختياراتها، وأي تغيير فيها هذه السنة.","بيئة التقنية: الأنظمة التي تنتج الأرقام، ومن يستطيع تعديلها.","المؤشرات والاتجاهات: هوامش، نمو، سيولة، ومقارنة بالقطاع."]},
-        {"type":"h","t":"كيف يُبنى الفهم"},
-        {"type":"p","t":"بخمس أدوات: الاستفسار من الإدارة وغيرهم داخل المنشأة، والإجراءات التحليلية، والمراقبة والفحص، ومصادر خارجية (تقارير القطاع، الجهات التنظيمية، الإعلام)، ومراجعة قبول العميل واستمراره. الفهم يُحدَّث أثناء العمل، لا يُكتب مرة واحدة في التخطيط."},
-        {"type":"h","t":"تأكيدات القوائم"},
-        {"type":"table","title":"التأكيدات التي تُختبر بها الأرقام","head":["التأكيد","المعنى","مثال سؤال"],"rows":[["الوجود","الأصل موجود فعلًا","هل المخزون موجود في المستودع؟"],["الاكتمال","كل ما يجب تسجيله سُجّل","هل كل المصروفات مُسجّلة؟"],["الدقة والتقييم","المبلغ صحيح ومُقيَّم حسب المعيار","هل المخصص كافٍ؟"],["الحقوق والالتزامات","المنشأة تملك الأصل وتتحمل الالتزام","هل البضاعة المبيعة أمانة؟"],["القطع","المعاملة في الفترة الصحيحة","هل فاتورة ٣١ ديسمبر تخص السنة؟"],["العرض والإفصاح","التصنيف والوصف صحيحان","هل الإفصاح مكتمل؟"]]},
-        {"type":"h","t":"عوامل المخاطرة الكامنة"},
-        {"type":"p","t":"ستة عوامل ترفع المخاطرة الكامنة: التعقيد، والذاتية في التقدير، والتغيّر (في النظام أو الإدارة أو النشاط)، وعدم اليقين في القياس، والقابلية للتحريف بسبب الغش، والقابلية للتحيّز الإداري. المهم أن الامتحان يعطيك واقعة ويطلب تصنيفها إلى أحد هذه العوامل."},
-        {"type":"h","t":"المخاطر الهامة والمخاطر الخاصة بالغش"},
-        {"type":"p","t":"الخطر الهام هو خطر جوهري يُصنّف قريبًا من الحد الأعلى للمخاطرة الكامنة، ويشمل عادةً: المعاملات المعقدة، والتقديرات ذات عدم اليقين العالي، والمعاملات مع أطراف ذات علاقة، والمعاملات غير الاعتيادية. مخاطر الغش تُقيَّم في كل مهمة، وفيها افتراضان: خطر تحريف الإيراد، وخطر تجاوز الإدارة للضوابط."},
-        {"type":"h","t":"نموذج مخاطر التدقيق"},
-        {"type":"p","t":"مخاطر التدقيق (AR) هي احتمال أن يعطي المدقق رأيًا غير مناسب عند وجود تحريف جوهري. المخاطر الكامنة (IR) والمخاطر الرقابية (CR) يقيّمهما المدقق من واقع المنشأة ولا يتحكم فيهما، أما مخاطر الاكتشاف (DR) فيحددها بقراره في تصميم الإجراءات. العلاقة عكسية: كلما ارتفعت IR و CR وجب تخفيض DR، أي زيادة الإجراءات الجوهرية."}],
-   "en":[{"type":"h","t":"What must be understood about the entity"},
-        {"type":"ul","items":["Industry and regulatory environment: who oversees it and which laws move its numbers.","Business model: how revenue is produced, who the customers are, what the operating cycle is.","Objectives and strategies, and the business risks that follow from them.","Governance, ownership and management structure: who decides and who oversees.","Accounting policies and their choices, and any change this year.","The IT environment: which systems produce the numbers and who can change them.","Indicators and trends: margins, growth, liquidity, compared with the industry."]},
-        {"type":"h","t":"How the understanding is built"},
-        {"type":"p","t":"With five tools: inquiry of management and others in the entity, analytical procedures, observation and inspection, external sources such as industry and regulatory reports, and the client acceptance and continuance file. The understanding is updated during the engagement, not written once at planning."},
-        {"type":"h","t":"Financial statement assertions"},
-        {"type":"table","title":"Assertions the numbers are tested against","head":["Assertion","Meaning","Example question"],"rows":[["Existence","The asset really exists","Is the inventory in the warehouse?"],["Completeness","Everything that should be recorded is","Are all expenses recorded?"],["Accuracy and valuation","The amount is right and measured per the standard","Is the allowance adequate?"],["Rights and obligations","The entity owns the asset and owes the liability","Is the goods sold held on consignment?"],["Cut-off","The transaction is in the right period","Does the 31 December invoice belong to this year?"],["Presentation and disclosure","Classification and description are right","Is the disclosure complete?"]]},
-        {"type":"h","t":"Inherent risk factors"},
-        {"type":"p","t":"Six factors raise inherent risk: complexity, subjectivity in estimation, change (in systems, management or activity), measurement uncertainty, susceptibility to fraud, and susceptibility to management bias. The exam gives a fact pattern and asks you to classify it under one of these."},
-        {"type":"h","t":"Significant risks and fraud risks"},
-        {"type":"p","t":"A significant risk is a material risk assessed close to the upper end of inherent risk, typically involving complex transactions, estimates with high uncertainty, related-party transactions and unusual transactions. Fraud risk is assessed on every engagement, with two presumptions: revenue misstatement risk and management override of controls."},
-        {"type":"h","t":"The audit risk model"},
-        {"type":"p","t":"Audit risk (AR) is the chance the auditor gives an inappropriate opinion when the statements are materially misstated. Inherent risk (IR) and control risk (CR) are assessed from the entity and are not under the auditor’s control; detection risk (DR) is set by the auditor’s choice of procedures. The relation is inverse: the higher IR and CR, the lower DR must be, meaning more substantive work."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "ما الذي يجب فهمه عن المنشأة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "القطاع والبيئة التنظيمية: من يراقبها، وأي قوانين تُغيّر أرقامها.",
+      "نموذج العمل: كيف تُنتج الإيراد، ومن عملاؤها، وما دورة التشغيل.",
+      "الأهداف والاستراتيجيات والمخاطر التجارية التي تنشأ عنها.",
+      "الحوكمة وهيكل الملكية والإدارة: من يقرر، ومن يراقب.",
+      "السياسات المحاسبية واختياراتها، وأي تغيير فيها هذه السنة.",
+      "بيئة التقنية: الأنظمة التي تنتج الأرقام، ومن يستطيع تعديلها.",
+      "المؤشرات والاتجاهات: هوامش، نمو، سيولة، ومقارنة بالقطاع."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "كيف يُبنى الفهم"
+    },
+    {
+     "type": "p",
+     "t": "بخمس أدوات: الاستفسار من الإدارة وغيرهم داخل المنشأة، والإجراءات التحليلية، والمراقبة والفحص، ومصادر خارجية (تقارير القطاع، الجهات التنظيمية، الإعلام)، ومراجعة قبول العميل واستمراره. الفهم يُحدَّث أثناء العمل، لا يُكتب مرة واحدة في التخطيط."
+    },
+    {
+     "type": "h",
+     "t": "تأكيدات القوائم"
+    },
+    {
+     "type": "table",
+     "title": "التأكيدات التي تُختبر بها الأرقام",
+     "head": [
+      "التأكيد",
+      "المعنى",
+      "مثال سؤال"
+     ],
+     "rows": [
+      [
+       "الوجود",
+       "الأصل موجود فعلًا",
+       "هل المخزون موجود في المستودع؟"
+      ],
+      [
+       "الاكتمال",
+       "كل ما يجب تسجيله سُجّل",
+       "هل كل المصروفات مُسجّلة؟"
+      ],
+      [
+       "الدقة والتقييم",
+       "المبلغ صحيح ومُقيَّم حسب المعيار",
+       "هل المخصص كافٍ؟"
+      ],
+      [
+       "الحقوق والالتزامات",
+       "المنشأة تملك الأصل وتتحمل الالتزام",
+       "هل البضاعة المبيعة أمانة؟"
+      ],
+      [
+       "القطع",
+       "المعاملة في الفترة الصحيحة",
+       "هل فاتورة ٣١ ديسمبر تخص السنة؟"
+      ],
+      [
+       "العرض والإفصاح",
+       "التصنيف والوصف صحيحان",
+       "هل الإفصاح مكتمل؟"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "عوامل المخاطرة الكامنة"
+    },
+    {
+     "type": "p",
+     "t": "ستة عوامل ترفع المخاطرة الكامنة: التعقيد، والذاتية في التقدير، والتغيّر (في النظام أو الإدارة أو النشاط)، وعدم اليقين في القياس، والقابلية للتحريف بسبب الغش، والقابلية للتحيّز الإداري. المهم أن الامتحان يعطيك واقعة ويطلب تصنيفها إلى أحد هذه العوامل."
+    },
+    {
+     "type": "h",
+     "t": "المخاطر الهامة والمخاطر الخاصة بالغش"
+    },
+    {
+     "type": "p",
+     "t": "الخطر الهام هو خطر جوهري يُصنّف قريبًا من الحد الأعلى للمخاطرة الكامنة، ويشمل عادةً: المعاملات المعقدة، والتقديرات ذات عدم اليقين العالي، والمعاملات مع أطراف ذات علاقة، والمعاملات غير الاعتيادية. مخاطر الغش تُقيَّم في كل مهمة، وفيها افتراضان: خطر تحريف الإيراد، وخطر تجاوز الإدارة للضوابط."
+    },
+    {
+     "type": "h",
+     "t": "نموذج مخاطر التدقيق"
+    },
+    {
+     "type": "p",
+     "t": "مخاطر التدقيق (AR) هي احتمال أن يعطي المدقق رأيًا غير مناسب عند وجود تحريف جوهري. المخاطر الكامنة (IR) والمخاطر الرقابية (CR) يقيّمهما المدقق من واقع المنشأة ولا يتحكم فيهما، أما مخاطر الاكتشاف (DR) فيحددها بقراره في تصميم الإجراءات. العلاقة عكسية: كلما ارتفعت IR و CR وجب تخفيض DR، أي زيادة الإجراءات الجوهرية."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "What must be understood about the entity"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Industry and regulatory environment: who oversees it and which laws move its numbers.",
+      "Business model: how revenue is produced, who the customers are, what the operating cycle is.",
+      "Objectives and strategies, and the business risks that follow from them.",
+      "Governance, ownership and management structure: who decides and who oversees.",
+      "Accounting policies and their choices, and any change this year.",
+      "The IT environment: which systems produce the numbers and who can change them.",
+      "Indicators and trends: margins, growth, liquidity, compared with the industry."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "How the understanding is built"
+    },
+    {
+     "type": "p",
+     "t": "With five tools: inquiry of management and others in the entity, analytical procedures, observation and inspection, external sources such as industry and regulatory reports, and the client acceptance and continuance file. The understanding is updated during the engagement, not written once at planning."
+    },
+    {
+     "type": "h",
+     "t": "Financial statement assertions"
+    },
+    {
+     "type": "table",
+     "title": "Assertions the numbers are tested against",
+     "head": [
+      "Assertion",
+      "Meaning",
+      "Example question"
+     ],
+     "rows": [
+      [
+       "Existence",
+       "The asset really exists",
+       "Is the inventory in the warehouse?"
+      ],
+      [
+       "Completeness",
+       "Everything that should be recorded is",
+       "Are all expenses recorded?"
+      ],
+      [
+       "Accuracy and valuation",
+       "The amount is right and measured per the standard",
+       "Is the allowance adequate?"
+      ],
+      [
+       "Rights and obligations",
+       "The entity owns the asset and owes the liability",
+       "Is the goods sold held on consignment?"
+      ],
+      [
+       "Cut-off",
+       "The transaction is in the right period",
+       "Does the 31 December invoice belong to this year?"
+      ],
+      [
+       "Presentation and disclosure",
+       "Classification and description are right",
+       "Is the disclosure complete?"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Inherent risk factors"
+    },
+    {
+     "type": "p",
+     "t": "Six factors raise inherent risk: complexity, subjectivity in estimation, change (in systems, management or activity), measurement uncertainty, susceptibility to fraud, and susceptibility to management bias. The exam gives a fact pattern and asks you to classify it under one of these."
+    },
+    {
+     "type": "h",
+     "t": "Significant risks and fraud risks"
+    },
+    {
+     "type": "p",
+     "t": "A significant risk is a material risk assessed close to the upper end of inherent risk, typically involving complex transactions, estimates with high uncertainty, related-party transactions and unusual transactions. Fraud risk is assessed on every engagement, with two presumptions: revenue misstatement risk and management override of controls."
+    },
+    {
+     "type": "h",
+     "t": "The audit risk model"
+    },
+    {
+     "type": "p",
+     "t": "Audit risk (AR) is the chance the auditor gives an inappropriate opinion when the statements are materially misstated. Inherent risk (IR) and control risk (CR) are assessed from the entity and are not under the auditor’s control; detection risk (DR) is set by the auditor’s choice of procedures. The relation is inverse: the higher IR and CR, the lower DR must be, meaning more substantive work."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"المخرج العملي للفهم هو «مصفوفة المخاطر»: لكل بند جوهري ولكل تأكيد، خطر مكتوب، وعامل المخاطرة الذي رفعه، والإجراء المplanned الذي يستجيب له، ومن ينفذه ومتى. المصفوفة هي التي تربط بين التخطيط والتنفيذ، وبها يُكتشف الفراغ قبل أن يكتشفه المفتش."},
-        {"type":"p","t":"المخاطر لا تُدار بالحدس: واقعة «عميل رئيسي يمثل ٤٠٪ من الإيراد» ليست خطرًا بحد ذاتها، بل مؤشر على خطر الاعتراف بالإيراد والتحصيل والتركيز. الفرق بين المؤشر والخطر هو أن الخطر يُصاغ على مستوى تأكيد قابل للاختبار."},
-        {"type":"p","t":"تحديث التقييم إلزامي عمليًا: أي معلومة جديدة أثناء العمل (تعثر عميل، تغيير نظام، شكوى موظف) قد ترفع التقييم وتستدعي إجراءات إضافية، والتوثيق يجب أن يبيّن ما تغيّر ولماذا."},
-        {"type":"note","t":"قاعدة عملية: إذا لم تستطع أن تقول أي تأكيد يتأثر بالخطر، فالخطر غير مصاغ بشكل صالح للاختبار."}],
-   "en":[{"type":"p","t":"The practical output of understanding is a risk matrix: for each material account and assertion, a written risk, the risk factor that raised it, the planned procedure responding to it, who performs it and when. The matrix links planning to execution, and it exposes gaps before an inspector does."},
-        {"type":"p","t":"Risk is not managed by intuition: “a major customer is 40% of revenue” is not a risk in itself but an indicator of revenue recognition, collectability and concentration risk. The difference between an indicator and a risk is that a risk is framed at an assertion level you can test."},
-        {"type":"p","t":"Updating the assessment is practically mandatory: new information during the work (a customer default, a system change, an employee complaint) may raise the assessment and require extra procedures, and the documentation must show what changed and why."},
-        {"type":"note","t":"A workable rule: if you cannot say which assertion the risk touches, the risk is not framed for testing."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المخرج العملي للفهم هو «مصفوفة المخاطر»: لكل بند جوهري ولكل تأكيد، خطر مكتوب، وعامل المخاطرة الذي رفعه، والإجراء المplanned الذي يستجيب له، ومن ينفذه ومتى. المصفوفة هي التي تربط بين التخطيط والتنفيذ، وبها يُكتشف الفراغ قبل أن يكتشفه المفتش."
+    },
+    {
+     "type": "p",
+     "t": "المخاطر لا تُدار بالحدس: واقعة «عميل رئيسي يمثل ٤٠٪ من الإيراد» ليست خطرًا بحد ذاتها، بل مؤشر على خطر الاعتراف بالإيراد والتحصيل والتركيز. الفرق بين المؤشر والخطر هو أن الخطر يُصاغ على مستوى تأكيد قابل للاختبار."
+    },
+    {
+     "type": "p",
+     "t": "تحديث التقييم إلزامي عمليًا: أي معلومة جديدة أثناء العمل (تعثر عميل، تغيير نظام، شكوى موظف) قد ترفع التقييم وتستدعي إجراءات إضافية، والتوثيق يجب أن يبيّن ما تغيّر ولماذا."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: إذا لم تستطع أن تقول أي تأكيد يتأثر بالخطر، فالخطر غير مصاغ بشكل صالح للاختبار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The practical output of understanding is a risk matrix: for each material account and assertion, a written risk, the risk factor that raised it, the planned procedure responding to it, who performs it and when. The matrix links planning to execution, and it exposes gaps before an inspector does."
+    },
+    {
+     "type": "p",
+     "t": "Risk is not managed by intuition: “a major customer is 40% of revenue” is not a risk in itself but an indicator of revenue recognition, collectability and concentration risk. The difference between an indicator and a risk is that a risk is framed at an assertion level you can test."
+    },
+    {
+     "type": "p",
+     "t": "Updating the assessment is practically mandatory: new information during the work (a customer default, a system change, an employee complaint) may raise the assessment and require extra procedures, and the documentation must show what changed and why."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: if you cannot say which assertion the risk touches, the risk is not framed for testing."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"مهمة تدقيق شركة تصنيع. حدد الفريق مخاطر التدقيق المقبولة عند ٥٪. خزانة المخزون تُقيَّم بـ ٤٠ مليون ريال، وهي أكبر بند في الميزانية، وتتضمن بضاعة قديمة وبطيئة الحركة، فقيّم الفريق المخاطر الكامنة عند ٨٠٪. الضوابط على الجرد الدوري ضعيفة والتقييم يعتمد على تقدير الإدارة، فالمخاطر الرقابية ٥٠٪."},
-        {"type":"calc","title":"استخراج مخاطر الاكتشاف","lines":[["مخاطر التدقيق المقبولة","٥٪"],["المخاطر الكامنة","٨٠٪"],["المخاطر الرقابية","٥٠٪"],["مخاطر الاكتشاف = ٠٫٠٥ ÷ (٠٫٨٠ × ٠٫٥٠)","١٢٫٥٪"]]},
-        {"type":"ol","items":["مخاطر الاكتشاف ١٢٫٥٪ منخفضة نسبيًا، أي أن الفريق يحتاج إجراءات جوهرية موسّعة على المخزون: حضور الجرد، واختبار التقييم، وتأكيدات مع المخازن الخارجية.","لو اختبر الفريق ضوابط الجرد ووجدها فعّالة وخفض المخاطر الرقابية إلى ٢٥٪، لصارت مخاطر الاكتشاف ٢٥٪، وقلّت عينة الإجراءات الجوهرية.","الخطر هنا مرتبط بتأكيدين مختلفين: الوجود (هل المخزون موجود؟) والتقييم (هل قيمته صحيحة؟)، والإجراءات تختلف لكل تأكيد.","التوثيق يجب أن يبيّن الرقم المستخدم (٥٪) وأساسه، وتقييم كل من IR و CR، ولماذا اختيرت الإجراءات."]},
-        {"type":"p","t":"درس الحالة: النموذج ليس تزيينًا رياضيًا، بل قرار موارد. رقم مخاطر الاكتشاف هو ما يحدد كم عملاً تُنفّذ، وأي إجراء تُركّز عليه."}],
-   "en":[{"type":"p","t":"An audit of a manufacturer. The team sets acceptable audit risk at 5%. Inventory is carried at SAR 40 million, the largest balance sheet item, includes old and slow-moving goods, so inherent risk is assessed at 80%. Controls over the periodic count are weak and valuation depends on management’s estimate, so control risk is 50%."},
-        {"type":"calc","title":"Deriving detection risk","lines":[["Acceptable audit risk","5%"],["Inherent risk","80%"],["Control risk","50%"],["Detection risk = 0.05 ÷ (0.80 × 0.50)","12.5%"]]},
-        {"type":"ol","items":["Detection risk of 12.5% is low, so the team needs extensive substantive work on inventory: attending the count, testing valuation, confirming goods held by third parties.","If the team tested the count controls and found them effective, cutting control risk to 25%, detection risk would rise to 25% and substantive samples could shrink.","The risk touches two different assertions: existence (is it there?) and valuation (is it worth that?), and the procedures differ for each.","Documentation must show the number used (5%), its basis, both assessments, and why these procedures were chosen."]},
-        {"type":"p","t":"The lesson: the model is not mathematical decoration, it is a resourcing decision. The detection risk figure decides how much work is done and where the effort concentrates."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مهمة تدقيق شركة تصنيع. حدد الفريق مخاطر التدقيق المقبولة عند ٥٪. خزانة المخزون تُقيَّم بـ ٤٠ مليون ريال، وهي أكبر بند في الميزانية، وتتضمن بضاعة قديمة وبطيئة الحركة، فقيّم الفريق المخاطر الكامنة عند ٨٠٪. الضوابط على الجرد الدوري ضعيفة والتقييم يعتمد على تقدير الإدارة، فالمخاطر الرقابية ٥٠٪."
+    },
+    {
+     "type": "calc",
+     "title": "استخراج مخاطر الاكتشاف",
+     "lines": [
+      [
+       "مخاطر التدقيق المقبولة",
+       "٥٪"
+      ],
+      [
+       "المخاطر الكامنة",
+       "٨٠٪"
+      ],
+      [
+       "المخاطر الرقابية",
+       "٥٠٪"
+      ],
+      [
+       "مخاطر الاكتشاف = ٠٫٠٥ ÷ (٠٫٨٠ × ٠٫٥٠)",
+       "١٢٫٥٪"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "مخاطر الاكتشاف ١٢٫٥٪ منخفضة نسبيًا، أي أن الفريق يحتاج إجراءات جوهرية موسّعة على المخزون: حضور الجرد، واختبار التقييم، وتأكيدات مع المخازن الخارجية.",
+      "لو اختبر الفريق ضوابط الجرد ووجدها فعّالة وخفض المخاطر الرقابية إلى ٢٥٪، لصارت مخاطر الاكتشاف ٢٥٪، وقلّت عينة الإجراءات الجوهرية.",
+      "الخطر هنا مرتبط بتأكيدين مختلفين: الوجود (هل المخزون موجود؟) والتقييم (هل قيمته صحيحة؟)، والإجراءات تختلف لكل تأكيد.",
+      "التوثيق يجب أن يبيّن الرقم المستخدم (٥٪) وأساسه، وتقييم كل من IR و CR، ولماذا اختيرت الإجراءات."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "درس الحالة: النموذج ليس تزيينًا رياضيًا، بل قرار موارد. رقم مخاطر الاكتشاف هو ما يحدد كم عملاً تُنفّذ، وأي إجراء تُركّز عليه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An audit of a manufacturer. The team sets acceptable audit risk at 5%. Inventory is carried at SAR 40 million, the largest balance sheet item, includes old and slow-moving goods, so inherent risk is assessed at 80%. Controls over the periodic count are weak and valuation depends on management’s estimate, so control risk is 50%."
+    },
+    {
+     "type": "calc",
+     "title": "Deriving detection risk",
+     "lines": [
+      [
+       "Acceptable audit risk",
+       "5%"
+      ],
+      [
+       "Inherent risk",
+       "80%"
+      ],
+      [
+       "Control risk",
+       "50%"
+      ],
+      [
+       "Detection risk = 0.05 ÷ (0.80 × 0.50)",
+       "12.5%"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Detection risk of 12.5% is low, so the team needs extensive substantive work on inventory: attending the count, testing valuation, confirming goods held by third parties.",
+      "If the team tested the count controls and found them effective, cutting control risk to 25%, detection risk would rise to 25% and substantive samples could shrink.",
+      "The risk touches two different assertions: existence (is it there?) and valuation (is it worth that?), and the procedures differ for each.",
+      "Documentation must show the number used (5%), its basis, both assessments, and why these procedures were chosen."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: the model is not mathematical decoration, it is a resourcing decision. The detection risk figure decides how much work is done and where the effort concentrates."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["AR = IR × CR × DR، و DR = AR ÷ (IR × CR).","المدقق يقيّم IR و CR ويحدد DR؛ لا يتحكم في الأولين.","علاقة عكسية: ارتفاع IR و CR ⟹ انخفاض DR ⟹ إجراءات جوهرية أكثر.","عوامل المخاطرة الكامنة الستة: تعقيد، ذاتية، تغيّر، عدم يقين، قابلية للغش، قابلية للتحيّز.","افتراضان في مخاطر الغش: الاعتراف بالإيراد، وتجاوز الإدارة للضوابط.","التأكيدات: وجود، اكتمال، دقة وتقييم، حقوق والتزامات، قطع، عرض وإفصاح.","الفهم يُحدَّث أثناء العمل لا مرة واحدة في التخطيط."]},
-        {"type":"ul","items":["خطأ شائع: اعتبار ارتفاع المخاطر الكامنة سببًا لتقليل الإجراءات بحجة «الضوابط قوية». العلاقة معاكسة.","خطأ شائع: صياغة الخطر على مستوى الحساب فقط («خطر المخزون») دون تحديد التأكيد، فلا يمكن اختباره.","خطأ شائع: الخلط بين المؤشر (تركيز عميل) والخطر (الاعتراف بالإيراد).","خطأ شائع: نسيان أن مخاطر الغش تُقيَّم في كل مهمة حتى لو لم تظهر مؤشرات.","خطأ شائع: حساب DR بضرب AR في IR في CR بدل القسمة."]},
-        {"type":"note","t":"في أسئلة الحساب، احسب DR أولًا ثم اسأل: هل هذا الرقم يزيد الإجراءات أم يقللها؟ الإجابة تحدد شكل الإجراء الصحيح في الاختيار."}],
-   "en":[{"type":"ul","items":["AR = IR × CR × DR, so DR = AR ÷ (IR × CR).","The auditor assesses IR and CR and sets DR; the first two are not under the auditor’s control.","Inverse relation: higher IR and CR mean lower DR, which means more substantive work.","The six inherent risk factors: complexity, subjectivity, change, uncertainty, susceptibility to fraud, susceptibility to bias.","Two fraud presumptions: revenue recognition and management override.","Assertions: existence, completeness, accuracy and valuation, rights and obligations, cut-off, presentation and disclosure.","Understanding is updated during the engagement, not fixed at planning."]},
-        {"type":"ul","items":["Common mistake: treating high inherent risk as a reason to do less because “controls are strong”. The relation runs the other way.","Common mistake: stating a risk at account level (“inventory risk”) without an assertion, which cannot be tested.","Common mistake: confusing an indicator (customer concentration) with a risk (revenue recognition).","Common mistake: forgetting that fraud risk is assessed on every engagement even with no red flags.","Common mistake: multiplying AR by IR and CR instead of dividing."]},
-        {"type":"note","t":"In calculation questions, derive DR first and then ask whether that number increases or decreases work. The answer determines which response option is correct."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "AR = IR × CR × DR، و DR = AR ÷ (IR × CR).",
+      "المدقق يقيّم IR و CR ويحدد DR؛ لا يتحكم في الأولين.",
+      "علاقة عكسية: ارتفاع IR و CR ⟹ انخفاض DR ⟹ إجراءات جوهرية أكثر.",
+      "عوامل المخاطرة الكامنة الستة: تعقيد، ذاتية، تغيّر، عدم يقين، قابلية للغش، قابلية للتحيّز.",
+      "افتراضان في مخاطر الغش: الاعتراف بالإيراد، وتجاوز الإدارة للضوابط.",
+      "التأكيدات: وجود، اكتمال، دقة وتقييم، حقوق والتزامات، قطع، عرض وإفصاح.",
+      "الفهم يُحدَّث أثناء العمل لا مرة واحدة في التخطيط."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: اعتبار ارتفاع المخاطر الكامنة سببًا لتقليل الإجراءات بحجة «الضوابط قوية». العلاقة معاكسة.",
+      "خطأ شائع: صياغة الخطر على مستوى الحساب فقط («خطر المخزون») دون تحديد التأكيد، فلا يمكن اختباره.",
+      "خطأ شائع: الخلط بين المؤشر (تركيز عميل) والخطر (الاعتراف بالإيراد).",
+      "خطأ شائع: نسيان أن مخاطر الغش تُقيَّم في كل مهمة حتى لو لم تظهر مؤشرات.",
+      "خطأ شائع: حساب DR بضرب AR في IR في CR بدل القسمة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "في أسئلة الحساب، احسب DR أولًا ثم اسأل: هل هذا الرقم يزيد الإجراءات أم يقللها؟ الإجابة تحدد شكل الإجراء الصحيح في الاختيار."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "AR = IR × CR × DR, so DR = AR ÷ (IR × CR).",
+      "The auditor assesses IR and CR and sets DR; the first two are not under the auditor’s control.",
+      "Inverse relation: higher IR and CR mean lower DR, which means more substantive work.",
+      "The six inherent risk factors: complexity, subjectivity, change, uncertainty, susceptibility to fraud, susceptibility to bias.",
+      "Two fraud presumptions: revenue recognition and management override.",
+      "Assertions: existence, completeness, accuracy and valuation, rights and obligations, cut-off, presentation and disclosure.",
+      "Understanding is updated during the engagement, not fixed at planning."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: treating high inherent risk as a reason to do less because “controls are strong”. The relation runs the other way.",
+      "Common mistake: stating a risk at account level (“inventory risk”) without an assertion, which cannot be tested.",
+      "Common mistake: confusing an indicator (customer concentration) with a risk (revenue recognition).",
+      "Common mistake: forgetting that fraud risk is assessed on every engagement even with no red flags.",
+      "Common mistake: multiplying AR by IR and CR instead of dividing."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "In calculation questions, derive DR first and then ask whether that number increases or decreases work. The answer determines which response option is correct."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"تقييم المخاطر هو العمود الفقري للمهمة: فهم المنشأة وبيئتها ونموذج عملها وسياساتها وبيئتها التقنية، ثم تحويل ذلك إلى مخاطر على مستوى القوائم ومستوى التأكيد، مع تصنيف المخاطر الهامة وتقييم مخاطر الغش في كل مهمة. نموذج مخاطر التدقيق يربط التقييم بالإجراءات عبر مخاطر الاكتشاف، ويجعل القرار قابلًا للحساب والتوثيق. المخرج العملي مصفوفة تربط كل خطر بتأكيد وبإجراء وبمنفّذ وموعد، وتُحدَّث كلما ظهرت معلومة جديدة."},
-        {"type":"p","t":"القاعدة الجامعة: لا خطر بلا تأكيد، ولا تأكيد بلا إجراء، ولا إجراء بلا توثيق."}],
-   "en":[{"type":"p","t":"Risk assessment is the spine of the engagement: understand the entity, its environment, business model, policies and IT, then convert that into risks at the financial statement and assertion level, identifying significant risks and assessing fraud risk on every engagement. The audit risk model links assessment to procedures through detection risk and makes the decision calculable and documentable. The practical output is a matrix tying each risk to an assertion, a procedure, an owner and a date, refreshed whenever new information appears."},
-        {"type":"p","t":"The unifying rule: no risk without an assertion, no assertion without a procedure, no procedure without documentation."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقييم المخاطر هو العمود الفقري للمهمة: فهم المنشأة وبيئتها ونموذج عملها وسياساتها وبيئتها التقنية، ثم تحويل ذلك إلى مخاطر على مستوى القوائم ومستوى التأكيد، مع تصنيف المخاطر الهامة وتقييم مخاطر الغش في كل مهمة. نموذج مخاطر التدقيق يربط التقييم بالإجراءات عبر مخاطر الاكتشاف، ويجعل القرار قابلًا للحساب والتوثيق. المخرج العملي مصفوفة تربط كل خطر بتأكيد وبإجراء وبمنفّذ وموعد، وتُحدَّث كلما ظهرت معلومة جديدة."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: لا خطر بلا تأكيد، ولا تأكيد بلا إجراء، ولا إجراء بلا توثيق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Risk assessment is the spine of the engagement: understand the entity, its environment, business model, policies and IT, then convert that into risks at the financial statement and assertion level, identifying significant risks and assessing fraud risk on every engagement. The audit risk model links assessment to procedures through detection risk and makes the decision calculable and documentable. The practical output is a matrix tying each risk to an assertion, a procedure, an owner and a date, refreshed whenever new information appears."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: no risk without an assertion, no assertion without a procedure, no procedure without documentation."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"table","title":"نموذج مخاطر التدقيق","head":["العنصر","من يحدده","اتجاهه"],"rows":[["مخاطر التدقيق AR","سياسة المكتب (مثل ٥٪)","منخفضة في المهام عالية المخاطر"],["المخاطر الكامنة IR","تقييم المدقق للمنشأة","يرتفع بالتعقيد والتقدير والتغيّر"],["المخاطر الرقابية CR","تقييم المدقق للضوابط","يرتفع بضعف الضوابط"],["مخاطر الاكتشاف DR","قرار المدقق في الإجراءات","ينخفض بارتفاع IR و CR"]]},
-        {"type":"calc","title":"صيغ تُحفظ","lines":[["مخاطر التدقيق","AR = IR × CR × DR"],["مخاطر الاكتشاف","DR = AR ÷ (IR × CR)"],["أثر خفض CR","CR أقل ⟹ DR أعلى ⟹ إجراءات جوهرية أقل"],["أثر رفع IR","IR أعلى ⟹ DR أقل ⟹ إجراءات أكثر"]]}],
-   "en":[{"type":"table","title":"The audit risk model","head":["Element","Set by","Direction"],"rows":[["Audit risk AR","Firm policy (e.g. 5%)","Lower on high-risk engagements"],["Inherent risk IR","Auditor’s assessment of the entity","Rises with complexity, estimation and change"],["Control risk CR","Auditor’s assessment of controls","Rises when controls are weak"],["Detection risk DR","Auditor’s choice of procedures","Falls as IR and CR rise"]]},
-        {"type":"calc","title":"Formulas to memorise","lines":[["Audit risk","AR = IR × CR × DR"],["Detection risk","DR = AR ÷ (IR × CR)"],["Effect of lower CR","lower CR means higher DR and less substantive work"],["Effect of higher IR","higher IR means lower DR and more work"]]}]
+  {
+   "h_ar": "من فهم المنشأة إلى مصفوفة مخاطر قابلة للاختبار",
+   "h_en": "From understanding the entity to a testable risk matrix",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الفهم ليس سردًا لنشاط العميل، بل تحويله إلى مخاطر على مستوى التأكيد: أي رقم في القوائم يمكن أن يكون خطأً، وفي أي اتجاه، وبأي سبب. الفهم الذي لا ينتهي إلى قائمة مخاطر لم يكتمل."
+    },
+    {
+     "type": "p",
+     "t": "أدوات الفهم أربع: الاستفسار من الإدارة، الإجراءات التحليلية (مقارنة النسب والاتجاهات)، الملاحظة والتفتيش، والمشي خلال العملية (Walkthrough) لمتابعة معاملة من بدايتها لنهايتها. المشي خلال العملية هو الأداة التي تكشف أين تنكسر الرقابة فعليًا."
+    },
+    {
+     "type": "table",
+     "title": "من المعلومة إلى الخطر",
+     "head": [
+      "ما نعرفه",
+      "الخطر المحتمل",
+      "التأكيد المتأثر"
+     ],
+     "rows": [
+      [
+       "٨٠٪ من المبيعات لثلاثة عملاء",
+       "شروط خاصة، إيراد مُقدَّم، تحريف في التوقيت",
+       "الوجود والاستحقاق"
+      ],
+      [
+       "نظام جديد بدأ في نوفمبر",
+       "أخطاء ترحيل أرصدة افتتاحية",
+       "الاكتمال والدقة"
+      ],
+      [
+       "مخزون بطيء الحركة في فرع واحد",
+       "تقييم مبالغ فيه وصافي القيمة القابلة للتحقق",
+       "التقييم"
+      ],
+      [
+       "تمويل خارجي بعهود (Covenants)",
+       "تصنيف الالتزام قصير/طويل الأجل",
+       "العرض والإفصاح"
+      ],
+      [
+       "عمليات بيع بضمان حق الاسترجاع",
+       "إيراد غير مكتسب",
+       "الاستحقاق"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "كيف تُصاغ المخاطرة صياغة قابلة للاختبار"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الصيغة: «خطر أن [الرقم/الإفصاح] يكون [خطأً/ناقصًا/مبالغًا] بسبب [السبب] في [الحساب]».",
+      "مثال جيد: «خطر أن يكون الإيراد مُعترفًا به قبل التسليم بسبب شروط تسليم غير موثقة».",
+      "مثال رديء: «مخاطر الإيراد» — لا رقم، ولا سبب، ولا إجراء يمكن تصميمه.",
+      "كل مخاطرة تُربط بتأكيد واحد أو أكثر، ثم بإجراء اختبار يقللها."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: مخاطر من نسبة واحدة",
+     "lines": [
+      [
+       "هامش الربح الإجمالي انخفض من ٣٤٪ إلى ٢٦٪ في سنة واحدة",
+       "تحليل"
+      ],
+      [
+       "احتمالات: تخفيض أسعار، ارتفاع تكلفة، أو مخزون مقيَّم بأعلى من قيمته",
+       "فرضيات"
+      ],
+      [
+       "إجراء: فحص قائمة الأسعار، تحليل تكلفة الوحدة، اختبار صافي القيمة القابلة للتحقق",
+       "اختبار"
+      ],
+      [
+       "نتيجة: ١٢٪ من المخزون بتكلفة أعلى من سعر البيع = خطر تقييم مؤكد",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "كل رقم شاذ في التحليل التحليلي يحتاج تفسيرًا موثقًا أو إجراءً إضافيًا. لا يُترك فرق كبير بلا جواب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Understanding is not a narrative about the client's business but its conversion into risks at assertion level: which figure in the statements could be wrong, in which direction, and for what reason. Understanding that does not end in a risk list is unfinished."
+    },
+    {
+     "type": "p",
+     "t": "Four tools build it: inquiry of management, analytical procedures (ratio and trend comparison), observation and inspection, and a walkthrough following one transaction from start to finish. The walkthrough is what shows where the control actually breaks."
+    },
+    {
+     "type": "table",
+     "title": "From information to risk",
+     "head": [
+      "What we know",
+      "Likely risk",
+      "Assertion affected"
+     ],
+     "rows": [
+      [
+       "80% of sales to three customers",
+       "Special terms, revenue recognised early, timing misstatement",
+       "Occurrence and cut-off"
+      ],
+      [
+       "A new system went live in November",
+       "Opening balance migration errors",
+       "Completeness and accuracy"
+      ],
+      [
+       "Slow-moving inventory in one branch",
+       "Overstatement of value versus net realisable value",
+       "Valuation"
+      ],
+      [
+       "External debt with covenants",
+       "Current versus non-current classification",
+       "Presentation and disclosure"
+      ],
+      [
+       "Sales with a right of return",
+       "Revenue not yet earned",
+       "Cut-off"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Writing a risk so it can be tested"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Template: 'risk that [figure/disclosure] is [wrong/understated/overstated] because of [cause] in [account]'.",
+      "Good: 'risk that revenue is recognised before delivery because delivery terms are not documented'.",
+      "Poor: 'revenue risk' - no figure, no cause, no procedure can be designed from it.",
+      "Each risk is mapped to one or more assertions, then to a procedure that reduces it."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: risks from a single ratio",
+     "lines": [
+      [
+       "Gross margin fell from 34% to 26% in one year",
+       "Analysis"
+      ],
+      [
+       "Candidates: price cuts, cost increases, or inventory carried above its value",
+       "Hypotheses"
+      ],
+      [
+       "Procedures: inspect the price list, unit cost analysis, test net realisable value",
+       "Testing"
+      ],
+      [
+       "Result: 12% of inventory costs more than its selling price = a confirmed valuation risk",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Every unusual number in analytical review needs a documented explanation or an additional procedure. No large difference is left unanswered."
+    }
+   ]
+  },
+  {
+   "h_ar": "نموذج مخاطر التدقيق: كيف تتحول الأرقام إلى ساعات عمل",
+   "h_en": "The audit risk model: how numbers become hours",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نموذج مخاطر التدقيق يربط أربعة أرقام: مخاطر التدقيق المقبولة، مخاطر التحريف الكامنة، مخاطر الرقابة، ومخاطر الاكتشاف. والمنطق بسيط: كلما زادت مخاطر التحريف (كامنة + رقابة) قلّ ما نتحمله من مخاطر الاكتشاف، أي زاد العمل الجوهري."
+    },
+    {
+     "type": "calc",
+     "title": "المعادلة الأساسية",
+     "lines": [
+      [
+       "مخاطر التدقيق = مخاطر التحريف الكامنة × مخاطر الرقابة × مخاطر الاكتشاف",
+       "النموذج"
+      ],
+      [
+       "إذن: مخاطر الاكتشاف = مخاطر التدقيق المقبولة ÷ (الكامنة × الرقابة)",
+       "إعادة ترتيب"
+      ],
+      [
+       "مثال: ٥٪ ÷ (٨٠٪ × ٥٠٪) = ٥٪ ÷ ٤٠٪ = ١٢٫٥٪",
+       "حساب"
+      ],
+      [
+       "معنى ١٢٫٥٪: احتمال ألا نكتشف خطأً موجودًا = ١٢٫٥٪، فالعمل يجب أن يكون مكثفًا",
+       "تفسير"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الرقم لا يُحسب في الواقع بدقة، لكن يُستخدم للتفكير: حين تكون الكامنة عالية والرقابة ضعيفة، لا مفر من إجراءات جوهرية موسّعة وعينات أكبر. وحين تكون الرقابة قوية ومُختبرة، يمكن الاعتماد عليها لتقليل العمل، بشرط أن يكون الاعتماد مبنيًا على اختبار فعلي."
+    },
+    {
+     "type": "table",
+     "title": "أثر التقييم على البرنامج",
+     "head": [
+      "الحالة",
+      "الكامنة",
+      "الرقابة",
+      "أثر على العمل"
+     ],
+     "rows": [
+      [
+       "تقدير إيراد معقّد + ضوابط ضعيفة",
+       "عالية",
+       "عالية (لا اعتماد)",
+       "إجراءات جوهرية موسّعة، عينة أكبر، خبرة تقييم"
+      ],
+      [
+       "مخزون بسيط + ضوابط قوية مختبرة",
+       "منخفضة",
+       "منخفضة (اعتماد)",
+       "إجراءات جوهرية محدودة + اختبار ضوابط"
+      ],
+      [
+       "عملية آلية عالية الحجم + ضوابط عامة لتقنية المعلومات قوية",
+       "منخفضة",
+       "منخفضة",
+       "تحليلات على كامل البيانات + عينة صغيرة"
+      ],
+      [
+       "طرف ذو علاقة غير مفصح عنه",
+       "عالية",
+       "عالية",
+       "إجراءات محددة إلزامية بغض النظر عن الرقابة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "المخاطر الهامة ومخاطر الغش"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المخاطرة الهامة: مخاطرة تحريف جوهرية تُقيَّم عالية بطبيعتها (تقديرات، معاملات معقدة، معاملات مع أطراف ذات علاقة، بنود غير عادية).",
+      "مخاطر الغش في الاعتراف بالإيراد تُفترض دائمًا وتُعالج بإجراءات محددة، ولو كانت المؤشرات هادئة.",
+      "تجاوز الإدارة للرقابة يُختبر دائمًا بإجراءات لا تعتمد على الرقابة (قيود اليومية، التقديرات، المعاملات غير العادية).",
+      "أي مخاطرة تُصنَّف «هامة» تستوجب إجراءات على مستوى البند كله، لا على العينة فقط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحس: الرقم الكبير في الكامنة يعني عملًا أكبر، لا رأيًا أكثر تحفظًا. التحفظ ليس بديلًا عن الإجراء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The audit risk model links four numbers: acceptable audit risk, inherent risk, control risk and detection risk. The logic is simple: the higher the risk of material misstatement (inherent plus control), the less detection risk we can accept, meaning more substantive work."
+    },
+    {
+     "type": "calc",
+     "title": "The core equation",
+     "lines": [
+      [
+       "Audit risk = inherent risk x control risk x detection risk",
+       "Model"
+      ],
+      [
+       "So: detection risk = acceptable audit risk / (inherent x control)",
+       "Rearranged"
+      ],
+      [
+       "Example: 5% / (80% x 50%) = 5% / 40% = 12.5%",
+       "Computation"
+      ],
+      [
+       "Meaning: a 12.5% chance of missing an existing error, so the work must be intensive",
+       "Interpretation"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In practice the number is not computed precisely, but it structures thinking: where inherent risk is high and controls are weak, there is no escape from extended substantive procedures and larger samples. Where controls are strong and tested, reliance can reduce work, provided the reliance rests on actual testing."
+    },
+    {
+     "type": "table",
+     "title": "How the assessment drives the programme",
+     "head": [
+      "Situation",
+      "Inherent",
+      "Control",
+      "Effect on work"
+     ],
+     "rows": [
+      [
+       "Complex revenue estimate + weak controls",
+       "High",
+       "High (no reliance)",
+       "Extended substantive work, larger sample, valuation specialist"
+      ],
+      [
+       "Simple inventory + strong tested controls",
+       "Low",
+       "Low (reliance)",
+       "Limited substantive work plus control testing"
+      ],
+      [
+       "High-volume automated process + strong IT general controls",
+       "Low",
+       "Low",
+       "Full-population analytics plus a small sample"
+      ],
+      [
+       "Undisclosed related party",
+       "High",
+       "High",
+       "Specific mandatory procedures regardless of controls"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Significant risks and fraud risks"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A significant risk is one assessed as high by its nature (estimates, complex transactions, related parties, unusual items).",
+      "Fraud risk in revenue recognition is always assumed and addressed with specific procedures, even when indicators are quiet.",
+      "Management override is always tested with procedures that do not rely on controls (journal entries, estimates, unusual transactions).",
+      "Any risk assessed as significant requires procedures over the whole item, not merely a sample."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Arithmetic rule: a big number in inherent risk means more work, not a more conservative opinion. Caution is not a substitute for a procedure."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "نموذج المخاطر",
+     "lines": [
+      [
+       "مخاطر التدقيق = كامنة × رقابة × اكتشاف",
+       "نموذج"
+      ],
+      [
+       "مخاطر الاكتشاف = التدقيق المقبولة ÷ (الكامنة × الرقابة)",
+       "حساب"
+      ],
+      [
+       "حجم العينة يتناسب عكسيًا مع مخاطر الاكتشاف",
+       "أثر"
+      ],
+      [
+       "خطر التحريف = كامنة × رقابة",
+       "تقييم"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا اعتماد على رقابة بلا اختبار",
+       "قاعدة"
+      ],
+      [
+       "الغش في الإيراد يُفترض دائمًا",
+       "قاعدة"
+      ],
+      [
+       "تجاوز الإدارة يُختبر دائمًا",
+       "قاعدة"
+      ],
+      [
+       "كل رقم شاذ له تفسير موثق",
+       "قاعدة"
+      ],
+      [
+       "المخاطرة الهامة تُختبر على مستوى البند كله",
+       "قاعدة"
+      ],
+      [
+       "التحفظ لا يعوّض نقص الإجراء",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة تُغلق تقييم المخاطر: ما الرقم المعرض للخطأ؟ ما السبب؟ وما الإجراء الذي يثبت أو ينفي؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The risk model",
+     "lines": [
+      [
+       "Audit risk = inherent x control x detection",
+       "Model"
+      ],
+      [
+       "Detection risk = acceptable audit risk / (inherent x control)",
+       "Computation"
+      ],
+      [
+       "Sample size varies inversely with detection risk",
+       "Effect"
+      ],
+      [
+       "Risk of material misstatement = inherent x control",
+       "Assessment"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No reliance on a control without testing it",
+       "Rule"
+      ],
+      [
+       "Fraud in revenue recognition is always assumed",
+       "Rule"
+      ],
+      [
+       "Management override is always tested",
+       "Rule"
+      ],
+      [
+       "Every unusual number has a documented explanation",
+       "Rule"
+      ],
+      [
+       "A significant risk is tested for the item as a whole",
+       "Rule"
+      ],
+      [
+       "Caution does not replace a procedure",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three questions close a risk assessment: which figure could be wrong, why, and which procedure proves or disproves it?"
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "table",
+     "title": "نموذج مخاطر التدقيق",
+     "head": [
+      "العنصر",
+      "من يحدده",
+      "اتجاهه"
+     ],
+     "rows": [
+      [
+       "مخاطر التدقيق AR",
+       "سياسة المكتب (مثل ٥٪)",
+       "منخفضة في المهام عالية المخاطر"
+      ],
+      [
+       "المخاطر الكامنة IR",
+       "تقييم المدقق للمنشأة",
+       "يرتفع بالتعقيد والتقدير والتغيّر"
+      ],
+      [
+       "المخاطر الرقابية CR",
+       "تقييم المدقق للضوابط",
+       "يرتفع بضعف الضوابط"
+      ],
+      [
+       "مخاطر الاكتشاف DR",
+       "قرار المدقق في الإجراءات",
+       "ينخفض بارتفاع IR و CR"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "صيغ تُحفظ",
+     "lines": [
+      [
+       "مخاطر التدقيق",
+       "AR = IR × CR × DR"
+      ],
+      [
+       "مخاطر الاكتشاف",
+       "DR = AR ÷ (IR × CR)"
+      ],
+      [
+       "أثر خفض CR",
+       "CR أقل ⟹ DR أعلى ⟹ إجراءات جوهرية أقل"
+      ],
+      [
+       "أثر رفع IR",
+       "IR أعلى ⟹ DR أقل ⟹ إجراءات أكثر"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "The audit risk model",
+     "head": [
+      "Element",
+      "Set by",
+      "Direction"
+     ],
+     "rows": [
+      [
+       "Audit risk AR",
+       "Firm policy (e.g. 5%)",
+       "Lower on high-risk engagements"
+      ],
+      [
+       "Inherent risk IR",
+       "Auditor’s assessment of the entity",
+       "Rises with complexity, estimation and change"
+      ],
+      [
+       "Control risk CR",
+       "Auditor’s assessment of controls",
+       "Rises when controls are weak"
+      ],
+      [
+       "Detection risk DR",
+       "Auditor’s choice of procedures",
+       "Falls as IR and CR rise"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Formulas to memorise",
+     "lines": [
+      [
+       "Audit risk",
+       "AR = IR × CR × DR"
+      ],
+      [
+       "Detection risk",
+       "DR = AR ÷ (IR × CR)"
+      ],
+      [
+       "Effect of lower CR",
+       "lower CR means higher DR and less substantive work"
+      ],
+      [
+       "Effect of higher IR",
+       "higher IR means lower DR and more work"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"فهم المنشأة وبيئتها وتقييم المخاطر","sub":"الجزء الأول · القسم ب — من فهم نموذج العمل إلى مصفوفة مخاطر قابلة للاختبار، ومنها إلى قرار الإجراءات",
-   "tree":[{"t":"فهم المنشأة","kids":["القطاع والتنظيم","نموذج العمل","الأهداف والاستراتيجيات","الحوكمة والإدارة","السياسات المحاسبية","بيئة التقنية"]},
-           {"t":"المخاطر","kids":["على مستوى القوائم","على مستوى التأكيد","المخاطر الهامة","مخاطر الغش"]},
-           {"t":"عوامل المخاطرة الكامنة","kids":["التعقيد","الذاتية","التغيّر","عدم اليقين","الغش","التحيّز"]},
-           {"t":"نموذج مخاطر التدقيق","kids":["AR","IR","CR","DR"]},
-           {"t":"الاستجابة","kids":["طبيعة الإجراءات","توقيتها","مداها","التوثيق"]}],
-   "mcq":[
-    {"q":"مخاطر التدقيق المقبولة ٥٪، المخاطر الكامنة ٨٠٪، المخاطر الرقابية ٥٠٪. مخاطر الاكتشاف هي:","opts":["٢٠٪","١٢٫٥٪","٤٠٪","٢٫٥٪"],"a":1,"why":"DR = 0.05 ÷ (0.80 × 0.50) = 12.5%."},
-    {"q":"أي مما يلي يرفع المخاطر الكامنة؟","opts":["ضوابط فعلّالة على الاعتماد","تقدير يتطلب افتراضات معقدة","وجود مدير مالي جديد فقط","زيادة عدد الموظفين"],"a":1,"why":"التقدير المعقد عامل ذاتية وعدم يقين يرفع المخاطر الكامنة، بينما الضوابط الفعالة تخفض المخاطر الرقابية."},
-    {"q":"«عميل واحد يمثل ٤٠٪ من الإيراد» يُعد في تحليل المخاطر:","opts":["خطرًا على تأكيد الوجود","مؤشرًا على خطر الاعتراف بالإيراد والتحصيل","خطرًا رقابيًا","سببًا لخفض الإجراءات"],"a":1,"why":"التركيز مؤشر يُترجم إلى خطر على تأكيد الإيراد والمدينون، وليس خطرًا على الوجود بحد ذاته."},
-    {"q":"أي التأكيدات يجيب عن سؤال «هل المعاملة سُجلت في الفترة الصحيحة»؟","opts":["الوجود","الاكتمال","القطع","الحقوق والالتزامات"],"a":2,"why":"القطع يختص بتوقيت التسجيل في الفترة الصحيحة."},
-    {"q":"ما الافتراضان الإلزاميان في تقييم مخاطر الغش؟","opts":["الاعتراف بالإيراد وتجاوز الإدارة للضوابط","المخزون والنقد","الأطراف ذات العلاقة والتقديرات","الضرائب والرواتب"],"a":0,"why":"المعايير تفترض خطر تحريف الاعتراف بالإيراد وخطر تجاوز الإدارة للضوابط في كل مهمة."},
-    {"q":"اختبار الضوابط ووجدها فعّالة وخفض المخاطر الرقابية من ٥٠٪ إلى ٢٥٪. الأثر على مخاطر الاكتشاف:","opts":["تنخفض إلى ٦٫٢٥٪","ترتفع إلى ٢٥٪","لا تتغير","تصبح صفرًا"],"a":1,"why":"DR = 0.05 ÷ (0.80 × 0.25) = 25%، فترتفع مخاطر الاكتشاف وتقل الحاجة للإجراءات الجوهرية."},
-    {"q":"أي عبارة تصف صياغة خطر صالحة للاختبار؟","opts":["خطر المخزون","خطر على تقييم المخزون بسبب تقدير مخصص التقادم","خطر الإدارة","خطر السوق"],"a":1,"why":"الصياغة الصالحة تربط الحساب بالتأكيد وبعامل المخاطرة، فيمكن تصميم إجراء لها."},
-    {"q":"متى يُحدَّث تقييم المخاطر؟","opts":["في التخطيط فقط","عند ظهور معلومة جديدة أثناء العمل","عند إصدار التقرير فقط","لا يُحدَّث أبدًا"],"a":1,"why":"التقييم يُحدَّث كلما ظهرت معلومة جديدة تستدعي تعديل الإجراءات، مع توثيق التغيير."}
-   ]},
- "en": {"title":"Understanding the entity, its environment and assessing risk","sub":"Part 1 · Section B — from understanding the business model to a testable risk matrix, and from there to the procedures chosen",
-   "tree":[{"t":"Understanding the entity","kids":["Industry and regulation","Business model","Objectives and strategy","Governance and management","Accounting policies","IT environment"]},
-           {"t":"Risk","kids":["Financial statement level","Assertion level","Significant risks","Fraud risk"]},
-           {"t":"Inherent risk factors","kids":["Complexity","Subjectivity","Change","Uncertainty","Fraud","Bias"]},
-           {"t":"The audit risk model","kids":["AR","IR","CR","DR"]},
-           {"t":"Response","kids":["Nature of procedures","Timing","Extent","Documentation"]}],
-   "mcq":[
-    {"q":"Acceptable audit risk is 5%, inherent risk 80%, control risk 50%. Detection risk is:","opts":["20%","12.5%","40%","2.5%"],"a":1,"why":"DR = 0.05 ÷ (0.80 × 0.50) = 12.5%."},
-    {"q":"Which raises inherent risk?","opts":["Effective approval controls","An estimate requiring complex assumptions","A new CFO alone","More staff"],"a":1,"why":"A complex estimate brings subjectivity and uncertainty, raising inherent risk, while effective controls lower control risk."},
-    {"q":"“One customer is 40% of revenue” is, in risk analysis:","opts":["A risk to existence","An indicator of revenue recognition and collectability risk","A control risk","A reason to reduce procedures"],"a":1,"why":"Concentration is an indicator that translates into risk on revenue and receivables assertions, not a risk to existence itself."},
-    {"q":"Which assertion answers whether a transaction was recorded in the right period?","opts":["Existence","Completeness","Cut-off","Rights and obligations"],"a":2,"why":"Cut-off concerns the timing of recording in the correct period."},
-    {"q":"What are the two required fraud risk presumptions?","opts":["Revenue recognition and management override","Inventory and cash","Related parties and estimates","Taxes and payroll"],"a":0,"why":"The standards presume risks of revenue recognition misstatement and management override on every audit."},
-    {"q":"Control testing shows controls are effective and control risk drops from 50% to 25%. The effect on detection risk:","opts":["Falls to 6.25%","Rises to 25%","Unchanged","Becomes zero"],"a":1,"why":"DR = 0.05 ÷ (0.80 × 0.25) = 25%, so detection risk rises and less substantive work is needed."},
-    {"q":"Which risk statement is framed for testing?","opts":["Inventory risk","Risk that inventory valuation is misstated because of the obsolescence allowance estimate","Management risk","Market risk"],"a":1,"why":"A testable statement ties the account to an assertion and a risk factor so a procedure can be designed."},
-    {"q":"When is the risk assessment updated?","opts":["Only at planning","When new information appears during the engagement","Only at reporting","Never"],"a":1,"why":"The assessment is revised whenever new information requires different procedures, with the change documented."}
-   ]}
+ "ar": {
+  "title": "فهم المنشأة وبيئتها وتقييم المخاطر",
+  "sub": "الجزء الأول · القسم ب — من فهم نموذج العمل إلى مصفوفة مخاطر قابلة للاختبار، ومنها إلى قرار الإجراءات",
+  "tree": [
+   {
+    "t": "فهم المنشأة",
+    "kids": [
+     "القطاع والتنظيم",
+     "نموذج العمل",
+     "الأهداف والاستراتيجيات",
+     "الحوكمة والإدارة",
+     "السياسات المحاسبية",
+     "بيئة التقنية"
+    ]
+   },
+   {
+    "t": "المخاطر",
+    "kids": [
+     "على مستوى القوائم",
+     "على مستوى التأكيد",
+     "المخاطر الهامة",
+     "مخاطر الغش"
+    ]
+   },
+   {
+    "t": "عوامل المخاطرة الكامنة",
+    "kids": [
+     "التعقيد",
+     "الذاتية",
+     "التغيّر",
+     "عدم اليقين",
+     "الغش",
+     "التحيّز"
+    ]
+   },
+   {
+    "t": "نموذج مخاطر التدقيق",
+    "kids": [
+     "AR",
+     "IR",
+     "CR",
+     "DR"
+    ]
+   },
+   {
+    "t": "الاستجابة",
+    "kids": [
+     "طبيعة الإجراءات",
+     "توقيتها",
+     "مداها",
+     "التوثيق"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مخاطر التدقيق المقبولة ٥٪، المخاطر الكامنة ٨٠٪، المخاطر الرقابية ٥٠٪. مخاطر الاكتشاف هي:",
+    "opts": [
+     "٢٠٪",
+     "١٢٫٥٪",
+     "٤٠٪",
+     "٢٫٥٪"
+    ],
+    "a": 1,
+    "why": "DR = 0.05 ÷ (0.80 × 0.50) = 12.5%."
+   },
+   {
+    "q": "أي مما يلي يرفع المخاطر الكامنة؟",
+    "opts": [
+     "ضوابط فعلّالة على الاعتماد",
+     "تقدير يتطلب افتراضات معقدة",
+     "وجود مدير مالي جديد فقط",
+     "زيادة عدد الموظفين"
+    ],
+    "a": 1,
+    "why": "التقدير المعقد عامل ذاتية وعدم يقين يرفع المخاطر الكامنة، بينما الضوابط الفعالة تخفض المخاطر الرقابية."
+   },
+   {
+    "q": "«عميل واحد يمثل ٤٠٪ من الإيراد» يُعد في تحليل المخاطر:",
+    "opts": [
+     "خطرًا على تأكيد الوجود",
+     "مؤشرًا على خطر الاعتراف بالإيراد والتحصيل",
+     "خطرًا رقابيًا",
+     "سببًا لخفض الإجراءات"
+    ],
+    "a": 1,
+    "why": "التركيز مؤشر يُترجم إلى خطر على تأكيد الإيراد والمدينون، وليس خطرًا على الوجود بحد ذاته."
+   },
+   {
+    "q": "أي التأكيدات يجيب عن سؤال «هل المعاملة سُجلت في الفترة الصحيحة»؟",
+    "opts": [
+     "الوجود",
+     "الاكتمال",
+     "القطع",
+     "الحقوق والالتزامات"
+    ],
+    "a": 2,
+    "why": "القطع يختص بتوقيت التسجيل في الفترة الصحيحة."
+   },
+   {
+    "q": "ما الافتراضان الإلزاميان في تقييم مخاطر الغش؟",
+    "opts": [
+     "الاعتراف بالإيراد وتجاوز الإدارة للضوابط",
+     "المخزون والنقد",
+     "الأطراف ذات العلاقة والتقديرات",
+     "الضرائب والرواتب"
+    ],
+    "a": 0,
+    "why": "المعايير تفترض خطر تحريف الاعتراف بالإيراد وخطر تجاوز الإدارة للضوابط في كل مهمة."
+   },
+   {
+    "q": "اختبار الضوابط ووجدها فعّالة وخفض المخاطر الرقابية من ٥٠٪ إلى ٢٥٪. الأثر على مخاطر الاكتشاف:",
+    "opts": [
+     "تنخفض إلى ٦٫٢٥٪",
+     "ترتفع إلى ٢٥٪",
+     "لا تتغير",
+     "تصبح صفرًا"
+    ],
+    "a": 1,
+    "why": "DR = 0.05 ÷ (0.80 × 0.25) = 25%، فترتفع مخاطر الاكتشاف وتقل الحاجة للإجراءات الجوهرية."
+   },
+   {
+    "q": "أي عبارة تصف صياغة خطر صالحة للاختبار؟",
+    "opts": [
+     "خطر المخزون",
+     "خطر على تقييم المخزون بسبب تقدير مخصص التقادم",
+     "خطر الإدارة",
+     "خطر السوق"
+    ],
+    "a": 1,
+    "why": "الصياغة الصالحة تربط الحساب بالتأكيد وبعامل المخاطرة، فيمكن تصميم إجراء لها."
+   },
+   {
+    "q": "متى يُحدَّث تقييم المخاطر؟",
+    "opts": [
+     "في التخطيط فقط",
+     "عند ظهور معلومة جديدة أثناء العمل",
+     "عند إصدار التقرير فقط",
+     "لا يُحدَّث أبدًا"
+    ],
+    "a": 1,
+    "why": "التقييم يُحدَّث كلما ظهرت معلومة جديدة تستدعي تعديل الإجراءات، مع توثيق التغيير."
+   }
+  ]
+ },
+ "en": {
+  "title": "Understanding the entity, its environment and assessing risk",
+  "sub": "Part 1 · Section B — from understanding the business model to a testable risk matrix, and from there to the procedures chosen",
+  "tree": [
+   {
+    "t": "Understanding the entity",
+    "kids": [
+     "Industry and regulation",
+     "Business model",
+     "Objectives and strategy",
+     "Governance and management",
+     "Accounting policies",
+     "IT environment"
+    ]
+   },
+   {
+    "t": "Risk",
+    "kids": [
+     "Financial statement level",
+     "Assertion level",
+     "Significant risks",
+     "Fraud risk"
+    ]
+   },
+   {
+    "t": "Inherent risk factors",
+    "kids": [
+     "Complexity",
+     "Subjectivity",
+     "Change",
+     "Uncertainty",
+     "Fraud",
+     "Bias"
+    ]
+   },
+   {
+    "t": "The audit risk model",
+    "kids": [
+     "AR",
+     "IR",
+     "CR",
+     "DR"
+    ]
+   },
+   {
+    "t": "Response",
+    "kids": [
+     "Nature of procedures",
+     "Timing",
+     "Extent",
+     "Documentation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Acceptable audit risk is 5%, inherent risk 80%, control risk 50%. Detection risk is:",
+    "opts": [
+     "20%",
+     "12.5%",
+     "40%",
+     "2.5%"
+    ],
+    "a": 1,
+    "why": "DR = 0.05 ÷ (0.80 × 0.50) = 12.5%."
+   },
+   {
+    "q": "Which raises inherent risk?",
+    "opts": [
+     "Effective approval controls",
+     "An estimate requiring complex assumptions",
+     "A new CFO alone",
+     "More staff"
+    ],
+    "a": 1,
+    "why": "A complex estimate brings subjectivity and uncertainty, raising inherent risk, while effective controls lower control risk."
+   },
+   {
+    "q": "“One customer is 40% of revenue” is, in risk analysis:",
+    "opts": [
+     "A risk to existence",
+     "An indicator of revenue recognition and collectability risk",
+     "A control risk",
+     "A reason to reduce procedures"
+    ],
+    "a": 1,
+    "why": "Concentration is an indicator that translates into risk on revenue and receivables assertions, not a risk to existence itself."
+   },
+   {
+    "q": "Which assertion answers whether a transaction was recorded in the right period?",
+    "opts": [
+     "Existence",
+     "Completeness",
+     "Cut-off",
+     "Rights and obligations"
+    ],
+    "a": 2,
+    "why": "Cut-off concerns the timing of recording in the correct period."
+   },
+   {
+    "q": "What are the two required fraud risk presumptions?",
+    "opts": [
+     "Revenue recognition and management override",
+     "Inventory and cash",
+     "Related parties and estimates",
+     "Taxes and payroll"
+    ],
+    "a": 0,
+    "why": "The standards presume risks of revenue recognition misstatement and management override on every audit."
+   },
+   {
+    "q": "Control testing shows controls are effective and control risk drops from 50% to 25%. The effect on detection risk:",
+    "opts": [
+     "Falls to 6.25%",
+     "Rises to 25%",
+     "Unchanged",
+     "Becomes zero"
+    ],
+    "a": 1,
+    "why": "DR = 0.05 ÷ (0.80 × 0.25) = 25%, so detection risk rises and less substantive work is needed."
+   },
+   {
+    "q": "Which risk statement is framed for testing?",
+    "opts": [
+     "Inventory risk",
+     "Risk that inventory valuation is misstated because of the obsolescence allowance estimate",
+     "Management risk",
+     "Market risk"
+    ],
+    "a": 1,
+    "why": "A testable statement ties the account to an assertion and a risk factor so a procedure can be designed."
+   },
+   {
+    "q": "When is the risk assessment updated?",
+    "opts": [
+     "Only at planning",
+     "When new information appears during the engagement",
+     "Only at reporting",
+     "Never"
+    ],
+    "a": 1,
+    "why": "The assessment is revised whenever new information requires different procedures, with the change documented."
+   }
+  ]
+ }
 }

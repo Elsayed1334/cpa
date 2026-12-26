@@ -1,0 +1,454 @@
+{
+ "sections": [
+  {
+   "h_ar": "نظام إدارة الجودة: من السياسة إلى الدليل",
+   "h_en": "The quality management system: from policy to evidence",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نظام إدارة الجودة ليس ملفًا في خزانة، بل مجموعة عمليات تعمل: تقييم المخاطر التي تهدد الجودة، الحوكمة والقيادة، الأخلاقيات والاستقلالية، القبول والاستمرار، أداء المهام، الموارد، المعلومات والتواصل، والمتابعة والمعالجة. والامتحان يسأل عادة: أي مكوّن يعالج هذه الحالة؟"
+    },
+    {
+     "type": "table",
+     "title": "المكوّن وما يُثبت أنه يعمل",
+     "head": [
+      "المكوّن",
+      "السؤال العملي",
+      "الدليل"
+     ],
+     "rows": [
+      [
+       "تقييم مخاطر الجودة",
+       "ما الذي قد يفسد جودة العمل هنا؟",
+       "سجل مخاطر محدث بخطوات معالجة"
+      ],
+      [
+       "الحوكمة والقيادة",
+       "من المسؤول عن الجودة؟",
+       "هيكل واضح ومسؤوليات مكتوبة"
+      ],
+      [
+       "الأخلاقيات والاستقلالية",
+       "كيف نكتشف تعارضًا قبل أن يقع؟",
+       "إقرارات سنوية وسجل تقييم"
+      ],
+      [
+       "القبول والاستمرار",
+       "كيف نرفض عميلًا خطرًا؟",
+       "نموذج قبول موثق مع مبررات"
+      ],
+      [
+       "أداء المهام",
+       "كيف يُراجع العمل قبل التوقيع؟",
+       "مراجعة موثقة واعتماد شريك"
+      ],
+      [
+       "الموارد",
+       "هل لدينا المهارة والوقت؟",
+       "خطة ساعات ومصفوفة مهارات"
+      ],
+      [
+       "المعلومات والتواصل",
+       "هل تصل المعلومة لمن يحتاجها؟",
+       "قنوات موثقة وسجلات"
+      ],
+      [
+       "المتابعة والمعالجة",
+       "هل نكتشف أخطاءنا ونصلحها؟",
+       "نتائج تفتيش وإجراءات مغلقة"
+      ]
+     ],
+     "note": "السؤال الذهبي في الامتحان: «أي مكوّن؟» ابحث عن الفعل: توظيف مهارة = موارد، رفض عميل = قبول، خطأ اكتُشف لاحقًا = متابعة ومعالجة."
+    },
+    {
+     "type": "h",
+     "t": "ما يميّز نظامًا حقيقيًا عن نظام على الورق"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "النظام الحقيقي يكتشف أخطاء فعلية. النظام الورقي لا يجد شيئًا أبدًا.",
+      "المتابعة تُغلق الحلقات: كل ملاحظة تفتيش لها إجراء وتاريخ ومسؤول ودليل إغلاق.",
+      "القائد هو من يحمل مسؤولية الجودة، لا من يفوضها إلى «قسم الجودة».",
+      "الموارد تُقاس بالساعات المتاحة مقابل المهام المقبولة، لا بالوعود."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث علامات على نظام ضعيف: لا يرفض عميلًا أبدًا، ولا يجد خطأً أبدًا، ولا يغلق ملاحظة في وقتها أبدًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A quality management system is not a file in a cabinet but a set of operating processes: assessing the risks to quality, governance and leadership, ethics and independence, acceptance and continuance, engagement performance, resources, information and communication, and monitoring and remediation. Exams usually ask: which component addresses this situation?"
+    },
+    {
+     "type": "table",
+     "title": "Component and evidence it works",
+     "head": [
+      "Component",
+      "Practical question",
+      "Evidence"
+     ],
+     "rows": [
+      [
+       "Quality risk assessment",
+       "What could damage quality here?",
+       "A current risk log with responses"
+      ],
+      [
+       "Governance and leadership",
+       "Who is accountable for quality?",
+       "A clear structure with written responsibilities"
+      ],
+      [
+       "Ethics and independence",
+       "How do we detect a conflict before it happens?",
+       "Annual confirmations and an assessment log"
+      ],
+      [
+       "Acceptance and continuance",
+       "How do we refuse a risky client?",
+       "A documented acceptance form with reasons"
+      ],
+      [
+       "Engagement performance",
+       "How is work reviewed before sign-off?",
+       "Documented review and partner approval"
+      ],
+      [
+       "Resources",
+       "Do we have the skill and the time?",
+       "An hours plan and a skills matrix"
+      ],
+      [
+       "Information and communication",
+       "Does information reach who needs it?",
+       "Documented channels and records"
+      ],
+      [
+       "Monitoring and remediation",
+       "Do we find our own errors and fix them?",
+       "Inspection results and closed actions"
+      ]
+     ],
+     "note": "The exam's golden question is 'which component?'. Look at the verb: hiring a skill is resources, declining a client is acceptance, an error found later is monitoring and remediation."
+    },
+    {
+     "type": "h",
+     "t": "What separates a real system from a paper one"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A real system finds real errors. A paper system never finds anything.",
+      "Monitoring closes loops: every inspection finding has an action, a date, an owner and closure evidence.",
+      "The leader carries quality responsibility, rather than delegating it to a 'quality department'.",
+      "Resources are measured in available hours against accepted work, not in promises."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three signs of a weak system: it never declines a client, never finds an error, and never closes a finding on time."
+    }
+   ]
+  },
+  {
+   "h_ar": "قبول العميل: اختبار النزاهة وحدود الاستمرار",
+   "h_en": "Client acceptance: the integrity test and the limits of continuance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبول العميل قرار مخاطرة قبل أن يكون قرار عمل. ثلاثة أسئلة تكفي: هل الإدارة نزيهة؟ هل نستطيع أداء العمل بكفاءة (مهارة ووقت واستقلالية)؟ هل المخاطر التي يحملها العميل أكبر من العائد؟ ومن يجيب بـ«نعم» على الثلاثة بلا فحص فقد قرر قبل أن يعرف."
+    },
+    {
+     "type": "table",
+     "title": "إشارات خطر في قبول العميل",
+     "head": [
+      "الإشارة",
+      "ما تعنيه",
+      "الإجراء"
+     ],
+     "rows": [
+      [
+       "إدارة تتغير سنويًا أو مدير مالي استقال قبل التعاقد",
+       "ضعف حوكمة أو خلاف على الممارسات",
+       "تعميق الفحص قبل القبول"
+      ],
+      [
+       "ضغط لتقليل العمل أو تسريع الموعد قبل البدء",
+       "توقع رأي لا توقع تدقيق",
+       "رفض أو توضيح مكتوب للتوقعات"
+      ],
+      [
+       "عميل سابق لمكتب آخر بسبب خلاف على المعالجة",
+       "احتمال تكرار الخلاف",
+       "سؤال المكتب السابق بإذن العميل"
+      ],
+      [
+       "أنشطة نقدية كثيفة أو عمليات في ولايات قضائية معقدة",
+       "مخاطر غش وتنظيم أعلى",
+       "تقييم قدرة الفريق قبل القبول"
+      ],
+      [
+       "أتعاب تعتمد على نتيجة المهمة",
+       "تهديد مصلحة مالية مباشر",
+       "ممنوعة في مهمات التأكيد"
+      ],
+      [
+       "رفض الإدارة منح إقرارات مكتوبة",
+       "حد أساسي على نطاق العمل",
+       "رفض المهمة أو رأي معدل بحسب الحالة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الاتصال بالمكتب السابق"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "يُطلب إذن العميل كتابةً قبل الاتصال بالمدقق السابق.",
+      "السؤال عن: أسباب التغيير، الخلافات على المبادئ أو النطاق، وجود تحريفات لم تُصحَّح.",
+      "رفض المكتب السابق الإجابة ليس إشارة خطر بذاته، لكنه يترك فراغًا يجب أن يُعالج بفحص إضافي.",
+      "كل ما يُقال يُوثَّق في ملف القبول."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: قرار استمرار",
+     "lines": [
+      [
+       "العميل يمثل ١٨٪ من أتعاب المكتب، وخسرنا ٣ عملاء هذا العام",
+       "اعتماد مالي"
+      ],
+      [
+       "المخاطر: اعتماد مالي + ضغط على الأتعاب + تعقيد محاسبي جديد",
+       "تقييم"
+      ],
+      [
+       "الضمانات: مراجعة جودة خارجية للمهمة + شريك ثانٍ + خطة ساعات واقعية",
+       "إجراء"
+      ],
+      [
+       "القرار: استمرار بشروط موثقة، ومراجعة القرار في منتصف العام",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القبول ليس مرة واحدة: يُعاد كل عام، وكل تغيّر جوهري في الإدارة أو النشاط يستدعي إعادة تقييم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Client acceptance is a risk decision before it is a business decision. Three questions suffice: is management honest? can we do the work competently (skill, time, independence)? do the client's risks exceed the return? Anyone answering yes to all three without checking decided before knowing."
+    },
+    {
+     "type": "table",
+     "title": "Red flags in client acceptance",
+     "head": [
+      "Signal",
+      "What it means",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Management changes yearly, or the CFO resigned before contracting",
+       "Weak governance or a dispute over practices",
+       "Deepen the review before accepting"
+      ],
+      [
+       "Pressure to reduce work or move the deadline before starting",
+       "Expects an opinion, not an audit",
+       "Decline, or set expectations in writing"
+      ],
+      [
+       "A prior firm lost over a disagreement on accounting",
+       "Likely to recur",
+       "Ask the predecessor with the client's permission"
+      ],
+      [
+       "Cash-intensive activity or complex jurisdictions",
+       "Higher fraud and regulatory risk",
+       "Assess team capability before accepting"
+      ],
+      [
+       "Fees contingent on the outcome",
+       "A direct self-interest threat",
+       "Prohibited in assurance work"
+      ],
+      [
+       "Management refuses written representations",
+       "A fundamental scope limit",
+       "Decline, or a modified opinion as the case requires"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Communication with the predecessor"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Obtain the client's written permission before contacting the predecessor.",
+      "Ask about: reasons for the change, disagreements on principles or scope, any uncorrected misstatements.",
+      "A refusal to answer is not itself a red flag, but it leaves a gap that additional procedures must fill.",
+      "Everything said is documented in the acceptance file."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a continuance decision",
+     "lines": [
+      [
+       "The client is 18% of firm fees and we lost three clients this year",
+       "Dependence"
+      ],
+      [
+       "Risks: financial dependence, fee pressure, new accounting complexity",
+       "Assessment"
+      ],
+      [
+       "Safeguards: external quality review, a second partner, a realistic hours plan",
+       "Action"
+      ],
+      [
+       "Decision: continue on documented conditions, and revisit at mid-year",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Acceptance is not a one-off: it is repeated every year, and any material change in management or activity triggers a fresh assessment."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "اختبارات القبول",
+     "lines": [
+      [
+       "اعتماد العميل = أتعاب العميل ÷ إجمالي أتعاب المكتب",
+       "تركيز"
+      ],
+      [
+       "ربحية المهمة = الأتعاب − (ساعات × تكلفة الساعة)",
+       "جدوى"
+      ],
+      [
+       "الساعات المطلوبة = نطاق العمل ÷ معدل الإنجاز التاريخي",
+       "تخطيط"
+      ],
+      [
+       "قرار القبول = نزاهة + كفاءة + استقلالية − مخاطر",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا قبول بلا فحص نزاهة موثق",
+       "قاعدة"
+      ],
+      [
+       "لا اتصال بالمكتب السابق بلا إذن مكتوب",
+       "قاعدة"
+      ],
+      [
+       "أي خدمة تصبح قرارًا إداريًا تخرج من نطاق المسموح",
+       "قاعدة"
+      ],
+      [
+       "الأتعاب المشروطة بالنتيجة ممنوعة في التأكيد",
+       "قاعدة"
+      ],
+      [
+       "الاستمرار يُعاد تقييمه سنويًا",
+       "قاعدة"
+      ],
+      [
+       "رفض العميل قرار مهني، ويُوثَّق سببه",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القبول الجيد يوفّر على المكتب سنوات من الألم. والقبول السيئ يُكلّف أكثر من الأتعاب التي جلبها."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Acceptance tests",
+     "lines": [
+      [
+       "Client dependence = client fees / total firm fees",
+       "Concentration"
+      ],
+      [
+       "Engagement margin = fees - (hours x cost per hour)",
+       "Viability"
+      ],
+      [
+       "Hours required = scope of work / historical completion rate",
+       "Planning"
+      ],
+      [
+       "Acceptance decision = integrity + competence + independence - risk",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No acceptance without a documented integrity check",
+       "Rule"
+      ],
+      [
+       "No contact with the predecessor without written permission",
+       "Rule"
+      ],
+      [
+       "Any service that becomes a management decision leaves the permitted range",
+       "Rule"
+      ],
+      [
+       "Contingent fees are prohibited in assurance work",
+       "Rule"
+      ],
+      [
+       "Continuance is reassessed annually",
+       "Rule"
+      ],
+      [
+       "Declining a client is a professional decision, documented with its reason",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Good acceptance saves a firm years of pain. Bad acceptance costs more than the fees it brought in."
+    }
+   ]
+  }
+ ]
+}
