@@ -2,109 +2,1336 @@
  "slug": "f-05",
  "crumb_ar": "الجزء الثاني · القسم ب · الموضوع ١٥",
  "crumb_en": "Part 2 · Section B · Topic 15",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "السندات: الإصدار بخصم أو علاوة وطريقة الفائدة الفعلية",
+   "Bonds: issued at a discount or premium, and the effective interest method"
+  ],
+  [
+   "الالتزامات المحتملة والمخصصات: ثلاثة احتمالات وثلاث معالجات",
+   "Contingencies and provisions: three likelihoods, three treatments"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"الالتزام ليس ما وُقّع عليه عقد، بل ما نشأ عنه التزام حالي بمخرج مستقبلي. القرض يُقاس بسعر الفائدة الفعلي لا بالاسمي، والإيجار يُعترف به كأصل حق استخدام والتزام، والالتزام المحتمل لا يُعترف به إلا إذا كان محتملًا وقابلًا للتقدير."},
-        {"type":"p","t":"الفكرة المشتركة في هذه البنود: القيمة الحالية. كل التزام طويل الأجل يُقاس اليوم بمبلغ سيُدفع غدًا مخصومًا بسعر السوق. لذلك لا يُقاس القرض بمبلغه الاسمي، ولا الإيجار بمجموع الدفعات."},
-        {"type":"note","t":"قاعدة القرار: اسأل ثلاثة أسئلة: هل نشأ التزام حالي؟ ما مبلغه بالقيمة الحالية؟ وهل هو متداول أم غير متداول بحسب موعد السداد؟"}],
-   "en":[{"type":"p","t":"A liability is not what a contract was signed for but a present obligation to a future outflow. A bond is measured at the effective rate rather than the coupon, a lease is recognised as a right-of-use asset and a liability, and a contingent liability is recognised only when probable and estimable."},
-        {"type":"p","t":"The shared idea across these items is present value. Every long-term obligation is measured today at the amount to be paid tomorrow, discounted at the market rate. That is why a bond is not measured at face value and a lease is not measured at the sum of payments."},
-        {"type":"note","t":"Decision rule: ask three questions: has a present obligation arisen, what is it in present value, and is it current or non-current by settlement date?"}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الالتزام ليس ما وُقّع عليه عقد، بل ما نشأ عنه التزام حالي بمخرج مستقبلي. القرض يُقاس بسعر الفائدة الفعلي لا بالاسمي، والإيجار يُعترف به كأصل حق استخدام والتزام، والالتزام المحتمل لا يُعترف به إلا إذا كان محتملًا وقابلًا للتقدير."
+    },
+    {
+     "type": "p",
+     "t": "الفكرة المشتركة في هذه البنود: القيمة الحالية. كل التزام طويل الأجل يُقاس اليوم بمبلغ سيُدفع غدًا مخصومًا بسعر السوق. لذلك لا يُقاس القرض بمبلغه الاسمي، ولا الإيجار بمجموع الدفعات."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: اسأل ثلاثة أسئلة: هل نشأ التزام حالي؟ ما مبلغه بالقيمة الحالية؟ وهل هو متداول أم غير متداول بحسب موعد السداد؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A liability is not what a contract was signed for but a present obligation to a future outflow. A bond is measured at the effective rate rather than the coupon, a lease is recognised as a right-of-use asset and a liability, and a contingent liability is recognised only when probable and estimable."
+    },
+    {
+     "type": "p",
+     "t": "The shared idea across these items is present value. Every long-term obligation is measured today at the amount to be paid tomorrow, discounted at the market rate. That is why a bond is not measured at face value and a lease is not measured at the sum of payments."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: ask three questions: has a present obligation arisen, what is it in present value, and is it current or non-current by settlement date?"
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"الالتزامات المحتملة"},
-        {"type":"ul","items":["محتمل (probable) وقابل للتقدير: يُعترف به كالتزام ومصروف.","ممكن بشكل معقول (reasonably possible): يُفصح عنه فقط.","بعيد (remote): لا اعتراف ولا إفصاح عادةً.","الخسارة المحتملة من دعوى تُقاس بأفضل تقدير، ومع نطاق تُستخدم أقل نقطة في النطاق عند غياب تقدير أفضل.","المكسب المحتمل لا يُعترف به أبدًا، ويُفصح عنه إذا كان محتملًا."]},
-        {"type":"h","t":"السندات"},
-        {"type":"ul","items":["تُصدر بخصم إذا كان سعر السوق أعلى من الكوبون، وبعلاوة إذا كان أقل.","مصروف الفائدة = القيمة الدفترية × سعر السوق، والفرق عن النقد المدفوع يُطفأ من الخصم أو العلاوة.","الإطفاء يزيد القيمة الدفترية نحو القيمة الاسمية عند الاستحقاق.","الإطفاء المبكر: ربح أو خسارة = صافي السعر المدفوع − القيمة الدفترية.","السندات القابلة للتحويل: يُفصل مكون الالتزام عن مكون حقوق الملكية في بعض الحالات.","تكاليف الإصدار تُطرح من القيمة الدفترية وتُطفأ على مدى عمر السند."]},
-        {"type":"h","t":"الإيجارات"},
-        {"type":"table","title":"الإيجار من منظور المستأجر","head":["النوع","الأصل","المصروف","ملاحظة"],"rows":[["إيجار تمويلي","حق استخدام يُستهلك","إهلاك + فائدة","يُعترف إذا نُقلت الملكية أو يوجد خيار شراء أو المدة تغطي معظم العمر أو القيمة الحالية تغطي معظم القيمة العادلة"],["إيجار تشغيلي","حق استخدام يُستهلك","مصروف إيجار بخط ثابت","يُعترف به أيضًا في الميزانية وفق ASC 842"]]},
-        {"type":"p","t":"يُقاس الالتزام بالقيمة الحالية لدفعات الإيجار بسعر الاقتراض الإضافي عند عدم سهولة تحديد السعر الضمني. تُستثنى الإيجارات قصيرة الأجل (سنة أو أقل) والأصول منخفضة القيمة عند اختيار التبسيط."},
-        {"type":"h","t":"منظور المؤجر"},
-        {"type":"ul","items":["إيجار تمويلي بيعي: يُعترف بإيراد بيع وربح.","إيجار تمويلي مباشر: يُعترف بصافي استثمار وفائدة.","إيجار تشغيلي: يُعترف بالإيراد بخط ثابت ويبقى الأصل في ميزانية المؤجر."]},
-        {"type":"h","t":"إعادة هيكلة الديون المتعثرة"},
-        {"type":"p","t":"عند تعديل الشروط، يُقاس الالتزام الجديد بالقيمة الحالية للتدفقات الجديدة بسعر السوق الأصلي؛ والفرق يُعترف به ربحًا أو خسارة بحسب الحالة."}],
-   "en":[{"type":"h","t":"Contingent liabilities"},
-        {"type":"ul","items":["Probable and estimable: recognised as a liability and expense.","Reasonably possible: disclosed only.","Remote: neither recognised nor usually disclosed.","A probable loss on litigation is measured at best estimate; where a range exists, the low end is used absent a better estimate.","A contingent gain is never recognised and is disclosed if probable."]},
-        {"type":"h","t":"Bonds"},
-        {"type":"ul","items":["Issued at a discount when the market rate exceeds the coupon, and at a premium when it is lower.","Interest expense equals carrying amount times the market rate, and the difference from cash paid amortises the discount or premium.","Amortisation moves the carrying amount toward face value at maturity.","Early extinguishment: gain or loss equals net price paid minus carrying amount.","Convertible bonds: the liability element is separated from equity in some cases.","Issue costs reduce the carrying amount and are amortised over the bond’s life."]},
-        {"type":"h","t":"Leases"},
-        {"type":"table","title":"Leases from the lessee’s view","head":["Type","Asset","Expense","Note"],"rows":[["Finance lease","Right-of-use asset amortised","Amortisation plus interest","Recognised where ownership transfers, a purchase option exists, the term covers most of the life, or the present value covers most of fair value"],["Operating lease","Right-of-use asset amortised","Straight-line lease expense","Also recognised on balance sheet under ASC 842"]]},
-        {"type":"p","t":"The liability is measured at the present value of lease payments using the incremental borrowing rate where the implicit rate is not readily determinable. Short-term leases (a year or less) and low-value assets may use practical expedients."},
-        {"type":"h","t":"The lessor’s view"},
-        {"type":"ul","items":["Sales-type lease: recognise a sale and a profit.","Direct financing lease: recognise a net investment and interest.","Operating lease: recognise income straight line and keep the asset on the lessor’s balance sheet."]},
-        {"type":"h","t":"Troubled debt restructuring"},
-        {"type":"p","t":"On a modified restructuring, the new liability is measured at the present value of revised cash flows at the original market rate, and the difference is a gain or loss depending on the circumstances."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "الالتزامات المحتملة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "محتمل (probable) وقابل للتقدير: يُعترف به كالتزام ومصروف.",
+      "ممكن بشكل معقول (reasonably possible): يُفصح عنه فقط.",
+      "بعيد (remote): لا اعتراف ولا إفصاح عادةً.",
+      "الخسارة المحتملة من دعوى تُقاس بأفضل تقدير، ومع نطاق تُستخدم أقل نقطة في النطاق عند غياب تقدير أفضل.",
+      "المكسب المحتمل لا يُعترف به أبدًا، ويُفصح عنه إذا كان محتملًا."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "السندات"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تُصدر بخصم إذا كان سعر السوق أعلى من الكوبون، وبعلاوة إذا كان أقل.",
+      "مصروف الفائدة = القيمة الدفترية × سعر السوق، والفرق عن النقد المدفوع يُطفأ من الخصم أو العلاوة.",
+      "الإطفاء يزيد القيمة الدفترية نحو القيمة الاسمية عند الاستحقاق.",
+      "الإطفاء المبكر: ربح أو خسارة = صافي السعر المدفوع − القيمة الدفترية.",
+      "السندات القابلة للتحويل: يُفصل مكون الالتزام عن مكون حقوق الملكية في بعض الحالات.",
+      "تكاليف الإصدار تُطرح من القيمة الدفترية وتُطفأ على مدى عمر السند."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الإيجارات"
+    },
+    {
+     "type": "table",
+     "title": "الإيجار من منظور المستأجر",
+     "head": [
+      "النوع",
+      "الأصل",
+      "المصروف",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "إيجار تمويلي",
+       "حق استخدام يُستهلك",
+       "إهلاك + فائدة",
+       "يُعترف إذا نُقلت الملكية أو يوجد خيار شراء أو المدة تغطي معظم العمر أو القيمة الحالية تغطي معظم القيمة العادلة"
+      ],
+      [
+       "إيجار تشغيلي",
+       "حق استخدام يُستهلك",
+       "مصروف إيجار بخط ثابت",
+       "يُعترف به أيضًا في الميزانية وفق ASC 842"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "يُقاس الالتزام بالقيمة الحالية لدفعات الإيجار بسعر الاقتراض الإضافي عند عدم سهولة تحديد السعر الضمني. تُستثنى الإيجارات قصيرة الأجل (سنة أو أقل) والأصول منخفضة القيمة عند اختيار التبسيط."
+    },
+    {
+     "type": "h",
+     "t": "منظور المؤجر"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إيجار تمويلي بيعي: يُعترف بإيراد بيع وربح.",
+      "إيجار تمويلي مباشر: يُعترف بصافي استثمار وفائدة.",
+      "إيجار تشغيلي: يُعترف بالإيراد بخط ثابت ويبقى الأصل في ميزانية المؤجر."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "إعادة هيكلة الديون المتعثرة"
+    },
+    {
+     "type": "p",
+     "t": "عند تعديل الشروط، يُقاس الالتزام الجديد بالقيمة الحالية للتدفقات الجديدة بسعر السوق الأصلي؛ والفرق يُعترف به ربحًا أو خسارة بحسب الحالة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "Contingent liabilities"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Probable and estimable: recognised as a liability and expense.",
+      "Reasonably possible: disclosed only.",
+      "Remote: neither recognised nor usually disclosed.",
+      "A probable loss on litigation is measured at best estimate; where a range exists, the low end is used absent a better estimate.",
+      "A contingent gain is never recognised and is disclosed if probable."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Bonds"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Issued at a discount when the market rate exceeds the coupon, and at a premium when it is lower.",
+      "Interest expense equals carrying amount times the market rate, and the difference from cash paid amortises the discount or premium.",
+      "Amortisation moves the carrying amount toward face value at maturity.",
+      "Early extinguishment: gain or loss equals net price paid minus carrying amount.",
+      "Convertible bonds: the liability element is separated from equity in some cases.",
+      "Issue costs reduce the carrying amount and are amortised over the bond’s life."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Leases"
+    },
+    {
+     "type": "table",
+     "title": "Leases from the lessee’s view",
+     "head": [
+      "Type",
+      "Asset",
+      "Expense",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Finance lease",
+       "Right-of-use asset amortised",
+       "Amortisation plus interest",
+       "Recognised where ownership transfers, a purchase option exists, the term covers most of the life, or the present value covers most of fair value"
+      ],
+      [
+       "Operating lease",
+       "Right-of-use asset amortised",
+       "Straight-line lease expense",
+       "Also recognised on balance sheet under ASC 842"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The liability is measured at the present value of lease payments using the incremental borrowing rate where the implicit rate is not readily determinable. Short-term leases (a year or less) and low-value assets may use practical expedients."
+    },
+    {
+     "type": "h",
+     "t": "The lessor’s view"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Sales-type lease: recognise a sale and a profit.",
+      "Direct financing lease: recognise a net investment and interest.",
+      "Operating lease: recognise income straight line and keep the asset on the lessor’s balance sheet."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Troubled debt restructuring"
+    },
+    {
+     "type": "p",
+     "t": "On a modified restructuring, the new liability is measured at the present value of revised cash flows at the original market rate, and the difference is a gain or loss depending on the circumstances."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"في التدقيق، البند الأكثر إهمالًا هو الالتزام المحتمل: إدارة تذكر دعوى في مقابلة شفهية ولا تُسجّلها. الإجراء الأساسي هو خطاب المحامي والاستفسار المكتوب، ومراجعة المدفوعات بعد نهاية السنة عن دعاوى مشابهة."},
-        {"type":"p","t":"في السندات، الخطأ الشائع هو استخدام الكوبون كمصروف فائدة. القاعدة: المصروف = القيمة الدفترية × سعر السوق، والكوبون مجرد نقد مدفوع."},
-        {"type":"p","t":"في الإيجارات، يُختبر عادةً: هل الالتزام موجود في الميزانية؟ هل السعر المستخدم معقول؟ هل يُستهلك حق الاستخدام على العمر الصحيح؟ والإيجارات غير المسجلة (خارج الميزانية) هدف تقليدي للاختبار."},
-        {"type":"note","t":"قاعدة عملية: أي التزام يزيد مع الوقت (فائدة) يُقاس بالقيمة الحالية ويُعالج بطريقة الفائدة الفعلية؛ وأي التزام يُدفع بخط ثابت (إيجار تشغيلي) يُعالج بخط ثابت."}],
-   "en":[{"type":"p","t":"In audit, the most neglected liability is the contingent one: management mentions a claim orally and nothing is recorded. The core procedures are the lawyer’s letter, written inquiry and reviewing post-year-end payments on similar claims."},
-        {"type":"p","t":"On bonds, the common error is using the coupon as interest expense. The rule is expense equals carrying amount times market rate, while the coupon is simply cash paid."},
-        {"type":"p","t":"On leases, the tests are whether the liability is on the balance sheet, whether the rate used is reasonable and whether the right-of-use asset is amortised over the right life. Off-balance-sheet leases are a traditional target."},
-        {"type":"note","t":"A workable rule: an obligation that grows with time (interest) is measured at present value and handled by the effective interest method; an obligation paid evenly (operating lease) is handled straight line."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في التدقيق، البند الأكثر إهمالًا هو الالتزام المحتمل: إدارة تذكر دعوى في مقابلة شفهية ولا تُسجّلها. الإجراء الأساسي هو خطاب المحامي والاستفسار المكتوب، ومراجعة المدفوعات بعد نهاية السنة عن دعاوى مشابهة."
+    },
+    {
+     "type": "p",
+     "t": "في السندات، الخطأ الشائع هو استخدام الكوبون كمصروف فائدة. القاعدة: المصروف = القيمة الدفترية × سعر السوق، والكوبون مجرد نقد مدفوع."
+    },
+    {
+     "type": "p",
+     "t": "في الإيجارات، يُختبر عادةً: هل الالتزام موجود في الميزانية؟ هل السعر المستخدم معقول؟ هل يُستهلك حق الاستخدام على العمر الصحيح؟ والإيجارات غير المسجلة (خارج الميزانية) هدف تقليدي للاختبار."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: أي التزام يزيد مع الوقت (فائدة) يُقاس بالقيمة الحالية ويُعالج بطريقة الفائدة الفعلية؛ وأي التزام يُدفع بخط ثابت (إيجار تشغيلي) يُعالج بخط ثابت."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In audit, the most neglected liability is the contingent one: management mentions a claim orally and nothing is recorded. The core procedures are the lawyer’s letter, written inquiry and reviewing post-year-end payments on similar claims."
+    },
+    {
+     "type": "p",
+     "t": "On bonds, the common error is using the coupon as interest expense. The rule is expense equals carrying amount times market rate, while the coupon is simply cash paid."
+    },
+    {
+     "type": "p",
+     "t": "On leases, the tests are whether the liability is on the balance sheet, whether the rate used is reasonable and whether the right-of-use asset is amortised over the right life. Off-balance-sheet leases are a traditional target."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: an obligation that grows with time (interest) is measured at present value and handled by the effective interest method; an obligation paid evenly (operating lease) is handled straight line."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"أصدرت شركة سندات بقيمة اسمية ١٫٠٠٠٫٠٠٠ ريال، كوبون ٦٪ يُدفع سنويًا، لمدة ٥ سنوات، وسعر السوق عند الإصدار ٨٪. كما استأجرت مستودعًا بـ ٥٠٠٫٠٠٠ ريال سنويًا لمدة ٥ سنوات، وسعر الاقتراض الإضافي ٦٪، ولم تُسجّل الإيجار في الميزانية."},
-        {"type":"calc","title":"السند والإيجار بالأرقام","lines":[["سعر إصدار السند","(٦٠٫٠٠٠ × ٣٫٩٩٢٧) + (١٫٠٠٠٫٠٠٠ × ٠٫٦٨٠٦) = ٢٣٩٫٥٦٢ + ٦٨٠٫٦٠٠"],["سعر الإصدار","٩٢٠٫١٦٢ ريال ⟹ خصم ٧٩٫٨٣٨"],["فائدة السنة الأولى","٩٢٠٫١٦٢ × ٨٪ = ٧٣٫٦١٣ ريال"],["إطفاء الخصم","٧٣٫٦١٣ − ٦٠٫٠٠٠ = ١٣٫٦١٣ ريال"],["القيمة الدفترية نهاية السنة","٩٢٠٫١٦٢ + ١٣٫٦١٣ = ٩٣٣٫٧٧٥ ريال"],["القيمة الحالية للإيجار","٥٠٠٫٠٠٠ × ٤٫٢١٢٤ = ٢٫١٠٦٫٢٠٠ ريال"],["فائدة الإيجار السنة الأولى","٢٫١٠٦٫٢٠٠ × ٦٪ = ١٢٦٫٣٧٢ ريال"],["إهلاك حق الاستخدام","٢٫١٠٦٫٢٠٠ ÷ ٥ = ٤٢١٫٢٤٠ ريال"]]},
-        {"type":"ol","items":["السند يُسجل بخصم ٧٩٫٨٣٨ لأن السوق ٨٪ أعلى من الكوبون ٦٪، ومصروف الفائدة ٧٣٫٦١٣ لا ٦٠٫٠٠٠.","الخصم يُطفأ سنويًا فترتفع القيمة الدفترية إلى ١٫٠٠٠٫٠٠٠ عند الاستحقاق.","الإيجار غير المسجل تحريف جوهري: يجب الاعتراف بأصل حق استخدام والتزام بقيمة حالية ٢٫١٠٦٫٢٠٠، ومصروف السنة = إهلاك ٤٢١٫٢٤٠ + فائدة ١٢٦٫٣٧٢.","الإفصاح: جدول استحقاقات الالتزام، وطبيعة السند وشروطه، وتصنيف الالتزام متداولًا/غير متداول."]},
-        {"type":"p","t":"الدرس: القيمة الحالية هي ما يجعل هذه البنود متسقة. من يستخدم الكوبون للسند ومجموع الدفعات للإيجار يخطئ في التصنيف والمصروف معًا."}],
-   "en":[{"type":"p","t":"A company issues SAR 1,000,000 of bonds with a 6% annual coupon for five years when the market rate is 8%. It also leases a warehouse at SAR 500,000 a year for five years with an incremental borrowing rate of 6%, and has not recorded the lease on the balance sheet."},
-        {"type":"calc","title":"Bond and lease in numbers","lines":[["Bond issue price","(60,000 × 3.9927) + (1,000,000 × 0.6806) = 239,562 + 680,600"],["Issue price","SAR 920,162, so a discount of 79,838"],["Year one interest","920,162 × 8% = SAR 73,613"],["Discount amortisation","73,613 − 60,000 = SAR 13,613"],["Carrying amount at year end","920,162 + 13,613 = SAR 933,775"],["Present value of the lease","500,000 × 4.2124 = SAR 2,106,200"],["Year one lease interest","2,106,200 × 6% = SAR 126,372"],["Right-of-use amortisation","2,106,200 ÷ 5 = SAR 421,240"]]},
-        {"type":"ol","items":["The bond is recorded at a discount of 79,838 because the market rate of 8% exceeds the 6% coupon, and interest expense is 73,613 rather than 60,000.","The discount amortises each year so the carrying amount reaches 1,000,000 at maturity.","The unrecorded lease is a material misstatement: a right-of-use asset and liability of 2,106,200 must be recognised, with year one expense of 421,240 amortisation plus 126,372 interest.","Disclose the liability maturity table, the bond’s terms and the current or non-current classification."]},
-        {"type":"p","t":"The lesson: present value is what makes these items consistent. Using the coupon for a bond and the sum of payments for a lease misstates both classification and expense."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أصدرت شركة سندات بقيمة اسمية ١٫٠٠٠٫٠٠٠ ريال، كوبون ٦٪ يُدفع سنويًا، لمدة ٥ سنوات، وسعر السوق عند الإصدار ٨٪. كما استأجرت مستودعًا بـ ٥٠٠٫٠٠٠ ريال سنويًا لمدة ٥ سنوات، وسعر الاقتراض الإضافي ٦٪، ولم تُسجّل الإيجار في الميزانية."
+    },
+    {
+     "type": "calc",
+     "title": "السند والإيجار بالأرقام",
+     "lines": [
+      [
+       "سعر إصدار السند",
+       "(٦٠٫٠٠٠ × ٣٫٩٩٢٧) + (١٫٠٠٠٫٠٠٠ × ٠٫٦٨٠٦) = ٢٣٩٫٥٦٢ + ٦٨٠٫٦٠٠"
+      ],
+      [
+       "سعر الإصدار",
+       "٩٢٠٫١٦٢ ريال ⟹ خصم ٧٩٫٨٣٨"
+      ],
+      [
+       "فائدة السنة الأولى",
+       "٩٢٠٫١٦٢ × ٨٪ = ٧٣٫٦١٣ ريال"
+      ],
+      [
+       "إطفاء الخصم",
+       "٧٣٫٦١٣ − ٦٠٫٠٠٠ = ١٣٫٦١٣ ريال"
+      ],
+      [
+       "القيمة الدفترية نهاية السنة",
+       "٩٢٠٫١٦٢ + ١٣٫٦١٣ = ٩٣٣٫٧٧٥ ريال"
+      ],
+      [
+       "القيمة الحالية للإيجار",
+       "٥٠٠٫٠٠٠ × ٤٫٢١٢٤ = ٢٫١٠٦٫٢٠٠ ريال"
+      ],
+      [
+       "فائدة الإيجار السنة الأولى",
+       "٢٫١٠٦٫٢٠٠ × ٦٪ = ١٢٦٫٣٧٢ ريال"
+      ],
+      [
+       "إهلاك حق الاستخدام",
+       "٢٫١٠٦٫٢٠٠ ÷ ٥ = ٤٢١٫٢٤٠ ريال"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "السند يُسجل بخصم ٧٩٫٨٣٨ لأن السوق ٨٪ أعلى من الكوبون ٦٪، ومصروف الفائدة ٧٣٫٦١٣ لا ٦٠٫٠٠٠.",
+      "الخصم يُطفأ سنويًا فترتفع القيمة الدفترية إلى ١٫٠٠٠٫٠٠٠ عند الاستحقاق.",
+      "الإيجار غير المسجل تحريف جوهري: يجب الاعتراف بأصل حق استخدام والتزام بقيمة حالية ٢٫١٠٦٫٢٠٠، ومصروف السنة = إهلاك ٤٢١٫٢٤٠ + فائدة ١٢٦٫٣٧٢.",
+      "الإفصاح: جدول استحقاقات الالتزام، وطبيعة السند وشروطه، وتصنيف الالتزام متداولًا/غير متداول."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: القيمة الحالية هي ما يجعل هذه البنود متسقة. من يستخدم الكوبون للسند ومجموع الدفعات للإيجار يخطئ في التصنيف والمصروف معًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company issues SAR 1,000,000 of bonds with a 6% annual coupon for five years when the market rate is 8%. It also leases a warehouse at SAR 500,000 a year for five years with an incremental borrowing rate of 6%, and has not recorded the lease on the balance sheet."
+    },
+    {
+     "type": "calc",
+     "title": "Bond and lease in numbers",
+     "lines": [
+      [
+       "Bond issue price",
+       "(60,000 × 3.9927) + (1,000,000 × 0.6806) = 239,562 + 680,600"
+      ],
+      [
+       "Issue price",
+       "SAR 920,162, so a discount of 79,838"
+      ],
+      [
+       "Year one interest",
+       "920,162 × 8% = SAR 73,613"
+      ],
+      [
+       "Discount amortisation",
+       "73,613 − 60,000 = SAR 13,613"
+      ],
+      [
+       "Carrying amount at year end",
+       "920,162 + 13,613 = SAR 933,775"
+      ],
+      [
+       "Present value of the lease",
+       "500,000 × 4.2124 = SAR 2,106,200"
+      ],
+      [
+       "Year one lease interest",
+       "2,106,200 × 6% = SAR 126,372"
+      ],
+      [
+       "Right-of-use amortisation",
+       "2,106,200 ÷ 5 = SAR 421,240"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "The bond is recorded at a discount of 79,838 because the market rate of 8% exceeds the 6% coupon, and interest expense is 73,613 rather than 60,000.",
+      "The discount amortises each year so the carrying amount reaches 1,000,000 at maturity.",
+      "The unrecorded lease is a material misstatement: a right-of-use asset and liability of 2,106,200 must be recognised, with year one expense of 421,240 amortisation plus 126,372 interest.",
+      "Disclose the liability maturity table, the bond’s terms and the current or non-current classification."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: present value is what makes these items consistent. Using the coupon for a bond and the sum of payments for a lease misstates both classification and expense."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["محتمل + قابل للتقدير = اعتراف؛ ممكن بشكل معقول = إفصاح؛ بعيد = لا شيء.","المكسب المحتمل لا يُعترف به أبدًا.","مصروف فائدة السند = القيمة الدفترية × سعر السوق.","الخصم يزيد القيمة الدفترية سنويًا حتى القيمة الاسمية.","الإيجار: أصل حق استخدام + التزام بالقيمة الحالية، والإيجار التشغيلي مصروف بخط ثابت.","الإيجارات قصيرة الأجل والأصول منخفضة القيمة لها تبسيطات."]},
-        {"type":"ul","items":["خطأ شائع: استخدام الكوبون كمصروف فائدة.","خطأ شائع: الاعتراف بالمكسب المحتمل في الدعاوى.","خطأ شائع: عدم تسجيل الإيجار في الميزانية (خارج الميزانية).","خطأ شائع: قياس الالتزام الإيجاري بمجموع الدفعات غير المخصومة.","خطأ شائع: استخدام أقل نقطة في النطاق دائمًا بلا تقييم أفضل تقدير."]},
-        {"type":"note","t":"سؤال متكرر: «كيف يُحسب مصروف الفائدة للسنة الأولى؟» القيمة الدفترية × سعر السوق، لا القيمة الاسمية × الكوبون."}],
-   "en":[{"type":"ul","items":["Probable and estimable means recognition; reasonably possible means disclosure; remote means neither.","A contingent gain is never recognised.","Bond interest expense equals carrying amount times the market rate.","A discount raises the carrying amount each year toward face value.","A lease gives a right-of-use asset and a liability at present value, and an operating lease is straight-line expense.","Short-term and low-value leases have practical expedients."]},
-        {"type":"ul","items":["Common mistake: using the coupon as interest expense.","Common mistake: recognising a contingent gain on litigation.","Common mistake: leaving a lease off the balance sheet.","Common mistake: measuring a lease liability at undiscounted payments.","Common mistake: always taking the low end of a range without assessing the best estimate."]},
-        {"type":"note","t":"A recurring question asks for first-year interest expense: it is carrying amount times market rate, not face value times coupon."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "محتمل + قابل للتقدير = اعتراف؛ ممكن بشكل معقول = إفصاح؛ بعيد = لا شيء.",
+      "المكسب المحتمل لا يُعترف به أبدًا.",
+      "مصروف فائدة السند = القيمة الدفترية × سعر السوق.",
+      "الخصم يزيد القيمة الدفترية سنويًا حتى القيمة الاسمية.",
+      "الإيجار: أصل حق استخدام + التزام بالقيمة الحالية، والإيجار التشغيلي مصروف بخط ثابت.",
+      "الإيجارات قصيرة الأجل والأصول منخفضة القيمة لها تبسيطات."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: استخدام الكوبون كمصروف فائدة.",
+      "خطأ شائع: الاعتراف بالمكسب المحتمل في الدعاوى.",
+      "خطأ شائع: عدم تسجيل الإيجار في الميزانية (خارج الميزانية).",
+      "خطأ شائع: قياس الالتزام الإيجاري بمجموع الدفعات غير المخصومة.",
+      "خطأ شائع: استخدام أقل نقطة في النطاق دائمًا بلا تقييم أفضل تقدير."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «كيف يُحسب مصروف الفائدة للسنة الأولى؟» القيمة الدفترية × سعر السوق، لا القيمة الاسمية × الكوبون."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Probable and estimable means recognition; reasonably possible means disclosure; remote means neither.",
+      "A contingent gain is never recognised.",
+      "Bond interest expense equals carrying amount times the market rate.",
+      "A discount raises the carrying amount each year toward face value.",
+      "A lease gives a right-of-use asset and a liability at present value, and an operating lease is straight-line expense.",
+      "Short-term and low-value leases have practical expedients."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: using the coupon as interest expense.",
+      "Common mistake: recognising a contingent gain on litigation.",
+      "Common mistake: leaving a lease off the balance sheet.",
+      "Common mistake: measuring a lease liability at undiscounted payments.",
+      "Common mistake: always taking the low end of a range without assessing the best estimate."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks for first-year interest expense: it is carrying amount times market rate, not face value times coupon."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"الالتزامات المحتملة تُعترف إذا كانت محتملة وقابلة للتقدير وتُفصح إذا كانت ممكنة بشكل معقول. السندات تُقاس بالقيمة الحالية وبطريقة الفائدة الفعلية، والفرق عن الكوبون يُطفأ. الإيجارات تُعترف بأصل حق استخدام والتزام، مع تمييز تمويلي وتشغيلي في قياس المصروف. المؤجر يميز بين البيعي والمباشر والتشغيلي، وإعادة هيكلة الديون تُقاس بالقيمة الحالية للتدفقات الجديدة."},
-        {"type":"p","t":"القاعدة الجامعة: القيمة الحالية والسعر الفعلي هما الأساس، والاسمي والكوبون مجرد مدخلات."}],
-   "en":[{"type":"p","t":"Contingent liabilities are recognised when probable and estimable and disclosed when reasonably possible. Bonds are measured at present value under the effective interest method with the coupon difference amortised. Leases produce a right-of-use asset and liability with finance and operating distinctions in expense measurement. Lessors distinguish sales-type, direct financing and operating, and debt restructuring is measured at the present value of revised cash flows."},
-        {"type":"p","t":"The unifying rule: present value and the effective rate are the basis, while face value and the coupon are only inputs."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الالتزامات المحتملة تُعترف إذا كانت محتملة وقابلة للتقدير وتُفصح إذا كانت ممكنة بشكل معقول. السندات تُقاس بالقيمة الحالية وبطريقة الفائدة الفعلية، والفرق عن الكوبون يُطفأ. الإيجارات تُعترف بأصل حق استخدام والتزام، مع تمييز تمويلي وتشغيلي في قياس المصروف. المؤجر يميز بين البيعي والمباشر والتشغيلي، وإعادة هيكلة الديون تُقاس بالقيمة الحالية للتدفقات الجديدة."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: القيمة الحالية والسعر الفعلي هما الأساس، والاسمي والكوبون مجرد مدخلات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Contingent liabilities are recognised when probable and estimable and disclosed when reasonably possible. Bonds are measured at present value under the effective interest method with the coupon difference amortised. Leases produce a right-of-use asset and liability with finance and operating distinctions in expense measurement. Lessors distinguish sales-type, direct financing and operating, and debt restructuring is measured at the present value of revised cash flows."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: present value and the effective rate are the basis, while face value and the coupon are only inputs."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"calc","title":"صيغ متكررة","lines":[["سعر إصدار السند","(الكوبون × معامل القيمة الحالية للقسط) + (القيمة الاسمية × معامل القيمة الحالية للمبلغ)"],["مصروف الفائدة","القيمة الدفترية × سعر السوق"],["إطفاء الخصم أو العلاوة","مصروف الفائدة − الكوبون المدفوع"],["القيمة الحالية للإيجار","الدفعة السنوية × معامل القيمة الحالية"],["إهلاك حق الاستخدام","القيمة الحالية ÷ مدة الإيجار"]]},
-        {"type":"table","title":"معالجة الالتزامات المحتملة","head":["الاحتمال","الاعتراف","الإفصاح"],"rows":[["محتمل وقابل للتقدير","نعم","نعم"],["ممكن بشكل معقول","لا","نعم"],["بعيد","لا","عادةً لا"],["مكسب محتمل","لا","إذا كان محتملًا"]]}],
-   "en":[{"type":"calc","title":"Recurring formulas","lines":[["Bond issue price","(coupon × annuity factor) + (face value × present value factor)"],["Interest expense","carrying amount × market rate"],["Discount or premium amortisation","interest expense − cash coupon paid"],["Lease present value","annual payment × present value factor"],["Right-of-use amortisation","present value ÷ lease term"]]},
-        {"type":"table","title":"Contingent liability treatment","head":["Likelihood","Recognise","Disclose"],"rows":[["Probable and estimable","Yes","Yes"],["Reasonably possible","No","Yes"],["Remote","No","Usually not"],["Probable gain","No","If probable"]]}]
+  {
+   "h_ar": "السندات: الإصدار بخصم أو علاوة وطريقة الفائدة الفعلية",
+   "h_en": "Bonds: issued at a discount or premium, and the effective interest method",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سعر السند يتحدد بمقارنة معدل القسيمة بمعدل السوق: إن كان معدل السوق أعلى، يُباع السند بخصم؛ وإن كان أقل، يُباع بعلاوة. والالتزام يُسجل بالقيمة الحالية لا بالقيمة الاسمية، ثم يزداد بطريقة الفائدة الفعلية."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: إصدار بخصم",
+     "lines": [
+      [
+       "سند ١٠٠ ألف، قسيمة ٥٪ سنويًا، ٥ سنوات، معدل السوق ٧٪",
+       "بيانات"
+      ],
+      [
+       "القيمة الحالية: ٥ × ٤٫١٠٠ (معامل القسط) + ١٠٠ × ٠٫٧١٣ (معامل الأصل) = ٩١٫٨ ألفًا",
+       "إصدار"
+      ],
+      [
+       "السنة ١: مصروف فائدة = ٩١٫٨ × ٧٪ = ٦٫٤٣، نقدًا ٥، والفرق ١٫٤٣ يزيد الالتزام",
+       "فائدة فعلية"
+      ],
+      [
+       "السنة ٢: (٩١٫٨ + ١٫٤٣) × ٧٪ = ٦٫٥٣، والالتزام يرتفع تدريجيًا حتى ١٠٠",
+       "استهلاك الخصم"
+      ],
+      [
+       "إجمالي مصروف الفائدة على العمر = ٥٠ قسيمة + ٨٫٢ خصم = ٥٨٫٢ ألفًا",
+       "إجمالي"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاث نقاط تُسأل دائمًا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تكاليف الإصدار تُخصم من قيمة الالتزام وتُستهلك بمعدل الفائدة الفعلية، لا تُرسمل كأصل.",
+      "السندات القابلة للتحويل تُفصل إلى التزام وعنصر ملكية بالقيمة العادلة للجزء الالتزامي.",
+      "الاستدعاء المبكر ينتج ربحًا أو خسارة تُعترف في الربح، لأن القيمة الدفترية تُقارن بمبلغ السداد.",
+      "إعادة التفاوض على الشروط قد تكون تعديلًا أو انقضاءً، والفرق في التدفقات النقدية المخصومة هو الاختبار."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: استدعاء مبكر",
+     "lines": [
+      [
+       "القيمة الدفترية للسند بعد ٣ سنوات ٩٦٫٢ ألفًا",
+       "بيانات"
+      ],
+      [
+       "مبلغ الاستدعاء ١٠٢ ألفًا",
+       "بيانات"
+      ],
+      [
+       "خسارة الاستدعاء = ٥٫٨ آلاف تُعترف في الربح",
+       "نتيجة"
+      ],
+      [
+       "لو كان مبلغ الاستدعاء ٩٤ ألفًا: ربح ٢٫٢ ألف",
+       "حالة أخرى"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة: الالتزام بالقيمة الحالية، والفائدة بالمعدل الفعلي، والفرق بين السعر والاسم يُستهلك على العمر لا يُعترف مرة واحدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A bond's price follows the coupon against the market rate: if the market rate is higher, the bond sells at a discount; if lower, at a premium. The liability is recorded at present value, not face value, then accreted using the effective interest method."
+    },
+    {
+     "type": "calc",
+     "title": "Example: issued at a discount",
+     "lines": [
+      [
+       "Bond 100k, coupon 5% a year, five years, market rate 7%",
+       "Data"
+      ],
+      [
+       "Present value: 5 x 4.100 (annuity) + 100 x 0.713 (principal) = 91.8k",
+       "Issue"
+      ],
+      [
+       "Year 1: interest expense 91.8 x 7% = 6.43, cash 5, the 1.43 difference increases the liability",
+       "Effective interest"
+      ],
+      [
+       "Year 2: (91.8 + 1.43) x 7% = 6.53, and the liability climbs gradually to 100",
+       "Discount amortisation"
+      ],
+      [
+       "Total interest over the life = 50 coupons + 8.2 discount = 58.2k",
+       "Total"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three points always asked"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Issue costs are deducted from the liability and amortised at the effective rate; they are not an asset.",
+      "Convertible bonds are split into a liability and an equity element at the fair value of the liability part.",
+      "Early redemption produces a gain or loss in profit, comparing carrying value with the amount paid.",
+      "Renegotiation may be a modification or an extinguishment; the test is the change in discounted cash flows."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: early redemption",
+     "lines": [
+      [
+       "Carrying value of the bond after three years 96.2k",
+       "Data"
+      ],
+      [
+       "Redemption amount 102k",
+       "Data"
+      ],
+      [
+       "Loss on redemption = 5.8k recognised in profit",
+       "Result"
+      ],
+      [
+       "Had the redemption amount been 94k: a gain of 2.2k",
+       "Alternative"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the liability sits at present value, interest accrues at the effective rate, and the gap between price and face is consumed over the life rather than recognised at once."
+    }
+   ]
+  },
+  {
+   "h_ar": "الالتزامات المحتملة والمخصصات: ثلاثة احتمالات وثلاث معالجات",
+   "h_en": "Contingencies and provisions: three likelihoods, three treatments",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الالتزام المحتمل لا يُعترف به إلا إذا كان احتمال السداد مرجحًا ويمكن قياس المبلغ بموثوقية. والمقياس ثلاثي: مرجح (أكثر من ٥٠٪) يُعترف، ممكن (أقل من مرجح) يُفصح، بعيد لا يُذكر."
+    },
+    {
+     "type": "table",
+     "title": "المعالجة بحسب الاحتمال",
+     "head": [
+      "الاحتمال",
+      "المعالجة",
+      "أين تظهر"
+     ],
+     "rows": [
+      [
+       "مرجح ويمكن قياسه",
+       "مخصص (التزام)",
+       "الميزانية والربح"
+      ],
+      [
+       "مرجح ولا يمكن قياسه بموثوقية",
+       "إفصاح عن التزام محتمل",
+       "الإفصاحات"
+      ],
+      [
+       "ممكن",
+       "إفصاح عن التزام محتمل",
+       "الإفصاحات"
+      ],
+      [
+       "بعيد",
+       "لا شيء",
+       "—"
+      ],
+      [
+       "عقد بمبلغ جزافي مستقبلي (Onerous)",
+       "مخصص بالخسارة المتوقعة",
+       "الربح"
+      ],
+      [
+       "إعادة هيكلة معلنة",
+       "مخصص بعد إعلان الخطة",
+       "الربح"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ما يُدخل في المخصص وما لا يُدخل"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "يُدخل: أفضل تقدير للتكلفة المستقبلية اللازمة للسداد، مع المخاطر وعدم التأكد.",
+      "لا يُدخل: الخسائر التشغيلية المستقبلية، ولا مصروف إعادة التدريب، ولا تكاليف الموظفين الباقين في إعادة الهيكلة.",
+      "يُخصم المخصص إذا كان أثر الزمن جوهريًا، بمعدل قبل الضريبة يعكس المخاطر الحالية.",
+      "المخصص يُراجَع كل فترة: يُزاد أو يُخفَّض، والعكس في الربح لا في الدخل الشامل.",
+      "إذا صار الالتزام مؤكدًا بمبلغ مختلف، يُسوّى الفرق في الربح."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: ثلاث حالات متقاربة",
+     "lines": [
+      [
+       "دعوى قضائية: احتمال الخسارة ٦٥٪ بمبلغ ٤٠٠ ألف قابل للتقدير",
+       "مرجح"
+      ],
+      [
+       "المعالجة: مخصص ٤٠٠ ألف يُخصم من الربح",
+       "اعتراف"
+      ],
+      [
+       "دعوى أخرى: احتمال ٤٠٪ بمبلغ غير محدد",
+       "ممكن"
+      ],
+      [
+       "المعالجة: إفصاح بلا مخصص، وذكر طبيعة النزاع",
+       "إفصاح"
+      ],
+      [
+       "ضمان قانوني على منتج: تقدير ١٢٠ ألفًا بمعدل تاريخي",
+       "مخصص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفارق بين الإفصاح والاعتراف ليس في حجم الخطر بل في الاحتمال والقابلية للقياس. من يعترف بلا قياس يخمّن، ومن يفصح عن مؤكد يؤجل الخسارة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A liability is recognised only where settlement is probable and the amount can be measured reliably. The scale is threefold: probable (above 50%) is recognised, possible is disclosed, remote is not mentioned."
+    },
+    {
+     "type": "table",
+     "title": "Treatment by likelihood",
+     "head": [
+      "Likelihood",
+      "Treatment",
+      "Where it appears"
+     ],
+     "rows": [
+      [
+       "Probable and measurable",
+       "Provision (a liability)",
+       "Balance sheet and profit"
+      ],
+      [
+       "Probable but not reliably measurable",
+       "Disclose a contingent liability",
+       "Disclosures"
+      ],
+      [
+       "Possible",
+       "Disclose a contingent liability",
+       "Disclosures"
+      ],
+      [
+       "Remote",
+       "Nothing",
+       "-"
+      ],
+      [
+       "Onerous contract",
+       "Provision for the expected loss",
+       "Profit"
+      ],
+      [
+       "Announced restructuring",
+       "Provision after the plan is announced",
+       "Profit"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "What enters the provision and what does not"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Included: the best estimate of the future cost required to settle, with its risks and uncertainty.",
+      "Excluded: future operating losses, retraining costs, and the cost of staff who remain after a restructuring.",
+      "Discount the provision where the time effect is material, at a pre-tax rate reflecting current risks.",
+      "The provision is reviewed each period: increased or reduced, with the reversal in profit not in other comprehensive income.",
+      "Where the liability becomes certain at a different amount, the difference is settled in profit."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: three similar cases",
+     "lines": [
+      [
+       "A lawsuit: 65% chance of losing, reliably estimated at 400k",
+       "Probable"
+      ],
+      [
+       "Treatment: a 400k provision charged to profit",
+       "Recognition"
+      ],
+      [
+       "Another claim: 40% likelihood, amount unquantified",
+       "Possible"
+      ],
+      [
+       "Treatment: disclosure with no provision, describing the dispute",
+       "Disclosure"
+      ],
+      [
+       "A statutory product warranty: 120k estimated from history",
+       "Provision"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The difference between disclosure and recognition is not the size of the risk but its likelihood and measurability. Recognising without measurement is guessing; disclosing a certain loss defers it."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الالتزامات",
+     "lines": [
+      [
+       "سعر الإصدار = القيمة الحالية للقسائم + القيمة الحالية للأصل",
+       "تسعير"
+      ],
+      [
+       "مصروف الفائدة = القيمة الدفترية الافتتاحية × المعدل الفعلي",
+       "فائدة"
+      ],
+      [
+       "استهلاك الخصم = مصروف الفائدة − القسيمة المدفوعة",
+       "تسوية"
+      ],
+      [
+       "المخصص = أفضل تقدير + مخاطر + خصم زمني إن كان جوهريًا",
+       "قياس"
+      ],
+      [
+       "نسبة المديونية = إجمالي الالتزامات ÷ إجمالي الأصول",
+       "ملاءة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الالتزام بالقيمة الحالية لا بالاسم",
+       "قاعدة"
+      ],
+      [
+       "تكاليف الإصدار تُخصم من الالتزام",
+       "قاعدة"
+      ],
+      [
+       "مرجح يُعترف، ممكن يُفصح، بعيد يُهمل",
+       "قاعدة"
+      ],
+      [
+       "لا مخصص لخسائر تشغيلية مستقبلية",
+       "قاعدة"
+      ],
+      [
+       "المخصص يُراجَع كل فترة",
+       "قاعدة"
+      ],
+      [
+       "الاستدعاء المبكر يعترف بالفرق في الربح",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة لكل التزام: هل هو قائم؟ وبأي قيمة حالية؟ وهل تغيّر تقديره؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Liabilities",
+     "lines": [
+      [
+       "Issue price = present value of coupons + present value of principal",
+       "Pricing"
+      ],
+      [
+       "Interest expense = opening carrying value x effective rate",
+       "Interest"
+      ],
+      [
+       "Discount amortisation = interest expense - coupon paid",
+       "Adjustment"
+      ],
+      [
+       "Provision = best estimate + risks + time discount where material",
+       "Measurement"
+      ],
+      [
+       "Leverage = total liabilities / total assets",
+       "Solvency"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Liabilities at present value, not face value",
+       "Rule"
+      ],
+      [
+       "Issue costs are deducted from the liability",
+       "Rule"
+      ],
+      [
+       "Probable is recognised, possible is disclosed, remote is ignored",
+       "Rule"
+      ],
+      [
+       "No provision for future operating losses",
+       "Rule"
+      ],
+      [
+       "Provisions are reviewed each period",
+       "Rule"
+      ],
+      [
+       "Early redemption recognises the difference in profit",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three questions for every liability: does it exist, at what present value, and has its estimate changed?"
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "صيغ متكررة",
+     "lines": [
+      [
+       "سعر إصدار السند",
+       "(الكوبون × معامل القيمة الحالية للقسط) + (القيمة الاسمية × معامل القيمة الحالية للمبلغ)"
+      ],
+      [
+       "مصروف الفائدة",
+       "القيمة الدفترية × سعر السوق"
+      ],
+      [
+       "إطفاء الخصم أو العلاوة",
+       "مصروف الفائدة − الكوبون المدفوع"
+      ],
+      [
+       "القيمة الحالية للإيجار",
+       "الدفعة السنوية × معامل القيمة الحالية"
+      ],
+      [
+       "إهلاك حق الاستخدام",
+       "القيمة الحالية ÷ مدة الإيجار"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "معالجة الالتزامات المحتملة",
+     "head": [
+      "الاحتمال",
+      "الاعتراف",
+      "الإفصاح"
+     ],
+     "rows": [
+      [
+       "محتمل وقابل للتقدير",
+       "نعم",
+       "نعم"
+      ],
+      [
+       "ممكن بشكل معقول",
+       "لا",
+       "نعم"
+      ],
+      [
+       "بعيد",
+       "لا",
+       "عادةً لا"
+      ],
+      [
+       "مكسب محتمل",
+       "لا",
+       "إذا كان محتملًا"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Recurring formulas",
+     "lines": [
+      [
+       "Bond issue price",
+       "(coupon × annuity factor) + (face value × present value factor)"
+      ],
+      [
+       "Interest expense",
+       "carrying amount × market rate"
+      ],
+      [
+       "Discount or premium amortisation",
+       "interest expense − cash coupon paid"
+      ],
+      [
+       "Lease present value",
+       "annual payment × present value factor"
+      ],
+      [
+       "Right-of-use amortisation",
+       "present value ÷ lease term"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Contingent liability treatment",
+     "head": [
+      "Likelihood",
+      "Recognise",
+      "Disclose"
+     ],
+     "rows": [
+      [
+       "Probable and estimable",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "Reasonably possible",
+       "No",
+       "Yes"
+      ],
+      [
+       "Remote",
+       "No",
+       "Usually not"
+      ],
+      [
+       "Probable gain",
+       "No",
+       "If probable"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"الالتزامات والسندات والإيجارات","sub":"الجزء الثاني · القسم ب — القيمة الحالية والسعر الفعلي، ومتى يُعترف بالالتزام المحتمل",
-   "tree":[{"t":"الالتزامات المحتملة","kids":["محتمل","ممكن بشكل معقول","بعيد","المكاسب المحتملة"]},
-           {"t":"السندات","kids":["خصم وعلاوة","طريقة الفائدة الفعلية","الإطفاء المبكر","القابلة للتحويل"]},
-           {"t":"الإيجارات","kids":["حق الاستخدام","التمويلي والتشغيلي","منظور المؤجر","التبسيطات"]},
-           {"t":"إعادة الهيكلة","kids":["تعديل الشروط","قياس الالتزام الجديد"]}],
-   "mcq":[
-    {"q":"دعوى قضائية يُرجّح خسارتها بمبلغ قابل للتقدير. المعالجة:","opts":["إفصاح فقط","اعتراف بالتزام ومصروف","لا شيء","اعتراف بمكسب"],"a":1,"why":"الاحتمال المرجح مع قابلية التقدير يستدعي الاعتراف بالالتزام والمصروف."},
-    {"q":"سندات بقيمة اسمية ١٫٠٠٠٫٠٠٠ وكوبون ٦٪ وسوق ٨٪. سعر الإصدار:","opts":["أعلى من القيمة الاسمية","أقل من القيمة الاسمية","يساوي القيمة الاسمية","لا يمكن تحديده"],"a":1,"why":"سعر السوق أعلى من الكوبون، فالسند يُصدر بخصم أي أقل من القيمة الاسمية."},
-    {"q":"مصروف فائدة السنة الأولى للسند =","opts":["القيمة الاسمية × الكوبون","القيمة الدفترية × سعر السوق","القيمة الاسمية × سعر السوق","الكوبون + الخصم"],"a":1,"why":"طريقة الفائدة الفعلية تستخدم القيمة الدفترية × سعر السوق."},
-    {"q":"الإيجار التشغيلي للمستأجر يُعترف به:","opts":["مصروف فقط بلا أصل أو التزام","أصل حق استخدام والتزام مع مصروف بخط ثابت","أصل فقط","التزام فقط"],"a":1,"why":"وفق ASC 842 يُعترف بأصل حق استخدام والتزام، مع مصروف إيجار بخط ثابت."},
-    {"q":"المكسب المحتمل من دعوى:","opts":["يُعترف به إذا كان محتملًا","لا يُعترف به ويُفصح عنه إذا كان محتملًا","يُعترف به في الدخل الشامل","يُعترف به عند التسوية فقط"],"a":1,"why":"المكاسب المحتملة لا تُعترف بها، وتُفصح عند احتمالها."},
-    {"q":"التزام محتمل ممكن بشكل معقول وغير قابل للتقدير:","opts":["يُعترف به","يُفصح عنه","لا اعتراف ولا إفصاح","يُعترف به بمبلغ رمزي"],"a":1,"why":"الاحتمال المعقول يستدعي الإفصاح دون اعتراف."},
-    {"q":"إيجار بـ ٥٠٠٫٠٠٠ سنويًا لخمس سنوات وسعر ٦٪ (معامل ٤٫٢١٢٤). القيمة الحالية للالتزام:","opts":["٢٫٥٠٠٫٠٠٠","٢٫١٠٦٫٢٠٠","٥٠٠٫٠٠٠","٢٫٢٠٠٫٠٠٠"],"a":1,"why":"٥٠٠٫٠٠٠ × ٤٫٢١٢٤ = ٢٫١٠٦٫٢٠٠ ريال."},
-    {"q":"إطفاء سند مبكرًا بمبلغ أعلى من قيمته الدفترية ينتج:","opts":["ربحًا","خسارة","تعديلًا على حقوق الملكية","لا أثر"],"a":1,"why":"الفرق بين السعر المدفوع والقيمة الدفترية خسارة عند الدفع الأعلى."}
-   ]},
- "en": {"title":"Liabilities, bonds and leases","sub":"Part 2 · Section B — present value and the effective rate, and when a contingency is recognised",
-   "tree":[{"t":"Contingencies","kids":["Probable","Reasonably possible","Remote","Contingent gains"]},
-           {"t":"Bonds","kids":["Discount and premium","Effective interest method","Early extinguishment","Convertibles"]},
-           {"t":"Leases","kids":["Right of use","Finance and operating","Lessor view","Expedients"]},
-           {"t":"Restructuring","kids":["Modified terms","Measuring the new liability"]}],
-   "mcq":[
-    {"q":"Litigation is probable and the amount is estimable. Treatment:","opts":["Disclosure only","Recognise a liability and expense","No action","Recognise a gain"],"a":1,"why":"A probable and estimable loss requires recognising a liability and expense."},
-    {"q":"Bonds with a 1,000,000 face value, a 6% coupon and an 8% market rate are issued at:","opts":["Above face value","Below face value","Equal to face value","Cannot be determined"],"a":1,"why":"The market rate exceeds the coupon, so the bond is issued at a discount, below face value."},
-    {"q":"First-year bond interest expense equals:","opts":["Face value × coupon","Carrying amount × market rate","Face value × market rate","Coupon plus discount"],"a":1,"why":"The effective interest method uses carrying amount times the market rate."},
-    {"q":"For the lessee, an operating lease is recognised as:","opts":["Expense only with no asset or liability","A right-of-use asset and liability with straight-line expense","An asset only","A liability only"],"a":1,"why":"Under ASC 842 a right-of-use asset and liability are recognised, with straight-line lease expense."},
-    {"q":"A probable gain from litigation is:","opts":["Recognised if probable","Not recognised and disclosed if probable","Recognised in other comprehensive income","Recognised only on settlement"],"a":1,"why":"Contingent gains are not recognised and are disclosed when probable."},
-    {"q":"A reasonably possible contingency that cannot be estimated is:","opts":["Recognised","Disclosed","Neither recognised nor disclosed","Recognised at a nominal amount"],"a":1,"why":"Reasonably possible requires disclosure without recognition."},
-    {"q":"A lease at 500,000 a year for five years at 6% (factor 4.2124) has a liability of:","opts":["2,500,000","2,106,200","500,000","2,200,000"],"a":1,"why":"500,000 × 4.2124 = SAR 2,106,200."},
-    {"q":"Extinguishing a bond at a price above its carrying amount produces:","opts":["A gain","A loss","An equity adjustment","No effect"],"a":1,"why":"The excess of price paid over carrying amount is a loss."}
-   ]}
+ "ar": {
+  "title": "الالتزامات والسندات والإيجارات",
+  "sub": "الجزء الثاني · القسم ب — القيمة الحالية والسعر الفعلي، ومتى يُعترف بالالتزام المحتمل",
+  "tree": [
+   {
+    "t": "الالتزامات المحتملة",
+    "kids": [
+     "محتمل",
+     "ممكن بشكل معقول",
+     "بعيد",
+     "المكاسب المحتملة"
+    ]
+   },
+   {
+    "t": "السندات",
+    "kids": [
+     "خصم وعلاوة",
+     "طريقة الفائدة الفعلية",
+     "الإطفاء المبكر",
+     "القابلة للتحويل"
+    ]
+   },
+   {
+    "t": "الإيجارات",
+    "kids": [
+     "حق الاستخدام",
+     "التمويلي والتشغيلي",
+     "منظور المؤجر",
+     "التبسيطات"
+    ]
+   },
+   {
+    "t": "إعادة الهيكلة",
+    "kids": [
+     "تعديل الشروط",
+     "قياس الالتزام الجديد"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "دعوى قضائية يُرجّح خسارتها بمبلغ قابل للتقدير. المعالجة:",
+    "opts": [
+     "إفصاح فقط",
+     "اعتراف بالتزام ومصروف",
+     "لا شيء",
+     "اعتراف بمكسب"
+    ],
+    "a": 1,
+    "why": "الاحتمال المرجح مع قابلية التقدير يستدعي الاعتراف بالالتزام والمصروف."
+   },
+   {
+    "q": "سندات بقيمة اسمية ١٫٠٠٠٫٠٠٠ وكوبون ٦٪ وسوق ٨٪. سعر الإصدار:",
+    "opts": [
+     "أعلى من القيمة الاسمية",
+     "أقل من القيمة الاسمية",
+     "يساوي القيمة الاسمية",
+     "لا يمكن تحديده"
+    ],
+    "a": 1,
+    "why": "سعر السوق أعلى من الكوبون، فالسند يُصدر بخصم أي أقل من القيمة الاسمية."
+   },
+   {
+    "q": "مصروف فائدة السنة الأولى للسند =",
+    "opts": [
+     "القيمة الاسمية × الكوبون",
+     "القيمة الدفترية × سعر السوق",
+     "القيمة الاسمية × سعر السوق",
+     "الكوبون + الخصم"
+    ],
+    "a": 1,
+    "why": "طريقة الفائدة الفعلية تستخدم القيمة الدفترية × سعر السوق."
+   },
+   {
+    "q": "الإيجار التشغيلي للمستأجر يُعترف به:",
+    "opts": [
+     "مصروف فقط بلا أصل أو التزام",
+     "أصل حق استخدام والتزام مع مصروف بخط ثابت",
+     "أصل فقط",
+     "التزام فقط"
+    ],
+    "a": 1,
+    "why": "وفق ASC 842 يُعترف بأصل حق استخدام والتزام، مع مصروف إيجار بخط ثابت."
+   },
+   {
+    "q": "المكسب المحتمل من دعوى:",
+    "opts": [
+     "يُعترف به إذا كان محتملًا",
+     "لا يُعترف به ويُفصح عنه إذا كان محتملًا",
+     "يُعترف به في الدخل الشامل",
+     "يُعترف به عند التسوية فقط"
+    ],
+    "a": 1,
+    "why": "المكاسب المحتملة لا تُعترف بها، وتُفصح عند احتمالها."
+   },
+   {
+    "q": "التزام محتمل ممكن بشكل معقول وغير قابل للتقدير:",
+    "opts": [
+     "يُعترف به",
+     "يُفصح عنه",
+     "لا اعتراف ولا إفصاح",
+     "يُعترف به بمبلغ رمزي"
+    ],
+    "a": 1,
+    "why": "الاحتمال المعقول يستدعي الإفصاح دون اعتراف."
+   },
+   {
+    "q": "إيجار بـ ٥٠٠٫٠٠٠ سنويًا لخمس سنوات وسعر ٦٪ (معامل ٤٫٢١٢٤). القيمة الحالية للالتزام:",
+    "opts": [
+     "٢٫٥٠٠٫٠٠٠",
+     "٢٫١٠٦٫٢٠٠",
+     "٥٠٠٫٠٠٠",
+     "٢٫٢٠٠٫٠٠٠"
+    ],
+    "a": 1,
+    "why": "٥٠٠٫٠٠٠ × ٤٫٢١٢٤ = ٢٫١٠٦٫٢٠٠ ريال."
+   },
+   {
+    "q": "إطفاء سند مبكرًا بمبلغ أعلى من قيمته الدفترية ينتج:",
+    "opts": [
+     "ربحًا",
+     "خسارة",
+     "تعديلًا على حقوق الملكية",
+     "لا أثر"
+    ],
+    "a": 1,
+    "why": "الفرق بين السعر المدفوع والقيمة الدفترية خسارة عند الدفع الأعلى."
+   }
+  ]
+ },
+ "en": {
+  "title": "Liabilities, bonds and leases",
+  "sub": "Part 2 · Section B — present value and the effective rate, and when a contingency is recognised",
+  "tree": [
+   {
+    "t": "Contingencies",
+    "kids": [
+     "Probable",
+     "Reasonably possible",
+     "Remote",
+     "Contingent gains"
+    ]
+   },
+   {
+    "t": "Bonds",
+    "kids": [
+     "Discount and premium",
+     "Effective interest method",
+     "Early extinguishment",
+     "Convertibles"
+    ]
+   },
+   {
+    "t": "Leases",
+    "kids": [
+     "Right of use",
+     "Finance and operating",
+     "Lessor view",
+     "Expedients"
+    ]
+   },
+   {
+    "t": "Restructuring",
+    "kids": [
+     "Modified terms",
+     "Measuring the new liability"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Litigation is probable and the amount is estimable. Treatment:",
+    "opts": [
+     "Disclosure only",
+     "Recognise a liability and expense",
+     "No action",
+     "Recognise a gain"
+    ],
+    "a": 1,
+    "why": "A probable and estimable loss requires recognising a liability and expense."
+   },
+   {
+    "q": "Bonds with a 1,000,000 face value, a 6% coupon and an 8% market rate are issued at:",
+    "opts": [
+     "Above face value",
+     "Below face value",
+     "Equal to face value",
+     "Cannot be determined"
+    ],
+    "a": 1,
+    "why": "The market rate exceeds the coupon, so the bond is issued at a discount, below face value."
+   },
+   {
+    "q": "First-year bond interest expense equals:",
+    "opts": [
+     "Face value × coupon",
+     "Carrying amount × market rate",
+     "Face value × market rate",
+     "Coupon plus discount"
+    ],
+    "a": 1,
+    "why": "The effective interest method uses carrying amount times the market rate."
+   },
+   {
+    "q": "For the lessee, an operating lease is recognised as:",
+    "opts": [
+     "Expense only with no asset or liability",
+     "A right-of-use asset and liability with straight-line expense",
+     "An asset only",
+     "A liability only"
+    ],
+    "a": 1,
+    "why": "Under ASC 842 a right-of-use asset and liability are recognised, with straight-line lease expense."
+   },
+   {
+    "q": "A probable gain from litigation is:",
+    "opts": [
+     "Recognised if probable",
+     "Not recognised and disclosed if probable",
+     "Recognised in other comprehensive income",
+     "Recognised only on settlement"
+    ],
+    "a": 1,
+    "why": "Contingent gains are not recognised and are disclosed when probable."
+   },
+   {
+    "q": "A reasonably possible contingency that cannot be estimated is:",
+    "opts": [
+     "Recognised",
+     "Disclosed",
+     "Neither recognised nor disclosed",
+     "Recognised at a nominal amount"
+    ],
+    "a": 1,
+    "why": "Reasonably possible requires disclosure without recognition."
+   },
+   {
+    "q": "A lease at 500,000 a year for five years at 6% (factor 4.2124) has a liability of:",
+    "opts": [
+     "2,500,000",
+     "2,106,200",
+     "500,000",
+     "2,200,000"
+    ],
+    "a": 1,
+    "why": "500,000 × 4.2124 = SAR 2,106,200."
+   },
+   {
+    "q": "Extinguishing a bond at a price above its carrying amount produces:",
+    "opts": [
+     "A gain",
+     "A loss",
+     "An equity adjustment",
+     "No effect"
+    ],
+    "a": 1,
+    "why": "The excess of price paid over carrying amount is a loss."
+   }
+  ]
+ }
 }

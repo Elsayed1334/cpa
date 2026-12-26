@@ -1,0 +1,504 @@
+{
+ "sections": [
+  {
+   "h_ar": "ما يُرسمل وما يُصرف: خط الفصل",
+   "h_en": "What is capitalised and what is expensed: the dividing line",
+   "ar": [
+    {
+     "type": "p",
+     "t": "خط الفصل واحد: هل المصروف يجعل الأصل قادرًا على أداء وظيفته كما هو متوقع، أم يحافظ فقط على قدرته الحالية؟ الأول يُرسمل، والثاني مصروف. والاختبار ليس في اسم البند بل في أثره."
+    },
+    {
+     "type": "table",
+     "title": "بنود حدّية وحكمها",
+     "head": [
+      "البند",
+      "المعالجة",
+      "السبب"
+     ],
+     "rows": [
+      [
+       "تكلفة تركيب آلة جديدة",
+       "رسملة",
+       "لازمة لجعل الأصل جاهزًا للاستخدام"
+      ],
+      [
+       "تدريب المشغلين",
+       "مصروف",
+       "لا يخلق أصلًا قابلًا للقياس"
+      ],
+      [
+       "صيانة دورية",
+       "مصروف",
+       "تحافظ على القدرة الحالية"
+      ],
+      [
+       "استبدال مكوّن رئيسي",
+       "رسملة مع شطب القديم",
+       "يحسّن القدرة أو يطيل العمر"
+      ],
+      [
+       "تأجيل إنتاج قبل التشغيل",
+       "مصروف (باستثناءات)",
+       "لا يُرسمل عادة"
+      ],
+      [
+       "فوائد على قرض إنشاء أصل مؤهل",
+       "رسملة",
+       "تكلفة اقتراض قابلة للرسملة"
+      ],
+      [
+       "إعادة تقييم أصل",
+       "ليست مصروفًا",
+       "تُعالج في الدخل الشامل"
+      ],
+      [
+       "تطوير داخلي بعد مرحلة البحث",
+       "رسملة بشروط",
+       "إثبات الجدوى والنية والموارد"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الإهلاك: ثلاثة أسئلة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "ما الأساس؟ التكلفة ناقص القيمة المتبقية.",
+      "ما العمر؟ العمر الإنتاجي المتوقع، لا العمر القانوني.",
+      "ما الطريقة؟ قسط ثابت، أو متناقص، أو وحدات إنتاج — بحسب نمط المنفعة.",
+      "القيمة المتبقية والعمر يُراجَعان سنويًا، وأي تغيّر يُعالج للأمام لا بأثر رجعي.",
+      "الأرض لا تُستهلك؛ والأصل غير المستخدم يُستهلك إن كان جاهزًا للاستخدام."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: مقارنة طريقتين",
+     "lines": [
+      [
+       "آلة ١٢٠ ألفًا، قيمة متبقية ٢٠ ألفًا، عمر ٥ سنوات",
+       "بيانات"
+      ],
+      [
+       "قسط ثابت: (١٢٠ − ٢٠) ÷ ٥ = ٢٠ ألفًا سنويًا",
+       "طريقة"
+      ],
+      [
+       "متناقص مضاعف: ٤٠٪ × القيمة الدفترية: ٤٨، ٢٨٫٨، ١٧٫٣، ١٠٫٤، ٦٫٢",
+       "طريقة"
+      ],
+      [
+       "وحدات إنتاج: (١٠٠ ألف ÷ ٥٠٠ ألف وحدة) × إنتاج السنة",
+       "طريقة"
+      ],
+      [
+       "الأثر: نفس الأصل، مصروف مختلف جوهريًا في السنة الأولى",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الرسملة: إن كان المصروف يجعل الأصل يعمل لأول مرة، رسمل؛ وإن كان يبقيه يعمل، اصرف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "There is one dividing line: does the outlay make the asset capable of operating as intended, or merely maintain its current capability? The first is capitalised, the second expensed. The test is the effect, not the label."
+    },
+    {
+     "type": "table",
+     "title": "Borderline items and treatment",
+     "head": [
+      "Item",
+      "Treatment",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Installing a new machine",
+       "Capitalise",
+       "Needed to bring it to working condition"
+      ],
+      [
+       "Operator training",
+       "Expense",
+       "Creates no measurable asset"
+      ],
+      [
+       "Routine servicing",
+       "Expense",
+       "Maintains current capability"
+      ],
+      [
+       "Replacing a major component",
+       "Capitalise and derecognise the old",
+       "Improves capability or extends life"
+      ],
+      [
+       "Pre-operating production delays",
+       "Expense (with exceptions)",
+       "Not normally capitalised"
+      ],
+      [
+       "Interest on a loan funding a qualifying asset",
+       "Capitalise",
+       "A borrowable cost"
+      ],
+      [
+       "Revaluation of an asset",
+       "Not an expense",
+       "Taken to other comprehensive income"
+      ],
+      [
+       "Internal development after the research phase",
+       "Capitalise if conditions met",
+       "Feasibility, intention and resources evidenced"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Depreciation: three questions"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "What is the base? Cost less residual value.",
+      "What is the life? The expected useful life, not the legal life.",
+      "Which method? Straight line, reducing balance, or units of production, following the pattern of benefit.",
+      "Residual value and life are reviewed annually, and any change is prospective, not retrospective.",
+      "Land is not depreciated; an idle asset is depreciated if it is available for use."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: two methods compared",
+     "lines": [
+      [
+       "Machine 120k, residual 20k, life five years",
+       "Data"
+      ],
+      [
+       "Straight line: (120 - 20) / 5 = 20k a year",
+       "Method"
+      ],
+      [
+       "Double declining at 40% of carrying value: 48, 28.8, 17.3, 10.4, 6.2",
+       "Method"
+      ],
+      [
+       "Units of production: (100k / 500k units) x the year's output",
+       "Method"
+      ],
+      [
+       "Effect: the same asset with a materially different first-year charge",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Capitalisation rule: if the outlay makes the asset work for the first time, capitalise; if it keeps it working, expense."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاضمحلال: وحدات توليد النقد والخطوات",
+   "h_en": "Impairment: cash generating units and the steps",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاضمحلال ليس «انخفاض القيمة السوقية» فقط، بل اختبار: هل القيمة الدفترية أكبر من المبلغ القابل للاسترداد؟ والمبلغ القابل للاسترداد هو الأعلى بين القيمة العادلة ناقص تكاليف البيع والقيمة الاستخدامية."
+    },
+    {
+     "type": "calc",
+     "title": "خطوات الحساب",
+     "lines": [
+      [
+       "القيمة الدفترية للأصل ٩٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "القيمة العادلة ناقص تكاليف البيع ٧٥٠ ألفًا",
+       "مدخل"
+      ],
+      [
+       "القيمة الاستخدامية (تدفقات مخصومة) ٨٢٠ ألفًا",
+       "مدخل"
+      ],
+      [
+       "المبلغ القابل للاسترداد = الأعلى = ٨٢٠ ألفًا",
+       "قاعدة"
+      ],
+      [
+       "الخسارة = ٩٠٠ − ٨٢٠ = ٨٠ ألفًا تُعترف فورًا في الربح",
+       "نتيجة"
+      ],
+      [
+       "لا تُعكس الخسارة لاحقًا إلا في حالات محددة (أصول غير الشهرة)",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "مؤشرات تستدعي الاختبار"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "انخفاض سعر السوق أكثر من المتوقع، أو تغيّر تقني يجعل الأصل قديمًا.",
+      "أداء تشغيلي أسوأ من الخطة (تدفق نقدي أو ربح تشغيلي).",
+      "ارتفاع معدل الفائدة المستخدم في الخصم.",
+      "قرار إعادة هيكلة أو بيع أو إيقاف خط إنتاج.",
+      "الشهرة تُختبر سنويًا بلا حاجة لمؤشر.",
+      "الخسارة تُوزَّع على أصول الوحدة بالترتيب: الشهرة أولًا، ثم الأصول الأخرى بنسب قيمتها الدفترية."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: وحدة مولدة للنقد",
+     "lines": [
+      [
+       "وحدة: شهرة ١٠٠، أصول أخرى ٥٠٠ = دفترية ٦٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "المبلغ القابل للاسترداد ٤٨٠ ألفًا",
+       "مدخل"
+      ],
+      [
+       "الخسارة ١٢٠ ألفًا: تُخصم من الشهرة أولًا (١٠٠) والباقي ٢٠ من الأصول الأخرى",
+       "توزيع"
+      ],
+      [
+       "بعد الخسارة: الشهرة صفر، والأصول ٤٨٠",
+       "نتيجة"
+      ],
+      [
+       "لا تُعاد الشهرة للظهور لاحقًا ولو تحسّنت القيمة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة الحاكمة: الشهرة تُختبر سنويًا، والخسارة تُعترف الآن، وعكسها للشهرة ممنوع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Impairment is not merely 'the market value fell' but a test: is carrying value greater than recoverable amount? Recoverable amount is the higher of fair value less costs of disposal and value in use."
+    },
+    {
+     "type": "calc",
+     "title": "The steps",
+     "lines": [
+      [
+       "Carrying value of the asset 900k",
+       "Data"
+      ],
+      [
+       "Fair value less costs of disposal 750k",
+       "Input"
+      ],
+      [
+       "Value in use (discounted flows) 820k",
+       "Input"
+      ],
+      [
+       "Recoverable amount = the higher = 820k",
+       "Rule"
+      ],
+      [
+       "Loss = 900 - 820 = 80k recognised immediately in profit",
+       "Result"
+      ],
+      [
+       "The loss is not reversed later except in specified cases (not goodwill)",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Indicators that trigger a test"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Market price falling more than expected, or a technological change making the asset obsolete.",
+      "Operating performance below plan (cash flow or operating profit).",
+      "A rise in the discount rate used.",
+      "A decision to restructure, sell or discontinue a product line.",
+      "Goodwill is tested annually without needing an indicator.",
+      "A loss is allocated across the unit's assets in order: goodwill first, then the others in proportion to carrying value."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a cash generating unit",
+     "lines": [
+      [
+       "Unit: goodwill 100, other assets 500 = carrying 600k",
+       "Data"
+      ],
+      [
+       "Recoverable amount 480k",
+       "Input"
+      ],
+      [
+       "Loss 120k: charged to goodwill first (100) and the remaining 20 to other assets",
+       "Allocation"
+      ],
+      [
+       "After the loss: goodwill nil, assets 480",
+       "Result"
+      ],
+      [
+       "Goodwill is never reinstated later even if value recovers",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Governing rule: goodwill is tested annually, the loss is recognised now, and its reversal is prohibited."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الحسابات",
+     "lines": [
+      [
+       "الإهلاك بالقسط الثابت = (التكلفة − القيمة المتبقية) ÷ العمر",
+       "إهلاك"
+      ],
+      [
+       "المتناقص المضاعف = (٢ ÷ العمر) × القيمة الدفترية",
+       "إهلاك"
+      ],
+      [
+       "القيمة الدفترية = التكلفة − مجمع الإهلاك − خسائر الاضمحلال",
+       "قياس"
+      ],
+      [
+       "خسارة الاضمحلال = القيمة الدفترية − المبلغ القابل للاسترداد",
+       "اختبار"
+      ],
+      [
+       "المبلغ القابل للاسترداد = الأعلى بين (القيمة العادلة − تكاليف البيع) والقيمة الاستخدامية",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "ما يحافظ على القدرة مصروف، وما يضيف قدرة يُرسمل",
+       "قاعدة"
+      ],
+      [
+       "الأرض لا تُستهلك",
+       "قاعدة"
+      ],
+      [
+       "تغيّر العمر أو المتبقية يُعالج للأمام",
+       "قاعدة"
+      ],
+      [
+       "الشهرة تُختبر سنويًا",
+       "قاعدة"
+      ],
+      [
+       "خسارة الشهرة لا تُعكس",
+       "قاعدة"
+      ],
+      [
+       "الإهلاك يبدأ عند الجهوزية لا عند الاستخدام الفعلي",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة تُغلق الأصول: هل يُرسمل؟ كيف يُستهلك؟ ومتى يُخفَّض؟ والإجابة عن الثالث ليست اختيارية."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Computations",
+     "lines": [
+      [
+       "Straight line = (cost - residual) / life",
+       "Depreciation"
+      ],
+      [
+       "Double declining = (2 / life) x carrying value",
+       "Depreciation"
+      ],
+      [
+       "Carrying value = cost - accumulated depreciation - impairment losses",
+       "Measurement"
+      ],
+      [
+       "Impairment loss = carrying value - recoverable amount",
+       "Test"
+      ],
+      [
+       "Recoverable amount = higher of (fair value - disposal costs) and value in use",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Maintaining capability is expensed; adding capability is capitalised",
+       "Rule"
+      ],
+      [
+       "Land is not depreciated",
+       "Rule"
+      ],
+      [
+       "A change in life or residual is prospective",
+       "Rule"
+      ],
+      [
+       "Goodwill is tested annually",
+       "Rule"
+      ],
+      [
+       "A goodwill impairment is never reversed",
+       "Rule"
+      ],
+      [
+       "Depreciation starts when available for use, not when actually used",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three questions close the assets topic: capitalise? how is it consumed? when is it written down? The third is not optional."
+    }
+   ]
+  }
+ ]
+}

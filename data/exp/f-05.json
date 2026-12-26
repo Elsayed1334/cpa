@@ -1,0 +1,464 @@
+{
+ "sections": [
+  {
+   "h_ar": "السندات: الإصدار بخصم أو علاوة وطريقة الفائدة الفعلية",
+   "h_en": "Bonds: issued at a discount or premium, and the effective interest method",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سعر السند يتحدد بمقارنة معدل القسيمة بمعدل السوق: إن كان معدل السوق أعلى، يُباع السند بخصم؛ وإن كان أقل، يُباع بعلاوة. والالتزام يُسجل بالقيمة الحالية لا بالقيمة الاسمية، ثم يزداد بطريقة الفائدة الفعلية."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: إصدار بخصم",
+     "lines": [
+      [
+       "سند ١٠٠ ألف، قسيمة ٥٪ سنويًا، ٥ سنوات، معدل السوق ٧٪",
+       "بيانات"
+      ],
+      [
+       "القيمة الحالية: ٥ × ٤٫١٠٠ (معامل القسط) + ١٠٠ × ٠٫٧١٣ (معامل الأصل) = ٩١٫٨ ألفًا",
+       "إصدار"
+      ],
+      [
+       "السنة ١: مصروف فائدة = ٩١٫٨ × ٧٪ = ٦٫٤٣، نقدًا ٥، والفرق ١٫٤٣ يزيد الالتزام",
+       "فائدة فعلية"
+      ],
+      [
+       "السنة ٢: (٩١٫٨ + ١٫٤٣) × ٧٪ = ٦٫٥٣، والالتزام يرتفع تدريجيًا حتى ١٠٠",
+       "استهلاك الخصم"
+      ],
+      [
+       "إجمالي مصروف الفائدة على العمر = ٥٠ قسيمة + ٨٫٢ خصم = ٥٨٫٢ ألفًا",
+       "إجمالي"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاث نقاط تُسأل دائمًا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تكاليف الإصدار تُخصم من قيمة الالتزام وتُستهلك بمعدل الفائدة الفعلية، لا تُرسمل كأصل.",
+      "السندات القابلة للتحويل تُفصل إلى التزام وعنصر ملكية بالقيمة العادلة للجزء الالتزامي.",
+      "الاستدعاء المبكر ينتج ربحًا أو خسارة تُعترف في الربح، لأن القيمة الدفترية تُقارن بمبلغ السداد.",
+      "إعادة التفاوض على الشروط قد تكون تعديلًا أو انقضاءً، والفرق في التدفقات النقدية المخصومة هو الاختبار."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: استدعاء مبكر",
+     "lines": [
+      [
+       "القيمة الدفترية للسند بعد ٣ سنوات ٩٦٫٢ ألفًا",
+       "بيانات"
+      ],
+      [
+       "مبلغ الاستدعاء ١٠٢ ألفًا",
+       "بيانات"
+      ],
+      [
+       "خسارة الاستدعاء = ٥٫٨ آلاف تُعترف في الربح",
+       "نتيجة"
+      ],
+      [
+       "لو كان مبلغ الاستدعاء ٩٤ ألفًا: ربح ٢٫٢ ألف",
+       "حالة أخرى"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة: الالتزام بالقيمة الحالية، والفائدة بالمعدل الفعلي، والفرق بين السعر والاسم يُستهلك على العمر لا يُعترف مرة واحدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A bond's price follows the coupon against the market rate: if the market rate is higher, the bond sells at a discount; if lower, at a premium. The liability is recorded at present value, not face value, then accreted using the effective interest method."
+    },
+    {
+     "type": "calc",
+     "title": "Example: issued at a discount",
+     "lines": [
+      [
+       "Bond 100k, coupon 5% a year, five years, market rate 7%",
+       "Data"
+      ],
+      [
+       "Present value: 5 x 4.100 (annuity) + 100 x 0.713 (principal) = 91.8k",
+       "Issue"
+      ],
+      [
+       "Year 1: interest expense 91.8 x 7% = 6.43, cash 5, the 1.43 difference increases the liability",
+       "Effective interest"
+      ],
+      [
+       "Year 2: (91.8 + 1.43) x 7% = 6.53, and the liability climbs gradually to 100",
+       "Discount amortisation"
+      ],
+      [
+       "Total interest over the life = 50 coupons + 8.2 discount = 58.2k",
+       "Total"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three points always asked"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Issue costs are deducted from the liability and amortised at the effective rate; they are not an asset.",
+      "Convertible bonds are split into a liability and an equity element at the fair value of the liability part.",
+      "Early redemption produces a gain or loss in profit, comparing carrying value with the amount paid.",
+      "Renegotiation may be a modification or an extinguishment; the test is the change in discounted cash flows."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: early redemption",
+     "lines": [
+      [
+       "Carrying value of the bond after three years 96.2k",
+       "Data"
+      ],
+      [
+       "Redemption amount 102k",
+       "Data"
+      ],
+      [
+       "Loss on redemption = 5.8k recognised in profit",
+       "Result"
+      ],
+      [
+       "Had the redemption amount been 94k: a gain of 2.2k",
+       "Alternative"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the liability sits at present value, interest accrues at the effective rate, and the gap between price and face is consumed over the life rather than recognised at once."
+    }
+   ]
+  },
+  {
+   "h_ar": "الالتزامات المحتملة والمخصصات: ثلاثة احتمالات وثلاث معالجات",
+   "h_en": "Contingencies and provisions: three likelihoods, three treatments",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الالتزام المحتمل لا يُعترف به إلا إذا كان احتمال السداد مرجحًا ويمكن قياس المبلغ بموثوقية. والمقياس ثلاثي: مرجح (أكثر من ٥٠٪) يُعترف، ممكن (أقل من مرجح) يُفصح، بعيد لا يُذكر."
+    },
+    {
+     "type": "table",
+     "title": "المعالجة بحسب الاحتمال",
+     "head": [
+      "الاحتمال",
+      "المعالجة",
+      "أين تظهر"
+     ],
+     "rows": [
+      [
+       "مرجح ويمكن قياسه",
+       "مخصص (التزام)",
+       "الميزانية والربح"
+      ],
+      [
+       "مرجح ولا يمكن قياسه بموثوقية",
+       "إفصاح عن التزام محتمل",
+       "الإفصاحات"
+      ],
+      [
+       "ممكن",
+       "إفصاح عن التزام محتمل",
+       "الإفصاحات"
+      ],
+      [
+       "بعيد",
+       "لا شيء",
+       "—"
+      ],
+      [
+       "عقد بمبلغ جزافي مستقبلي (Onerous)",
+       "مخصص بالخسارة المتوقعة",
+       "الربح"
+      ],
+      [
+       "إعادة هيكلة معلنة",
+       "مخصص بعد إعلان الخطة",
+       "الربح"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ما يُدخل في المخصص وما لا يُدخل"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "يُدخل: أفضل تقدير للتكلفة المستقبلية اللازمة للسداد، مع المخاطر وعدم التأكد.",
+      "لا يُدخل: الخسائر التشغيلية المستقبلية، ولا مصروف إعادة التدريب، ولا تكاليف الموظفين الباقين في إعادة الهيكلة.",
+      "يُخصم المخصص إذا كان أثر الزمن جوهريًا، بمعدل قبل الضريبة يعكس المخاطر الحالية.",
+      "المخصص يُراجَع كل فترة: يُزاد أو يُخفَّض، والعكس في الربح لا في الدخل الشامل.",
+      "إذا صار الالتزام مؤكدًا بمبلغ مختلف، يُسوّى الفرق في الربح."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: ثلاث حالات متقاربة",
+     "lines": [
+      [
+       "دعوى قضائية: احتمال الخسارة ٦٥٪ بمبلغ ٤٠٠ ألف قابل للتقدير",
+       "مرجح"
+      ],
+      [
+       "المعالجة: مخصص ٤٠٠ ألف يُخصم من الربح",
+       "اعتراف"
+      ],
+      [
+       "دعوى أخرى: احتمال ٤٠٪ بمبلغ غير محدد",
+       "ممكن"
+      ],
+      [
+       "المعالجة: إفصاح بلا مخصص، وذكر طبيعة النزاع",
+       "إفصاح"
+      ],
+      [
+       "ضمان قانوني على منتج: تقدير ١٢٠ ألفًا بمعدل تاريخي",
+       "مخصص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفارق بين الإفصاح والاعتراف ليس في حجم الخطر بل في الاحتمال والقابلية للقياس. من يعترف بلا قياس يخمّن، ومن يفصح عن مؤكد يؤجل الخسارة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A liability is recognised only where settlement is probable and the amount can be measured reliably. The scale is threefold: probable (above 50%) is recognised, possible is disclosed, remote is not mentioned."
+    },
+    {
+     "type": "table",
+     "title": "Treatment by likelihood",
+     "head": [
+      "Likelihood",
+      "Treatment",
+      "Where it appears"
+     ],
+     "rows": [
+      [
+       "Probable and measurable",
+       "Provision (a liability)",
+       "Balance sheet and profit"
+      ],
+      [
+       "Probable but not reliably measurable",
+       "Disclose a contingent liability",
+       "Disclosures"
+      ],
+      [
+       "Possible",
+       "Disclose a contingent liability",
+       "Disclosures"
+      ],
+      [
+       "Remote",
+       "Nothing",
+       "-"
+      ],
+      [
+       "Onerous contract",
+       "Provision for the expected loss",
+       "Profit"
+      ],
+      [
+       "Announced restructuring",
+       "Provision after the plan is announced",
+       "Profit"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "What enters the provision and what does not"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Included: the best estimate of the future cost required to settle, with its risks and uncertainty.",
+      "Excluded: future operating losses, retraining costs, and the cost of staff who remain after a restructuring.",
+      "Discount the provision where the time effect is material, at a pre-tax rate reflecting current risks.",
+      "The provision is reviewed each period: increased or reduced, with the reversal in profit not in other comprehensive income.",
+      "Where the liability becomes certain at a different amount, the difference is settled in profit."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: three similar cases",
+     "lines": [
+      [
+       "A lawsuit: 65% chance of losing, reliably estimated at 400k",
+       "Probable"
+      ],
+      [
+       "Treatment: a 400k provision charged to profit",
+       "Recognition"
+      ],
+      [
+       "Another claim: 40% likelihood, amount unquantified",
+       "Possible"
+      ],
+      [
+       "Treatment: disclosure with no provision, describing the dispute",
+       "Disclosure"
+      ],
+      [
+       "A statutory product warranty: 120k estimated from history",
+       "Provision"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The difference between disclosure and recognition is not the size of the risk but its likelihood and measurability. Recognising without measurement is guessing; disclosing a certain loss defers it."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الالتزامات",
+     "lines": [
+      [
+       "سعر الإصدار = القيمة الحالية للقسائم + القيمة الحالية للأصل",
+       "تسعير"
+      ],
+      [
+       "مصروف الفائدة = القيمة الدفترية الافتتاحية × المعدل الفعلي",
+       "فائدة"
+      ],
+      [
+       "استهلاك الخصم = مصروف الفائدة − القسيمة المدفوعة",
+       "تسوية"
+      ],
+      [
+       "المخصص = أفضل تقدير + مخاطر + خصم زمني إن كان جوهريًا",
+       "قياس"
+      ],
+      [
+       "نسبة المديونية = إجمالي الالتزامات ÷ إجمالي الأصول",
+       "ملاءة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الالتزام بالقيمة الحالية لا بالاسم",
+       "قاعدة"
+      ],
+      [
+       "تكاليف الإصدار تُخصم من الالتزام",
+       "قاعدة"
+      ],
+      [
+       "مرجح يُعترف، ممكن يُفصح، بعيد يُهمل",
+       "قاعدة"
+      ],
+      [
+       "لا مخصص لخسائر تشغيلية مستقبلية",
+       "قاعدة"
+      ],
+      [
+       "المخصص يُراجَع كل فترة",
+       "قاعدة"
+      ],
+      [
+       "الاستدعاء المبكر يعترف بالفرق في الربح",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة لكل التزام: هل هو قائم؟ وبأي قيمة حالية؟ وهل تغيّر تقديره؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Liabilities",
+     "lines": [
+      [
+       "Issue price = present value of coupons + present value of principal",
+       "Pricing"
+      ],
+      [
+       "Interest expense = opening carrying value x effective rate",
+       "Interest"
+      ],
+      [
+       "Discount amortisation = interest expense - coupon paid",
+       "Adjustment"
+      ],
+      [
+       "Provision = best estimate + risks + time discount where material",
+       "Measurement"
+      ],
+      [
+       "Leverage = total liabilities / total assets",
+       "Solvency"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Liabilities at present value, not face value",
+       "Rule"
+      ],
+      [
+       "Issue costs are deducted from the liability",
+       "Rule"
+      ],
+      [
+       "Probable is recognised, possible is disclosed, remote is ignored",
+       "Rule"
+      ],
+      [
+       "No provision for future operating losses",
+       "Rule"
+      ],
+      [
+       "Provisions are reviewed each period",
+       "Rule"
+      ],
+      [
+       "Early redemption recognises the difference in profit",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three questions for every liability: does it exist, at what present value, and has its estimate changed?"
+    }
+   ]
+  }
+ ]
+}
