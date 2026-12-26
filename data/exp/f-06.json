@@ -1,0 +1,518 @@
+{
+ "sections": [
+  {
+   "h_ar": "ربحية السهم: الأساسي والمخفف بالأرقام",
+   "h_en": "Earnings per share: basic and diluted with numbers",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ربحية السهم تقيس نصيب السهم العادي من الربح. والأساسي يستخدم المتوسط المرجح للأسهم القائمة، والمخفف يضيف الأسهم التي قد تنشأ من الأدوات القابلة للتحويل والخيارات، بشرط أن يكون الأثر مخففًا لا معززًا."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: المتوسط المرجح",
+     "lines": [
+      [
+       "١ يناير: ١٠٠ ألف سهم قائم",
+       "بيانات"
+      ],
+      [
+       "١ يوليو: إصدار ٢٠ ألف سهم جديد",
+       "بيانات"
+      ],
+      [
+       "المتوسط المرجح = (١٠٠ × ٦÷١٢) + (١٢٠ × ٦÷١٢) = ٥٠ + ٦٠ = ١١٠ آلاف سهم",
+       "حساب"
+      ],
+      [
+       "الربح ٣٣٠ ألفًا → ربحية أساسية = ٣٣٠ ÷ ١١٠ = ٣ ريالات",
+       "نتيجة"
+      ],
+      [
+       "إصدار أسهم مجانية (تجزئة) يُعاد به حساب السنوات السابقة كأنه حدث في البداية",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التخفيف: طريقتان مختلفتان"
+    },
+    {
+     "type": "table",
+     "title": "الأداة وطريقة الحساب",
+     "head": [
+      "الأداة",
+      "الطريقة",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "خيارات وحقوق شراء",
+       "طريقة أسهم الخزينة: الأسهم الزائدة = المكتتبة − (متحصلات ÷ متوسط السعر)",
+       "لا تُضاف متحصلات فعلية"
+      ],
+      [
+       "سندات قابلة للتحويل",
+       "إضافة الفائدة بعد الضريبة للربح، وإضافة الأسهم للمقام",
+       "يُختبر التخفيف"
+      ],
+      [
+       "أسهم ممتازة قابلة للتحويل",
+       "إلغاء توزيعاتها من الربح، وإضافة الأسهم",
+       "الترتيب من الأكثر تخفيفًا"
+      ],
+      [
+       "عقود قد تُسدد نقدًا أو أسهمًا",
+       "تُفترض التسوية بالأسهم إن كان ذلك مخففًا",
+       "تقدير الإدارة يُفحص"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: خيارات",
+     "lines": [
+      [
+       "١٠٠ ألف خيار بسعر تنفيذ ٢٠، ومتوسط سعر السوق ٢٥",
+       "بيانات"
+      ],
+      [
+       "المتحصلات ٢ مليون ÷ ٢٥ = ٨٠ ألف سهم كان يمكن شراؤها",
+       "حساب"
+      ],
+      [
+       "الأسهم الزائدة = ١٠٠ − ٨٠ = ٢٠ ألف سهم",
+       "تخفيف"
+      ],
+      [
+       "المقام المخفف = ١١٠ + ٢٠ = ١٣٠ ألف سهم",
+       "نتيجة"
+      ],
+      [
+       "ربحية مخففة = ٣٣٠ ÷ ١٣٠ = ٢٫٥٤ ريال مقابل ٣ أساسية",
+       "مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الترتيب: تُدخل الأدوات من الأكثر تخفيفًا إلى الأقل، وتُوقف عند أول أداة ترفع ربحية السهم (معززة)."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Earnings per share measures the ordinary shareholder's share of profit. Basic uses the weighted average of shares outstanding, and diluted adds the shares that could arise from convertible instruments and options, provided the effect is dilutive rather than anti-dilutive."
+    },
+    {
+     "type": "calc",
+     "title": "Example: weighted average",
+     "lines": [
+      [
+       "1 January: 100,000 shares outstanding",
+       "Data"
+      ],
+      [
+       "1 July: issue of 20,000 new shares",
+       "Data"
+      ],
+      [
+       "Weighted average = (100 x 6/12) + (120 x 6/12) = 50 + 60 = 110 thousand shares",
+       "Computation"
+      ],
+      [
+       "Profit 330k means basic EPS = 330 / 110 = 3.00",
+       "Result"
+      ],
+      [
+       "A bonus issue (split) restates prior years as if it happened at the start",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Dilution: two different methods"
+    },
+    {
+     "type": "table",
+     "title": "Instrument and method",
+     "head": [
+      "Instrument",
+      "Method",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Options and warrants",
+       "Treasury stock method: incremental shares = options - (proceeds / average price)",
+       "No actual proceeds added"
+      ],
+      [
+       "Convertible bonds",
+       "Add after-tax interest to profit and the shares to the denominator",
+       "Test for dilution"
+      ],
+      [
+       "Convertible preference shares",
+       "Remove their dividend from profit and add the shares",
+       "Order from most dilutive"
+      ],
+      [
+       "Contracts settling in cash or shares",
+       "Assume share settlement where that is dilutive",
+       "Management's estimate is tested"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: options",
+     "lines": [
+      [
+       "100,000 options at an exercise price of 20, average market price 25",
+       "Data"
+      ],
+      [
+       "Proceeds 2m / 25 = 80,000 shares that could have been bought",
+       "Computation"
+      ],
+      [
+       "Incremental shares = 100 - 80 = 20 thousand",
+       "Dilution"
+      ],
+      [
+       "Diluted denominator = 110 + 20 = 130 thousand shares",
+       "Result"
+      ],
+      [
+       "Diluted EPS = 330 / 130 = 2.54 against basic 3.00",
+       "Comparison"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Ordering rule: include instruments from most to least dilutive, and stop at the first instrument that raises EPS (anti-dilutive)."
+    }
+   ]
+  },
+  {
+   "h_ar": "الضرائب المؤجلة: من الفرق المؤقت إلى الرصيد",
+   "h_en": "Deferred tax: from temporary difference to balance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضريبة المؤجلة ليست ضريبة دفعناها، بل أثر التوقيت: فرق بين القيمة الدفترية والأساس الضريبي سيُعكس في المستقبل. والفرق المؤقت الخاضع للضريبة يُنتج التزامًا، والفرق القابل للخصم يُنتج أصلًا بشرط توقع ربح مستقبلي كافٍ."
+    },
+    {
+     "type": "table",
+     "title": "أمثلة على الفروق",
+     "head": [
+      "الحالة",
+      "القيمة الدفترية",
+      "الأساس الضريبي",
+      "النتيجة"
+     ],
+     "rows": [
+      [
+       "أصل ثابت بإهلاك متسارع ضريبيًا",
+       "أعلى",
+       "أقل",
+       "التزام مؤجل"
+      ],
+      [
+       "مخصص غير مقبول ضريبيًا حتى الدفع",
+       "التزام أقل",
+       "لا خصم بعد",
+       "أصل مؤجل"
+      ],
+      [
+       "إيراد مُقدَّم خاضع للضريبة عند التحصيل",
+       "التزام (إيراد مؤجل)",
+       "لا قيمة",
+       "أصل مؤجل"
+      ],
+      [
+       "استثمار في شركة تابعة (فروق غير موزعة)",
+       "أعلى",
+       "أقل",
+       "التزام إن كان التوزيع متوقعًا"
+      ],
+      [
+       "خسائر ضريبية مُرحّلة",
+       "—",
+       "—",
+       "أصل مؤجل بشرط الربح المتوقع"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حساب الرصيد",
+     "lines": [
+      [
+       "الفرق المؤقت الخاضع للضريبة ٤٠٠ ألف، ومعدل الضريبة المتوقع ٢٥٪",
+       "بيانات"
+      ],
+      [
+       "الالتزام المؤجل = ٤٠٠ × ٢٥٪ = ١٠٠ ألف",
+       "حساب"
+      ],
+      [
+       "فرق قابل للخصم ١٢٠ ألفًا → أصل مؤجل ٣٠ ألفًا بشرط الربح المتوقع",
+       "حساب"
+      ],
+      [
+       "الرصيد السابق ٨٠ ألفًا → مصروف الضريبة المؤجلة ٢٠ ألفًا",
+       "تسوية"
+      ],
+      [
+       "إن تغيّر المعدل إلى ٣٠٪ يُعاد قياس الرصيد كله بالمعدل الجديد",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ما لا يُعترف به"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الشهرة: لا يُعترف بها ضريبة مؤجلة في الاعتراف الأول.",
+      "الاعتراف الأول لأصل أو التزام في معاملة لا تؤثر في الربح المحاسبي ولا الضريبي.",
+      "الاستثمارات في التابعة حيث نتحكم في توقيت العكس ولا يُتوقع العكس قريبًا.",
+      "الأصل المؤجل يُخفَّض إذا لم يعد مرجحًا تحقق ربح كافٍ، والتخفيض يُعترف في الربح.",
+      "الضريبة المؤجلة على بنود الدخل الشامل تُعترف في الدخل الشامل لا في الربح."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة الحاكمة: كل فرق مؤقت له رصيد، إلا ما استُثني صراحة. ومن نسي الاستثناءات ضاع في تفاصيل الامتحان."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Deferred tax is not tax we paid but the effect of timing: a difference between carrying value and tax base that will reverse in future. A taxable temporary difference creates a liability, and a deductible one creates an asset provided sufficient future profit is expected."
+    },
+    {
+     "type": "table",
+     "title": "Examples of differences",
+     "head": [
+      "Case",
+      "Carrying value",
+      "Tax base",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Asset with accelerated tax depreciation",
+       "Higher",
+       "Lower",
+       "Deferred liability"
+      ],
+      [
+       "Provision not deductible until paid",
+       "Lower liability",
+       "No deduction yet",
+       "Deferred asset"
+      ],
+      [
+       "Revenue taxed on receipt",
+       "Liability (deferred revenue)",
+       "Nil",
+       "Deferred asset"
+      ],
+      [
+       "Investment in a subsidiary (undistributed)",
+       "Higher",
+       "Lower",
+       "Liability if distribution is expected"
+      ],
+      [
+       "Tax losses carried forward",
+       "-",
+       "-",
+       "Deferred asset if profit is expected"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: computing the balance",
+     "lines": [
+      [
+       "Taxable temporary difference 400k, expected tax rate 25%",
+       "Data"
+      ],
+      [
+       "Deferred liability = 400 x 25% = 100k",
+       "Computation"
+      ],
+      [
+       "Deductible difference 120k means a 30k asset, provided future profit is expected",
+       "Computation"
+      ],
+      [
+       "Opening balance 80k, so the deferred tax expense is 20k",
+       "Adjustment"
+      ],
+      [
+       "If the rate moves to 30%, the whole balance is remeasured at the new rate",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "What is not recognised"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Goodwill: no deferred tax is recognised on its initial recognition.",
+      "The initial recognition of an asset or liability in a transaction affecting neither accounting nor taxable profit.",
+      "Investments in subsidiaries where we control the timing of reversal and reversal is not expected soon.",
+      "A deferred asset is written down when sufficient future profit is no longer probable, with the write-down in profit.",
+      "Deferred tax on items in other comprehensive income is recognised in other comprehensive income, not profit."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Governing rule: every temporary difference has a balance except those expressly excluded. Forgetting the exclusions loses the exam detail."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الحسابات",
+     "lines": [
+      [
+       "ربحية السهم الأساسية = (الربح − توزيعات الأسهم الممتازة) ÷ المتوسط المرجح للأسهم",
+       "أساسي"
+      ],
+      [
+       "الأسهم الزائدة من الخيارات = المكتتبة − (المتحصلات ÷ متوسط سعر السوق)",
+       "تخفيف"
+      ],
+      [
+       "ربحية السهم المخففة = الربح المعدل ÷ المقام المعدل",
+       "مخفف"
+      ],
+      [
+       "الضريبة المؤجلة = الفرق المؤقت × المعدل المتوقع عند العكس",
+       "قياس"
+      ],
+      [
+       "معدل الضريبة الفعلي = مصروف الضريبة ÷ الربح قبل الضريبة",
+       "تحليل"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "المتوسط المرجح لا رصيد نهاية السنة",
+       "قاعدة"
+      ],
+      [
+       "إصدار المنحة يُعاد به حساب المقارنة",
+       "قاعدة"
+      ],
+      [
+       "الأدوات تُرتَّب من الأكثر تخفيفًا",
+       "قاعدة"
+      ],
+      [
+       "لا ضريبة مؤجلة على الشهرة",
+       "قاعدة"
+      ],
+      [
+       "الأصل المؤجل يحتاج ربحًا متوقعًا",
+       "قاعدة"
+      ],
+      [
+       "ضريبة بنود الدخل الشامل تُعترف في الدخل الشامل",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات تُغلق الموضوع: متوسط، تخفيف، فرق مؤقت. ومن أخطأ في الأولى أخطأ في الربحية، وفي الثانية في المقام، وفي الثالثة في الرصيد."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Computations",
+     "lines": [
+      [
+       "Basic EPS = (profit - preference dividends) / weighted average shares",
+       "Basic"
+      ],
+      [
+       "Incremental option shares = options - (proceeds / average market price)",
+       "Dilution"
+      ],
+      [
+       "Diluted EPS = adjusted profit / adjusted denominator",
+       "Diluted"
+      ],
+      [
+       "Deferred tax = temporary difference x expected rate on reversal",
+       "Measurement"
+      ],
+      [
+       "Effective tax rate = tax expense / profit before tax",
+       "Analysis"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Weighted average, not the year-end balance",
+       "Rule"
+      ],
+      [
+       "A bonus issue restates the comparative",
+       "Rule"
+      ],
+      [
+       "Instruments are ordered from most dilutive",
+       "Rule"
+      ],
+      [
+       "No deferred tax on goodwill",
+       "Rule"
+      ],
+      [
+       "A deferred asset needs expected future profit",
+       "Rule"
+      ],
+      [
+       "Tax on other comprehensive income items stays in other comprehensive income",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words close the topic: average, dilution, temporary difference. Miss the first and EPS is wrong, the second and the denominator is wrong, the third and the balance is wrong."
+    }
+   ]
+  }
+ ]
+}

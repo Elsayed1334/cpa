@@ -2,111 +2,1380 @@
  "slug": "f-06",
  "crumb_ar": "الجزء الثاني · القسم ب · الموضوع ١٦",
  "crumb_en": "Part 2 · Section B · Topic 16",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "ربحية السهم: الأساسي والمخفف بالأرقام",
+   "Earnings per share: basic and diluted with numbers"
+  ],
+  [
+   "الضرائب المؤجلة: من الفرق المؤقت إلى الرصيد",
+   "Deferred tax: from temporary difference to balance"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"حقوق الملكية هي الفرق بين الأصول والالتزامات، لكنها ليست رقمًا سلبيًا: فيها قرارات تُغيّر توزيع الثروة بين المساهمين (إصدار، إعادة شراء، توزيعات) وقرارات تُغيّر توقيت الضريبة (فروق مؤقتة)."},
-        {"type":"p","t":"الضريبة المؤجلة ليست ضريبة «إضافية»، بل أثر توقيت: الفرق بين ما تعترف به محاسبيًا وما تعترف به ضريبيًا اليوم. لذلك تُعترف كالتزام أو أصل بحسب ما سيحدث غدًا، لا بحسب ما حدث أمس."},
-        {"type":"note","t":"قاعدة القرار: في حقوق الملكية اسأل: هل المعاملة مع المساهمين بصفتهم مالكين؟ وفي الضريبة اسأل: هل الفرق مؤقت (ينعكس) أم دائم (لا ينعكس)؟"}],
-   "en":[{"type":"p","t":"Equity is assets minus liabilities, but it is not a passive number: it carries decisions that shift wealth between shareholders (issuance, buyback, distributions) and decisions that shift tax timing (temporary differences)."},
-        {"type":"p","t":"Deferred tax is not an extra tax but a timing effect: the gap between what is recognised for accounting and what is recognised for tax today. It is recognised as a liability or asset based on what will happen tomorrow, not what happened yesterday."},
-        {"type":"note","t":"Decision rule: in equity ask whether the transaction is with shareholders in their capacity as owners; in tax ask whether the difference is temporary (it reverses) or permanent (it does not)."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حقوق الملكية هي الفرق بين الأصول والالتزامات، لكنها ليست رقمًا سلبيًا: فيها قرارات تُغيّر توزيع الثروة بين المساهمين (إصدار، إعادة شراء، توزيعات) وقرارات تُغيّر توقيت الضريبة (فروق مؤقتة)."
+    },
+    {
+     "type": "p",
+     "t": "الضريبة المؤجلة ليست ضريبة «إضافية»، بل أثر توقيت: الفرق بين ما تعترف به محاسبيًا وما تعترف به ضريبيًا اليوم. لذلك تُعترف كالتزام أو أصل بحسب ما سيحدث غدًا، لا بحسب ما حدث أمس."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: في حقوق الملكية اسأل: هل المعاملة مع المساهمين بصفتهم مالكين؟ وفي الضريبة اسأل: هل الفرق مؤقت (ينعكس) أم دائم (لا ينعكس)؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Equity is assets minus liabilities, but it is not a passive number: it carries decisions that shift wealth between shareholders (issuance, buyback, distributions) and decisions that shift tax timing (temporary differences)."
+    },
+    {
+     "type": "p",
+     "t": "Deferred tax is not an extra tax but a timing effect: the gap between what is recognised for accounting and what is recognised for tax today. It is recognised as a liability or asset based on what will happen tomorrow, not what happened yesterday."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: in equity ask whether the transaction is with shareholders in their capacity as owners; in tax ask whether the difference is temporary (it reverses) or permanent (it does not)."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"إصدار الأسهم"},
-        {"type":"p","t":"تُسجل الأسهم العادية بالقيمة الاسمية في حساب رأس المال، والزيادة في حساب علاوة الإصدار. تكاليف الإصدار تُخصم من علاوة الإصدار (أو تُصرف إذا لم توجد علاوة). إصدار الأسهم مقابل أصول غير نقدية يُقاس بالقيمة العادلة للأصول أو للأسهم، أيهما أوضح."},
-        {"type":"h","t":"أسهم الخزينة"},
-        {"type":"table","title":"طريقتان لإعادة الشراء","head":["الطريقة","التسجيل","عند إعادة البيع"],"rows":[["طريقة التكلفة","تُسجل التكلفة في حساب أسهم خزينة يخفض حقوق الملكية","الفرق بين سعر البيع والتكلفة يزيد أو يخفض علاوة الإصدار ثم الأرباح المحتجزة"],["طريقة القيمة الاسمية","تُخفض القيمة الاسمية وتُسجل الزيادة في علاوة الإصدار","الفرق يُعالج في علاوة الإصدار أو الأرباح المحتجزة"]]},
-        {"type":"h","t":"التوزيعات"},
-        {"type":"ul","items":["توزيع نقدي: يُعترف به عند إعلانه كالتزام ويخفض الأرباح المحتجزة.","توزيع عيني: يُقاس بالقيمة العادلة للأصل الموزع مع اعتراف بربح أو خسارة.","توزيع أسهم: يُعالج كتحويل من الأرباح المحتجزة إلى رأس المال بلا أثر على إجمالي حقوق الملكية.","تجزئة الأسهم: لا قيد ولا تغيير في حقوق الملكية، ويُعاد احتساب ربحية السهم لكل الفترات المعروضة.","الأسهم الممتازة القابلة للإلزام بإعادة الشراء قد تُصنّف التزامًا لا حقوق ملكية."]},
-        {"type":"h","t":"ربحية السهم المخففة"},
-        {"type":"ul","items":["الأوراق المخففة تشمل: الخيارات، السندات القابلة للتحويل، الأسهم الممتازة القابلة للتحويل، والاتفاقيات المشروطة.","الطريقة: تُحسب الأسهم الإضافية، ويُعاد احتساب صافي الدخل بإضافة الفائدة بعد الضريبة على السندات القابلة للتحويل.","الأوراق غير المخففة (المضادة للتخفيف) تُستبعد من الحساب.","الترتيب مهم: تُختبر الأوراق تنازليًا بحسب أثرها لتحديد أيها مخفف."]},
-        {"type":"h","t":"الضرائب المؤجلة"},
-        {"type":"ul","items":["الفرق المؤقت الخاضع للضريبة (أصل قيمته الدفترية أعلى من أساسه الضريبي) ⟹ التزام ضريبي مؤجل.","الفرق المؤقت القابل للخصم (التزام قيمته الدفترية أعلى من أساسه الضريبي) ⟹ أصل ضريبي مؤجل.","الفروق الدائمة (مثل غرامات غير قابلة للخصم) لا تُنتج ضريبة مؤجلة.","الأصل الضريبي المؤجل يُقيَّم بمخصص تقييم إذا كان من المرجح عدم تحققه.","تغيير معدل الضريبة يُعيد قياس الأرصدة المؤجلة في الفترة التي يُسنّ فيها القانون.","ترحيل الخسائر الضريبية يُعترف به كأصل مؤجل مع تقييم احتمال الاستخدام."]},
-        {"type":"h","t":"الإفصاح"},
-        {"type":"p","t":"يُفصح عن مكونات الضريبة (حالية ومؤجلة)، ومطابقة المعدل الفعلي بالمعدل القانوني، وأرصدة الفروق المؤقتة، ومخصص التقييم وحركته، وتوزيعات الأسهم وتجزئتها."}],
-   "en":[{"type":"h","t":"Share issuance"},
-        {"type":"p","t":"Ordinary shares are recorded at par in share capital with the excess in additional paid-in capital. Issue costs are charged against paid-in capital, or expensed where none exists. Shares issued for non-cash assets are measured at the fair value of the assets or the shares, whichever is clearer."},
-        {"type":"h","t":"Treasury shares"},
-        {"type":"table","title":"Two buyback methods","head":["Method","Recording","On reissuance"],"rows":[["Cost method","Cost recorded in treasury stock, reducing equity","The difference between sale price and cost increases or decreases paid-in capital, then retained earnings"],["Par value method","Par reduced with the excess recorded in paid-in capital","The difference is handled in paid-in capital or retained earnings"]]},
-        {"type":"h","t":"Distributions"},
-        {"type":"ul","items":["Cash dividend: recognised as a liability when declared and reduces retained earnings.","Property dividend: measured at the fair value of the asset distributed, with a gain or loss.","Stock dividend: a transfer from retained earnings to share capital with no effect on total equity.","Stock split: no entry and no change in equity, and EPS is restated for all periods presented.","Mandatorily redeemable preferred shares may be classified as a liability rather than equity."]},
-        {"type":"h","t":"Diluted EPS"},
-        {"type":"ul","items":["Dilutive instruments include options, convertible bonds, convertible preferred shares and contingent agreements.","Method: compute incremental shares and restate net income by adding back after-tax interest on convertible bonds.","Anti-dilutive instruments are excluded.","Order matters: instruments are tested from most to least dilutive to decide which are included."]},
-        {"type":"h","t":"Deferred taxes"},
-        {"type":"ul","items":["A taxable temporary difference (carrying amount above tax basis for an asset) gives a deferred tax liability.","A deductible temporary difference (carrying amount above tax basis for a liability) gives a deferred tax asset.","Permanent differences, such as non-deductible penalties, produce no deferred tax.","A deferred tax asset is assessed with a valuation allowance where realisation is not more likely than not.","A change in tax rate remeasures deferred balances in the period the law is enacted.","Tax loss carryforwards are recognised as a deferred asset with an assessment of usability."]},
-        {"type":"h","t":"Disclosure"},
-        {"type":"p","t":"Disclosure covers current and deferred tax components, the reconciliation of the effective rate to the statutory rate, temporary difference balances, the valuation allowance and its movement, and share dividends and splits."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "إصدار الأسهم"
+    },
+    {
+     "type": "p",
+     "t": "تُسجل الأسهم العادية بالقيمة الاسمية في حساب رأس المال، والزيادة في حساب علاوة الإصدار. تكاليف الإصدار تُخصم من علاوة الإصدار (أو تُصرف إذا لم توجد علاوة). إصدار الأسهم مقابل أصول غير نقدية يُقاس بالقيمة العادلة للأصول أو للأسهم، أيهما أوضح."
+    },
+    {
+     "type": "h",
+     "t": "أسهم الخزينة"
+    },
+    {
+     "type": "table",
+     "title": "طريقتان لإعادة الشراء",
+     "head": [
+      "الطريقة",
+      "التسجيل",
+      "عند إعادة البيع"
+     ],
+     "rows": [
+      [
+       "طريقة التكلفة",
+       "تُسجل التكلفة في حساب أسهم خزينة يخفض حقوق الملكية",
+       "الفرق بين سعر البيع والتكلفة يزيد أو يخفض علاوة الإصدار ثم الأرباح المحتجزة"
+      ],
+      [
+       "طريقة القيمة الاسمية",
+       "تُخفض القيمة الاسمية وتُسجل الزيادة في علاوة الإصدار",
+       "الفرق يُعالج في علاوة الإصدار أو الأرباح المحتجزة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التوزيعات"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "توزيع نقدي: يُعترف به عند إعلانه كالتزام ويخفض الأرباح المحتجزة.",
+      "توزيع عيني: يُقاس بالقيمة العادلة للأصل الموزع مع اعتراف بربح أو خسارة.",
+      "توزيع أسهم: يُعالج كتحويل من الأرباح المحتجزة إلى رأس المال بلا أثر على إجمالي حقوق الملكية.",
+      "تجزئة الأسهم: لا قيد ولا تغيير في حقوق الملكية، ويُعاد احتساب ربحية السهم لكل الفترات المعروضة.",
+      "الأسهم الممتازة القابلة للإلزام بإعادة الشراء قد تُصنّف التزامًا لا حقوق ملكية."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ربحية السهم المخففة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الأوراق المخففة تشمل: الخيارات، السندات القابلة للتحويل، الأسهم الممتازة القابلة للتحويل، والاتفاقيات المشروطة.",
+      "الطريقة: تُحسب الأسهم الإضافية، ويُعاد احتساب صافي الدخل بإضافة الفائدة بعد الضريبة على السندات القابلة للتحويل.",
+      "الأوراق غير المخففة (المضادة للتخفيف) تُستبعد من الحساب.",
+      "الترتيب مهم: تُختبر الأوراق تنازليًا بحسب أثرها لتحديد أيها مخفف."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الضرائب المؤجلة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الفرق المؤقت الخاضع للضريبة (أصل قيمته الدفترية أعلى من أساسه الضريبي) ⟹ التزام ضريبي مؤجل.",
+      "الفرق المؤقت القابل للخصم (التزام قيمته الدفترية أعلى من أساسه الضريبي) ⟹ أصل ضريبي مؤجل.",
+      "الفروق الدائمة (مثل غرامات غير قابلة للخصم) لا تُنتج ضريبة مؤجلة.",
+      "الأصل الضريبي المؤجل يُقيَّم بمخصص تقييم إذا كان من المرجح عدم تحققه.",
+      "تغيير معدل الضريبة يُعيد قياس الأرصدة المؤجلة في الفترة التي يُسنّ فيها القانون.",
+      "ترحيل الخسائر الضريبية يُعترف به كأصل مؤجل مع تقييم احتمال الاستخدام."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الإفصاح"
+    },
+    {
+     "type": "p",
+     "t": "يُفصح عن مكونات الضريبة (حالية ومؤجلة)، ومطابقة المعدل الفعلي بالمعدل القانوني، وأرصدة الفروق المؤقتة، ومخصص التقييم وحركته، وتوزيعات الأسهم وتجزئتها."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "Share issuance"
+    },
+    {
+     "type": "p",
+     "t": "Ordinary shares are recorded at par in share capital with the excess in additional paid-in capital. Issue costs are charged against paid-in capital, or expensed where none exists. Shares issued for non-cash assets are measured at the fair value of the assets or the shares, whichever is clearer."
+    },
+    {
+     "type": "h",
+     "t": "Treasury shares"
+    },
+    {
+     "type": "table",
+     "title": "Two buyback methods",
+     "head": [
+      "Method",
+      "Recording",
+      "On reissuance"
+     ],
+     "rows": [
+      [
+       "Cost method",
+       "Cost recorded in treasury stock, reducing equity",
+       "The difference between sale price and cost increases or decreases paid-in capital, then retained earnings"
+      ],
+      [
+       "Par value method",
+       "Par reduced with the excess recorded in paid-in capital",
+       "The difference is handled in paid-in capital or retained earnings"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Distributions"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Cash dividend: recognised as a liability when declared and reduces retained earnings.",
+      "Property dividend: measured at the fair value of the asset distributed, with a gain or loss.",
+      "Stock dividend: a transfer from retained earnings to share capital with no effect on total equity.",
+      "Stock split: no entry and no change in equity, and EPS is restated for all periods presented.",
+      "Mandatorily redeemable preferred shares may be classified as a liability rather than equity."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Diluted EPS"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Dilutive instruments include options, convertible bonds, convertible preferred shares and contingent agreements.",
+      "Method: compute incremental shares and restate net income by adding back after-tax interest on convertible bonds.",
+      "Anti-dilutive instruments are excluded.",
+      "Order matters: instruments are tested from most to least dilutive to decide which are included."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Deferred taxes"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A taxable temporary difference (carrying amount above tax basis for an asset) gives a deferred tax liability.",
+      "A deductible temporary difference (carrying amount above tax basis for a liability) gives a deferred tax asset.",
+      "Permanent differences, such as non-deductible penalties, produce no deferred tax.",
+      "A deferred tax asset is assessed with a valuation allowance where realisation is not more likely than not.",
+      "A change in tax rate remeasures deferred balances in the period the law is enacted.",
+      "Tax loss carryforwards are recognised as a deferred asset with an assessment of usability."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Disclosure"
+    },
+    {
+     "type": "p",
+     "t": "Disclosure covers current and deferred tax components, the reconciliation of the effective rate to the statutory rate, temporary difference balances, the valuation allowance and its movement, and share dividends and splits."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"في حقوق الملكية، الخطأ الشائع هو معالجة أسهم الخزينة كأصل. هي تخفيض لحقوق الملكية، ولا تُعترف بربح أو خسارة على شرائها أو إعادة بيعها في الدخل."},
-        {"type":"p","t":"في الضريبة المؤجلة، أكبر مصدر للتحريف هو مخصص التقييم: أصل ضريبي مؤجل كبير مقابل خسائر متكررة بلا خطة واضحة للاستفادة منه. الإجراء: تقييم الأدلة على الأرباح المستقبلية، وليس قبول توقع الإدارة."},
-        {"type":"p","t":"في ربحية السهم، يُختبر الترتيب والأثر: هل أُضيفت الفائدة بعد الضريبة على السند القابل للتحويل؟ هل استُبعدت الأوراق المضادة للتخفيف؟ هل عُدّلت الأسهم بعد تجزئة أو توزيع أسهم؟"},
-        {"type":"note","t":"قاعدة عملية: قبل قبول أي رصيد ضريبي مؤجل، اطلب جدول الفروق المؤقتة مع تاريخ الانعكاس المتوقع، لأن الالتزام الذي لا ينعكس ليس مؤجلًا بل دائمًا."}],
-   "en":[{"type":"p","t":"In equity, the common error is treating treasury shares as an asset. They reduce equity, and no gain or loss on buying or reselling them runs through income."},
-        {"type":"p","t":"In deferred tax, the biggest source of misstatement is the valuation allowance: a large deferred tax asset against recurring losses with no clear plan to use it. The procedure is to assess the evidence for future taxable profit, not to accept management’s forecast."},
-        {"type":"p","t":"In EPS, the order and the effect are tested: was after-tax interest added back on a convertible bond, were anti-dilutive instruments excluded, and were shares adjusted for splits and stock dividends?"},
-        {"type":"note","t":"A workable rule: before accepting any deferred tax balance, ask for the temporary difference schedule with expected reversal dates, because a difference that never reverses is permanent, not deferred."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في حقوق الملكية، الخطأ الشائع هو معالجة أسهم الخزينة كأصل. هي تخفيض لحقوق الملكية، ولا تُعترف بربح أو خسارة على شرائها أو إعادة بيعها في الدخل."
+    },
+    {
+     "type": "p",
+     "t": "في الضريبة المؤجلة، أكبر مصدر للتحريف هو مخصص التقييم: أصل ضريبي مؤجل كبير مقابل خسائر متكررة بلا خطة واضحة للاستفادة منه. الإجراء: تقييم الأدلة على الأرباح المستقبلية، وليس قبول توقع الإدارة."
+    },
+    {
+     "type": "p",
+     "t": "في ربحية السهم، يُختبر الترتيب والأثر: هل أُضيفت الفائدة بعد الضريبة على السند القابل للتحويل؟ هل استُبعدت الأوراق المضادة للتخفيف؟ هل عُدّلت الأسهم بعد تجزئة أو توزيع أسهم؟"
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: قبل قبول أي رصيد ضريبي مؤجل، اطلب جدول الفروق المؤقتة مع تاريخ الانعكاس المتوقع، لأن الالتزام الذي لا ينعكس ليس مؤجلًا بل دائمًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In equity, the common error is treating treasury shares as an asset. They reduce equity, and no gain or loss on buying or reselling them runs through income."
+    },
+    {
+     "type": "p",
+     "t": "In deferred tax, the biggest source of misstatement is the valuation allowance: a large deferred tax asset against recurring losses with no clear plan to use it. The procedure is to assess the evidence for future taxable profit, not to accept management’s forecast."
+    },
+    {
+     "type": "p",
+     "t": "In EPS, the order and the effect are tested: was after-tax interest added back on a convertible bond, were anti-dilutive instruments excluded, and were shares adjusted for splits and stock dividends?"
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: before accepting any deferred tax balance, ask for the temporary difference schedule with expected reversal dates, because a difference that never reverses is permanent, not deferred."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"شركة بربح قبل الضريبة ٢٫٠٠٠٫٠٠٠ ريال ومعدل ضريبة ٢٥٪. أصل ثابت قيمته الدفترية ١٫٤٠٠٫٠٠٠ وأساسه الضريبي ١٫٠٠٠٫٠٠٠. مخصص ضمان قيمته الدفترية ١٢٠٫٠٠٠ وغير مخصوم ضريبيًا حتى الدفع. غرامات تأخير ٤٠٫٠٠٠ غير قابلة للخصم. اشترت الشركة ٥٠٫٠٠٠ سهم خزينة بتكلفة ٦٠٠٫٠٠٠ وأعادت بيع ٢٠٫٠٠٠ منها بـ ٣٠٠٫٠٠٠."},
-        {"type":"calc","title":"الضريبة وحقوق الملكية بالأرقام","lines":[["الفرق المؤقت الخاضع للضريبة","١٫٤٠٠٫٠٠٠ − ١٫٠٠٠٫٠٠٠ = ٤٠٠٫٠٠٠ ⟹ التزام مؤجل ١٠٠٫٠٠٠"],["الفرق المؤقت القابل للخصم","١٢٠٫٠٠٠ ⟹ أصل مؤجل ٣٠٫٠٠٠"],["الغرامات","٤٠٫٠٠٠ دائم ⟹ لا ضريبة مؤجلة"],["الضريبة الحالية التقريبية","(٢٫٠٠٠٫٠٠٠ + ٤٠٫٠٠٠) × ٢٥٪ = ٥١٠٫٠٠٠ ريال"],["مصروف الضريبة الإجمالي","٥١٠٫٠٠٠ + ١٠٠٫٠٠٠ − ٣٠٫٠٠٠ = ٥٨٠٫٠٠٠ ريال"],["إعادة بيع أسهم الخزينة","التكلفة ٢٠٫٠٠٠ × (٦٠٠٫٠٠٠÷٥٠٫٠٠٠) = ٢٤٠٫٠٠٠، والفرق ٦٠٫٠٠٠ يزيد علاوة الإصدار لا الدخل"]]},
-        {"type":"ol","items":["الفرق في الأصل الثابت مؤقت وينعكس عبر الإهلاك، فيُعترف بالتزام مؤجل ١٠٠٫٠٠٠ ريال.","مخصص الضمان يُخصم ضريبيًا عند الدفع، فيُعترف بأصل مؤجل ٣٠٫٠٠٠ ريال، بشرط تقييم احتمال الاستفادة.","الغرامات دائمة ولا تُنتج ضريبة مؤجلة، لكنها ترفع المعدل الفعلي إلى ٢٩٪ (٥٨٠٫٠٠٠ ÷ ٢٫٠٠٠٫٠٠٠).","إعادة بيع أسهم الخزينة بطريقة التكلفة: لا يُعترف بالفرق ٦٠٫٠٠٠ في الدخل، بل يزيد علاوة الإصدار أو يخفضها.","الإفصاح: مطابقة المعدل الفعلي، وجدول الفروق المؤقتة، وحركة أسهم الخزينة."]},
-        {"type":"p","t":"الدرس: نفس الرقم (٢٥٪) ينتج معدلًا فعليًا ٢٩٪ بسبب فرق دائم واحد، والمعاملة في حقوق الملكية لا تنتج ربحًا حتى لو بيعت بأعلى من التكلفة."}],
-   "en":[{"type":"p","t":"A company with pre-tax profit of SAR 2,000,000 and a 25% tax rate. A fixed asset has a carrying amount of 1,400,000 and a tax basis of 1,000,000. A warranty provision carries 120,000 not yet tax deductible. Late-payment penalties of 40,000 are non-deductible. The company bought 50,000 treasury shares for 600,000 and reissued 20,000 for 300,000."},
-        {"type":"calc","title":"Tax and equity in numbers","lines":[["Taxable temporary difference","1,400,000 − 1,000,000 = 400,000, so a deferred liability of 100,000"],["Deductible temporary difference","120,000, so a deferred asset of 30,000"],["Penalties","40,000 permanent, so no deferred tax"],["Approximate current tax","(2,000,000 + 40,000) × 25% = SAR 510,000"],["Total tax expense","510,000 + 100,000 − 30,000 = SAR 580,000"],["Treasury reissuance","Cost 20,000 × (600,000÷50,000) = 240,000, and the 60,000 difference increases paid-in capital, not income"]]},
-        {"type":"ol","items":["The fixed asset difference is temporary and reverses through depreciation, so a deferred liability of 100,000 is recognised.","The warranty provision is deductible when paid, so a deferred asset of 30,000 is recognised, subject to assessing realisation.","Penalties are permanent and produce no deferred tax, yet they lift the effective rate to 29% (580,000 ÷ 2,000,000).","Reissuing treasury shares under the cost method: the 60,000 difference never runs through income; it increases or decreases paid-in capital.","Disclose the effective rate reconciliation, the temporary difference schedule and the treasury share movement."]},
-        {"type":"p","t":"The lesson: the same 25% rate produces a 29% effective rate because of one permanent difference, and an equity transaction produces no profit even when sold above cost."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة بربح قبل الضريبة ٢٫٠٠٠٫٠٠٠ ريال ومعدل ضريبة ٢٥٪. أصل ثابت قيمته الدفترية ١٫٤٠٠٫٠٠٠ وأساسه الضريبي ١٫٠٠٠٫٠٠٠. مخصص ضمان قيمته الدفترية ١٢٠٫٠٠٠ وغير مخصوم ضريبيًا حتى الدفع. غرامات تأخير ٤٠٫٠٠٠ غير قابلة للخصم. اشترت الشركة ٥٠٫٠٠٠ سهم خزينة بتكلفة ٦٠٠٫٠٠٠ وأعادت بيع ٢٠٫٠٠٠ منها بـ ٣٠٠٫٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "الضريبة وحقوق الملكية بالأرقام",
+     "lines": [
+      [
+       "الفرق المؤقت الخاضع للضريبة",
+       "١٫٤٠٠٫٠٠٠ − ١٫٠٠٠٫٠٠٠ = ٤٠٠٫٠٠٠ ⟹ التزام مؤجل ١٠٠٫٠٠٠"
+      ],
+      [
+       "الفرق المؤقت القابل للخصم",
+       "١٢٠٫٠٠٠ ⟹ أصل مؤجل ٣٠٫٠٠٠"
+      ],
+      [
+       "الغرامات",
+       "٤٠٫٠٠٠ دائم ⟹ لا ضريبة مؤجلة"
+      ],
+      [
+       "الضريبة الحالية التقريبية",
+       "(٢٫٠٠٠٫٠٠٠ + ٤٠٫٠٠٠) × ٢٥٪ = ٥١٠٫٠٠٠ ريال"
+      ],
+      [
+       "مصروف الضريبة الإجمالي",
+       "٥١٠٫٠٠٠ + ١٠٠٫٠٠٠ − ٣٠٫٠٠٠ = ٥٨٠٫٠٠٠ ريال"
+      ],
+      [
+       "إعادة بيع أسهم الخزينة",
+       "التكلفة ٢٠٫٠٠٠ × (٦٠٠٫٠٠٠÷٥٠٫٠٠٠) = ٢٤٠٫٠٠٠، والفرق ٦٠٫٠٠٠ يزيد علاوة الإصدار لا الدخل"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "الفرق في الأصل الثابت مؤقت وينعكس عبر الإهلاك، فيُعترف بالتزام مؤجل ١٠٠٫٠٠٠ ريال.",
+      "مخصص الضمان يُخصم ضريبيًا عند الدفع، فيُعترف بأصل مؤجل ٣٠٫٠٠٠ ريال، بشرط تقييم احتمال الاستفادة.",
+      "الغرامات دائمة ولا تُنتج ضريبة مؤجلة، لكنها ترفع المعدل الفعلي إلى ٢٩٪ (٥٨٠٫٠٠٠ ÷ ٢٫٠٠٠٫٠٠٠).",
+      "إعادة بيع أسهم الخزينة بطريقة التكلفة: لا يُعترف بالفرق ٦٠٫٠٠٠ في الدخل، بل يزيد علاوة الإصدار أو يخفضها.",
+      "الإفصاح: مطابقة المعدل الفعلي، وجدول الفروق المؤقتة، وحركة أسهم الخزينة."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: نفس الرقم (٢٥٪) ينتج معدلًا فعليًا ٢٩٪ بسبب فرق دائم واحد، والمعاملة في حقوق الملكية لا تنتج ربحًا حتى لو بيعت بأعلى من التكلفة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company with pre-tax profit of SAR 2,000,000 and a 25% tax rate. A fixed asset has a carrying amount of 1,400,000 and a tax basis of 1,000,000. A warranty provision carries 120,000 not yet tax deductible. Late-payment penalties of 40,000 are non-deductible. The company bought 50,000 treasury shares for 600,000 and reissued 20,000 for 300,000."
+    },
+    {
+     "type": "calc",
+     "title": "Tax and equity in numbers",
+     "lines": [
+      [
+       "Taxable temporary difference",
+       "1,400,000 − 1,000,000 = 400,000, so a deferred liability of 100,000"
+      ],
+      [
+       "Deductible temporary difference",
+       "120,000, so a deferred asset of 30,000"
+      ],
+      [
+       "Penalties",
+       "40,000 permanent, so no deferred tax"
+      ],
+      [
+       "Approximate current tax",
+       "(2,000,000 + 40,000) × 25% = SAR 510,000"
+      ],
+      [
+       "Total tax expense",
+       "510,000 + 100,000 − 30,000 = SAR 580,000"
+      ],
+      [
+       "Treasury reissuance",
+       "Cost 20,000 × (600,000÷50,000) = 240,000, and the 60,000 difference increases paid-in capital, not income"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "The fixed asset difference is temporary and reverses through depreciation, so a deferred liability of 100,000 is recognised.",
+      "The warranty provision is deductible when paid, so a deferred asset of 30,000 is recognised, subject to assessing realisation.",
+      "Penalties are permanent and produce no deferred tax, yet they lift the effective rate to 29% (580,000 ÷ 2,000,000).",
+      "Reissuing treasury shares under the cost method: the 60,000 difference never runs through income; it increases or decreases paid-in capital.",
+      "Disclose the effective rate reconciliation, the temporary difference schedule and the treasury share movement."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: the same 25% rate produces a 29% effective rate because of one permanent difference, and an equity transaction produces no profit even when sold above cost."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["أسهم الخزينة تخفض حقوق الملكية ولا تُعترف كأصل.","إعادة بيع أسهم الخزينة بطريقة التكلفة: الفرق إلى علاوة الإصدار ثم الأرباح المحتجزة، لا إلى الدخل.","توزيع الأسهم وتجزئة الأسهم لا يغيّران إجمالي حقوق الملكية.","فرق مؤقت خاضع للضريبة ⟹ التزام مؤجل؛ قابل للخصم ⟹ أصل مؤجل.","الفروق الدائمة لا تُنتج ضريبة مؤجلة لكنها تغيّر المعدل الفعلي.","ربحية السهم المخففة: تُضاف الفائدة بعد الضريبة للسندات القابلة للتحويل، وتُستبعد الأوراق المضادة للتخفيف."]},
-        {"type":"ul","items":["خطأ شائع: الاعتراف بربح على بيع أسهم خزينة.","خطأ شائع: إغفال مخصص التقييم للأصل الضريبي المؤجل.","خطأ شائع: إعادة قياس الأرصدة المؤجلة قبل سنّ القانون.","خطأ شائع: إضافة الأسهم الإضافية للسندات القابلة للتحويل دون إضافة الفائدة بعد الضريبة.","خطأ شائع: معالجة تجزئة الأسهم بقيد محاسبي."]},
-        {"type":"note","t":"سؤال متكرر: «هل يُعترف بربح عند إعادة بيع أسهم خزينة بأعلى من التكلفة؟» لا، الفرق يذهب إلى حقوق الملكية."}],
-   "en":[{"type":"ul","items":["Treasury shares reduce equity and are never an asset.","On reissuance under the cost method the difference goes to paid-in capital then retained earnings, never to income.","Stock dividends and splits do not change total equity.","A taxable temporary difference gives a deferred liability; a deductible one gives a deferred asset.","Permanent differences produce no deferred tax but change the effective rate.","Diluted EPS adds back after-tax interest on convertible bonds and excludes anti-dilutive instruments."]},
-        {"type":"ul","items":["Common mistake: recognising a gain on selling treasury shares.","Common mistake: omitting the valuation allowance on a deferred tax asset.","Common mistake: remeasuring deferred balances before the law is enacted.","Common mistake: adding incremental shares for convertible bonds without adding back after-tax interest.","Common mistake: recording a journal entry for a stock split."]},
-        {"type":"note","t":"A recurring question asks whether a gain is recognised when treasury shares are reissued above cost. It is not; the difference goes to equity."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "أسهم الخزينة تخفض حقوق الملكية ولا تُعترف كأصل.",
+      "إعادة بيع أسهم الخزينة بطريقة التكلفة: الفرق إلى علاوة الإصدار ثم الأرباح المحتجزة، لا إلى الدخل.",
+      "توزيع الأسهم وتجزئة الأسهم لا يغيّران إجمالي حقوق الملكية.",
+      "فرق مؤقت خاضع للضريبة ⟹ التزام مؤجل؛ قابل للخصم ⟹ أصل مؤجل.",
+      "الفروق الدائمة لا تُنتج ضريبة مؤجلة لكنها تغيّر المعدل الفعلي.",
+      "ربحية السهم المخففة: تُضاف الفائدة بعد الضريبة للسندات القابلة للتحويل، وتُستبعد الأوراق المضادة للتخفيف."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: الاعتراف بربح على بيع أسهم خزينة.",
+      "خطأ شائع: إغفال مخصص التقييم للأصل الضريبي المؤجل.",
+      "خطأ شائع: إعادة قياس الأرصدة المؤجلة قبل سنّ القانون.",
+      "خطأ شائع: إضافة الأسهم الإضافية للسندات القابلة للتحويل دون إضافة الفائدة بعد الضريبة.",
+      "خطأ شائع: معالجة تجزئة الأسهم بقيد محاسبي."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «هل يُعترف بربح عند إعادة بيع أسهم خزينة بأعلى من التكلفة؟» لا، الفرق يذهب إلى حقوق الملكية."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Treasury shares reduce equity and are never an asset.",
+      "On reissuance under the cost method the difference goes to paid-in capital then retained earnings, never to income.",
+      "Stock dividends and splits do not change total equity.",
+      "A taxable temporary difference gives a deferred liability; a deductible one gives a deferred asset.",
+      "Permanent differences produce no deferred tax but change the effective rate.",
+      "Diluted EPS adds back after-tax interest on convertible bonds and excludes anti-dilutive instruments."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: recognising a gain on selling treasury shares.",
+      "Common mistake: omitting the valuation allowance on a deferred tax asset.",
+      "Common mistake: remeasuring deferred balances before the law is enacted.",
+      "Common mistake: adding incremental shares for convertible bonds without adding back after-tax interest.",
+      "Common mistake: recording a journal entry for a stock split."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks whether a gain is recognised when treasury shares are reissued above cost. It is not; the difference goes to equity."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"حقوق الملكية تتأثر بالإصدار وإعادة الشراء والتوزيعات، وكلها معاملات مع المالكين لا تُنتج ربحًا أو خسارة في الدخل. ربحية السهم المخففة تعيد احتساب البسط والمقام بحسب نوع الورقة المالية. الضريبة المؤجلة تنشأ من فروق مؤقتة تُقاس بمعدل الضريبة المتوقع عند الانعكاس، مع مخصص تقييم للأصول غير المحققة، والفروق الدائمة تُغيّر المعدل الفعلي فقط."},
-        {"type":"p","t":"القاعدة الجامعة: حقوق الملكية معاملات مالكين، والضريبة المؤجلة توقيت لا مبلغ إضافي."}],
-   "en":[{"type":"p","t":"Equity moves through issuance, buybacks and distributions, all transactions with owners that produce no income statement gain or loss. Diluted EPS restates both numerator and denominator by instrument type. Deferred tax arises from temporary differences measured at the rate expected on reversal, with a valuation allowance for unrealisable assets, while permanent differences only move the effective rate."},
-        {"type":"p","t":"The unifying rule: equity records owner transactions, and deferred tax is timing rather than extra tax."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حقوق الملكية تتأثر بالإصدار وإعادة الشراء والتوزيعات، وكلها معاملات مع المالكين لا تُنتج ربحًا أو خسارة في الدخل. ربحية السهم المخففة تعيد احتساب البسط والمقام بحسب نوع الورقة المالية. الضريبة المؤجلة تنشأ من فروق مؤقتة تُقاس بمعدل الضريبة المتوقع عند الانعكاس، مع مخصص تقييم للأصول غير المحققة، والفروق الدائمة تُغيّر المعدل الفعلي فقط."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: حقوق الملكية معاملات مالكين، والضريبة المؤجلة توقيت لا مبلغ إضافي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Equity moves through issuance, buybacks and distributions, all transactions with owners that produce no income statement gain or loss. Diluted EPS restates both numerator and denominator by instrument type. Deferred tax arises from temporary differences measured at the rate expected on reversal, with a valuation allowance for unrealisable assets, while permanent differences only move the effective rate."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: equity records owner transactions, and deferred tax is timing rather than extra tax."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"calc","title":"صيغ متكررة","lines":[["الالتزام الضريبي المؤجل","الفرق المؤقت الخاضع للضريبة × معدل الضريبة"],["الأصل الضريبي المؤجل","الفرق المؤقت القابل للخصم × معدل الضريبة"],["المعدل الفعلي","مصروف الضريبة الإجمالي ÷ الربح قبل الضريبة"],["ربحية السهم المخففة (سند قابل للتحويل)","(صافي الدخل + الفائدة بعد الضريبة) ÷ (الأسهم + الأسهم الإضافية)"],["تكلفة السهم المعاد بيعه (طريقة التكلفة)","إجمالي تكلفة الشراء ÷ عدد الأسهم المشتراة × عدد الأسهم المعاد بيعها"]]},
-        {"type":"table","title":"الفروق الضريبية","head":["النوع","المثال","الأثر"],"rows":[["مؤقت خاضع للضريبة","إهلاك ضريبي أسرع","التزام مؤجل"],["مؤقت قابل للخصم","مخصص ضمان غير مخصوم","أصل مؤجل"],["دائم","غرامات غير قابلة للخصم","لا ضريبة مؤجلة، معدل فعلي أعلى"],["ترحيل خسائر","خسائر ضريبية سابقة","أصل مؤجل مع تقييم للاستخدام"]]}],
-   "en":[{"type":"calc","title":"Recurring formulas","lines":[["Deferred tax liability","taxable temporary difference × tax rate"],["Deferred tax asset","deductible temporary difference × tax rate"],["Effective rate","total tax expense ÷ pre-tax profit"],["Diluted EPS (convertible bond)","(net income + after-tax interest) ÷ (shares + incremental shares)"],["Cost of reissued shares (cost method)","total purchase cost ÷ shares purchased × shares reissued"]]},
-        {"type":"table","title":"Tax differences","head":["Type","Example","Effect"],"rows":[["Taxable temporary","Faster tax depreciation","Deferred liability"],["Deductible temporary","Warranty provision not yet deducted","Deferred asset"],["Permanent","Non-deductible penalties","No deferred tax, higher effective rate"],["Loss carryforward","Prior tax losses","Deferred asset with usability assessment"]]}]
+  {
+   "h_ar": "ربحية السهم: الأساسي والمخفف بالأرقام",
+   "h_en": "Earnings per share: basic and diluted with numbers",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ربحية السهم تقيس نصيب السهم العادي من الربح. والأساسي يستخدم المتوسط المرجح للأسهم القائمة، والمخفف يضيف الأسهم التي قد تنشأ من الأدوات القابلة للتحويل والخيارات، بشرط أن يكون الأثر مخففًا لا معززًا."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: المتوسط المرجح",
+     "lines": [
+      [
+       "١ يناير: ١٠٠ ألف سهم قائم",
+       "بيانات"
+      ],
+      [
+       "١ يوليو: إصدار ٢٠ ألف سهم جديد",
+       "بيانات"
+      ],
+      [
+       "المتوسط المرجح = (١٠٠ × ٦÷١٢) + (١٢٠ × ٦÷١٢) = ٥٠ + ٦٠ = ١١٠ آلاف سهم",
+       "حساب"
+      ],
+      [
+       "الربح ٣٣٠ ألفًا → ربحية أساسية = ٣٣٠ ÷ ١١٠ = ٣ ريالات",
+       "نتيجة"
+      ],
+      [
+       "إصدار أسهم مجانية (تجزئة) يُعاد به حساب السنوات السابقة كأنه حدث في البداية",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التخفيف: طريقتان مختلفتان"
+    },
+    {
+     "type": "table",
+     "title": "الأداة وطريقة الحساب",
+     "head": [
+      "الأداة",
+      "الطريقة",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "خيارات وحقوق شراء",
+       "طريقة أسهم الخزينة: الأسهم الزائدة = المكتتبة − (متحصلات ÷ متوسط السعر)",
+       "لا تُضاف متحصلات فعلية"
+      ],
+      [
+       "سندات قابلة للتحويل",
+       "إضافة الفائدة بعد الضريبة للربح، وإضافة الأسهم للمقام",
+       "يُختبر التخفيف"
+      ],
+      [
+       "أسهم ممتازة قابلة للتحويل",
+       "إلغاء توزيعاتها من الربح، وإضافة الأسهم",
+       "الترتيب من الأكثر تخفيفًا"
+      ],
+      [
+       "عقود قد تُسدد نقدًا أو أسهمًا",
+       "تُفترض التسوية بالأسهم إن كان ذلك مخففًا",
+       "تقدير الإدارة يُفحص"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: خيارات",
+     "lines": [
+      [
+       "١٠٠ ألف خيار بسعر تنفيذ ٢٠، ومتوسط سعر السوق ٢٥",
+       "بيانات"
+      ],
+      [
+       "المتحصلات ٢ مليون ÷ ٢٥ = ٨٠ ألف سهم كان يمكن شراؤها",
+       "حساب"
+      ],
+      [
+       "الأسهم الزائدة = ١٠٠ − ٨٠ = ٢٠ ألف سهم",
+       "تخفيف"
+      ],
+      [
+       "المقام المخفف = ١١٠ + ٢٠ = ١٣٠ ألف سهم",
+       "نتيجة"
+      ],
+      [
+       "ربحية مخففة = ٣٣٠ ÷ ١٣٠ = ٢٫٥٤ ريال مقابل ٣ أساسية",
+       "مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الترتيب: تُدخل الأدوات من الأكثر تخفيفًا إلى الأقل، وتُوقف عند أول أداة ترفع ربحية السهم (معززة)."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Earnings per share measures the ordinary shareholder's share of profit. Basic uses the weighted average of shares outstanding, and diluted adds the shares that could arise from convertible instruments and options, provided the effect is dilutive rather than anti-dilutive."
+    },
+    {
+     "type": "calc",
+     "title": "Example: weighted average",
+     "lines": [
+      [
+       "1 January: 100,000 shares outstanding",
+       "Data"
+      ],
+      [
+       "1 July: issue of 20,000 new shares",
+       "Data"
+      ],
+      [
+       "Weighted average = (100 x 6/12) + (120 x 6/12) = 50 + 60 = 110 thousand shares",
+       "Computation"
+      ],
+      [
+       "Profit 330k means basic EPS = 330 / 110 = 3.00",
+       "Result"
+      ],
+      [
+       "A bonus issue (split) restates prior years as if it happened at the start",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Dilution: two different methods"
+    },
+    {
+     "type": "table",
+     "title": "Instrument and method",
+     "head": [
+      "Instrument",
+      "Method",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Options and warrants",
+       "Treasury stock method: incremental shares = options - (proceeds / average price)",
+       "No actual proceeds added"
+      ],
+      [
+       "Convertible bonds",
+       "Add after-tax interest to profit and the shares to the denominator",
+       "Test for dilution"
+      ],
+      [
+       "Convertible preference shares",
+       "Remove their dividend from profit and add the shares",
+       "Order from most dilutive"
+      ],
+      [
+       "Contracts settling in cash or shares",
+       "Assume share settlement where that is dilutive",
+       "Management's estimate is tested"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: options",
+     "lines": [
+      [
+       "100,000 options at an exercise price of 20, average market price 25",
+       "Data"
+      ],
+      [
+       "Proceeds 2m / 25 = 80,000 shares that could have been bought",
+       "Computation"
+      ],
+      [
+       "Incremental shares = 100 - 80 = 20 thousand",
+       "Dilution"
+      ],
+      [
+       "Diluted denominator = 110 + 20 = 130 thousand shares",
+       "Result"
+      ],
+      [
+       "Diluted EPS = 330 / 130 = 2.54 against basic 3.00",
+       "Comparison"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Ordering rule: include instruments from most to least dilutive, and stop at the first instrument that raises EPS (anti-dilutive)."
+    }
+   ]
+  },
+  {
+   "h_ar": "الضرائب المؤجلة: من الفرق المؤقت إلى الرصيد",
+   "h_en": "Deferred tax: from temporary difference to balance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضريبة المؤجلة ليست ضريبة دفعناها، بل أثر التوقيت: فرق بين القيمة الدفترية والأساس الضريبي سيُعكس في المستقبل. والفرق المؤقت الخاضع للضريبة يُنتج التزامًا، والفرق القابل للخصم يُنتج أصلًا بشرط توقع ربح مستقبلي كافٍ."
+    },
+    {
+     "type": "table",
+     "title": "أمثلة على الفروق",
+     "head": [
+      "الحالة",
+      "القيمة الدفترية",
+      "الأساس الضريبي",
+      "النتيجة"
+     ],
+     "rows": [
+      [
+       "أصل ثابت بإهلاك متسارع ضريبيًا",
+       "أعلى",
+       "أقل",
+       "التزام مؤجل"
+      ],
+      [
+       "مخصص غير مقبول ضريبيًا حتى الدفع",
+       "التزام أقل",
+       "لا خصم بعد",
+       "أصل مؤجل"
+      ],
+      [
+       "إيراد مُقدَّم خاضع للضريبة عند التحصيل",
+       "التزام (إيراد مؤجل)",
+       "لا قيمة",
+       "أصل مؤجل"
+      ],
+      [
+       "استثمار في شركة تابعة (فروق غير موزعة)",
+       "أعلى",
+       "أقل",
+       "التزام إن كان التوزيع متوقعًا"
+      ],
+      [
+       "خسائر ضريبية مُرحّلة",
+       "—",
+       "—",
+       "أصل مؤجل بشرط الربح المتوقع"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حساب الرصيد",
+     "lines": [
+      [
+       "الفرق المؤقت الخاضع للضريبة ٤٠٠ ألف، ومعدل الضريبة المتوقع ٢٥٪",
+       "بيانات"
+      ],
+      [
+       "الالتزام المؤجل = ٤٠٠ × ٢٥٪ = ١٠٠ ألف",
+       "حساب"
+      ],
+      [
+       "فرق قابل للخصم ١٢٠ ألفًا → أصل مؤجل ٣٠ ألفًا بشرط الربح المتوقع",
+       "حساب"
+      ],
+      [
+       "الرصيد السابق ٨٠ ألفًا → مصروف الضريبة المؤجلة ٢٠ ألفًا",
+       "تسوية"
+      ],
+      [
+       "إن تغيّر المعدل إلى ٣٠٪ يُعاد قياس الرصيد كله بالمعدل الجديد",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ما لا يُعترف به"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الشهرة: لا يُعترف بها ضريبة مؤجلة في الاعتراف الأول.",
+      "الاعتراف الأول لأصل أو التزام في معاملة لا تؤثر في الربح المحاسبي ولا الضريبي.",
+      "الاستثمارات في التابعة حيث نتحكم في توقيت العكس ولا يُتوقع العكس قريبًا.",
+      "الأصل المؤجل يُخفَّض إذا لم يعد مرجحًا تحقق ربح كافٍ، والتخفيض يُعترف في الربح.",
+      "الضريبة المؤجلة على بنود الدخل الشامل تُعترف في الدخل الشامل لا في الربح."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة الحاكمة: كل فرق مؤقت له رصيد، إلا ما استُثني صراحة. ومن نسي الاستثناءات ضاع في تفاصيل الامتحان."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Deferred tax is not tax we paid but the effect of timing: a difference between carrying value and tax base that will reverse in future. A taxable temporary difference creates a liability, and a deductible one creates an asset provided sufficient future profit is expected."
+    },
+    {
+     "type": "table",
+     "title": "Examples of differences",
+     "head": [
+      "Case",
+      "Carrying value",
+      "Tax base",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Asset with accelerated tax depreciation",
+       "Higher",
+       "Lower",
+       "Deferred liability"
+      ],
+      [
+       "Provision not deductible until paid",
+       "Lower liability",
+       "No deduction yet",
+       "Deferred asset"
+      ],
+      [
+       "Revenue taxed on receipt",
+       "Liability (deferred revenue)",
+       "Nil",
+       "Deferred asset"
+      ],
+      [
+       "Investment in a subsidiary (undistributed)",
+       "Higher",
+       "Lower",
+       "Liability if distribution is expected"
+      ],
+      [
+       "Tax losses carried forward",
+       "-",
+       "-",
+       "Deferred asset if profit is expected"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: computing the balance",
+     "lines": [
+      [
+       "Taxable temporary difference 400k, expected tax rate 25%",
+       "Data"
+      ],
+      [
+       "Deferred liability = 400 x 25% = 100k",
+       "Computation"
+      ],
+      [
+       "Deductible difference 120k means a 30k asset, provided future profit is expected",
+       "Computation"
+      ],
+      [
+       "Opening balance 80k, so the deferred tax expense is 20k",
+       "Adjustment"
+      ],
+      [
+       "If the rate moves to 30%, the whole balance is remeasured at the new rate",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "What is not recognised"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Goodwill: no deferred tax is recognised on its initial recognition.",
+      "The initial recognition of an asset or liability in a transaction affecting neither accounting nor taxable profit.",
+      "Investments in subsidiaries where we control the timing of reversal and reversal is not expected soon.",
+      "A deferred asset is written down when sufficient future profit is no longer probable, with the write-down in profit.",
+      "Deferred tax on items in other comprehensive income is recognised in other comprehensive income, not profit."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Governing rule: every temporary difference has a balance except those expressly excluded. Forgetting the exclusions loses the exam detail."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الحسابات",
+     "lines": [
+      [
+       "ربحية السهم الأساسية = (الربح − توزيعات الأسهم الممتازة) ÷ المتوسط المرجح للأسهم",
+       "أساسي"
+      ],
+      [
+       "الأسهم الزائدة من الخيارات = المكتتبة − (المتحصلات ÷ متوسط سعر السوق)",
+       "تخفيف"
+      ],
+      [
+       "ربحية السهم المخففة = الربح المعدل ÷ المقام المعدل",
+       "مخفف"
+      ],
+      [
+       "الضريبة المؤجلة = الفرق المؤقت × المعدل المتوقع عند العكس",
+       "قياس"
+      ],
+      [
+       "معدل الضريبة الفعلي = مصروف الضريبة ÷ الربح قبل الضريبة",
+       "تحليل"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "المتوسط المرجح لا رصيد نهاية السنة",
+       "قاعدة"
+      ],
+      [
+       "إصدار المنحة يُعاد به حساب المقارنة",
+       "قاعدة"
+      ],
+      [
+       "الأدوات تُرتَّب من الأكثر تخفيفًا",
+       "قاعدة"
+      ],
+      [
+       "لا ضريبة مؤجلة على الشهرة",
+       "قاعدة"
+      ],
+      [
+       "الأصل المؤجل يحتاج ربحًا متوقعًا",
+       "قاعدة"
+      ],
+      [
+       "ضريبة بنود الدخل الشامل تُعترف في الدخل الشامل",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات تُغلق الموضوع: متوسط، تخفيف، فرق مؤقت. ومن أخطأ في الأولى أخطأ في الربحية، وفي الثانية في المقام، وفي الثالثة في الرصيد."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Computations",
+     "lines": [
+      [
+       "Basic EPS = (profit - preference dividends) / weighted average shares",
+       "Basic"
+      ],
+      [
+       "Incremental option shares = options - (proceeds / average market price)",
+       "Dilution"
+      ],
+      [
+       "Diluted EPS = adjusted profit / adjusted denominator",
+       "Diluted"
+      ],
+      [
+       "Deferred tax = temporary difference x expected rate on reversal",
+       "Measurement"
+      ],
+      [
+       "Effective tax rate = tax expense / profit before tax",
+       "Analysis"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Weighted average, not the year-end balance",
+       "Rule"
+      ],
+      [
+       "A bonus issue restates the comparative",
+       "Rule"
+      ],
+      [
+       "Instruments are ordered from most dilutive",
+       "Rule"
+      ],
+      [
+       "No deferred tax on goodwill",
+       "Rule"
+      ],
+      [
+       "A deferred asset needs expected future profit",
+       "Rule"
+      ],
+      [
+       "Tax on other comprehensive income items stays in other comprehensive income",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words close the topic: average, dilution, temporary difference. Miss the first and EPS is wrong, the second and the denominator is wrong, the third and the balance is wrong."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "صيغ متكررة",
+     "lines": [
+      [
+       "الالتزام الضريبي المؤجل",
+       "الفرق المؤقت الخاضع للضريبة × معدل الضريبة"
+      ],
+      [
+       "الأصل الضريبي المؤجل",
+       "الفرق المؤقت القابل للخصم × معدل الضريبة"
+      ],
+      [
+       "المعدل الفعلي",
+       "مصروف الضريبة الإجمالي ÷ الربح قبل الضريبة"
+      ],
+      [
+       "ربحية السهم المخففة (سند قابل للتحويل)",
+       "(صافي الدخل + الفائدة بعد الضريبة) ÷ (الأسهم + الأسهم الإضافية)"
+      ],
+      [
+       "تكلفة السهم المعاد بيعه (طريقة التكلفة)",
+       "إجمالي تكلفة الشراء ÷ عدد الأسهم المشتراة × عدد الأسهم المعاد بيعها"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "الفروق الضريبية",
+     "head": [
+      "النوع",
+      "المثال",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "مؤقت خاضع للضريبة",
+       "إهلاك ضريبي أسرع",
+       "التزام مؤجل"
+      ],
+      [
+       "مؤقت قابل للخصم",
+       "مخصص ضمان غير مخصوم",
+       "أصل مؤجل"
+      ],
+      [
+       "دائم",
+       "غرامات غير قابلة للخصم",
+       "لا ضريبة مؤجلة، معدل فعلي أعلى"
+      ],
+      [
+       "ترحيل خسائر",
+       "خسائر ضريبية سابقة",
+       "أصل مؤجل مع تقييم للاستخدام"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Recurring formulas",
+     "lines": [
+      [
+       "Deferred tax liability",
+       "taxable temporary difference × tax rate"
+      ],
+      [
+       "Deferred tax asset",
+       "deductible temporary difference × tax rate"
+      ],
+      [
+       "Effective rate",
+       "total tax expense ÷ pre-tax profit"
+      ],
+      [
+       "Diluted EPS (convertible bond)",
+       "(net income + after-tax interest) ÷ (shares + incremental shares)"
+      ],
+      [
+       "Cost of reissued shares (cost method)",
+       "total purchase cost ÷ shares purchased × shares reissued"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Tax differences",
+     "head": [
+      "Type",
+      "Example",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Taxable temporary",
+       "Faster tax depreciation",
+       "Deferred liability"
+      ],
+      [
+       "Deductible temporary",
+       "Warranty provision not yet deducted",
+       "Deferred asset"
+      ],
+      [
+       "Permanent",
+       "Non-deductible penalties",
+       "No deferred tax, higher effective rate"
+      ],
+      [
+       "Loss carryforward",
+       "Prior tax losses",
+       "Deferred asset with usability assessment"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"حقوق الملكية وربحية السهم والضرائب المؤجلة","sub":"الجزء الثاني · القسم ب — معاملات المالكين، وتخفيف ربحية السهم، وتوقيت الضريبة",
-   "tree":[{"t":"حقوق الملكية","kids":["إصدار الأسهم","أسهم الخزينة","التوزيعات","التجزئة"]},
-           {"t":"ربحية السهم","kids":["أساسية","مخففة","الأوراق المضادة للتخفيف"]},
-           {"t":"الضرائب المؤجلة","kids":["فروق مؤقتة","فروق دائمة","مخصص التقييم","تغيير المعدل"]},
-           {"t":"الإفصاح","kids":["مطابقة المعدل","جدول الفروق","حركة حقوق الملكية"]}],
-   "mcq":[
-    {"q":"شراء أسهم خزينة يُعامل كـ:","opts":["أصل","تخفيض حقوق الملكية","مصروف","التزام"],"a":1,"why":"أسهم الخزينة تخفض حقوق الملكية ولا تُعترف كأصل."},
-    {"q":"إعادة بيع أسهم خزينة بأعلى من التكلفة بطريقة التكلفة:","opts":["ربح في الدخل","زيادة علاوة الإصدار أو الأرباح المحتجزة","خسارة","لا قيد"],"a":1,"why":"الفرق يذهب إلى حقوق الملكية لا إلى الدخل."},
-    {"q":"أصل قيمته الدفترية ١٫٤٠٠٫٠٠٠ وأساسه الضريبي ١٫٠٠٠٫٠٠٠ ومعدل الضريبة ٢٥٪. الالتزام المؤجل:","opts":["١٠٠٫٠٠٠","٢٥٠٫٠٠٠","٤٠٠٫٠٠٠","٧٥٫٠٠٠"],"a":0,"why":"الفرق المؤقت ٤٠٠٫٠٠٠ × ٢٥٪ = ١٠٠٫٠٠٠ ريال."},
-    {"q":"غرامات غير قابلة للخصم ضريبيًا تُنتج:","opts":["أصلًا مؤجلًا","التزامًا مؤجلًا","لا ضريبة مؤجلة وترفع المعدل الفعلي","تخفيض المعدل الفعلي"],"a":2,"why":"الفروق الدائمة لا تُنتج ضريبة مؤجلة، لكنها ترفع المعدل الفعلي."},
-    {"q":"توزيع أسهم (stock dividend) يؤثر على:","opts":["إجمالي حقوق الملكية","توزيع البنود داخل حقوق الملكية فقط","الالتزامات","الدخل الشامل"],"a":1,"why":"توزيع الأسهم تحويل داخلي بين الأرباح المحتجزة ورأس المال بلا أثر على الإجمالي."},
-    {"q":"في ربحية السهم المخففة للسندات القابلة للتحويل، البسط يُعدَّل بـ:","opts":["إضافة الفائدة قبل الضريبة","إضافة الفائدة بعد الضريبة","خصم الفائدة","لا تعديل"],"a":1,"why":"تُضاف الفائدة بعد الضريبة إلى صافي الدخل لأن السند يفترض تحويله."},
-    {"q":"مخصص التقييم للأصل الضريبي المؤجل يُعترف به عندما:","opts":["يكون الأصل كبيرًا","يكون من المرجح عدم تحقق الاستفادة","تنخفض الضريبة","توجد خسائر فقط"],"a":1,"why":"المخصص يُعترف به عندما لا يكون تحقق الاستفادة أكثر احتمالًا من عدمه."},
-    {"q":"تجزئة الأسهم (stock split) تُعالج بـ:","opts":["قيد في الأرباح المحتجزة","لا قيد، مع إعادة احتساب ربحية السهم","اعتراف بربح","تخفيض رأس المال"],"a":1,"why":"التجزئة لا تتطلب قيدًا وتستلزم إعادة احتساب ربحية السهم لكل الفترات."}
-   ]},
- "en": {"title":"Equity, earnings per share and deferred taxes","sub":"Part 2 · Section B — owner transactions, EPS dilution, and tax timing",
-   "tree":[{"t":"Equity","kids":["Share issuance","Treasury shares","Distributions","Splits"]},
-           {"t":"EPS","kids":["Basic","Diluted","Anti-dilutive instruments"]},
-           {"t":"Deferred taxes","kids":["Temporary differences","Permanent differences","Valuation allowance","Rate changes"]},
-           {"t":"Disclosure","kids":["Rate reconciliation","Difference schedule","Equity movement"]}],
-   "mcq":[
-    {"q":"Buying treasury shares is treated as:","opts":["An asset","A reduction of equity","An expense","A liability"],"a":1,"why":"Treasury shares reduce equity and are never an asset."},
-    {"q":"Reissuing treasury shares above cost under the cost method gives:","opts":["A gain in income","An increase in paid-in capital or retained earnings","A loss","No entry"],"a":1,"why":"The difference goes to equity, not income."},
-    {"q":"An asset with a carrying amount of 1,400,000 and a tax basis of 1,000,000 at a 25% rate gives a deferred liability of:","opts":["100,000","250,000","400,000","75,000"],"a":0,"why":"The temporary difference of 400,000 × 25% = SAR 100,000."},
-    {"q":"Non-deductible penalties produce:","opts":["A deferred asset","A deferred liability","No deferred tax and a higher effective rate","A lower effective rate"],"a":2,"why":"Permanent differences create no deferred tax but raise the effective rate."},
-    {"q":"A stock dividend affects:","opts":["Total equity","Only the split of accounts within equity","Liabilities","Comprehensive income"],"a":1,"why":"A stock dividend is an internal transfer from retained earnings to capital with no effect on the total."},
-    {"q":"For diluted EPS on convertible bonds, the numerator is adjusted by:","opts":["Adding pre-tax interest","Adding after-tax interest","Deducting interest","No adjustment"],"a":1,"why":"After-tax interest is added back because conversion is assumed."},
-    {"q":"A valuation allowance on a deferred tax asset is recognised when:","opts":["The asset is large","Realisation is not more likely than not","Tax rates fall","There are losses only"],"a":1,"why":"The allowance is recognised when realisation is not more likely than not."},
-    {"q":"A stock split is accounted for by:","opts":["An entry to retained earnings","No entry, with EPS restated","Recognising a gain","Reducing share capital"],"a":1,"why":"A split requires no entry and requires restating EPS for all periods presented."}
-   ]}
+ "ar": {
+  "title": "حقوق الملكية وربحية السهم والضرائب المؤجلة",
+  "sub": "الجزء الثاني · القسم ب — معاملات المالكين، وتخفيف ربحية السهم، وتوقيت الضريبة",
+  "tree": [
+   {
+    "t": "حقوق الملكية",
+    "kids": [
+     "إصدار الأسهم",
+     "أسهم الخزينة",
+     "التوزيعات",
+     "التجزئة"
+    ]
+   },
+   {
+    "t": "ربحية السهم",
+    "kids": [
+     "أساسية",
+     "مخففة",
+     "الأوراق المضادة للتخفيف"
+    ]
+   },
+   {
+    "t": "الضرائب المؤجلة",
+    "kids": [
+     "فروق مؤقتة",
+     "فروق دائمة",
+     "مخصص التقييم",
+     "تغيير المعدل"
+    ]
+   },
+   {
+    "t": "الإفصاح",
+    "kids": [
+     "مطابقة المعدل",
+     "جدول الفروق",
+     "حركة حقوق الملكية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "شراء أسهم خزينة يُعامل كـ:",
+    "opts": [
+     "أصل",
+     "تخفيض حقوق الملكية",
+     "مصروف",
+     "التزام"
+    ],
+    "a": 1,
+    "why": "أسهم الخزينة تخفض حقوق الملكية ولا تُعترف كأصل."
+   },
+   {
+    "q": "إعادة بيع أسهم خزينة بأعلى من التكلفة بطريقة التكلفة:",
+    "opts": [
+     "ربح في الدخل",
+     "زيادة علاوة الإصدار أو الأرباح المحتجزة",
+     "خسارة",
+     "لا قيد"
+    ],
+    "a": 1,
+    "why": "الفرق يذهب إلى حقوق الملكية لا إلى الدخل."
+   },
+   {
+    "q": "أصل قيمته الدفترية ١٫٤٠٠٫٠٠٠ وأساسه الضريبي ١٫٠٠٠٫٠٠٠ ومعدل الضريبة ٢٥٪. الالتزام المؤجل:",
+    "opts": [
+     "١٠٠٫٠٠٠",
+     "٢٥٠٫٠٠٠",
+     "٤٠٠٫٠٠٠",
+     "٧٥٫٠٠٠"
+    ],
+    "a": 0,
+    "why": "الفرق المؤقت ٤٠٠٫٠٠٠ × ٢٥٪ = ١٠٠٫٠٠٠ ريال."
+   },
+   {
+    "q": "غرامات غير قابلة للخصم ضريبيًا تُنتج:",
+    "opts": [
+     "أصلًا مؤجلًا",
+     "التزامًا مؤجلًا",
+     "لا ضريبة مؤجلة وترفع المعدل الفعلي",
+     "تخفيض المعدل الفعلي"
+    ],
+    "a": 2,
+    "why": "الفروق الدائمة لا تُنتج ضريبة مؤجلة، لكنها ترفع المعدل الفعلي."
+   },
+   {
+    "q": "توزيع أسهم (stock dividend) يؤثر على:",
+    "opts": [
+     "إجمالي حقوق الملكية",
+     "توزيع البنود داخل حقوق الملكية فقط",
+     "الالتزامات",
+     "الدخل الشامل"
+    ],
+    "a": 1,
+    "why": "توزيع الأسهم تحويل داخلي بين الأرباح المحتجزة ورأس المال بلا أثر على الإجمالي."
+   },
+   {
+    "q": "في ربحية السهم المخففة للسندات القابلة للتحويل، البسط يُعدَّل بـ:",
+    "opts": [
+     "إضافة الفائدة قبل الضريبة",
+     "إضافة الفائدة بعد الضريبة",
+     "خصم الفائدة",
+     "لا تعديل"
+    ],
+    "a": 1,
+    "why": "تُضاف الفائدة بعد الضريبة إلى صافي الدخل لأن السند يفترض تحويله."
+   },
+   {
+    "q": "مخصص التقييم للأصل الضريبي المؤجل يُعترف به عندما:",
+    "opts": [
+     "يكون الأصل كبيرًا",
+     "يكون من المرجح عدم تحقق الاستفادة",
+     "تنخفض الضريبة",
+     "توجد خسائر فقط"
+    ],
+    "a": 1,
+    "why": "المخصص يُعترف به عندما لا يكون تحقق الاستفادة أكثر احتمالًا من عدمه."
+   },
+   {
+    "q": "تجزئة الأسهم (stock split) تُعالج بـ:",
+    "opts": [
+     "قيد في الأرباح المحتجزة",
+     "لا قيد، مع إعادة احتساب ربحية السهم",
+     "اعتراف بربح",
+     "تخفيض رأس المال"
+    ],
+    "a": 1,
+    "why": "التجزئة لا تتطلب قيدًا وتستلزم إعادة احتساب ربحية السهم لكل الفترات."
+   }
+  ]
+ },
+ "en": {
+  "title": "Equity, earnings per share and deferred taxes",
+  "sub": "Part 2 · Section B — owner transactions, EPS dilution, and tax timing",
+  "tree": [
+   {
+    "t": "Equity",
+    "kids": [
+     "Share issuance",
+     "Treasury shares",
+     "Distributions",
+     "Splits"
+    ]
+   },
+   {
+    "t": "EPS",
+    "kids": [
+     "Basic",
+     "Diluted",
+     "Anti-dilutive instruments"
+    ]
+   },
+   {
+    "t": "Deferred taxes",
+    "kids": [
+     "Temporary differences",
+     "Permanent differences",
+     "Valuation allowance",
+     "Rate changes"
+    ]
+   },
+   {
+    "t": "Disclosure",
+    "kids": [
+     "Rate reconciliation",
+     "Difference schedule",
+     "Equity movement"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Buying treasury shares is treated as:",
+    "opts": [
+     "An asset",
+     "A reduction of equity",
+     "An expense",
+     "A liability"
+    ],
+    "a": 1,
+    "why": "Treasury shares reduce equity and are never an asset."
+   },
+   {
+    "q": "Reissuing treasury shares above cost under the cost method gives:",
+    "opts": [
+     "A gain in income",
+     "An increase in paid-in capital or retained earnings",
+     "A loss",
+     "No entry"
+    ],
+    "a": 1,
+    "why": "The difference goes to equity, not income."
+   },
+   {
+    "q": "An asset with a carrying amount of 1,400,000 and a tax basis of 1,000,000 at a 25% rate gives a deferred liability of:",
+    "opts": [
+     "100,000",
+     "250,000",
+     "400,000",
+     "75,000"
+    ],
+    "a": 0,
+    "why": "The temporary difference of 400,000 × 25% = SAR 100,000."
+   },
+   {
+    "q": "Non-deductible penalties produce:",
+    "opts": [
+     "A deferred asset",
+     "A deferred liability",
+     "No deferred tax and a higher effective rate",
+     "A lower effective rate"
+    ],
+    "a": 2,
+    "why": "Permanent differences create no deferred tax but raise the effective rate."
+   },
+   {
+    "q": "A stock dividend affects:",
+    "opts": [
+     "Total equity",
+     "Only the split of accounts within equity",
+     "Liabilities",
+     "Comprehensive income"
+    ],
+    "a": 1,
+    "why": "A stock dividend is an internal transfer from retained earnings to capital with no effect on the total."
+   },
+   {
+    "q": "For diluted EPS on convertible bonds, the numerator is adjusted by:",
+    "opts": [
+     "Adding pre-tax interest",
+     "Adding after-tax interest",
+     "Deducting interest",
+     "No adjustment"
+    ],
+    "a": 1,
+    "why": "After-tax interest is added back because conversion is assumed."
+   },
+   {
+    "q": "A valuation allowance on a deferred tax asset is recognised when:",
+    "opts": [
+     "The asset is large",
+     "Realisation is not more likely than not",
+     "Tax rates fall",
+     "There are losses only"
+    ],
+    "a": 1,
+    "why": "The allowance is recognised when realisation is not more likely than not."
+   },
+   {
+    "q": "A stock split is accounted for by:",
+    "opts": [
+     "An entry to retained earnings",
+     "No entry, with EPS restated",
+     "Recognising a gain",
+     "Reducing share capital"
+    ],
+    "a": 1,
+    "why": "A split requires no entry and requires restating EPS for all periods presented."
+   }
+  ]
+ }
 }

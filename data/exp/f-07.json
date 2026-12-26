@@ -1,0 +1,474 @@
+{
+ "sections": [
+  {
+   "h_ar": "الشهرة كرقم متبقٍّ: خطوات الاستحواذ",
+   "h_en": "Goodwill as the residual: the acquisition steps",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الشهرة ليست أصلًا يُشترى، بل الفرق المتبقي بعد قياس ما حصلنا عليه وما دفعناه. والخطوات: تحديد تاريخ الاستحواذ، قياس المقابل المحوَّل، قياس صافي الأصول العادلة، قياس حقوق غير المسيطرة، ثم الشهرة أو الربح من صفقة بيع بأسعار منخفضة."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حساب الشهرة",
+     "lines": [
+      [
+       "دُفع ٨٠٠ ألفًا نقدًا مقابل ٨٠٪ من شركة",
+       "بيانات"
+      ],
+      [
+       "القيمة العادلة لصافي أصول الشركة ٩٠٠ ألف",
+       "قياس"
+      ],
+      [
+       "حصة المجموعة ٨٠٪ = ٧٢٠ ألفًا",
+       "حساب"
+      ],
+      [
+       "حقوق غير المسيطرة: بالطريقة الكاملة ٨٠٪ من ٩٠٠ = ١٨٠ ألفًا، أو بالقيمة العادلة إن اختير",
+       "اختيار"
+      ],
+      [
+       "الشهرة (طريقة النسبة) = ٨٠٠ − ٧٢٠ = ٨٠ ألفًا",
+       "نتيجة"
+      ],
+      [
+       "الشهرة (الطريقة الكاملة) = (٨٠٠ + ١٨٠) − ٩٠٠ = ٨٠ ألفًا أيضًا في هذا المثال",
+       "تطابق"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ما يُقاس بالقيمة العادلة عند الاستحواذ"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الأصول الملموسة وغير الملموسة القابلة للتحديد، بما فيها ما لم يكن مسجلًا في دفاتر الهدف.",
+      "الالتزامات، بما فيها الالتزامات المحتملة التي يمكن قياسها بموثوقية.",
+      "الالتزامات المشروطة (مقابل مؤجل) بالقيمة العادلة، وتُعاد قياسها لاحقًا في الربح إن كانت التزامًا.",
+      "الأصول التي لا تُعاد قياسها: الضرائب المؤجلة، ومزايا الموظفين، وأصول إعادة التأمين.",
+      "تكاليف الاستحواذ (رسوم مستشارين) مصروف، لا جزء من المقابل."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: صفقة بأسعار منخفضة",
+     "lines": [
+      [
+       "دُفع ٦٠٠ ألفًا مقابل ١٠٠٪ من شركة صافي أصولها العادلة ٧٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "الفرق ١٠٠ ألف ربح من صفقة بأسعار منخفضة",
+       "قياس"
+      ],
+      [
+       "المعالجة: يُعترف الربح في قائمة الدخل بعد إعادة تقييم الأصول والالتزامات",
+       "خطوة إلزامية"
+      ],
+      [
+       "لو كان الفرق ناتجًا عن تقدير خاطئ لالتزام: يُعاد القياس أولًا",
+       "تحقق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا شهرة بلا مقابل مدفوع، ولا ربح من صفقة رخيصة بلا إعادة تقييم. الشهرة رقم متبقٍّ لا تقدير."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Goodwill is not an asset bought but the residual after measuring what we obtained and what we paid. The steps: identify the acquisition date, measure the consideration transferred, measure the fair value of net assets, measure non-controlling interest, then goodwill or a gain on a bargain purchase."
+    },
+    {
+     "type": "calc",
+     "title": "Example: computing goodwill",
+     "lines": [
+      [
+       "800k paid in cash for 80% of a company",
+       "Data"
+      ],
+      [
+       "Fair value of the target's net assets 900k",
+       "Measurement"
+      ],
+      [
+       "The group's share at 80% = 720k",
+       "Computation"
+      ],
+      [
+       "Non-controlling interest: full method 20% of 900 = 180k, or at fair value if elected",
+       "Choice"
+      ],
+      [
+       "Goodwill (proportionate method) = 800 - 720 = 80k",
+       "Result"
+      ],
+      [
+       "Goodwill (full method) = (800 + 180) - 900 = 80k in this example too",
+       "Agreement"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "What is measured at fair value on acquisition"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Tangible and identifiable intangible assets, including those not recorded in the target's books.",
+      "Liabilities, including contingent liabilities that can be measured reliably.",
+      "Contingent consideration at fair value, remeasured later in profit where it is a liability.",
+      "Items not remeasured: deferred tax, employee benefits and reinsurance assets.",
+      "Acquisition costs (adviser fees) are expensed, not part of the consideration."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a bargain purchase",
+     "lines": [
+      [
+       "600k paid for 100% of a company whose net assets are 700k at fair value",
+       "Data"
+      ],
+      [
+       "The 100k difference is a gain on a bargain purchase",
+       "Measurement"
+      ],
+      [
+       "Treatment: recognise the gain in profit after reassessing assets and liabilities",
+       "Mandatory step"
+      ],
+      [
+       "If the difference came from a misestimated liability, remeasure that first",
+       "Verification"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: no goodwill without consideration paid, and no bargain gain without reassessment. Goodwill is a residual, not an estimate."
+    }
+   ]
+  },
+  {
+   "h_ar": "التوحيد: السيطرة أولًا، ثم التصفية",
+   "h_en": "Consolidation: control first, then elimination",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التوحيد يبدأ بسؤال السيطرة: هل نملك القدرة على توجيه الأنشطة ذات الأثر الجوهري، ولدينا تعرض لمتغيرات العائد، ويمكن استخدام القدرة للتأثير في العائد؟ الملكية أقل من ٥٠٪ قد تعني سيطرة، وأكثر من ٥٠٪ مع قيود قد تعني عدمها."
+    },
+    {
+     "type": "table",
+     "title": "مستوى التأثير والمعالجة",
+     "head": [
+      "الحالة",
+      "المعالجة",
+      "طريقة القياس"
+     ],
+     "rows": [
+      [
+       "سيطرة (تابعة)",
+       "توحيد كامل",
+       "بنود مدموجة ١٠٠٪ مع حقوق غير مسيطرة"
+      ],
+      [
+       "تأثير جوهري (زميلة)",
+       "طريقة حقوق الملكية",
+       "نصيبنا من الربح في سطر واحد"
+      ],
+      [
+       "مشروع مشترك",
+       "حقوق الملكية أو التوحيد النسبي بحسب الشكل",
+       "نصيبنا من الأرباح"
+      ],
+      [
+       "استثمار صغير",
+       "القيمة العادلة",
+       "تغيّر القيمة في الربح أو الشامل"
+      ],
+      [
+       "بيع جزء مع بقاء السيطرة",
+       "معاملة ملكية",
+       "لا ربح في الربح، يُعدّل حقوق الملكية"
+      ],
+      [
+       "فقدان السيطرة",
+       "إلغاء توحيد",
+       "ربح أو خسارة في الربح"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التصفية: ما يُلغى وما يبقى"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تُلغى الأرصدة والمعاملات الداخلية بالكامل: مبيعات، ذمم، أرباح غير محققة في المخزون.",
+      "تُلغى استثمارات الأم في التابعة مقابل حقوق ملكية التابعة عند الاستحواذ.",
+      "الأرباح غير المحققة في المخزون تُلغى بنسبة الملكية، وتُعدّل تكلفة المبيعات.",
+      "حقوق غير المسيطرة تُعرض داخل حقوق الملكية منفصلة عن حقوق مالكي الأم.",
+      "سياسات الأم والتابعة تُوحَّد قبل الدمج، وأي اختلاف جوهري يُعدّل."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: إلغاء ربح غير محقق",
+     "lines": [
+      [
+       "الأم باعت للتابعة مخزونًا بـ١٠٠ ألف وتكلفته ٧٠ ألفًا، ولم يُبع خارجيًا",
+       "بيانات"
+      ],
+      [
+       "الربح غير المحقق ٣٠ ألفًا، وحصة الأم ٨٠٪",
+       "حساب"
+      ],
+      [
+       "الإلغاء الكامل ٣٠ ألفًا (المخزون داخل المجموعة)، مع توزيع الأثر على حقوق غير المسيطرة",
+       "تصفية"
+      ],
+      [
+       "تكلفة المبيعات المجمعة تنخفض ٣٠ ألفًا والمخزون ينخفض ٣٠ ألفًا",
+       "أثر"
+      ],
+      [
+       "عند البيع لطرف خارجي في السنة التالية يُعترف بالربح كاملًا",
+       "عكس"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: المجموعة كوحدة اقتصادية واحدة. أي معاملة داخلية لم تحدث في نظر القوائم، ولو كانت مربحة في دفاتر أحد الطرفين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Consolidation begins with the control question: do we have power to direct the activities that significantly affect returns, exposure to variable returns, and the ability to use power to affect those returns? Less than 50% ownership can be control, and more than 50% with restrictions may not be."
+    },
+    {
+     "type": "table",
+     "title": "Level of influence and treatment",
+     "head": [
+      "Case",
+      "Treatment",
+      "Measurement"
+     ],
+     "rows": [
+      [
+       "Control (subsidiary)",
+       "Full consolidation",
+       "100% of lines combined with non-controlling interest"
+      ],
+      [
+       "Significant influence (associate)",
+       "Equity method",
+       "Our share of profit in one line"
+      ],
+      [
+       "Joint venture",
+       "Equity method or proportionate consolidation by form",
+       "Our share of profits"
+      ],
+      [
+       "Small investment",
+       "Fair value",
+       "Change in profit or comprehensive income"
+      ],
+      [
+       "Partial disposal retaining control",
+       "An equity transaction",
+       "No gain in profit; adjust equity"
+      ],
+      [
+       "Loss of control",
+       "Deconsolidation",
+       "Gain or loss in profit"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Elimination: what goes and what stays"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Internal balances and transactions are eliminated in full: sales, receivables, unrealised profit in inventory.",
+      "The parent's investment is eliminated against the subsidiary's equity at acquisition.",
+      "Unrealised profit in inventory is eliminated by ownership share and adjusts cost of sales.",
+      "Non-controlling interest is presented within equity, separate from the parent's owners.",
+      "Group and subsidiary policies are aligned before combining, and any material difference is adjusted."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: eliminating unrealised profit",
+     "lines": [
+      [
+       "The parent sold inventory to the subsidiary for 100k costing 70k, and it is unsold externally",
+       "Data"
+      ],
+      [
+       "Unrealised profit 30k, with the parent's share at 80%",
+       "Computation"
+      ],
+      [
+       "Eliminate the full 30k (the inventory is still inside the group), allocating the effect to non-controlling interest",
+       "Elimination"
+      ],
+      [
+       "Consolidated cost of sales falls by 30k and inventory falls by 30k",
+       "Effect"
+      ],
+      [
+       "When sold externally the following year, the profit is recognised in full",
+       "Reversal"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the group is one economic entity. An internal transaction did not happen as far as the statements are concerned, however profitable it was in one party's books."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الاستحواذ والتوحيد",
+     "lines": [
+      [
+       "الشهرة = المقابل المحوَّل + حقوق غير المسيطرة + القيمة العادلة لحصة سابقة − صافي الأصول العادلة",
+       "حساب"
+      ],
+      [
+       "نصيب المجموعة = نسبة الملكية × صافي الأصول العادلة",
+       "حساب"
+      ],
+      [
+       "حقوق غير المسيطرة = نسبة الأقلية × صافي الأصول (أو القيمة العادلة)",
+       "قياس"
+      ],
+      [
+       "الربح غير المحقق = سعر البيع الداخلي − التكلفة",
+       "تصفية"
+      ],
+      [
+       "نصيب الزميلة من الربح = نسبة الملكية × ربح الزميلة المعدل",
+       "حقوق ملكية"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "السيطرة أساس التوحيد لا نسبة الملكية وحدها",
+       "قاعدة"
+      ],
+      [
+       "تكاليف الاستحواذ مصروف",
+       "قاعدة"
+      ],
+      [
+       "المعاملات الداخلية تُلغى بالكامل",
+       "قاعدة"
+      ],
+      [
+       "بيع مع بقاء السيطرة لا ينتج ربحًا",
+       "قاعدة"
+      ],
+      [
+       "فقدان السيطرة ينتج ربحًا أو خسارة",
+       "قاعدة"
+      ],
+      [
+       "سياسات المجموعة تُوحَّد قبل الدمج",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات تُغلق التوحيد: سيطرة، تصفية، شهرة. ومن بدأ بالشهرة قبل السيطرة بنى رقمًا على غير أساسه."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Acquisition and consolidation",
+     "lines": [
+      [
+       "Goodwill = consideration + non-controlling interest + fair value of prior holding - fair value of net assets",
+       "Computation"
+      ],
+      [
+       "Group share = ownership percentage x fair value of net assets",
+       "Computation"
+      ],
+      [
+       "Non-controlling interest = minority percentage x net assets (or fair value)",
+       "Measurement"
+      ],
+      [
+       "Unrealised profit = internal selling price - cost",
+       "Elimination"
+      ],
+      [
+       "Associate's share of profit = ownership x adjusted profit",
+       "Equity method"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Control, not ownership alone, drives consolidation",
+       "Rule"
+      ],
+      [
+       "Acquisition costs are expensed",
+       "Rule"
+      ],
+      [
+       "Internal transactions are eliminated in full",
+       "Rule"
+      ],
+      [
+       "A disposal retaining control produces no gain",
+       "Rule"
+      ],
+      [
+       "Loss of control produces a gain or loss",
+       "Rule"
+      ],
+      [
+       "Group policies are aligned before combining",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words close consolidation: control, elimination, goodwill. Starting with goodwill before control builds a number on the wrong foundation."
+    }
+   ]
+  }
+ ]
+}

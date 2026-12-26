@@ -2,107 +2,1312 @@
  "slug": "f-08",
  "crumb_ar": "الجزء الثاني · القسم د · الموضوع ١٨",
  "crumb_en": "Part 2 · Section D · Topic 18",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "الموازنة الحكومية: من الاعتماد إلى الصرف",
+   "The government budget: from appropriation to disbursement"
+  ],
+  [
+   "الإيراد الحكومي: متى يصبح قابلًا للاعتراف",
+   "Government revenue: when it becomes recognisable"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"الحكومة لا تهدف للربح، بل لتقديم خدمة. لذلك محاسبتها لا تُقاس بالربح بل بالسؤال: هل الإيرادات المتاحة كافية لتغطية النفقات المصرّح بها؟ هذا هو أساس العرض في صندوقين: الصندوق الحكومي وصندوق الأعمال."},
-        {"type":"p","t":"الفكرة الثانية: هناك فرق بين الأصول التي يمكن تحويلها إلى نقد بسرعة والأصول الرأسمالية مثل الطرق والمباني. لذلك تُفصل في الميزانية الحكومية إلى أصول متداولة وأصول رأسمالية، لا أصولًا ثابتة كما في القطاع الخاص."},
-        {"type":"note","t":"قاعدة القرار: في أي سؤال حكومي، اسأل أولًا: هل السؤال عن الصندوق الحكومي (الخدمة والتخصيص) أم عن صندوق الأعمال (الاستمرار والاقتصاد)؟"}],
-   "en":[{"type":"p","t":"A government does not seek profit; it delivers services. Its accounting is therefore not measured by profit but by one question: are available revenues sufficient to cover authorised expenditures? That is the basis for presenting two funds, the governmental fund and the business-type fund."},
-        {"type":"p","t":"The second idea: assets that can quickly become cash differ from capital assets such as roads and buildings. Governmental fund balance sheets therefore separate current assets from capital assets rather than showing a fixed asset section as a business would."},
-        {"type":"note","t":"Decision rule: for any government question, first ask whether it concerns the governmental fund (service and appropriation) or the business-type fund (continuity and economics)."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الحكومة لا تهدف للربح، بل لتقديم خدمة. لذلك محاسبتها لا تُقاس بالربح بل بالسؤال: هل الإيرادات المتاحة كافية لتغطية النفقات المصرّح بها؟ هذا هو أساس العرض في صندوقين: الصندوق الحكومي وصندوق الأعمال."
+    },
+    {
+     "type": "p",
+     "t": "الفكرة الثانية: هناك فرق بين الأصول التي يمكن تحويلها إلى نقد بسرعة والأصول الرأسمالية مثل الطرق والمباني. لذلك تُفصل في الميزانية الحكومية إلى أصول متداولة وأصول رأسمالية، لا أصولًا ثابتة كما في القطاع الخاص."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: في أي سؤال حكومي، اسأل أولًا: هل السؤال عن الصندوق الحكومي (الخدمة والتخصيص) أم عن صندوق الأعمال (الاستمرار والاقتصاد)؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A government does not seek profit; it delivers services. Its accounting is therefore not measured by profit but by one question: are available revenues sufficient to cover authorised expenditures? That is the basis for presenting two funds, the governmental fund and the business-type fund."
+    },
+    {
+     "type": "p",
+     "t": "The second idea: assets that can quickly become cash differ from capital assets such as roads and buildings. Governmental fund balance sheets therefore separate current assets from capital assets rather than showing a fixed asset section as a business would."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: for any government question, first ask whether it concerns the governmental fund (service and appropriation) or the business-type fund (continuity and economics)."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"الصندوق الحكومي"},
-        {"type":"ul","items":["قياس التدفقات المالية المتاحة والمنفقة: الأصول المتداولة والالتزامات المتداولة فقط.","الأصول الرأسمالية لا تظهر كأصول؛ تُصرف كنفقة رأسمالية في لحظة الشراء.","تُثبت في دفتر الأصول الرأسمالية ضمن البيانات المالية للحكومة ككل.","الأساس: الاستحقاق المعدّل، حيث تُعترف الإيرادات عند توفرها وقابليتها للقياس، والنفقات عند تحمل الالتزام.","الالتزامات طويلة الأجل تُظهر في المذكرة لا في الميزانية."]},
-        {"type":"h","t":"صندوق الأعمال"},
-        {"type":"ul","items":["يُستخدم للأنشطة التي تُموَّل برسوم مقابل الخدمة وتُدار كأعمال.","أساس الاستحقاق الكامل: كل الأصول بما فيها الرأسمالية، وكل الالتزامات بما فيها طويلة الأجل.","يشمل قائمة دخل وقائمة مركز مالي وقائمة تدفقات نقدية.","الإهلاك يُعترف مصروفًا."]},
-        {"type":"h","t":"الحكومة ككل"},
-        {"type":"p","t":"تُعرض البيانات الحكومية في صورة موحدة تعتمد الاستحقاق الكامل، وتُترجم الصندوق الحكومي إلى الأساس الاقتصادي بتسويات: إضافة الأصول الرأسمالية وصافيها، وإضافة الالتزامات طويلة الأجل، وتحويل النفقات الرأسمالية إلى إهلاك. وتُعدّ هذه هي الطبقة التي تظهر بها صورة المركز المالي الكامل."},
-        {"type":"h","t":"الميزانية والاعتماد"},
-        {"type":"ul","items":["الميزانية السنوية هي إذن الإنفاق، والاعتماد لا يجوز تجاوزه.","الالتزامات غير المسددة في نهاية السنة قد تُرحَّل باعتماد جديد.","الرقابة على الميزانية تُقاس بمقارنة النفقات الفعلية بالمخصص، وتُعرض في جدول مستقل.","الفائض أو العجز في الصندوق الحكومي يُعرض كتغير في صافي أصول الصندوق، لا كربح."]},
-        {"type":"h","t":"التبرعات والمنح والمساعدات"},
-        {"type":"p","t":"تُعترف المنح المقيّدة بالغرض في الصندوق المناسب، وتُفرج عن القيد عند تحقق الغرض. المنح غير المقيّدة تُعترف إيرادًا عند الاستحقاق."}],
-   "en":[{"type":"h","t":"The governmental fund"},
-        {"type":"ul","items":["Measures available and spent financial resources: only current assets and current liabilities.","Capital assets are not shown as assets; they are spent as capital outlay at purchase.","They are recorded in the capital asset ledger within the government-wide statements.","Basis is modified accrual: revenue is recognised when available and measurable, expenditure when the liability is incurred.","Long-term liabilities appear in the notes, not on the fund balance sheet."]},
-        {"type":"h","t":"Business-type activities"},
-        {"type":"ul","items":["Used for activities funded by user charges and run like a business.","Full accrual basis: all assets including capital assets, and all liabilities including long-term debt.","Includes a statement of revenues and expenses, a statement of net position and a cash flow statement.","Depreciation is recognised as an expense."]},
-        {"type":"h","t":"Government-wide statements"},
-        {"type":"p","t":"Government-wide reporting uses full accrual and converts the governmental funds to the economic basis through reconciliations: adding capital assets net of depreciation, adding long-term liabilities, and replacing capital outlay with depreciation. This is the layer that shows the complete financial position."},
-        {"type":"h","t":"Budget and appropriation"},
-        {"type":"ul","items":["The annual budget is spending authority, and appropriations may not be exceeded.","Unpaid commitments at year end may be carried forward with new authority.","Budgetary control is measured by comparing actual expenditures with appropriations and presented in a separate statement.","A surplus or deficit in a governmental fund is presented as a change in fund net assets, not as profit."]},
-        {"type":"h","t":"Grants and contributions"},
-        {"type":"p","t":"Restricted grants are recognised in the appropriate fund and released from restriction when the purpose is met. Unrestricted grants are recognised as revenue when earned."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "الصندوق الحكومي"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "قياس التدفقات المالية المتاحة والمنفقة: الأصول المتداولة والالتزامات المتداولة فقط.",
+      "الأصول الرأسمالية لا تظهر كأصول؛ تُصرف كنفقة رأسمالية في لحظة الشراء.",
+      "تُثبت في دفتر الأصول الرأسمالية ضمن البيانات المالية للحكومة ككل.",
+      "الأساس: الاستحقاق المعدّل، حيث تُعترف الإيرادات عند توفرها وقابليتها للقياس، والنفقات عند تحمل الالتزام.",
+      "الالتزامات طويلة الأجل تُظهر في المذكرة لا في الميزانية."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "صندوق الأعمال"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "يُستخدم للأنشطة التي تُموَّل برسوم مقابل الخدمة وتُدار كأعمال.",
+      "أساس الاستحقاق الكامل: كل الأصول بما فيها الرأسمالية، وكل الالتزامات بما فيها طويلة الأجل.",
+      "يشمل قائمة دخل وقائمة مركز مالي وقائمة تدفقات نقدية.",
+      "الإهلاك يُعترف مصروفًا."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الحكومة ككل"
+    },
+    {
+     "type": "p",
+     "t": "تُعرض البيانات الحكومية في صورة موحدة تعتمد الاستحقاق الكامل، وتُترجم الصندوق الحكومي إلى الأساس الاقتصادي بتسويات: إضافة الأصول الرأسمالية وصافيها، وإضافة الالتزامات طويلة الأجل، وتحويل النفقات الرأسمالية إلى إهلاك. وتُعدّ هذه هي الطبقة التي تظهر بها صورة المركز المالي الكامل."
+    },
+    {
+     "type": "h",
+     "t": "الميزانية والاعتماد"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الميزانية السنوية هي إذن الإنفاق، والاعتماد لا يجوز تجاوزه.",
+      "الالتزامات غير المسددة في نهاية السنة قد تُرحَّل باعتماد جديد.",
+      "الرقابة على الميزانية تُقاس بمقارنة النفقات الفعلية بالمخصص، وتُعرض في جدول مستقل.",
+      "الفائض أو العجز في الصندوق الحكومي يُعرض كتغير في صافي أصول الصندوق، لا كربح."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التبرعات والمنح والمساعدات"
+    },
+    {
+     "type": "p",
+     "t": "تُعترف المنح المقيّدة بالغرض في الصندوق المناسب، وتُفرج عن القيد عند تحقق الغرض. المنح غير المقيّدة تُعترف إيرادًا عند الاستحقاق."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "The governmental fund"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Measures available and spent financial resources: only current assets and current liabilities.",
+      "Capital assets are not shown as assets; they are spent as capital outlay at purchase.",
+      "They are recorded in the capital asset ledger within the government-wide statements.",
+      "Basis is modified accrual: revenue is recognised when available and measurable, expenditure when the liability is incurred.",
+      "Long-term liabilities appear in the notes, not on the fund balance sheet."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Business-type activities"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Used for activities funded by user charges and run like a business.",
+      "Full accrual basis: all assets including capital assets, and all liabilities including long-term debt.",
+      "Includes a statement of revenues and expenses, a statement of net position and a cash flow statement.",
+      "Depreciation is recognised as an expense."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Government-wide statements"
+    },
+    {
+     "type": "p",
+     "t": "Government-wide reporting uses full accrual and converts the governmental funds to the economic basis through reconciliations: adding capital assets net of depreciation, adding long-term liabilities, and replacing capital outlay with depreciation. This is the layer that shows the complete financial position."
+    },
+    {
+     "type": "h",
+     "t": "Budget and appropriation"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The annual budget is spending authority, and appropriations may not be exceeded.",
+      "Unpaid commitments at year end may be carried forward with new authority.",
+      "Budgetary control is measured by comparing actual expenditures with appropriations and presented in a separate statement.",
+      "A surplus or deficit in a governmental fund is presented as a change in fund net assets, not as profit."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Grants and contributions"
+    },
+    {
+     "type": "p",
+     "t": "Restricted grants are recognised in the appropriate fund and released from restriction when the purpose is met. Unrestricted grants are recognised as revenue when earned."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"في تدقيق الجهات الحكومية، أهم اختبار هو اختبار مشروعية الإنفاق: هل كل مصروف داخل الاعتماد؟ هل التصنيف صحيح (رأسمالي مقابل تشغيلي)؟ خطأ التصنيف يغيّر صورة الصندوق كاملًا."},
-        {"type":"p","t":"الاختبار الثاني هو التسويات بين الصندوق الحكومي والبيانات الموحدة: أي فرق غير مفسّر يعني خطأ في الترجمة إلى الاستحقاق الكامل."},
-        {"type":"p","t":"الاختبار الثالث: الأصول الرأسمالية. هل كل ما اشتُري مُدرج في دفتر الأصول؟ الأصول غير المُدرجة تُخفي قيمة كبيرة عن البيانات الموحدة."},
-        {"type":"note","t":"قاعدة عملية: اسأل دائمًا عن سجل الالتزامات طويلة الأجل وعن جدول تسوية الصندوق إلى الحكومة ككل؛ غيابهما مؤشر ضعف رقابة."}],
-   "en":[{"type":"p","t":"In government audit, the primary test is legality of spending: is every expenditure within its appropriation, and is the classification right, capital versus operating? A classification error changes the whole fund picture."},
-        {"type":"p","t":"The second test is the reconciliation between governmental funds and government-wide statements: any unexplained difference means an error in the conversion to full accrual."},
-        {"type":"p","t":"The third test is capital assets: was everything purchased recorded in the asset ledger? Unrecorded assets hide significant value from the government-wide statements."},
-        {"type":"note","t":"A workable rule: always request the long-term liability schedule and the fund-to-government-wide reconciliation. Their absence signals weak control."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في تدقيق الجهات الحكومية، أهم اختبار هو اختبار مشروعية الإنفاق: هل كل مصروف داخل الاعتماد؟ هل التصنيف صحيح (رأسمالي مقابل تشغيلي)؟ خطأ التصنيف يغيّر صورة الصندوق كاملًا."
+    },
+    {
+     "type": "p",
+     "t": "الاختبار الثاني هو التسويات بين الصندوق الحكومي والبيانات الموحدة: أي فرق غير مفسّر يعني خطأ في الترجمة إلى الاستحقاق الكامل."
+    },
+    {
+     "type": "p",
+     "t": "الاختبار الثالث: الأصول الرأسمالية. هل كل ما اشتُري مُدرج في دفتر الأصول؟ الأصول غير المُدرجة تُخفي قيمة كبيرة عن البيانات الموحدة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: اسأل دائمًا عن سجل الالتزامات طويلة الأجل وعن جدول تسوية الصندوق إلى الحكومة ككل؛ غيابهما مؤشر ضعف رقابة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In government audit, the primary test is legality of spending: is every expenditure within its appropriation, and is the classification right, capital versus operating? A classification error changes the whole fund picture."
+    },
+    {
+     "type": "p",
+     "t": "The second test is the reconciliation between governmental funds and government-wide statements: any unexplained difference means an error in the conversion to full accrual."
+    },
+    {
+     "type": "p",
+     "t": "The third test is capital assets: was everything purchased recorded in the asset ledger? Unrecorded assets hide significant value from the government-wide statements."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: always request the long-term liability schedule and the fund-to-government-wide reconciliation. Their absence signals weak control."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"حكومة محلية اشترت سيارة إطفاء بمبلغ ٦٠٠٫٠٠٠ ريال نقدًا من الصندوق العام، وعمرها الإنتاجي ١٠ سنوات بلا قيمة متبقية. كما أصدرت سندات ٥٫٠٠٠٫٠٠٠ لبناء مدرسة، وأتمت البناء في السنة نفسها. ودفعت ١٫٢٠٠٫٠٠٠ رواتب من الاعتماد المخصص ١٫٢٥٠٫٠٠٠."},
-        {"type":"calc","title":"أثر كل حدث على الطبقتين","lines":[["الصندوق العام: نفقة رأسمالية للسيارة","٦٠٠٫٠٠٠ مصروف في سنة الشراء"],["الحكومة ككل: إهلاك سنوي","٦٠٠٫٠٠٠ ÷ ١٠ = ٦٠٫٠٠٠ مصروف إهلاك"],["تسوية: فرق السيارة في السنة الأولى","٦٠٠٫٠٠٠ − ٦٠٫٠٠٠ = ٥٤٠٫٠٠٠ زيادة صافي الأصول"],["الصندوق العام: عائدات السندات","٥٫٠٠٠٫٠٠٠ إيراد آخر تمويلي، لا إيرادًا"],["الحكومة ككل: السندات","التزام طويل الأجل ٥٫٠٠٠٫٠٠٠ لا إيراد"],["المدرسة","أصل رأسمالي ٥٫٠٠٠٫٠٠٠ في الأصول الرأسمالية"],["المتبقي من اعتماد الرواتب","١٫٢٥٠٫٠٠٠ − ١٫٢٠٠٫٠٠٠ = ٥٠٫٠٠٠ متاح"]]},
-        {"type":"ol","items":["السيارة: تُصرف ٦٠٠٫٠٠٠ كنفقة رأسمالية في الصندوق العام، وتظهر كأصل في الحكومة ككل بإهلاك ٦٠٫٠٠٠ سنويًا؛ الفرق ٥٤٠٫٠٠٠ هو بند تسوية.","السندات: عائدات التمويل ليست إيرادًا في أي طبقة، بل التزام؛ المدرسة أصل رأسمالي.","الرواتب: ١٫٢٠٠٫٠٠٠ مقابل اعتماد ١٫٢٥٠٫٠٠٠، فلا تجاوز، والمتبقي ٥٠٫٠٠٠ يُفصح عنه.","الإفصاح: جدول مقارنة الميزانية، وجدول الالتزامات طويلة الأجل، وجدول الأصول الرأسمالية، وتسويات الصندوق إلى الحكومة ككل."]},
-        {"type":"p","t":"الدرس: نفس الحدث يعطي رقمًا مختلفًا في كل طبقة. من لا يعرف الطبقة يقرأ الرقم في المكان الخطأ."}],
-   "en":[{"type":"p","t":"A local government buys a fire engine for SAR 600,000 cash from the general fund with a 10-year life and no residual value. It issues SAR 5,000,000 of bonds to build a school and completes the build in the same year. It pays 1,200,000 of salaries against an appropriation of 1,250,000."},
-        {"type":"calc","title":"Effect of each event in both layers","lines":[["General fund: capital outlay for the engine","SAR 600,000 expensed in the year of purchase"],["Government-wide: annual depreciation","600,000 ÷ 10 = SAR 60,000 depreciation expense"],["Reconciliation in year one","600,000 − 60,000 = SAR 540,000 increase in net position"],["General fund: bond proceeds","SAR 5,000,000 other financing source, not revenue"],["Government-wide: the bonds","A 5,000,000 long-term liability, not revenue"],["The school","A 5,000,000 capital asset in the capital asset ledger"],["Salary appropriation remaining","1,250,000 − 1,200,000 = SAR 50,000 available"]]},
-        {"type":"ol","items":["The engine: 600,000 leaves the general fund as capital outlay and appears as an asset government-wide with 60,000 of annual depreciation; the 540,000 difference is a reconciliation item.","The bonds: proceeds are a financing source in no layer as revenue but a liability; the school is a capital asset.","Salaries: 1,200,000 against 1,250,000 of authority, so no overspend, and the 50,000 remaining is disclosed.","Disclose the budget comparison statement, the long-term liability schedule, the capital asset schedule and the fund-to-government-wide reconciliations."]},
-        {"type":"p","t":"The lesson: the same event gives a different number in each layer. Someone who does not know the layer reads the number in the wrong place."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حكومة محلية اشترت سيارة إطفاء بمبلغ ٦٠٠٫٠٠٠ ريال نقدًا من الصندوق العام، وعمرها الإنتاجي ١٠ سنوات بلا قيمة متبقية. كما أصدرت سندات ٥٫٠٠٠٫٠٠٠ لبناء مدرسة، وأتمت البناء في السنة نفسها. ودفعت ١٫٢٠٠٫٠٠٠ رواتب من الاعتماد المخصص ١٫٢٥٠٫٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "أثر كل حدث على الطبقتين",
+     "lines": [
+      [
+       "الصندوق العام: نفقة رأسمالية للسيارة",
+       "٦٠٠٫٠٠٠ مصروف في سنة الشراء"
+      ],
+      [
+       "الحكومة ككل: إهلاك سنوي",
+       "٦٠٠٫٠٠٠ ÷ ١٠ = ٦٠٫٠٠٠ مصروف إهلاك"
+      ],
+      [
+       "تسوية: فرق السيارة في السنة الأولى",
+       "٦٠٠٫٠٠٠ − ٦٠٫٠٠٠ = ٥٤٠٫٠٠٠ زيادة صافي الأصول"
+      ],
+      [
+       "الصندوق العام: عائدات السندات",
+       "٥٫٠٠٠٫٠٠٠ إيراد آخر تمويلي، لا إيرادًا"
+      ],
+      [
+       "الحكومة ككل: السندات",
+       "التزام طويل الأجل ٥٫٠٠٠٫٠٠٠ لا إيراد"
+      ],
+      [
+       "المدرسة",
+       "أصل رأسمالي ٥٫٠٠٠٫٠٠٠ في الأصول الرأسمالية"
+      ],
+      [
+       "المتبقي من اعتماد الرواتب",
+       "١٫٢٥٠٫٠٠٠ − ١٫٢٠٠٫٠٠٠ = ٥٠٫٠٠٠ متاح"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "السيارة: تُصرف ٦٠٠٫٠٠٠ كنفقة رأسمالية في الصندوق العام، وتظهر كأصل في الحكومة ككل بإهلاك ٦٠٫٠٠٠ سنويًا؛ الفرق ٥٤٠٫٠٠٠ هو بند تسوية.",
+      "السندات: عائدات التمويل ليست إيرادًا في أي طبقة، بل التزام؛ المدرسة أصل رأسمالي.",
+      "الرواتب: ١٫٢٠٠٫٠٠٠ مقابل اعتماد ١٫٢٥٠٫٠٠٠، فلا تجاوز، والمتبقي ٥٠٫٠٠٠ يُفصح عنه.",
+      "الإفصاح: جدول مقارنة الميزانية، وجدول الالتزامات طويلة الأجل، وجدول الأصول الرأسمالية، وتسويات الصندوق إلى الحكومة ككل."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: نفس الحدث يعطي رقمًا مختلفًا في كل طبقة. من لا يعرف الطبقة يقرأ الرقم في المكان الخطأ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A local government buys a fire engine for SAR 600,000 cash from the general fund with a 10-year life and no residual value. It issues SAR 5,000,000 of bonds to build a school and completes the build in the same year. It pays 1,200,000 of salaries against an appropriation of 1,250,000."
+    },
+    {
+     "type": "calc",
+     "title": "Effect of each event in both layers",
+     "lines": [
+      [
+       "General fund: capital outlay for the engine",
+       "SAR 600,000 expensed in the year of purchase"
+      ],
+      [
+       "Government-wide: annual depreciation",
+       "600,000 ÷ 10 = SAR 60,000 depreciation expense"
+      ],
+      [
+       "Reconciliation in year one",
+       "600,000 − 60,000 = SAR 540,000 increase in net position"
+      ],
+      [
+       "General fund: bond proceeds",
+       "SAR 5,000,000 other financing source, not revenue"
+      ],
+      [
+       "Government-wide: the bonds",
+       "A 5,000,000 long-term liability, not revenue"
+      ],
+      [
+       "The school",
+       "A 5,000,000 capital asset in the capital asset ledger"
+      ],
+      [
+       "Salary appropriation remaining",
+       "1,250,000 − 1,200,000 = SAR 50,000 available"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "The engine: 600,000 leaves the general fund as capital outlay and appears as an asset government-wide with 60,000 of annual depreciation; the 540,000 difference is a reconciliation item.",
+      "The bonds: proceeds are a financing source in no layer as revenue but a liability; the school is a capital asset.",
+      "Salaries: 1,200,000 against 1,250,000 of authority, so no overspend, and the 50,000 remaining is disclosed.",
+      "Disclose the budget comparison statement, the long-term liability schedule, the capital asset schedule and the fund-to-government-wide reconciliations."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: the same event gives a different number in each layer. Someone who does not know the layer reads the number in the wrong place."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["الصندوق الحكومي: أصول متداولة والتزامات متداولة فقط، والأصول الرأسمالية نفقة.","صندوق الأعمال: استحقاق كامل، أصول رأسمالية وإهلاك والتزامات طويلة الأجل.","عائدات السندات ليست إيرادًا في أي طبقة.","المنح المقيّدة تُعترف وتُفرج عن القيد عند تحقق الغرض.","الاعتماد لا يُتجاوز، ومقارنة الميزانية جدول مستقل.","الحكومة ككل = استحقاق كامل مع تسويات من الصناديق."]},
-        {"type":"ul","items":["خطأ شائع: إظهار الأصول الرأسمالية كأصول في الصندوق الحكومي.","خطأ شائع: الاعتراف بعائدات السندات إيرادًا.","خطأ شائع: الاعتراف بالإهلاك في الصندوق الحكومي.","خطأ شائع: إغفال تسويات الصندوق إلى الحكومة ككل.","خطأ شائع: عرض فائض الصندوق كربح."]},
-        {"type":"note","t":"سؤال متكرر: «أين يظهر شراء سيارة إطفاء؟» نفقة رأسمالية في الصندوق الحكومي، وأصل رأسمالي في الحكومة ككل."}],
-   "en":[{"type":"ul","items":["Governmental fund: current assets and current liabilities only, and capital assets are expenditure.","Business-type fund: full accrual, capital assets with depreciation, and long-term liabilities.","Bond proceeds are never revenue in any layer.","Restricted grants are recognised and released from restriction when the purpose is met.","Appropriations may not be exceeded, and the budget comparison is a separate statement.","Government-wide reporting is full accrual with reconciliations from the funds."]},
-        {"type":"ul","items":["Common mistake: showing capital assets as assets in a governmental fund.","Common mistake: recognising bond proceeds as revenue.","Common mistake: recognising depreciation in a governmental fund.","Common mistake: omitting the fund-to-government-wide reconciliations.","Common mistake: presenting a fund surplus as profit."]},
-        {"type":"note","t":"A recurring question asks where a fire engine purchase appears: capital outlay in the governmental fund and a capital asset government-wide."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الصندوق الحكومي: أصول متداولة والتزامات متداولة فقط، والأصول الرأسمالية نفقة.",
+      "صندوق الأعمال: استحقاق كامل، أصول رأسمالية وإهلاك والتزامات طويلة الأجل.",
+      "عائدات السندات ليست إيرادًا في أي طبقة.",
+      "المنح المقيّدة تُعترف وتُفرج عن القيد عند تحقق الغرض.",
+      "الاعتماد لا يُتجاوز، ومقارنة الميزانية جدول مستقل.",
+      "الحكومة ككل = استحقاق كامل مع تسويات من الصناديق."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: إظهار الأصول الرأسمالية كأصول في الصندوق الحكومي.",
+      "خطأ شائع: الاعتراف بعائدات السندات إيرادًا.",
+      "خطأ شائع: الاعتراف بالإهلاك في الصندوق الحكومي.",
+      "خطأ شائع: إغفال تسويات الصندوق إلى الحكومة ككل.",
+      "خطأ شائع: عرض فائض الصندوق كربح."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «أين يظهر شراء سيارة إطفاء؟» نفقة رأسمالية في الصندوق الحكومي، وأصل رأسمالي في الحكومة ككل."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Governmental fund: current assets and current liabilities only, and capital assets are expenditure.",
+      "Business-type fund: full accrual, capital assets with depreciation, and long-term liabilities.",
+      "Bond proceeds are never revenue in any layer.",
+      "Restricted grants are recognised and released from restriction when the purpose is met.",
+      "Appropriations may not be exceeded, and the budget comparison is a separate statement.",
+      "Government-wide reporting is full accrual with reconciliations from the funds."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: showing capital assets as assets in a governmental fund.",
+      "Common mistake: recognising bond proceeds as revenue.",
+      "Common mistake: recognising depreciation in a governmental fund.",
+      "Common mistake: omitting the fund-to-government-wide reconciliations.",
+      "Common mistake: presenting a fund surplus as profit."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks where a fire engine purchase appears: capital outlay in the governmental fund and a capital asset government-wide."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"المحاسبة الحكومية تعرض في طبقتين: الصندوق الحكومي على الأساس المعدّل لقياس التدفقات المتاحة، وصندوق الأعمال على الاستحقاق الكامل، ثم الحكومة ككل على الاستحقاق الكامل بعد تسويات. الأصول الرأسمالية نفقة في الصندوق وأصل في الحكومة ككل، والالتزامات طويلة الأجل مذكرة في الصندوق والتزام في الحكومة ككل، وعائدات السندات تمويل لا إيراد."},
-        {"type":"p","t":"القاعدة الجامعة: الطبقة تحدد الرقم. من عرف الطبقة عرف الإجابة."}],
-   "en":[{"type":"p","t":"Government accounting reports in layers: the governmental fund on modified accrual to measure available resources, business-type funds on full accrual, and the government as a whole on full accrual after reconciliations. Capital assets are expenditure in the fund and an asset government-wide, long-term liabilities are a note in the fund and a liability government-wide, and bond proceeds are financing rather than revenue."},
-        {"type":"p","t":"The unifying rule: the layer determines the number. Knowing the layer is knowing the answer."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المحاسبة الحكومية تعرض في طبقتين: الصندوق الحكومي على الأساس المعدّل لقياس التدفقات المتاحة، وصندوق الأعمال على الاستحقاق الكامل، ثم الحكومة ككل على الاستحقاق الكامل بعد تسويات. الأصول الرأسمالية نفقة في الصندوق وأصل في الحكومة ككل، والالتزامات طويلة الأجل مذكرة في الصندوق والتزام في الحكومة ككل، وعائدات السندات تمويل لا إيراد."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: الطبقة تحدد الرقم. من عرف الطبقة عرف الإجابة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Government accounting reports in layers: the governmental fund on modified accrual to measure available resources, business-type funds on full accrual, and the government as a whole on full accrual after reconciliations. Capital assets are expenditure in the fund and an asset government-wide, long-term liabilities are a note in the fund and a liability government-wide, and bond proceeds are financing rather than revenue."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: the layer determines the number. Knowing the layer is knowing the answer."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"calc","title":"حسابات متكررة","lines":[["الإهلاك السنوي","(التكلفة − القيمة المتبقية) ÷ العمر الإنتاجي"],["بند التسوية للأصل الرأسمالي في سنة الشراء","النفقة الرأسمالية − الإهلاك"],["المتبقي من الاعتماد","الاعتماد − المنفَق"],["صافي أصول الصندوق","الأصول المتداولة − الالتزامات المتداولة"],["تغير صافي المركز","إيرادات − نفقات ± تحويلات"]]},
-        {"type":"table","title":"الفرق بين الطبقتين","head":["البند","الصندوق الحكومي","الحكومة ككل"],"rows":[["الأساس","استحقاق معدّل","استحقاق كامل"],["الأصول الرأسمالية","نفقة","أصل يُهلك"],["الالتزامات طويلة الأجل","مذكرة","التزام"],["عائدات السندات","مصدر تمويل","التزام"],["الإهلاك","لا يُعترف","مصروف"]]}],
-   "en":[{"type":"calc","title":"Recurring computations","lines":[["Annual depreciation","(cost − residual value) ÷ useful life"],["Capital asset reconciliation in the purchase year","capital outlay − depreciation"],["Appropriation remaining","appropriation − expended"],["Fund net assets","current assets − current liabilities"],["Change in net position","revenues − expenses ± transfers"]]},
-        {"type":"table","title":"Differences between the two layers","head":["Item","Governmental fund","Government-wide"],"rows":[["Basis","Modified accrual","Full accrual"],["Capital assets","Expenditure","Asset, depreciated"],["Long-term liabilities","Note only","Liability"],["Bond proceeds","Financing source","Liability"],["Depreciation","Not recognised","Expense"]]}]
+  {
+   "h_ar": "الموازنة الحكومية: من الاعتماد إلى الصرف",
+   "h_en": "The government budget: from appropriation to disbursement",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الموازنة في الحكومة ليست تقديرًا، بل تفويض قانوني بالصرف. لذلك لكل صرف سقف، ولكل تجاوز أثر قانوني، والمحاسبة تُقاس بقاعدة «هل الصرف مطابق للاعتماد؟» لا بقاعدة «هل كان مفيدًا؟»."
+    },
+    {
+     "type": "table",
+     "title": "مراحل الدورة",
+     "head": [
+      "المرحلة",
+      "ما يحدث",
+      "الأثر المحاسبي"
+     ],
+     "rows": [
+      [
+       "الاعتماد",
+       "المجلس يقر الموازنة",
+       "تُسجل كبيانات موازنة لا كقيود"
+      ],
+      [
+       "التخصيص",
+       "توزيع الاعتماد على الإدارات",
+       "سقف لكل مركز تكلفة"
+      ],
+      [
+       "الالتزام",
+       "توقيع عقد أو أمر شراء",
+       "حجز جزء من الاعتماد (Encumbrance)"
+      ],
+      [
+       "الصرف",
+       "دفع أو استحقاق",
+       "مصروف في الصندوق"
+      ],
+      [
+       "الإلغاء",
+       "عدم استخدام الاعتماد",
+       "يعود للخزانة أو يُرحّل بحسب السياسة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الالتزامات: ما لا يظهر في القوائم"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الالتزام (Encumbrance) حجز إداري يمنع تجاوز الاعتماد، لا التزام محاسبي بالمعنى الدقيق.",
+      "يُعرض في بيانات الموازنة أو في حاشية، لا كالتزام في الميزانية.",
+      "عند تنفيذ العقد يتحول الالتزام إلى مصروف ويُلغى الحجز.",
+      "من يخلط بين الالتزام والمصروف يُظهر مصروفات لم تحدث بعد.",
+      "الرقابة على الاعتماد تعتمد على مقارنة (المصروف + الالتزام) بالاعتماد المتاح."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: رقابة على اعتماد",
+     "lines": [
+      [
+       "اعتماد بند الصيانة ٥٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "المصروف حتى الآن ٣٨٠ ألفًا، والالتزامات القائمة ٩٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "المتاح = ٥٠٠ − (٣٨٠ + ٩٠) = ٣٠ ألفًا",
+       "حساب"
+      ],
+      [
+       "طلب جديد بـ٤٥ ألفًا يتجاوز الاعتماد: يحتاج اعتمادًا إضافيًا",
+       "قرار"
+      ],
+      [
+       "لو غُفل الالتزام: المتاح يبدو ١٢٠ ألفًا والقرار يصبح خطأً",
+       "خطر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الرقابة: المتاح = الاعتماد − المصروف − الالتزام القائم. إغفال الحد الأوسط أشهر سبب لتجاوز الموازنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A government budget is not an estimate but a legal authorisation to spend. Every disbursement has a ceiling, every overrun has a legal consequence, and accounting is measured by 'is the spending within the appropriation?' rather than 'was it worthwhile?'."
+    },
+    {
+     "type": "table",
+     "title": "Cycle stages",
+     "head": [
+      "Stage",
+      "What happens",
+      "Accounting effect"
+     ],
+     "rows": [
+      [
+       "Appropriation",
+       "The council approves the budget",
+       "Recorded as budget data, not entries"
+      ],
+      [
+       "Allocation",
+       "The appropriation is distributed to departments",
+       "A ceiling per cost centre"
+      ],
+      [
+       "Commitment",
+       "A contract or purchase order is signed",
+       "Part of the appropriation is reserved (encumbrance)"
+      ],
+      [
+       "Disbursement",
+       "Payment or accrual",
+       "Expenditure in the fund"
+      ],
+      [
+       "Lapse",
+       "Unused appropriation",
+       "Returns to the treasury or carries forward by policy"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Commitments: what does not appear in the statements"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "An encumbrance is an administrative reservation preventing an overrun, not a liability in the strict sense.",
+      "It is shown in budget data or a note, not as a liability on the balance sheet.",
+      "When the contract is performed the encumbrance becomes expenditure and the reservation is released.",
+      "Confusing a commitment with expenditure reports spending that has not happened.",
+      "Appropriation control compares (expenditure + commitments) against the available appropriation."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: appropriation control",
+     "lines": [
+      [
+       "Maintenance appropriation 500k",
+       "Data"
+      ],
+      [
+       "Expenditure to date 380k, with 90k of open commitments",
+       "Data"
+      ],
+      [
+       "Available = 500 - (380 + 90) = 30k",
+       "Computation"
+      ],
+      [
+       "A new request of 45k exceeds the appropriation and needs a supplementary appropriation",
+       "Decision"
+      ],
+      [
+       "Ignoring the commitment makes available look like 120k, turning the decision into an error",
+       "Risk"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Control rule: available = appropriation - expenditure - open commitments. Skipping the middle term is the most common cause of budget overruns."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإيراد الحكومي: متى يصبح قابلًا للاعتراف",
+   "h_en": "Government revenue: when it becomes recognisable",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإيراد في الصندوق الحكومي يُعترف به عندما يصبح قابلًا للقياس ومتاحًا للصرف. والقيود المفروضة على استخدامه (مثل ضريبة مخصصة للطرق) تمنعه من الظهور كإيراد في الصندوق العام، وتضعه في صندوق خاص."
+    },
+    {
+     "type": "table",
+     "title": "أنواع الإيراد والمعالجة",
+     "head": [
+      "النوع",
+      "التوقيت",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "ضرائب على الدخل",
+       "عند التحصيل أو الاستحقاق القابل للقياس",
+       "الأساس المعدل يقرّب من التحصيل"
+      ],
+      [
+       "منح مقيّدة",
+       "عند استيفاء شرط الاستخدام",
+       "تُعرض كإيراد في صندوقها"
+      ],
+      [
+       "منح غير مقيّدة",
+       "عند الاستلام",
+       "إيراد عام"
+      ],
+      [
+       "رسوم وتراخيص",
+       "عند الاستحقاق",
+       "تُقاس بالمقابل المحدد"
+      ],
+      [
+       "إيراد استثمار",
+       "عند الاستحقاق",
+       "يُعترف في الصندوق المخصص"
+      ],
+      [
+       "تحويلات بين صناديق",
+       "ليست إيرادًا للمجموعة",
+       "تُلغى في العرض الموحد"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاثة أخطاء شائعة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "اعتبار المنحة المقيّدة إيرادًا عامًا ثم صرفها في غير غرضها.",
+      "تسجيل التحويل الداخلي كإيراد في الصندوق المستلم ومصروف في المُحوِّل، دون إلغاء في العرض الموحد.",
+      "الاعتراف بالضريبة المقدّرة بلا تقدير قابل للقياس (تقدير تحصيل غير موثق).",
+      "الاعتراف بالإيراد المحصل لحساب جهة أخرى كإيراد للصندوق (وهو التزام أمانة)."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: إيراد مقيّد",
+     "lines": [
+      [
+       "منحة ٢ مليون لبناء مدرسة، استُلمت في مارس وصُرف منها ٨٠٠ ألف حتى نهاية السنة",
+       "بيانات"
+      ],
+      [
+       "في الصندوق المخصص: إيراد ٢ مليون ومصروف ٨٠٠ ألف، والرصيد مقيّد للغرض",
+       "قياس"
+      ],
+      [
+       "في قوائم الحكومة ككل: تُعرض حسب طبيعة الأصل (بناء مدرسة = أصل رأسمالي)",
+       "توحيد"
+      ],
+      [
+       "لا تُستخدم في تغطية عجز الصندوق العام",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح: الغرض، والمبلغ، وحالة الاستيفاء",
+       "إفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة: الإيراد يتبع القيد. من أزال القيد عن المال فقد خالف القانون قبل أن يخالف المعيار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Revenue in a governmental fund is recognised when it becomes measurable and available to spend. Restrictions on its use (such as a fuel tax dedicated to roads) keep it out of the general fund's revenue and place it in a special fund."
+    },
+    {
+     "type": "table",
+     "title": "Revenue types and treatment",
+     "head": [
+      "Type",
+      "Timing",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Income taxes",
+       "On collection or when measurable",
+       "Modified basis approximates collection"
+      ],
+      [
+       "Restricted grants",
+       "When the use condition is met",
+       "Shown as revenue in their own fund"
+      ],
+      [
+       "Unrestricted grants",
+       "On receipt",
+       "General revenue"
+      ],
+      [
+       "Fees and licences",
+       "When earned",
+       "Measured at the specified consideration"
+      ],
+      [
+       "Investment income",
+       "When earned",
+       "Recognised in its dedicated fund"
+      ],
+      [
+       "Interfund transfers",
+       "Not revenue for the group",
+       "Eliminated in the government-wide view"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three common errors"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Treating a restricted grant as general revenue and then spending it on something else.",
+      "Recording an internal transfer as revenue in the receiving fund and expenditure in the paying one, without elimination in the government-wide view.",
+      "Recognising estimated tax with no measurable estimate (an unevidenced collection assumption).",
+      "Recognising money collected for another party as fund revenue (it is a fiduciary liability)."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: restricted revenue",
+     "lines": [
+      [
+       "A 2m grant to build a school, received in March with 800k spent by year end",
+       "Data"
+      ],
+      [
+       "In the dedicated fund: 2m revenue and 800k expenditure, with the balance restricted to purpose",
+       "Measurement"
+      ],
+      [
+       "In government-wide statements it follows the asset's nature (the school is a capital asset)",
+       "Consolidation"
+      ],
+      [
+       "It may not be used to cover a general fund deficit",
+       "Rule"
+      ],
+      [
+       "Disclosure: purpose, amount, and the status of the condition",
+       "Disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: revenue follows the restriction. Whoever removes the restriction from the money has broken the law before breaking the standard."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات الموازنة",
+     "lines": [
+      [
+       "الاعتماد المتاح = الاعتماد − المصروف − الالتزامات القائمة",
+       "رقابة"
+      ],
+      [
+       "نسبة التنفيذ = المصروف ÷ الاعتماد",
+       "متابعة"
+      ],
+      [
+       "الانحراف = المصروف الفعلي − الاعتماد المخصص",
+       "تحليل"
+      ],
+      [
+       "الإيراد القابل للاعتراف = المُقاس والمتاح",
+       "قاعدة"
+      ],
+      [
+       "صافي المركز = الأصول − الالتزامات",
+       "عرض"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الموازنة تفويض لا تقدير",
+       "قاعدة"
+      ],
+      [
+       "الالتزام ليس مصروفًا ولا التزامًا في الميزانية",
+       "قاعدة"
+      ],
+      [
+       "الإيراد المقيّد لا يغطي عجزًا عامًا",
+       "قاعدة"
+      ],
+      [
+       "التحويلات الداخلية تُلغى في العرض الموحد",
+       "قاعدة"
+      ],
+      [
+       "كل تجاوز اعتماد يحتاج اعتمادًا إضافيًا",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح عن الغرض والشرط إلزامي",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام تحكم الحكومة: الاعتماد، الالتزام، المتاح. ومن حفظها لم يتجاوز موازنة بالخطأ."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Budget computations",
+     "lines": [
+      [
+       "Available appropriation = appropriation - expenditure - open commitments",
+       "Control"
+      ],
+      [
+       "Execution rate = expenditure / appropriation",
+       "Monitoring"
+      ],
+      [
+       "Variance = actual expenditure - allocated appropriation",
+       "Analysis"
+      ],
+      [
+       "Recognisable revenue = measurable and available",
+       "Rule"
+      ],
+      [
+       "Net position = assets - liabilities",
+       "Presentation"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A budget is an authorisation, not an estimate",
+       "Rule"
+      ],
+      [
+       "A commitment is neither expenditure nor a balance sheet liability",
+       "Rule"
+      ],
+      [
+       "Restricted revenue cannot cover a general deficit",
+       "Rule"
+      ],
+      [
+       "Internal transfers are eliminated government-wide",
+       "Rule"
+      ],
+      [
+       "Every overrun needs a supplementary appropriation",
+       "Rule"
+      ],
+      [
+       "Disclosure of purpose and condition is mandatory",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three numbers govern a government: appropriation, commitment, available. Whoever holds these never overruns a budget by accident."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات متكررة",
+     "lines": [
+      [
+       "الإهلاك السنوي",
+       "(التكلفة − القيمة المتبقية) ÷ العمر الإنتاجي"
+      ],
+      [
+       "بند التسوية للأصل الرأسمالي في سنة الشراء",
+       "النفقة الرأسمالية − الإهلاك"
+      ],
+      [
+       "المتبقي من الاعتماد",
+       "الاعتماد − المنفَق"
+      ],
+      [
+       "صافي أصول الصندوق",
+       "الأصول المتداولة − الالتزامات المتداولة"
+      ],
+      [
+       "تغير صافي المركز",
+       "إيرادات − نفقات ± تحويلات"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "الفرق بين الطبقتين",
+     "head": [
+      "البند",
+      "الصندوق الحكومي",
+      "الحكومة ككل"
+     ],
+     "rows": [
+      [
+       "الأساس",
+       "استحقاق معدّل",
+       "استحقاق كامل"
+      ],
+      [
+       "الأصول الرأسمالية",
+       "نفقة",
+       "أصل يُهلك"
+      ],
+      [
+       "الالتزامات طويلة الأجل",
+       "مذكرة",
+       "التزام"
+      ],
+      [
+       "عائدات السندات",
+       "مصدر تمويل",
+       "التزام"
+      ],
+      [
+       "الإهلاك",
+       "لا يُعترف",
+       "مصروف"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Recurring computations",
+     "lines": [
+      [
+       "Annual depreciation",
+       "(cost − residual value) ÷ useful life"
+      ],
+      [
+       "Capital asset reconciliation in the purchase year",
+       "capital outlay − depreciation"
+      ],
+      [
+       "Appropriation remaining",
+       "appropriation − expended"
+      ],
+      [
+       "Fund net assets",
+       "current assets − current liabilities"
+      ],
+      [
+       "Change in net position",
+       "revenues − expenses ± transfers"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Differences between the two layers",
+     "head": [
+      "Item",
+      "Governmental fund",
+      "Government-wide"
+     ],
+     "rows": [
+      [
+       "Basis",
+       "Modified accrual",
+       "Full accrual"
+      ],
+      [
+       "Capital assets",
+       "Expenditure",
+       "Asset, depreciated"
+      ],
+      [
+       "Long-term liabilities",
+       "Note only",
+       "Liability"
+      ],
+      [
+       "Bond proceeds",
+       "Financing source",
+       "Liability"
+      ],
+      [
+       "Depreciation",
+       "Not recognised",
+       "Expense"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"محاسبة الجهات الحكومية","sub":"الجزء الثاني · القسم د — الصندوق الحكومي وصندوق الأعمال والحكومة ككل، والفرق بين الطبقات",
-   "tree":[{"t":"الصندوق الحكومي","kids":["استحقاق معدّل","أصول متداولة فقط","الأصول الرأسمالية نفقة"]},
-           {"t":"صندوق الأعمال","kids":["استحقاق كامل","إهلاك","التزامات طويلة الأجل"]},
-           {"t":"الحكومة ككل","kids":["تسويات","صافي المركز","جدول الأنشطة"]},
-           {"t":"الميزانية","kids":["الاعتماد","مقارنة الميزانية","ترحيل الالتزامات"]}],
-   "mcq":[
-    {"q":"شراء سيارة إطفاء ٦٠٠٫٠٠٠ في الصندوق العام يُعرض في الصندوق الحكومي كـ:","opts":["أصل رأسمالي","نفقة رأسمالية","مصروف إهلاك","التزام"],"a":1,"why":"الصندوق الحكومي يقيس التدفقات، فالشراء نفقة رأسمالية في سنة الشراء."},
-    {"q":"الإهلاك في الصندوق الحكومي:","opts":["يُعترف سنويًا","لا يُعترف","يُعترف كل ٥ سنوات","يُعترف عند البيع"],"a":1,"why":"الصندوق الحكومي لا يعترف بالإهلاك؛ الإهلاك يظهر في الحكومة ككل."},
-    {"q":"عائدات سندات ٥٫٠٠٠٫٠٠٠ في الصندوق الحكومي تُعرض كـ:","opts":["إيراد","مصدر تمويل آخر","التزام طويل الأجل","زيادة رأس المال"],"a":1,"why":"عائدات السندات مصدر تمويل آخر في الصندوق، والتزام في الحكومة ككل، وليست إيرادًا."},
-    {"q":"اعتماد ١٫٢٥٠٫٠٠٠ ومصروف ١٫٢٠٠٫٠٠٠. المتبقي:","opts":["٥٠٫٠٠٠","١٫٢٠٠٫٠٠٠","١٫٢٥٠٫٠٠٠","٢٫٤٥٠٫٠٠٠"],"a":0,"why":"١٫٢٥٠٫٠٠٠ − ١٫٢٠٠٫٠٠٠ = ٥٠٫٠٠٠ ريال متاحة."},
-    {"q":"إهلاك سيارة ٦٠٠٫٠٠٠ على ١٠ سنوات بلا قيمة متبقية سنويًا:","opts":["٦٠٠٫٠٠٠","٦٠٫٠٠٠","٥٤٠٫٠٠٠","٦٠٠٠"],"a":1,"why":"٦٠٠٫٠٠٠ ÷ ١٠ = ٦٠٫٠٠٠ ريال سنويًا."},
-    {"q":"أي صندوق يستخدم الاستحقاق الكامل مع الأصول الرأسمالية؟","opts":["الصندوق العام","صندوق الأعمال","صندوق الدين","صندوق المشاريع الرأسمالية"],"a":1,"why":"صندوق الأعمال يُدار كالأعمال ويستخدم الاستحقاق الكامل مع الإهلاك."},
-    {"q":"فائض الصندوق الحكومي يُعرض كـ:","opts":["ربح","تغير في صافي أصول الصندوق","إيراد آخر شامل","احتياطي قانوني"],"a":1,"why":"لا يوجد ربح في الحكومة؛ يُعرض كتغير في صافي أصول الصندوق."},
-    {"q":"الالتزامات طويلة الأجل في الصندوق الحكومي تظهر:","opts":["في الميزانية كالتزام","في المذكرة فقط","في الأصول","لا تُسجل"],"a":1,"why":"تُفصح في المذكرة، وتظهر كالتزام في الحكومة ككل."}
-   ]},
- "en": {"title":"State and local government accounting","sub":"Part 2 · Section D — governmental funds, business-type activities, government-wide reporting and the difference between layers",
-   "tree":[{"t":"Governmental fund","kids":["Modified accrual","Current assets only","Capital outlay"]},
-           {"t":"Business-type activities","kids":["Full accrual","Depreciation","Long-term debt"]},
-           {"t":"Government-wide","kids":["Reconciliations","Net position","Activities statement"]},
-           {"t":"Budget","kids":["Appropriation","Budget comparison","Encumbrance carryforward"]}],
-   "mcq":[
-    {"q":"A 600,000 fire engine bought by the general fund appears in the governmental fund as:","opts":["A capital asset","Capital outlay","Depreciation expense","A liability"],"a":1,"why":"The governmental fund measures flows, so the purchase is capital outlay in the year bought."},
-    {"q":"Depreciation in a governmental fund is:","opts":["Recognised annually","Not recognised","Recognised every five years","Recognised on disposal"],"a":1,"why":"Governmental funds do not recognise depreciation; it appears government-wide."},
-    {"q":"Bond proceeds of 5,000,000 in the governmental fund are presented as:","opts":["Revenue","Another financing source","A long-term liability","Contributed capital"],"a":1,"why":"Proceeds are another financing source in the fund, a liability government-wide, and never revenue."},
-    {"q":"Appropriation 1,250,000 with 1,200,000 expended leaves:","opts":["50,000","1,200,000","1,250,000","2,450,000"],"a":0,"why":"1,250,000 − 1,200,000 = SAR 50,000 available."},
-    {"q":"Depreciation of a 600,000 engine over 10 years with no residual value is:","opts":["600,000","60,000","540,000","6,000"],"a":1,"why":"600,000 ÷ 10 = SAR 60,000 a year."},
-    {"q":"Which fund uses full accrual with capital assets?","opts":["General fund","Business-type fund","Debt service fund","Capital projects fund"],"a":1,"why":"Business-type activities run like a business and use full accrual with depreciation."},
-    {"q":"A governmental fund surplus is presented as:","opts":["Profit","A change in fund net assets","Other comprehensive income","A legal reserve"],"a":1,"why":"There is no profit in government; it is a change in fund net assets."},
-    {"q":"Long-term liabilities in a governmental fund appear:","opts":["On the balance sheet as a liability","Only in the notes","In assets","Not recorded"],"a":1,"why":"They are disclosed in the notes and appear as liabilities government-wide."}
-   ]}
+ "ar": {
+  "title": "محاسبة الجهات الحكومية",
+  "sub": "الجزء الثاني · القسم د — الصندوق الحكومي وصندوق الأعمال والحكومة ككل، والفرق بين الطبقات",
+  "tree": [
+   {
+    "t": "الصندوق الحكومي",
+    "kids": [
+     "استحقاق معدّل",
+     "أصول متداولة فقط",
+     "الأصول الرأسمالية نفقة"
+    ]
+   },
+   {
+    "t": "صندوق الأعمال",
+    "kids": [
+     "استحقاق كامل",
+     "إهلاك",
+     "التزامات طويلة الأجل"
+    ]
+   },
+   {
+    "t": "الحكومة ككل",
+    "kids": [
+     "تسويات",
+     "صافي المركز",
+     "جدول الأنشطة"
+    ]
+   },
+   {
+    "t": "الميزانية",
+    "kids": [
+     "الاعتماد",
+     "مقارنة الميزانية",
+     "ترحيل الالتزامات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "شراء سيارة إطفاء ٦٠٠٫٠٠٠ في الصندوق العام يُعرض في الصندوق الحكومي كـ:",
+    "opts": [
+     "أصل رأسمالي",
+     "نفقة رأسمالية",
+     "مصروف إهلاك",
+     "التزام"
+    ],
+    "a": 1,
+    "why": "الصندوق الحكومي يقيس التدفقات، فالشراء نفقة رأسمالية في سنة الشراء."
+   },
+   {
+    "q": "الإهلاك في الصندوق الحكومي:",
+    "opts": [
+     "يُعترف سنويًا",
+     "لا يُعترف",
+     "يُعترف كل ٥ سنوات",
+     "يُعترف عند البيع"
+    ],
+    "a": 1,
+    "why": "الصندوق الحكومي لا يعترف بالإهلاك؛ الإهلاك يظهر في الحكومة ككل."
+   },
+   {
+    "q": "عائدات سندات ٥٫٠٠٠٫٠٠٠ في الصندوق الحكومي تُعرض كـ:",
+    "opts": [
+     "إيراد",
+     "مصدر تمويل آخر",
+     "التزام طويل الأجل",
+     "زيادة رأس المال"
+    ],
+    "a": 1,
+    "why": "عائدات السندات مصدر تمويل آخر في الصندوق، والتزام في الحكومة ككل، وليست إيرادًا."
+   },
+   {
+    "q": "اعتماد ١٫٢٥٠٫٠٠٠ ومصروف ١٫٢٠٠٫٠٠٠. المتبقي:",
+    "opts": [
+     "٥٠٫٠٠٠",
+     "١٫٢٠٠٫٠٠٠",
+     "١٫٢٥٠٫٠٠٠",
+     "٢٫٤٥٠٫٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٫٢٥٠٫٠٠٠ − ١٫٢٠٠٫٠٠٠ = ٥٠٫٠٠٠ ريال متاحة."
+   },
+   {
+    "q": "إهلاك سيارة ٦٠٠٫٠٠٠ على ١٠ سنوات بلا قيمة متبقية سنويًا:",
+    "opts": [
+     "٦٠٠٫٠٠٠",
+     "٦٠٫٠٠٠",
+     "٥٤٠٫٠٠٠",
+     "٦٠٠٠"
+    ],
+    "a": 1,
+    "why": "٦٠٠٫٠٠٠ ÷ ١٠ = ٦٠٫٠٠٠ ريال سنويًا."
+   },
+   {
+    "q": "أي صندوق يستخدم الاستحقاق الكامل مع الأصول الرأسمالية؟",
+    "opts": [
+     "الصندوق العام",
+     "صندوق الأعمال",
+     "صندوق الدين",
+     "صندوق المشاريع الرأسمالية"
+    ],
+    "a": 1,
+    "why": "صندوق الأعمال يُدار كالأعمال ويستخدم الاستحقاق الكامل مع الإهلاك."
+   },
+   {
+    "q": "فائض الصندوق الحكومي يُعرض كـ:",
+    "opts": [
+     "ربح",
+     "تغير في صافي أصول الصندوق",
+     "إيراد آخر شامل",
+     "احتياطي قانوني"
+    ],
+    "a": 1,
+    "why": "لا يوجد ربح في الحكومة؛ يُعرض كتغير في صافي أصول الصندوق."
+   },
+   {
+    "q": "الالتزامات طويلة الأجل في الصندوق الحكومي تظهر:",
+    "opts": [
+     "في الميزانية كالتزام",
+     "في المذكرة فقط",
+     "في الأصول",
+     "لا تُسجل"
+    ],
+    "a": 1,
+    "why": "تُفصح في المذكرة، وتظهر كالتزام في الحكومة ككل."
+   }
+  ]
+ },
+ "en": {
+  "title": "State and local government accounting",
+  "sub": "Part 2 · Section D — governmental funds, business-type activities, government-wide reporting and the difference between layers",
+  "tree": [
+   {
+    "t": "Governmental fund",
+    "kids": [
+     "Modified accrual",
+     "Current assets only",
+     "Capital outlay"
+    ]
+   },
+   {
+    "t": "Business-type activities",
+    "kids": [
+     "Full accrual",
+     "Depreciation",
+     "Long-term debt"
+    ]
+   },
+   {
+    "t": "Government-wide",
+    "kids": [
+     "Reconciliations",
+     "Net position",
+     "Activities statement"
+    ]
+   },
+   {
+    "t": "Budget",
+    "kids": [
+     "Appropriation",
+     "Budget comparison",
+     "Encumbrance carryforward"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A 600,000 fire engine bought by the general fund appears in the governmental fund as:",
+    "opts": [
+     "A capital asset",
+     "Capital outlay",
+     "Depreciation expense",
+     "A liability"
+    ],
+    "a": 1,
+    "why": "The governmental fund measures flows, so the purchase is capital outlay in the year bought."
+   },
+   {
+    "q": "Depreciation in a governmental fund is:",
+    "opts": [
+     "Recognised annually",
+     "Not recognised",
+     "Recognised every five years",
+     "Recognised on disposal"
+    ],
+    "a": 1,
+    "why": "Governmental funds do not recognise depreciation; it appears government-wide."
+   },
+   {
+    "q": "Bond proceeds of 5,000,000 in the governmental fund are presented as:",
+    "opts": [
+     "Revenue",
+     "Another financing source",
+     "A long-term liability",
+     "Contributed capital"
+    ],
+    "a": 1,
+    "why": "Proceeds are another financing source in the fund, a liability government-wide, and never revenue."
+   },
+   {
+    "q": "Appropriation 1,250,000 with 1,200,000 expended leaves:",
+    "opts": [
+     "50,000",
+     "1,200,000",
+     "1,250,000",
+     "2,450,000"
+    ],
+    "a": 0,
+    "why": "1,250,000 − 1,200,000 = SAR 50,000 available."
+   },
+   {
+    "q": "Depreciation of a 600,000 engine over 10 years with no residual value is:",
+    "opts": [
+     "600,000",
+     "60,000",
+     "540,000",
+     "6,000"
+    ],
+    "a": 1,
+    "why": "600,000 ÷ 10 = SAR 60,000 a year."
+   },
+   {
+    "q": "Which fund uses full accrual with capital assets?",
+    "opts": [
+     "General fund",
+     "Business-type fund",
+     "Debt service fund",
+     "Capital projects fund"
+    ],
+    "a": 1,
+    "why": "Business-type activities run like a business and use full accrual with depreciation."
+   },
+   {
+    "q": "A governmental fund surplus is presented as:",
+    "opts": [
+     "Profit",
+     "A change in fund net assets",
+     "Other comprehensive income",
+     "A legal reserve"
+    ],
+    "a": 1,
+    "why": "There is no profit in government; it is a change in fund net assets."
+   },
+   {
+    "q": "Long-term liabilities in a governmental fund appear:",
+    "opts": [
+     "On the balance sheet as a liability",
+     "Only in the notes",
+     "In assets",
+     "Not recorded"
+    ],
+    "a": 1,
+    "why": "They are disclosed in the notes and appear as liabilities government-wide."
+   }
+  ]
+ }
 }

@@ -1,0 +1,492 @@
+{
+ "sections": [
+  {
+   "h_ar": "الموازنة الحكومية: من الاعتماد إلى الصرف",
+   "h_en": "The government budget: from appropriation to disbursement",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الموازنة في الحكومة ليست تقديرًا، بل تفويض قانوني بالصرف. لذلك لكل صرف سقف، ولكل تجاوز أثر قانوني، والمحاسبة تُقاس بقاعدة «هل الصرف مطابق للاعتماد؟» لا بقاعدة «هل كان مفيدًا؟»."
+    },
+    {
+     "type": "table",
+     "title": "مراحل الدورة",
+     "head": [
+      "المرحلة",
+      "ما يحدث",
+      "الأثر المحاسبي"
+     ],
+     "rows": [
+      [
+       "الاعتماد",
+       "المجلس يقر الموازنة",
+       "تُسجل كبيانات موازنة لا كقيود"
+      ],
+      [
+       "التخصيص",
+       "توزيع الاعتماد على الإدارات",
+       "سقف لكل مركز تكلفة"
+      ],
+      [
+       "الالتزام",
+       "توقيع عقد أو أمر شراء",
+       "حجز جزء من الاعتماد (Encumbrance)"
+      ],
+      [
+       "الصرف",
+       "دفع أو استحقاق",
+       "مصروف في الصندوق"
+      ],
+      [
+       "الإلغاء",
+       "عدم استخدام الاعتماد",
+       "يعود للخزانة أو يُرحّل بحسب السياسة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الالتزامات: ما لا يظهر في القوائم"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الالتزام (Encumbrance) حجز إداري يمنع تجاوز الاعتماد، لا التزام محاسبي بالمعنى الدقيق.",
+      "يُعرض في بيانات الموازنة أو في حاشية، لا كالتزام في الميزانية.",
+      "عند تنفيذ العقد يتحول الالتزام إلى مصروف ويُلغى الحجز.",
+      "من يخلط بين الالتزام والمصروف يُظهر مصروفات لم تحدث بعد.",
+      "الرقابة على الاعتماد تعتمد على مقارنة (المصروف + الالتزام) بالاعتماد المتاح."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: رقابة على اعتماد",
+     "lines": [
+      [
+       "اعتماد بند الصيانة ٥٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "المصروف حتى الآن ٣٨٠ ألفًا، والالتزامات القائمة ٩٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "المتاح = ٥٠٠ − (٣٨٠ + ٩٠) = ٣٠ ألفًا",
+       "حساب"
+      ],
+      [
+       "طلب جديد بـ٤٥ ألفًا يتجاوز الاعتماد: يحتاج اعتمادًا إضافيًا",
+       "قرار"
+      ],
+      [
+       "لو غُفل الالتزام: المتاح يبدو ١٢٠ ألفًا والقرار يصبح خطأً",
+       "خطر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الرقابة: المتاح = الاعتماد − المصروف − الالتزام القائم. إغفال الحد الأوسط أشهر سبب لتجاوز الموازنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A government budget is not an estimate but a legal authorisation to spend. Every disbursement has a ceiling, every overrun has a legal consequence, and accounting is measured by 'is the spending within the appropriation?' rather than 'was it worthwhile?'."
+    },
+    {
+     "type": "table",
+     "title": "Cycle stages",
+     "head": [
+      "Stage",
+      "What happens",
+      "Accounting effect"
+     ],
+     "rows": [
+      [
+       "Appropriation",
+       "The council approves the budget",
+       "Recorded as budget data, not entries"
+      ],
+      [
+       "Allocation",
+       "The appropriation is distributed to departments",
+       "A ceiling per cost centre"
+      ],
+      [
+       "Commitment",
+       "A contract or purchase order is signed",
+       "Part of the appropriation is reserved (encumbrance)"
+      ],
+      [
+       "Disbursement",
+       "Payment or accrual",
+       "Expenditure in the fund"
+      ],
+      [
+       "Lapse",
+       "Unused appropriation",
+       "Returns to the treasury or carries forward by policy"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Commitments: what does not appear in the statements"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "An encumbrance is an administrative reservation preventing an overrun, not a liability in the strict sense.",
+      "It is shown in budget data or a note, not as a liability on the balance sheet.",
+      "When the contract is performed the encumbrance becomes expenditure and the reservation is released.",
+      "Confusing a commitment with expenditure reports spending that has not happened.",
+      "Appropriation control compares (expenditure + commitments) against the available appropriation."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: appropriation control",
+     "lines": [
+      [
+       "Maintenance appropriation 500k",
+       "Data"
+      ],
+      [
+       "Expenditure to date 380k, with 90k of open commitments",
+       "Data"
+      ],
+      [
+       "Available = 500 - (380 + 90) = 30k",
+       "Computation"
+      ],
+      [
+       "A new request of 45k exceeds the appropriation and needs a supplementary appropriation",
+       "Decision"
+      ],
+      [
+       "Ignoring the commitment makes available look like 120k, turning the decision into an error",
+       "Risk"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Control rule: available = appropriation - expenditure - open commitments. Skipping the middle term is the most common cause of budget overruns."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإيراد الحكومي: متى يصبح قابلًا للاعتراف",
+   "h_en": "Government revenue: when it becomes recognisable",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإيراد في الصندوق الحكومي يُعترف به عندما يصبح قابلًا للقياس ومتاحًا للصرف. والقيود المفروضة على استخدامه (مثل ضريبة مخصصة للطرق) تمنعه من الظهور كإيراد في الصندوق العام، وتضعه في صندوق خاص."
+    },
+    {
+     "type": "table",
+     "title": "أنواع الإيراد والمعالجة",
+     "head": [
+      "النوع",
+      "التوقيت",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "ضرائب على الدخل",
+       "عند التحصيل أو الاستحقاق القابل للقياس",
+       "الأساس المعدل يقرّب من التحصيل"
+      ],
+      [
+       "منح مقيّدة",
+       "عند استيفاء شرط الاستخدام",
+       "تُعرض كإيراد في صندوقها"
+      ],
+      [
+       "منح غير مقيّدة",
+       "عند الاستلام",
+       "إيراد عام"
+      ],
+      [
+       "رسوم وتراخيص",
+       "عند الاستحقاق",
+       "تُقاس بالمقابل المحدد"
+      ],
+      [
+       "إيراد استثمار",
+       "عند الاستحقاق",
+       "يُعترف في الصندوق المخصص"
+      ],
+      [
+       "تحويلات بين صناديق",
+       "ليست إيرادًا للمجموعة",
+       "تُلغى في العرض الموحد"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاثة أخطاء شائعة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "اعتبار المنحة المقيّدة إيرادًا عامًا ثم صرفها في غير غرضها.",
+      "تسجيل التحويل الداخلي كإيراد في الصندوق المستلم ومصروف في المُحوِّل، دون إلغاء في العرض الموحد.",
+      "الاعتراف بالضريبة المقدّرة بلا تقدير قابل للقياس (تقدير تحصيل غير موثق).",
+      "الاعتراف بالإيراد المحصل لحساب جهة أخرى كإيراد للصندوق (وهو التزام أمانة)."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: إيراد مقيّد",
+     "lines": [
+      [
+       "منحة ٢ مليون لبناء مدرسة، استُلمت في مارس وصُرف منها ٨٠٠ ألف حتى نهاية السنة",
+       "بيانات"
+      ],
+      [
+       "في الصندوق المخصص: إيراد ٢ مليون ومصروف ٨٠٠ ألف، والرصيد مقيّد للغرض",
+       "قياس"
+      ],
+      [
+       "في قوائم الحكومة ككل: تُعرض حسب طبيعة الأصل (بناء مدرسة = أصل رأسمالي)",
+       "توحيد"
+      ],
+      [
+       "لا تُستخدم في تغطية عجز الصندوق العام",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح: الغرض، والمبلغ، وحالة الاستيفاء",
+       "إفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة: الإيراد يتبع القيد. من أزال القيد عن المال فقد خالف القانون قبل أن يخالف المعيار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Revenue in a governmental fund is recognised when it becomes measurable and available to spend. Restrictions on its use (such as a fuel tax dedicated to roads) keep it out of the general fund's revenue and place it in a special fund."
+    },
+    {
+     "type": "table",
+     "title": "Revenue types and treatment",
+     "head": [
+      "Type",
+      "Timing",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Income taxes",
+       "On collection or when measurable",
+       "Modified basis approximates collection"
+      ],
+      [
+       "Restricted grants",
+       "When the use condition is met",
+       "Shown as revenue in their own fund"
+      ],
+      [
+       "Unrestricted grants",
+       "On receipt",
+       "General revenue"
+      ],
+      [
+       "Fees and licences",
+       "When earned",
+       "Measured at the specified consideration"
+      ],
+      [
+       "Investment income",
+       "When earned",
+       "Recognised in its dedicated fund"
+      ],
+      [
+       "Interfund transfers",
+       "Not revenue for the group",
+       "Eliminated in the government-wide view"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three common errors"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Treating a restricted grant as general revenue and then spending it on something else.",
+      "Recording an internal transfer as revenue in the receiving fund and expenditure in the paying one, without elimination in the government-wide view.",
+      "Recognising estimated tax with no measurable estimate (an unevidenced collection assumption).",
+      "Recognising money collected for another party as fund revenue (it is a fiduciary liability)."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: restricted revenue",
+     "lines": [
+      [
+       "A 2m grant to build a school, received in March with 800k spent by year end",
+       "Data"
+      ],
+      [
+       "In the dedicated fund: 2m revenue and 800k expenditure, with the balance restricted to purpose",
+       "Measurement"
+      ],
+      [
+       "In government-wide statements it follows the asset's nature (the school is a capital asset)",
+       "Consolidation"
+      ],
+      [
+       "It may not be used to cover a general fund deficit",
+       "Rule"
+      ],
+      [
+       "Disclosure: purpose, amount, and the status of the condition",
+       "Disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: revenue follows the restriction. Whoever removes the restriction from the money has broken the law before breaking the standard."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات الموازنة",
+     "lines": [
+      [
+       "الاعتماد المتاح = الاعتماد − المصروف − الالتزامات القائمة",
+       "رقابة"
+      ],
+      [
+       "نسبة التنفيذ = المصروف ÷ الاعتماد",
+       "متابعة"
+      ],
+      [
+       "الانحراف = المصروف الفعلي − الاعتماد المخصص",
+       "تحليل"
+      ],
+      [
+       "الإيراد القابل للاعتراف = المُقاس والمتاح",
+       "قاعدة"
+      ],
+      [
+       "صافي المركز = الأصول − الالتزامات",
+       "عرض"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الموازنة تفويض لا تقدير",
+       "قاعدة"
+      ],
+      [
+       "الالتزام ليس مصروفًا ولا التزامًا في الميزانية",
+       "قاعدة"
+      ],
+      [
+       "الإيراد المقيّد لا يغطي عجزًا عامًا",
+       "قاعدة"
+      ],
+      [
+       "التحويلات الداخلية تُلغى في العرض الموحد",
+       "قاعدة"
+      ],
+      [
+       "كل تجاوز اعتماد يحتاج اعتمادًا إضافيًا",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح عن الغرض والشرط إلزامي",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام تحكم الحكومة: الاعتماد، الالتزام، المتاح. ومن حفظها لم يتجاوز موازنة بالخطأ."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Budget computations",
+     "lines": [
+      [
+       "Available appropriation = appropriation - expenditure - open commitments",
+       "Control"
+      ],
+      [
+       "Execution rate = expenditure / appropriation",
+       "Monitoring"
+      ],
+      [
+       "Variance = actual expenditure - allocated appropriation",
+       "Analysis"
+      ],
+      [
+       "Recognisable revenue = measurable and available",
+       "Rule"
+      ],
+      [
+       "Net position = assets - liabilities",
+       "Presentation"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A budget is an authorisation, not an estimate",
+       "Rule"
+      ],
+      [
+       "A commitment is neither expenditure nor a balance sheet liability",
+       "Rule"
+      ],
+      [
+       "Restricted revenue cannot cover a general deficit",
+       "Rule"
+      ],
+      [
+       "Internal transfers are eliminated government-wide",
+       "Rule"
+      ],
+      [
+       "Every overrun needs a supplementary appropriation",
+       "Rule"
+      ],
+      [
+       "Disclosure of purpose and condition is mandatory",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three numbers govern a government: appropriation, commitment, available. Whoever holds these never overruns a budget by accident."
+    }
+   ]
+  }
+ ]
+}
