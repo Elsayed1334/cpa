@@ -15,11 +15,23 @@ HEAD = '''<!doctype html>
 <meta name="description" content="__DESC__">
 <link rel="canonical" href="__URL__">
 <meta property="og:title" content="__TITLE__"><meta property="og:description" content="__DESC__"><meta property="og:type" content="article">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/explain.css?v=2">
+<style id="brandpalette">
+:root{--navy:#0b1a33;--gold:#c9a227;--gold2:#e6c878;--teal:#c9a227;--bg:#f7f5ee;--line:#0b1a3322}
+header.top{background:linear-gradient(90deg,#0b1a33,#152b52);border-bottom:3px solid var(--gold);box-shadow:0 1px 10px #0b1a3344}
+header.top .brand{color:#f4ecd8}
+header.top a.l{color:#e8e0cd}
+header.top a.l:hover{color:#fff}
+header.top .lang{background:var(--gold);color:#0b1a33}
+.nav .brand img{width:auto;height:42px;border-radius:10px;background:#0b1a33;padding:2px;box-shadow:0 0 0 1px var(--gold)}
+footer{background:#0b1a33;color:#efe7d3}
+footer a{color:var(--gold2)}
+</style>
 </head><body>
 <header class="top"><div class="nav">
-<a class="brand" href="index.html"><img src="assets/logo.svg" alt="CPA"><span class="ar">إتقان CPA</span><span class="en">Itqan CPA</span></a>
+<a class="brand" href="index.html"><img src="assets/logo.jpg" alt="CPA" class="blogo"><span class="ar">إتقان CPA</span><span class="en">Itqan CPA</span></a>
 <span class="sp"></span>
 <a class="l" href="part1.html"><span class="ar">AUD</span><span class="en">AUD</span></a>
 <a class="l" href="part2.html"><span class="ar">FAR</span><span class="en">FAR</span></a>
