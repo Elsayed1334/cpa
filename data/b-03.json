@@ -2,111 +2,1314 @@
  "slug": "b-03",
  "crumb_ar": "الجزء الرابع · القسم ب · الموضوع ٢٨",
  "crumb_en": "Part 4 · Section B · Topic 28",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "الإيراد المتغير والإيجارات: خطوات التصنيف",
+   "Variable consideration and leases: the classification steps"
+  ],
+  [
+   "القيمة العادلة والمشتقات والتحوط",
+   "Fair value, derivatives and hedging"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"الموضوعات الفنية المتقدمة تُختبر في ثلاث نقاط: ماذا نعترف؟ بأي مبلغ؟ ومتى؟ كل موضوع هنا يغيّر واحدًا من الثلاثة: الإيراد المتغير يغيّر المبلغ، والإيجار يغيّر التصنيف، والقيمة العادلة تغيّر أساس القياس، والمشتقات تغيّر التوقيت."},
-        {"type":"p","t":"الفكرة الثانية: القاعدة الجوهرية في كل موضوع هي «الجوهر قبل الشكل». عقد اسمه إيجار قد يكون شراءً بأقساط، وعقد اسمه خدمة قد يحتوي بيعًا، وأداة اسمها استثمار قد تكون مشتقة."},
-        {"type":"note","t":"قاعدة القرار: اقرأ الشروط لا العنوان. الشروط تحدد التصنيف، والتصنيف يحدد القياس."}],
-   "en":[{"type":"p","t":"Advanced technical topics are examined at three points: what is recognised, at what amount, and when. Each topic here changes one of the three: variable consideration changes the amount, leases change classification, fair value changes the measurement basis, and derivatives change timing."},
-        {"type":"p","t":"The second idea: the core rule in every topic is substance over form. A contract called a lease may be an instalment purchase, a contract called a service may contain a sale, and an instrument called an investment may be a derivative."},
-        {"type":"note","t":"Decision rule: read the terms, not the label. The terms set the classification and the classification sets the measurement."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الموضوعات الفنية المتقدمة تُختبر في ثلاث نقاط: ماذا نعترف؟ بأي مبلغ؟ ومتى؟ كل موضوع هنا يغيّر واحدًا من الثلاثة: الإيراد المتغير يغيّر المبلغ، والإيجار يغيّر التصنيف، والقيمة العادلة تغيّر أساس القياس، والمشتقات تغيّر التوقيت."
+    },
+    {
+     "type": "p",
+     "t": "الفكرة الثانية: القاعدة الجوهرية في كل موضوع هي «الجوهر قبل الشكل». عقد اسمه إيجار قد يكون شراءً بأقساط، وعقد اسمه خدمة قد يحتوي بيعًا، وأداة اسمها استثمار قد تكون مشتقة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: اقرأ الشروط لا العنوان. الشروط تحدد التصنيف، والتصنيف يحدد القياس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Advanced technical topics are examined at three points: what is recognised, at what amount, and when. Each topic here changes one of the three: variable consideration changes the amount, leases change classification, fair value changes the measurement basis, and derivatives change timing."
+    },
+    {
+     "type": "p",
+     "t": "The second idea: the core rule in every topic is substance over form. A contract called a lease may be an instalment purchase, a contract called a service may contain a sale, and an instrument called an investment may be a derivative."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: read the terms, not the label. The terms set the classification and the classification sets the measurement."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"الإيراد المتغير"},
-        {"type":"ul","items":["المقابل المتغير يشمل الخصومات والحوافز والغرامات والمكافآت.","يُقدَّر بالمبلغ الأكثر احتمالًا أو بالقيمة المتوقعة، بحسب عدد النتائج المحتملة.","يُقيَّد التقدير بحيث لا يُرجَّح حدوث انعكاس كبير عند زوال عدم اليقين.","التعديلات على المقابل تُعالج كتغيير في التقدير لا كتصحيح خطأ.","الالتزامات المنفصلة تُخصَّص لها الأسعار على أساس أسعار البيع المستقلة."]},
-        {"type":"h","t":"الإيجارات"},
-        {"type":"ul","items":["يُصنَّف الإيجار تمويليًا إذا نقل فعليًا مخاطر ومنافع الملكية، أو إذا كان قصير المدة مقابلًا منخفضًا فيُعالج مبسطًا.","المستأجر في الإيجار التمويلي يعترف أصل حق استخدام والتزامًا، ويفصل الإهلاك عن الفائدة.","الإيجار التشغيلي يعترف مصروفًا على أساس القسط الثابت.","المؤجّر في الإيجار التمويلي يعترف استثمارًا صافيًا ويوزع الإيراد التمويلي.","اختبارات التصنيف: نقل الملكية، خيار الشراء الرخيص، مدة تغطي معظم العمر، القيمة الحالية للدفوعات تغطي معظم القيمة العادلة."]},
-        {"type":"h","t":"القيمة العادلة"},
-        {"type":"ul","items":["المستوى الأول: أسعار معلنة في سوق نشط لنفس الأصل.","المستوى الثاني: مدخلات قابلة للملاحظة غير أسعار السوق المباشرة.","المستوى الثالث: مدخلات غير قابلة للملاحظة تعتمد على نماذج داخلية.","تُستخدم القيمة العادلة عند الاضمحلال وعند قياس الأدوات المالية وعند تخصيص سعر الشراء.","الإفصاح عن مستوى المدخلات شرط، لأن الفرق بين المستوى الأول والثالث فرق في درجة الثقة."]},
-        {"type":"h","t":"المشتقات والتحوط"},
-        {"type":"ul","items":["المشتقة أداة قيمتها تتغير مع متغير أساسي، ولا تحتاج استثمارًا صافيًا كبيرًا، وتُسوّى في تاريخ لاحق.","تُقاس بالقيمة العادلة وتُعرض ضمن الأصول أو الالتزامات.","التحوط العادل للقيمة يُعدّل القيمة الدفترية للأصل المحوط.","التحوط العادل للتدفق النقدي يؤجل الربح في حقوق الملكية حتى تحقق التدفق.","التحوط غير الفعّال يُعترف به في الدخل مباشرة.","الوثائق مطلوبة في بداية التحوط، وتشمل الهدف والأداة وطريقة قياس الفعالية."]},
-        {"type":"h","t":"الدفع على أساس الأسهم"},
-        {"type":"ul","items":["الخيارات الممنوحة للموظفين تُقاس بالقيمة العادلة في تاريخ المنح وتُصرف على فترة الاستحقاق.","الزيادة في القيمة العادلة بعد تاريخ المنح لا تُعترف.","الإلغاء أو التعديل يعالج بحسب نوعه، والتعديل الذي يزيد القيمة يعترف بالزيادة.","أسهم مقيدة تُقاس بالقيمة العادلة في تاريخ المنح أيضًا، مع مراعاة شروط الأداء."]},
-        {"type":"h","t":"المعاشات والعملات الأجنبية"},
-        {"type":"p","t":"في المعاشات، يُعترف بالالتزام بالقيمة الحالية للالتزام المتوقع، ويُعترف بالتكلفة على فترة الخدمة، مع بند في الدخل الشامل للخسائر الاكتوارية. وفي العملات الأجنبية، تُترجم النتائج بالعملة الوظيفية إلى عملة العرض ويُسجل الفرق في حقوق الملكية عند الترجمة، ويُسجل في الدخل عند إعادة القياس."}],
-   "en":[{"type":"h","t":"Variable consideration"},
-        {"type":"ul","items":["Variable consideration includes discounts, rebates, penalties and bonuses.","It is estimated at the most likely amount or the expected value, depending on the number of possible outcomes.","The estimate is constrained so that a significant reversal is not probable when uncertainty resolves.","Changes in consideration are treated as a change in estimate, not an error correction.","Distinct performance obligations are allocated the transaction price on standalone selling prices."]},
-        {"type":"h","t":"Leases"},
-        {"type":"ul","items":["A lease is a finance lease where it transfers substantially all risks and rewards of ownership, while a short lease at low value may be simplified.","A lessee in a finance lease recognises a right-of-use asset and a liability, separating depreciation from interest.","An operating lease recognises expense on a straight-line basis.","A lessor in a finance lease recognises a net investment and allocates finance income.","Classification tests: ownership transfer, a bargain purchase option, a term covering most of the life, and present value of payments covering most of fair value."]},
-        {"type":"h","t":"Fair value"},
-        {"type":"ul","items":["Level 1: quoted prices in an active market for the same asset.","Level 2: observable inputs other than direct market prices.","Level 3: unobservable inputs based on internal models.","Fair value is used for impairment, for financial instruments and in allocating a purchase price.","Disclosing the input level is required because level 1 and level 3 differ in reliability."]},
-        {"type":"h","t":"Derivatives and hedging"},
-        {"type":"ul","items":["A derivative is an instrument whose value changes with an underlying, requires little net investment, and settles at a later date.","It is measured at fair value and presented as an asset or liability.","A fair value hedge adjusts the carrying amount of the hedged item.","A cash flow hedge defers the gain in equity until the cash flow occurs.","An ineffective hedge is recognised in income directly.","Documentation is required at inception, covering the objective, the instrument and how effectiveness is measured."]},
-        {"type":"h","t":"Share-based payment"},
-        {"type":"ul","items":["Employee options are measured at fair value at grant date and expensed over the vesting period.","Increases in fair value after grant are not recognised.","Cancellation or modification is treated by type, and a modification that increases value recognises the increase.","Restricted shares are also measured at grant date fair value, with performance conditions considered."]},
-        {"type":"h","t":"Pensions and foreign currency"},
-        {"type":"p","t":"In pensions, the obligation is recognised at the present value of the expected benefit and cost is recognised over service, with actuarial losses in other comprehensive income. In foreign currency, results in the functional currency are translated into the presentation currency with the difference in equity on translation, and in income on remeasurement."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "الإيراد المتغير"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المقابل المتغير يشمل الخصومات والحوافز والغرامات والمكافآت.",
+      "يُقدَّر بالمبلغ الأكثر احتمالًا أو بالقيمة المتوقعة، بحسب عدد النتائج المحتملة.",
+      "يُقيَّد التقدير بحيث لا يُرجَّح حدوث انعكاس كبير عند زوال عدم اليقين.",
+      "التعديلات على المقابل تُعالج كتغيير في التقدير لا كتصحيح خطأ.",
+      "الالتزامات المنفصلة تُخصَّص لها الأسعار على أساس أسعار البيع المستقلة."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الإيجارات"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "يُصنَّف الإيجار تمويليًا إذا نقل فعليًا مخاطر ومنافع الملكية، أو إذا كان قصير المدة مقابلًا منخفضًا فيُعالج مبسطًا.",
+      "المستأجر في الإيجار التمويلي يعترف أصل حق استخدام والتزامًا، ويفصل الإهلاك عن الفائدة.",
+      "الإيجار التشغيلي يعترف مصروفًا على أساس القسط الثابت.",
+      "المؤجّر في الإيجار التمويلي يعترف استثمارًا صافيًا ويوزع الإيراد التمويلي.",
+      "اختبارات التصنيف: نقل الملكية، خيار الشراء الرخيص، مدة تغطي معظم العمر، القيمة الحالية للدفوعات تغطي معظم القيمة العادلة."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "القيمة العادلة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المستوى الأول: أسعار معلنة في سوق نشط لنفس الأصل.",
+      "المستوى الثاني: مدخلات قابلة للملاحظة غير أسعار السوق المباشرة.",
+      "المستوى الثالث: مدخلات غير قابلة للملاحظة تعتمد على نماذج داخلية.",
+      "تُستخدم القيمة العادلة عند الاضمحلال وعند قياس الأدوات المالية وعند تخصيص سعر الشراء.",
+      "الإفصاح عن مستوى المدخلات شرط، لأن الفرق بين المستوى الأول والثالث فرق في درجة الثقة."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "المشتقات والتحوط"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المشتقة أداة قيمتها تتغير مع متغير أساسي، ولا تحتاج استثمارًا صافيًا كبيرًا، وتُسوّى في تاريخ لاحق.",
+      "تُقاس بالقيمة العادلة وتُعرض ضمن الأصول أو الالتزامات.",
+      "التحوط العادل للقيمة يُعدّل القيمة الدفترية للأصل المحوط.",
+      "التحوط العادل للتدفق النقدي يؤجل الربح في حقوق الملكية حتى تحقق التدفق.",
+      "التحوط غير الفعّال يُعترف به في الدخل مباشرة.",
+      "الوثائق مطلوبة في بداية التحوط، وتشمل الهدف والأداة وطريقة قياس الفعالية."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الدفع على أساس الأسهم"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الخيارات الممنوحة للموظفين تُقاس بالقيمة العادلة في تاريخ المنح وتُصرف على فترة الاستحقاق.",
+      "الزيادة في القيمة العادلة بعد تاريخ المنح لا تُعترف.",
+      "الإلغاء أو التعديل يعالج بحسب نوعه، والتعديل الذي يزيد القيمة يعترف بالزيادة.",
+      "أسهم مقيدة تُقاس بالقيمة العادلة في تاريخ المنح أيضًا، مع مراعاة شروط الأداء."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "المعاشات والعملات الأجنبية"
+    },
+    {
+     "type": "p",
+     "t": "في المعاشات، يُعترف بالالتزام بالقيمة الحالية للالتزام المتوقع، ويُعترف بالتكلفة على فترة الخدمة، مع بند في الدخل الشامل للخسائر الاكتوارية. وفي العملات الأجنبية، تُترجم النتائج بالعملة الوظيفية إلى عملة العرض ويُسجل الفرق في حقوق الملكية عند الترجمة، ويُسجل في الدخل عند إعادة القياس."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "Variable consideration"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Variable consideration includes discounts, rebates, penalties and bonuses.",
+      "It is estimated at the most likely amount or the expected value, depending on the number of possible outcomes.",
+      "The estimate is constrained so that a significant reversal is not probable when uncertainty resolves.",
+      "Changes in consideration are treated as a change in estimate, not an error correction.",
+      "Distinct performance obligations are allocated the transaction price on standalone selling prices."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Leases"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A lease is a finance lease where it transfers substantially all risks and rewards of ownership, while a short lease at low value may be simplified.",
+      "A lessee in a finance lease recognises a right-of-use asset and a liability, separating depreciation from interest.",
+      "An operating lease recognises expense on a straight-line basis.",
+      "A lessor in a finance lease recognises a net investment and allocates finance income.",
+      "Classification tests: ownership transfer, a bargain purchase option, a term covering most of the life, and present value of payments covering most of fair value."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Fair value"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Level 1: quoted prices in an active market for the same asset.",
+      "Level 2: observable inputs other than direct market prices.",
+      "Level 3: unobservable inputs based on internal models.",
+      "Fair value is used for impairment, for financial instruments and in allocating a purchase price.",
+      "Disclosing the input level is required because level 1 and level 3 differ in reliability."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Derivatives and hedging"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A derivative is an instrument whose value changes with an underlying, requires little net investment, and settles at a later date.",
+      "It is measured at fair value and presented as an asset or liability.",
+      "A fair value hedge adjusts the carrying amount of the hedged item.",
+      "A cash flow hedge defers the gain in equity until the cash flow occurs.",
+      "An ineffective hedge is recognised in income directly.",
+      "Documentation is required at inception, covering the objective, the instrument and how effectiveness is measured."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Share-based payment"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Employee options are measured at fair value at grant date and expensed over the vesting period.",
+      "Increases in fair value after grant are not recognised.",
+      "Cancellation or modification is treated by type, and a modification that increases value recognises the increase.",
+      "Restricted shares are also measured at grant date fair value, with performance conditions considered."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Pensions and foreign currency"
+    },
+    {
+     "type": "p",
+     "t": "In pensions, the obligation is recognised at the present value of the expected benefit and cost is recognised over service, with actuarial losses in other comprehensive income. In foreign currency, results in the functional currency are translated into the presentation currency with the difference in equity on translation, and in income on remeasurement."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"في التدقيق، الموضوعات المتقدمة هي موضع التقديرات: الإيراد المتغير والقيمة العادلة للمستوى الثالث وتصنيف الإيجار. الإجراء الأساسي هو اختبار الافتراضات لا إعادة الحساب."},
-        {"type":"p","t":"عند وجود تحوط، يُطلب ملف الوثائق أولًا. بلا وثائق في تاريخ البدء لا يوجد تحوط محاسبي، ويُعترف بالنتيجة في الدخل مهما كان القصد التجاري."},
-        {"type":"p","t":"في الإيجارات، الخطأ الشائع هو الاعتماد على اسم العقد. اختبار التصنيف يعتمد على الشروط: مدة، خيار شراء، قيمة حالية للدفوعات."},
-        {"type":"note","t":"قاعدة عملية: أي تقدير بمستوى ثالث في القيمة العادلة يحتاج تحليل حساسية مكتوبًا، وإلا فهو رقم بلا سند."}],
-   "en":[{"type":"p","t":"In audit, advanced topics are where estimates live: variable consideration, level 3 fair value and lease classification. The core procedure is testing assumptions rather than recomputing arithmetic."},
-        {"type":"p","t":"Where a hedge exists, ask for the documentation file first. Without documentation at inception there is no hedge accounting, and the result goes to income whatever the commercial intent."},
-        {"type":"p","t":"In leases, the common error is relying on the contract’s label. Classification tests depend on terms: term length, purchase option and present value of payments."},
-        {"type":"note","t":"A workable rule: any level 3 fair value estimate needs a written sensitivity analysis, otherwise it is a number without support."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في التدقيق، الموضوعات المتقدمة هي موضع التقديرات: الإيراد المتغير والقيمة العادلة للمستوى الثالث وتصنيف الإيجار. الإجراء الأساسي هو اختبار الافتراضات لا إعادة الحساب."
+    },
+    {
+     "type": "p",
+     "t": "عند وجود تحوط، يُطلب ملف الوثائق أولًا. بلا وثائق في تاريخ البدء لا يوجد تحوط محاسبي، ويُعترف بالنتيجة في الدخل مهما كان القصد التجاري."
+    },
+    {
+     "type": "p",
+     "t": "في الإيجارات، الخطأ الشائع هو الاعتماد على اسم العقد. اختبار التصنيف يعتمد على الشروط: مدة، خيار شراء، قيمة حالية للدفوعات."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: أي تقدير بمستوى ثالث في القيمة العادلة يحتاج تحليل حساسية مكتوبًا، وإلا فهو رقم بلا سند."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In audit, advanced topics are where estimates live: variable consideration, level 3 fair value and lease classification. The core procedure is testing assumptions rather than recomputing arithmetic."
+    },
+    {
+     "type": "p",
+     "t": "Where a hedge exists, ask for the documentation file first. Without documentation at inception there is no hedge accounting, and the result goes to income whatever the commercial intent."
+    },
+    {
+     "type": "p",
+     "t": "In leases, the common error is relying on the contract’s label. Classification tests depend on terms: term length, purchase option and present value of payments."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: any level 3 fair value estimate needs a written sensitivity analysis, otherwise it is a number without support."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"باعت شركة معدات بسعر ١٫٢٠٠٫٠٠٠ مع خصم متغير محتمل ٥٠٫٠٠٠، وتكلفة المعدات ٨٠٠٫٠٠٠. وتستأجر مستودعًا لمدة ٦ سنوات بدفوعات سنوية ١٢٠٫٠٠٠، والعمر الإنتاجي للمستودع ٨ سنوات، والقيمة الحالية للدفوعات ٥٥٠٫٠٠٠ من قيمة عادلة ٦٠٠٫٠٠٠. كما منحت خيارات بقيمة عادلة ٩٠٫٠٠٠ تُستحق على ٣ سنوات."},
-        {"type":"calc","title":"الإيراد والإيجار والتعويض","lines":[["الإيراد بعد تقييد الخصم","١٫٢٠٠٫٠٠٠ − ٥٠٫٠٠٠ = ١٫١٥٠٫٠٠٠ ريال"],["الربح الإجمالي","١٫١٥٠٫٠٠٠ − ٨٠٠٫٠٠٠ = ٣٥٠٫٠٠٠ ريال"],["نسبة القيمة الحالية للدفوعات إلى القيمة العادلة","٥٥٠٫٠٠٠ ÷ ٦٠٠٫٠٠٠ ≈ ٩٢٪"],["نسبة المدة إلى العمر","٦ ÷ ٨ = ٧٥٪"],["تصنيف الإيجار","تمويلي، لأن القيمة الحالية تغطي معظم القيمة العادلة"],["مصروف الخيارات سنويًا","٩٠٫٠٠٠ ÷ ٣ = ٣٠٫٠٠٠ ريال"],["إجمالي المصروف السنوي","٣٠٫٠٠٠ + إهلاك حق الاستخدام + الفائدة"]]},
-        {"type":"ol","items":["الخصم المتغير يُقيَّد ما لم يكن انعكاسه غير مرجح؛ هنا ٥٠٫٠٠٠ تُستبعد من الإيراد حتى تزول عدم اليقين.","الإيجار تمويلي لأن القيمة الحالية ٥٥٠٫٠٠٠ تمثل ٩٢٪ من القيمة العادلة، وهو فوق الحد المعتاد، فالمستأجر يعترف أصلًا والتزامًا.","الخيارات تُصرف على ٣ سنوات بمبلغ ٣٠٫٠٠٠ سنويًا، ولا تُعدّل بعد تاريخ المنح.","الإفصاح: تقدير الخصم المتغير وأساسه، وتصنيف الإيجار واختباره، وجدول استحقاق الخيارات."]},
-        {"type":"p","t":"الدرس: ثلاثة موضوعات، ثلاثة أسئلة: كم نعترف؟ وكيف نصنّف؟ ومتى نُصرف؟ كلها تُحسم بالشروط لا بالعنوان."}],
-   "en":[{"type":"p","t":"A company sells equipment for 1,200,000 with a possible 50,000 variable discount; the equipment cost 800,000. It leases a warehouse for six years at 120,000 a year, the warehouse life is eight years, and the present value of payments is 550,000 against fair value of 600,000. It also grants options with a fair value of 90,000 vesting over three years."},
-        {"type":"calc","title":"Revenue, lease and compensation","lines":[["Revenue after constraining the discount","1,200,000 − 50,000 = SAR 1,150,000"],["Gross profit","1,150,000 − 800,000 = SAR 350,000"],["Present value of payments to fair value","550,000 ÷ 600,000 ≈ 92%"],["Term to life","6 ÷ 8 = 75%"],["Lease classification","Finance lease, because the present value covers most of fair value"],["Annual option expense","90,000 ÷ 3 = SAR 30,000"],["Total annual charge","30,000 + right-of-use depreciation + interest"]]},
-        {"type":"ol","items":["The variable discount is constrained unless a reversal is improbable; here the 50,000 is excluded from revenue until the uncertainty resolves.","The lease is a finance lease because the 550,000 present value is 92% of fair value, above the usual threshold, so the lessee recognises an asset and a liability.","Options are expensed over three years at 30,000 a year and are not adjusted after grant date.","Disclose the variable consideration estimate and its basis, the lease classification and test, and the option vesting schedule."]},
-        {"type":"p","t":"The lesson: three topics, three questions of how much, how classified and when expensed, all settled by the terms rather than the label."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "باعت شركة معدات بسعر ١٫٢٠٠٫٠٠٠ مع خصم متغير محتمل ٥٠٫٠٠٠، وتكلفة المعدات ٨٠٠٫٠٠٠. وتستأجر مستودعًا لمدة ٦ سنوات بدفوعات سنوية ١٢٠٫٠٠٠، والعمر الإنتاجي للمستودع ٨ سنوات، والقيمة الحالية للدفوعات ٥٥٠٫٠٠٠ من قيمة عادلة ٦٠٠٫٠٠٠. كما منحت خيارات بقيمة عادلة ٩٠٫٠٠٠ تُستحق على ٣ سنوات."
+    },
+    {
+     "type": "calc",
+     "title": "الإيراد والإيجار والتعويض",
+     "lines": [
+      [
+       "الإيراد بعد تقييد الخصم",
+       "١٫٢٠٠٫٠٠٠ − ٥٠٫٠٠٠ = ١٫١٥٠٫٠٠٠ ريال"
+      ],
+      [
+       "الربح الإجمالي",
+       "١٫١٥٠٫٠٠٠ − ٨٠٠٫٠٠٠ = ٣٥٠٫٠٠٠ ريال"
+      ],
+      [
+       "نسبة القيمة الحالية للدفوعات إلى القيمة العادلة",
+       "٥٥٠٫٠٠٠ ÷ ٦٠٠٫٠٠٠ ≈ ٩٢٪"
+      ],
+      [
+       "نسبة المدة إلى العمر",
+       "٦ ÷ ٨ = ٧٥٪"
+      ],
+      [
+       "تصنيف الإيجار",
+       "تمويلي، لأن القيمة الحالية تغطي معظم القيمة العادلة"
+      ],
+      [
+       "مصروف الخيارات سنويًا",
+       "٩٠٫٠٠٠ ÷ ٣ = ٣٠٫٠٠٠ ريال"
+      ],
+      [
+       "إجمالي المصروف السنوي",
+       "٣٠٫٠٠٠ + إهلاك حق الاستخدام + الفائدة"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "الخصم المتغير يُقيَّد ما لم يكن انعكاسه غير مرجح؛ هنا ٥٠٫٠٠٠ تُستبعد من الإيراد حتى تزول عدم اليقين.",
+      "الإيجار تمويلي لأن القيمة الحالية ٥٥٠٫٠٠٠ تمثل ٩٢٪ من القيمة العادلة، وهو فوق الحد المعتاد، فالمستأجر يعترف أصلًا والتزامًا.",
+      "الخيارات تُصرف على ٣ سنوات بمبلغ ٣٠٫٠٠٠ سنويًا، ولا تُعدّل بعد تاريخ المنح.",
+      "الإفصاح: تقدير الخصم المتغير وأساسه، وتصنيف الإيجار واختباره، وجدول استحقاق الخيارات."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: ثلاثة موضوعات، ثلاثة أسئلة: كم نعترف؟ وكيف نصنّف؟ ومتى نُصرف؟ كلها تُحسم بالشروط لا بالعنوان."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company sells equipment for 1,200,000 with a possible 50,000 variable discount; the equipment cost 800,000. It leases a warehouse for six years at 120,000 a year, the warehouse life is eight years, and the present value of payments is 550,000 against fair value of 600,000. It also grants options with a fair value of 90,000 vesting over three years."
+    },
+    {
+     "type": "calc",
+     "title": "Revenue, lease and compensation",
+     "lines": [
+      [
+       "Revenue after constraining the discount",
+       "1,200,000 − 50,000 = SAR 1,150,000"
+      ],
+      [
+       "Gross profit",
+       "1,150,000 − 800,000 = SAR 350,000"
+      ],
+      [
+       "Present value of payments to fair value",
+       "550,000 ÷ 600,000 ≈ 92%"
+      ],
+      [
+       "Term to life",
+       "6 ÷ 8 = 75%"
+      ],
+      [
+       "Lease classification",
+       "Finance lease, because the present value covers most of fair value"
+      ],
+      [
+       "Annual option expense",
+       "90,000 ÷ 3 = SAR 30,000"
+      ],
+      [
+       "Total annual charge",
+       "30,000 + right-of-use depreciation + interest"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "The variable discount is constrained unless a reversal is improbable; here the 50,000 is excluded from revenue until the uncertainty resolves.",
+      "The lease is a finance lease because the 550,000 present value is 92% of fair value, above the usual threshold, so the lessee recognises an asset and a liability.",
+      "Options are expensed over three years at 30,000 a year and are not adjusted after grant date.",
+      "Disclose the variable consideration estimate and its basis, the lease classification and test, and the option vesting schedule."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: three topics, three questions of how much, how classified and when expensed, all settled by the terms rather than the label."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["المقابل المتغير يُقيَّد بمنع الانعكاس الكبير.","الإيجار التمويلي: أصل حق استخدام والتزام، مع إهلاك وفائدة منفصلين.","القيمة العادلة بثلاثة مستويات، والمستوى الثالث أقل ثقة.","المشتقات بالقيمة العادلة، والتحوط يحتاج وثائق في تاريخ البدء.","الخيارات تُقاس في تاريخ المنح وتُصرف على الاستحقاق.","الترجمة إلى حقوق الملكية، وإعادة القياس إلى الدخل.","الخسائر الاكتوارية في الدخل الشامل."]},
-        {"type":"ul","items":["خطأ شائع: الاعتراف بالإيراد المتغير كاملًا بلا تقييد.","خطأ شائع: تصنيف الإيجار باسمه لا بشروطه.","خطأ شائع: تعديل قيمة الخيارات بعد تاريخ المنح.","خطأ شائع: بدء تحوط بلا وثائق ثم معالجته محاسبيًا.","خطأ شائع: الخلط بين الترجمة وإعادة القياس في العملات.","خطأ شائع: الاعتراف بالخسائر الاكتوارية في الدخل مباشرة."]},
-        {"type":"note","t":"سؤال متكرر: «متى يُعترف بالتحوط؟» عند وجود وثائق في تاريخ البدء، وإلا فلا تحوط محاسبي."}],
-   "en":[{"type":"ul","items":["Variable consideration is constrained to prevent significant reversal.","A finance lease gives a right-of-use asset and a liability, with depreciation and interest separated.","Fair value has three levels, and level 3 is the least reliable.","Derivatives are at fair value, and hedging requires documentation at inception.","Options are measured at grant date and expensed over vesting.","Translation goes to equity and remeasurement to income.","Actuarial losses go to other comprehensive income."]},
-        {"type":"ul","items":["Common mistake: recognising variable consideration in full without constraint.","Common mistake: classifying a lease by its label rather than its terms.","Common mistake: adjusting option value after grant date.","Common mistake: starting a hedge without documentation and then applying hedge accounting.","Common mistake: confusing translation with remeasurement in foreign currency.","Common mistake: recognising actuarial losses directly in income."]},
-        {"type":"note","t":"A recurring question asks when hedging is recognised: when documentation exists at inception, otherwise there is no hedge accounting."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "المقابل المتغير يُقيَّد بمنع الانعكاس الكبير.",
+      "الإيجار التمويلي: أصل حق استخدام والتزام، مع إهلاك وفائدة منفصلين.",
+      "القيمة العادلة بثلاثة مستويات، والمستوى الثالث أقل ثقة.",
+      "المشتقات بالقيمة العادلة، والتحوط يحتاج وثائق في تاريخ البدء.",
+      "الخيارات تُقاس في تاريخ المنح وتُصرف على الاستحقاق.",
+      "الترجمة إلى حقوق الملكية، وإعادة القياس إلى الدخل.",
+      "الخسائر الاكتوارية في الدخل الشامل."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: الاعتراف بالإيراد المتغير كاملًا بلا تقييد.",
+      "خطأ شائع: تصنيف الإيجار باسمه لا بشروطه.",
+      "خطأ شائع: تعديل قيمة الخيارات بعد تاريخ المنح.",
+      "خطأ شائع: بدء تحوط بلا وثائق ثم معالجته محاسبيًا.",
+      "خطأ شائع: الخلط بين الترجمة وإعادة القياس في العملات.",
+      "خطأ شائع: الاعتراف بالخسائر الاكتوارية في الدخل مباشرة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «متى يُعترف بالتحوط؟» عند وجود وثائق في تاريخ البدء، وإلا فلا تحوط محاسبي."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Variable consideration is constrained to prevent significant reversal.",
+      "A finance lease gives a right-of-use asset and a liability, with depreciation and interest separated.",
+      "Fair value has three levels, and level 3 is the least reliable.",
+      "Derivatives are at fair value, and hedging requires documentation at inception.",
+      "Options are measured at grant date and expensed over vesting.",
+      "Translation goes to equity and remeasurement to income.",
+      "Actuarial losses go to other comprehensive income."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: recognising variable consideration in full without constraint.",
+      "Common mistake: classifying a lease by its label rather than its terms.",
+      "Common mistake: adjusting option value after grant date.",
+      "Common mistake: starting a hedge without documentation and then applying hedge accounting.",
+      "Common mistake: confusing translation with remeasurement in foreign currency.",
+      "Common mistake: recognising actuarial losses directly in income."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks when hedging is recognised: when documentation exists at inception, otherwise there is no hedge accounting."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"الموضوعات المتقدمة تُحسم بالشروط: الإيراد المتغير يُقيَّد ضد الانعكاس، والإيجار يُصنَّف بنقل المخاطر والمنافع وباختبارات المدة والقيمة الحالية، والقيمة العادلة تُقاس بمدخلات مُصنّفة بثلاثة مستويات، والمشتقات تُقاس بالقيمة العادلة مع تحوط موثّق، والخيارات تُصرف على الاستحقاق، والعملات تُترجم إلى حقوق الملكية وتُعاد قياسها في الدخل."},
-        {"type":"p","t":"القاعدة الجامعة: الجوهر يحدد التصنيف، والتصنيف يحدد القياس، والوثائق تحمي المعالجة."}],
-   "en":[{"type":"p","t":"Advanced topics are settled by terms: variable consideration is constrained against reversal, leases are classified by transfer of risks and rewards and by term and present value tests, fair value is measured with inputs at three levels, derivatives are at fair value with documented hedging, options are expensed over vesting, and foreign currency translates to equity and remeasures to income."},
-        {"type":"p","t":"The unifying rule: substance sets classification, classification sets measurement, and documentation protects the treatment."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الموضوعات المتقدمة تُحسم بالشروط: الإيراد المتغير يُقيَّد ضد الانعكاس، والإيجار يُصنَّف بنقل المخاطر والمنافع وباختبارات المدة والقيمة الحالية، والقيمة العادلة تُقاس بمدخلات مُصنّفة بثلاثة مستويات، والمشتقات تُقاس بالقيمة العادلة مع تحوط موثّق، والخيارات تُصرف على الاستحقاق، والعملات تُترجم إلى حقوق الملكية وتُعاد قياسها في الدخل."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: الجوهر يحدد التصنيف، والتصنيف يحدد القياس، والوثائق تحمي المعالجة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Advanced topics are settled by terms: variable consideration is constrained against reversal, leases are classified by transfer of risks and rewards and by term and present value tests, fair value is measured with inputs at three levels, derivatives are at fair value with documented hedging, options are expensed over vesting, and foreign currency translates to equity and remeasures to income."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: substance sets classification, classification sets measurement, and documentation protects the treatment."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"calc","title":"صيغ متكررة","lines":[["الإيراد المعترف به","السعر − المقابل المتغير المقيَّد"],["القيمة الحالية للدفوعات الإيجارية","الدفعة × معامل القسط"],["نسبة اختبار الإيجار","القيمة الحالية ÷ القيمة العادلة"],["مصروف الخيارات السنوي","القيمة العادلة ÷ فترة الاستحقاق"],["إجمالي مصروف الإيجار التمويلي","الإهلاك + الفائدة"],["الفرق الناتج عن الترجمة","يُسجل في حقوق الملكية"]]},
-        {"type":"table","title":"أين تُسجل الفروق","head":["البند","مكان التسجيل","متى"],"rows":[["فرق الترجمة","حقوق الملكية","كل فترة"],["فرق إعادة القياس","الدخل","عند القياس"],["خسارة اكتوارية","الدخل الشامل","عند إعادة القياس الاكتواري"],["تحوط تدفق نقدي","حقوق الملكية","حتى تحقق التدفق"]]}],
-   "en":[{"type":"calc","title":"Recurring formulas","lines":[["Revenue recognised","price − constrained variable consideration"],["Present value of lease payments","payment × annuity factor"],["Lease test ratio","present value ÷ fair value"],["Annual option expense","fair value ÷ vesting period"],["Total finance lease charge","depreciation + interest"],["Translation difference","recorded in equity"]]},
-        {"type":"table","title":"Where differences are recorded","head":["Item","Recorded in","When"],"rows":[["Translation difference","Equity","Each period"],["Remeasurement difference","Income","At measurement"],["Actuarial loss","Other comprehensive income","At actuarial remeasurement"],["Cash flow hedge","Equity","Until the cash flow occurs"]]}]
+  {
+   "h_ar": "الإيراد المتغير والإيجارات: خطوات التصنيف",
+   "h_en": "Variable consideration and leases: the classification steps",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإيراد المتغير (خصم، حافز أداء، مرتجع، عقوبة تأخير) لا يُعترف به بأقصى قيمة، بل بأفضل تقدير مع قيد: ألا يعكس المبلغ احتمال ارتداده لاحقًا. والطريقة: تقدير ← تقييد ← إعادة تقييم في كل فترة."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: إيراد متغير مقيَّد",
+     "lines": [
+      [
+       "العقد ١٠ ملايين + حافز أداء محتمل ١٫٢ مليون باحتمال ٧٠٪",
+       "بيانات"
+      ],
+      [
+       "القيمة المرجحة = ١٫٢ × ٧٠٪ = ٨٤٠ ألفًا",
+       "تقدير"
+      ],
+      [
+       "سجل الأداء السابق يشير إلى ارتداد ٣٠٪ من الحوافز المشابهة",
+       "دليل"
+      ],
+      [
+       "القيد: يُعترف بـ٥٨٨ ألفًا فقط (٨٤٠ × ٧٠٪) حتى يتحقق الشرط",
+       "تقييد"
+      ],
+      [
+       "عند تحقق الشرط فعليًا يُعترف بالباقي ٢٥٢ ألفًا",
+       "تسوية"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الإيجار: أربع خطوات تُغني عن الحفظ"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "هل العقد إيجار أصلًا؟ يُسأل: هل يوجد أصل محدد، وهل للمستأجر حق السيطرة على استخدامه؟",
+      "تصنيف المستأجر: كل الإيجارات تُرسمل الآن — أصل حق استخدام مقابل التزام إيجار، إلا الاستثناءات العملية (قصيرة الأجل، أو منخفضة القيمة).",
+      "قياس الالتزام: القيمة الحالية لدفعات الإيجار بمعدل الاقتراض الإضافي عند تاريخ البدء.",
+      "قياس الأصل: الالتزام + الدفعات المقدمة + التكاليف المباشرة − الحوافز، ثم يُستهلك على مدة الإيجار.",
+      "تصنيف المؤجّر يبقى تمويليًا أو تشغيليًا، ويُقاس من مخاطر ومنافع الملكية لا من اسم العقد."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: رسملة إيجار",
+     "lines": [
+      [
+       "إيجار سنوي ١٢٠ ألفًا، مدة ٥ سنوات، معدل الاقتراض الإضافي ٨٪، الدفع في نهاية السنة",
+       "بيانات"
+      ],
+      [
+       "معامل القيمة الحالية لخمس سنوات بـ٨٪ = ٣٫٩٩٣",
+       "معامل"
+      ],
+      [
+       "الالتزام = ١٢٠ × ٣٫٩٩٣ = ٤٧٩ ألفًا",
+       "قياس"
+      ],
+      [
+       "الأصل = ٤٧٩ ألفًا + ٢٠ ألفًا تكاليف مباشرة − ١٥ ألفًا حوافز = ٤٨٤ ألفًا",
+       "أصل"
+      ],
+      [
+       "السنة الأولى: مصروف إهلاك ٩٦٫٨ ألفًا + فائدة ٣٨٫٣ ألفًا = ١٣٥٫١ ألفًا مقابل إيجار نقدي ١٢٠ ألفًا",
+       "أثر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الاختبار السريع للإيجار: من يسيطر على الاستخدام؟ ومن يحمل مخاطر القيمة المتبقية؟ الإجابة تحدد التصنيف، لا اسم العقد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Variable consideration (discounts, performance bonuses, returns, delay penalties) is not recognised at its maximum but at the best estimate, subject to a constraint: the amount must not be probable to reverse. The method: estimate, constrain, remeasure each period."
+    },
+    {
+     "type": "calc",
+     "title": "Example: constrained variable consideration",
+     "lines": [
+      [
+       "Contract 10m plus a possible 1.2m performance bonus at 70% likelihood",
+       "Data"
+      ],
+      [
+       "Weighted amount = 1.2 x 70% = 840k",
+       "Estimate"
+      ],
+      [
+       "History shows 30% of similar bonuses reverse",
+       "Evidence"
+      ],
+      [
+       "Constraint: recognise only 588k (840 x 70%) until the condition is met",
+       "Constraint"
+      ],
+      [
+       "When the condition is met, the remaining 252k is recognised",
+       "Adjustment"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Leases: four steps instead of memorising"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Is it a lease at all? Ask whether there is an identified asset and whether the lessee controls its use.",
+      "Lessee classification: all leases are now capitalised - a right-of-use asset against a lease liability - except practical expedients (short term, low value).",
+      "Measure the liability: the present value of lease payments at the incremental borrowing rate at commencement.",
+      "Measure the asset: liability plus prepayments plus direct costs less incentives, then depreciate over the lease term.",
+      "Lessor classification stays finance or operating, judged from the risks and rewards of ownership, not from the contract's title."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: capitalising a lease",
+     "lines": [
+      [
+       "Annual rent 120k, term five years, incremental borrowing rate 8%, paid at year end",
+       "Data"
+      ],
+      [
+       "Five-year present value factor at 8% = 3.993",
+       "Factor"
+      ],
+      [
+       "Liability = 120 x 3.993 = 479k",
+       "Measurement"
+      ],
+      [
+       "Asset = 479k + 20k direct costs - 15k incentives = 484k",
+       "Asset"
+      ],
+      [
+       "Year one: depreciation 96.8k plus interest 38.3k = 135.1k against 120k cash rent",
+       "Effect"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Quick lease test: who controls the use, and who carries residual value risk? The answer sets the classification, not the contract's name."
+    }
+   ]
+  },
+  {
+   "h_ar": "القيمة العادلة والمشتقات والتحوط",
+   "h_en": "Fair value, derivatives and hedging",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القيمة العادلة ليست «السعر الذي أتمناه»، بل سعر الخروج في سوق رئيسي بين طرفين. ومستوياتها ثلاث تُقاس بمدى قرب المدخلات من سعر مُلاحَظ: مستوى ١ أسعار معلنة، ومستوى ٢ مدخلات مشاهدة غير الأسعار المعلنة، ومستوى ٣ مدخلات غير مشاهدة."
+    },
+    {
+     "type": "table",
+     "title": "المستويات وأثرها",
+     "head": [
+      "المستوى",
+      "المدخلات",
+      "أثر على الحكم"
+     ],
+     "rows": [
+      [
+       "١",
+       "أسعار معلنة في سوق نشط لنفس الأصل",
+       "أعلى موثوقية، أقل حكم"
+      ],
+      [
+       "٢",
+       "أسعار مشابهة أو منحنيات مشاهدة",
+       "يحتاج فحص نموذج ومدخلات"
+      ],
+      [
+       "٣",
+       "افتراضات داخلية غير مشاهدة",
+       "أعلى حكم، إفصاح موسّع، اختبار خلفي"
+      ],
+      [
+       "غير قابل للقياس",
+       "لا مدخلات كافية",
+       "إفصاح عن عدم القدرة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "المشتقات: من يملك ماذا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المشتقة أداة قيمتها تتغير مع متغير أساسي (سعر، فائدة، عملة)، ولا تحتاج استثمارًا أوليًا كبيرًا، وتُسوَّى في تاريخ لاحق.",
+      "كل المشتقات في الميزانية بالقيمة العادلة؛ الفرق هو في أين يذهب التغير: الربح أو الدخل الشامل.",
+      "التحوط المحاسبي يحتاج ثلاثة: علاقة تحوط موثقة، وأداة مؤهلة، وفعالية قابلة للقياس.",
+      "التحوط العادل: تغيّر قيمة الأصل المؤمَّن يُعترف به مع تغيّر الأداة.",
+      "التحوط النقدي: الجزء الفعّال في الدخل الشامل، وغير الفعّال في الربح.",
+      "إذا فشلت الفعالية، يتوقف التحوط المحاسبي ويُعاد تصنيف ما تراكم في الدخل الشامل."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: فعالية تحوط",
+     "lines": [
+      [
+       "أداة تحوط ربحت ٩٠ ألفًا، والبند المؤمَّن خسر ١٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "الفعالية = ٩٠ ÷ ١٠٠ = ٩٠٪، وداخل نطاق ٨٠–١٢٥٪",
+       "اختبار"
+      ],
+      [
+       "الجزء الفعّال ٩٠ ألفًا → الدخل الشامل؛ غير الفعّال ١٠ آلاف → الربح",
+       "توزيع"
+      ],
+      [
+       "لو ربحت الأداة ١٤٠ ألفًا: الفعّال ١٠٠، وغير الفعّال ٤٠ في الربح",
+       "حالة أخرى"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة: التحوط المحاسبي لا يُمنح تلقائيًا؛ يُوثَّق ويُختبر. ومن لم يوثّق يعامل الأداة كمضاربة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Fair value is not 'the price I would like' but an exit price in a principal market between two parties. Its three levels measure how close the inputs are to an observed price: level 1 quoted prices, level 2 observable inputs other than quoted prices, level 3 unobservable inputs."
+    },
+    {
+     "type": "table",
+     "title": "Levels and their effect",
+     "head": [
+      "Level",
+      "Inputs",
+      "Effect on judgement"
+     ],
+     "rows": [
+      [
+       "1",
+       "Quoted prices in an active market for the same asset",
+       "Highest reliability, least judgement"
+      ],
+      [
+       "2",
+       "Prices of similar assets or observable curves",
+       "Needs model and input testing"
+      ],
+      [
+       "3",
+       "Internal unobservable assumptions",
+       "Most judgement, extended disclosure, back-testing"
+      ],
+      [
+       "Not measurable",
+       "Insufficient inputs",
+       "Disclose the inability"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Derivatives: who holds what"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A derivative's value changes with an underlying (price, rate, currency), it needs little initial investment, and it settles at a later date.",
+      "All derivatives sit on the balance sheet at fair value; the difference is where the change goes: profit or other comprehensive income.",
+      "Hedge accounting needs three things: a documented hedging relationship, a qualifying instrument, and measurable effectiveness.",
+      "Fair value hedge: the change in the hedged item is recognised alongside the change in the instrument.",
+      "Cash flow hedge: the effective portion goes to other comprehensive income, the ineffective part to profit.",
+      "If effectiveness fails, hedge accounting stops and the accumulated amount in other comprehensive income is recycled."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: hedge effectiveness",
+     "lines": [
+      [
+       "The hedging instrument gained 90k and the hedged item lost 100k",
+       "Data"
+      ],
+      [
+       "Effectiveness = 90 / 100 = 90%, inside the 80-125% range",
+       "Test"
+      ],
+      [
+       "Effective 90k to other comprehensive income; ineffective 10k to profit",
+       "Allocation"
+      ],
+      [
+       "If the instrument had gained 140k: 100k effective, 40k ineffective in profit",
+       "Alternative"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: hedge accounting is not automatic; it is documented and tested. Without documentation the instrument is treated as speculation."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "القياس",
+     "lines": [
+      [
+       "الإيراد المتغير المعترف به = التقدير × (١ − احتمال الارتداد)",
+       "تقييد"
+      ],
+      [
+       "التزام الإيجار = دفعة الإيجار × معامل القيمة الحالية",
+       "قياس"
+      ],
+      [
+       "الفعالية = تغيّر قيمة الأداة ÷ تغيّر قيمة البند المؤمَّن",
+       "تحوط"
+      ],
+      [
+       "القيمة العادلة = سعر الخروج في السوق الرئيسي",
+       "تعريف"
+      ],
+      [
+       "إهلاك حق الاستخدام = (الأصل − قيمة متبقية) ÷ مدة الإيجار",
+       "إهلاك"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الإيراد المتغير يُقيَّد لا يُؤجَّل بالكامل",
+       "قاعدة"
+      ],
+      [
+       "كل إيجار يُرسمل إلا استثناء عملي",
+       "قاعدة"
+      ],
+      [
+       "المشتقات كلها بالقيمة العادلة",
+       "قاعدة"
+      ],
+      [
+       "التحوط يحتاج توثيقًا واختبار فعالية",
+       "قاعدة"
+      ],
+      [
+       "مستوى ٣ يحتاج إفصاحًا موسّعًا",
+       "قاعدة"
+      ],
+      [
+       "لا تحوط بلا علاقة اقتصادية حقيقية",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "في كل هذه الموضوعات السؤال واحد: ما الدليل على القيمة؟ سعر مُلاحَظ، أو افتراض موثق، أو عقد قابل للتنفيذ."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Measurement",
+     "lines": [
+      [
+       "Recognised variable consideration = estimate x (1 - likelihood of reversal)",
+       "Constraint"
+      ],
+      [
+       "Lease liability = lease payment x present value factor",
+       "Measurement"
+      ],
+      [
+       "Effectiveness = change in instrument / change in hedged item",
+       "Hedge"
+      ],
+      [
+       "Fair value = exit price in the principal market",
+       "Definition"
+      ],
+      [
+       "Right-of-use depreciation = (asset - residual) / lease term",
+       "Depreciation"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Variable consideration is constrained, not fully deferred",
+       "Rule"
+      ],
+      [
+       "Every lease is capitalised unless a practical expedient applies",
+       "Rule"
+      ],
+      [
+       "All derivatives sit at fair value",
+       "Rule"
+      ],
+      [
+       "Hedge accounting needs documentation and an effectiveness test",
+       "Rule"
+      ],
+      [
+       "Level 3 needs extended disclosure",
+       "Rule"
+      ],
+      [
+       "No hedge without a genuine economic relationship",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Across all of these the question is one: what is the evidence of value? An observed price, a documented assumption, or an enforceable contract."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "صيغ متكررة",
+     "lines": [
+      [
+       "الإيراد المعترف به",
+       "السعر − المقابل المتغير المقيَّد"
+      ],
+      [
+       "القيمة الحالية للدفوعات الإيجارية",
+       "الدفعة × معامل القسط"
+      ],
+      [
+       "نسبة اختبار الإيجار",
+       "القيمة الحالية ÷ القيمة العادلة"
+      ],
+      [
+       "مصروف الخيارات السنوي",
+       "القيمة العادلة ÷ فترة الاستحقاق"
+      ],
+      [
+       "إجمالي مصروف الإيجار التمويلي",
+       "الإهلاك + الفائدة"
+      ],
+      [
+       "الفرق الناتج عن الترجمة",
+       "يُسجل في حقوق الملكية"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أين تُسجل الفروق",
+     "head": [
+      "البند",
+      "مكان التسجيل",
+      "متى"
+     ],
+     "rows": [
+      [
+       "فرق الترجمة",
+       "حقوق الملكية",
+       "كل فترة"
+      ],
+      [
+       "فرق إعادة القياس",
+       "الدخل",
+       "عند القياس"
+      ],
+      [
+       "خسارة اكتوارية",
+       "الدخل الشامل",
+       "عند إعادة القياس الاكتواري"
+      ],
+      [
+       "تحوط تدفق نقدي",
+       "حقوق الملكية",
+       "حتى تحقق التدفق"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Recurring formulas",
+     "lines": [
+      [
+       "Revenue recognised",
+       "price − constrained variable consideration"
+      ],
+      [
+       "Present value of lease payments",
+       "payment × annuity factor"
+      ],
+      [
+       "Lease test ratio",
+       "present value ÷ fair value"
+      ],
+      [
+       "Annual option expense",
+       "fair value ÷ vesting period"
+      ],
+      [
+       "Total finance lease charge",
+       "depreciation + interest"
+      ],
+      [
+       "Translation difference",
+       "recorded in equity"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Where differences are recorded",
+     "head": [
+      "Item",
+      "Recorded in",
+      "When"
+     ],
+     "rows": [
+      [
+       "Translation difference",
+       "Equity",
+       "Each period"
+      ],
+      [
+       "Remeasurement difference",
+       "Income",
+       "At measurement"
+      ],
+      [
+       "Actuarial loss",
+       "Other comprehensive income",
+       "At actuarial remeasurement"
+      ],
+      [
+       "Cash flow hedge",
+       "Equity",
+       "Until the cash flow occurs"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"موضوعات محاسبية متقدمة","sub":"الجزء الرابع · القسم ب — الإيراد المتغير، تصنيف الإيجارات، مستويات القيمة العادلة، المشتقات والتحوط، والخيارات",
-   "tree":[{"t":"الإيراد","kids":["مقابل متغير","تقييد","التزامات منفصلة"]},
-           {"t":"الإيجارات","kids":["تمويلي","تشغيلي","اختبارات التصنيف"]},
-           {"t":"القياس","kids":["مستويات القيمة العادلة","المشتقات","التحوط"]},
-           {"t":"التعويض والعملات","kids":["الخيارات","المعاشات","الترجمة"]}],
-   "mcq":[
-    {"q":"المقابل المتغير يُقيَّد بهدف:","opts":["زيادة الإيراد","منع انعكاس كبير محتمل","تقليل التكلفة","تأجيل الضريبة"],"a":1,"why":"التقييد يمنع الاعتراف بمبلغ قد يُعكس لاحقًا."},
-    {"q":"قيمة حالية للدفوعات ٥٥٠٫٠٠٠ وقيمة عادلة ٦٠٠٫٠٠٠. التصنيف:","opts":["تشغيلي","تمويلي لأن النسبة ٩٢٪","قصير المدة","لا يُصنّف"],"a":1,"why":"القيمة الحالية تغطي معظم القيمة العادلة، فيُصنّف تمويليًا."},
-    {"q":"خيارات بقيمة ٩٠٫٠٠٠ على ٣ سنوات. المصروف السنوي:","opts":["٩٠٫٠٠٠","٤٥٫٠٠٠","٣٠٫٠٠٠","١٠٫٠٠٠"],"a":2,"why":"٩٠٫٠٠٠ ÷ ٣ = ٣٠٫٠٠٠ ريال سنويًا."},
-    {"q":"المستوى الثالث في القيمة العادلة يعني:","opts":["سعر سوق نشط","مدخلات قابلة للملاحظة","مدخلات غير قابلة للملاحظة","قيمة دفترية"],"a":2,"why":"المستوى الثالث يعتمد على مدخلات غير قابلة للملاحظة ونماذج داخلية."},
-    {"q":"فرق ترجمة العملة يُسجل في:","opts":["الدخل","حقوق الملكية","الالتزامات","الأصول"],"a":1,"why":"فروق الترجمة تُسجل في حقوق الملكية، بخلاف فروق إعادة القياس."},
-    {"q":"التحوط المحاسبي يتطلب:","opts":["وثائق في تاريخ البدء","موافقة المدقق","تأمينًا","نقدًا"],"a":0,"why":"بلا وثائق في تاريخ البدء لا يوجد تحوط محاسبي."},
-    {"q":"الخسائر الاكتوارية تُعترف في:","opts":["الدخل مباشرة","الدخل الشامل الآخر","حقوق الملكية كرأس مال","المذكرة فقط"],"a":1,"why":"تُعترف في الدخل الشامل الآخر وتُعاد دوريًا."},
-    {"q":"الخيارات بعد تاريخ المنح:","opts":["تُعاد قياسها سنويًا","لا تُعدّل بزيادة قيمتها","تُلغى","تُحوّل إلى أسهم"],"a":1,"why":"لا تُعترف الزيادة في القيمة العادلة بعد تاريخ المنح."}
-   ]},
- "en": {"title":"Advanced technical accounting topics","sub":"Part 4 · Section B — variable consideration, lease classification, fair value levels, derivatives and hedging, and options",
-   "tree":[{"t":"Revenue","kids":["Variable consideration","Constraint","Distinct obligations"]},
-           {"t":"Leases","kids":["Finance","Operating","Classification tests"]},
-           {"t":"Measurement","kids":["Fair value levels","Derivatives","Hedging"]},
-           {"t":"Compensation and currency","kids":["Options","Pensions","Translation"]}],
-   "mcq":[
-    {"q":"Variable consideration is constrained in order to:","opts":["Increase revenue","Prevent a probable significant reversal","Reduce cost","Defer tax"],"a":1,"why":"The constraint prevents recognising an amount that may later reverse."},
-    {"q":"Present value of payments 550,000 against fair value of 600,000. The lease is:","opts":["Operating","Finance because the ratio is 92%","Short-term","Unclassified"],"a":1,"why":"The present value covers most of fair value, so it is a finance lease."},
-    {"q":"Options with fair value of 90,000 vesting over three years give annual expense of:","opts":["90,000","45,000","30,000","10,000"],"a":2,"why":"90,000 ÷ 3 = SAR 30,000 a year."},
-    {"q":"Level 3 fair value means:","opts":["An active market price","Observable inputs","Unobservable inputs","Carrying amount"],"a":2,"why":"Level 3 relies on unobservable inputs and internal models."},
-    {"q":"A foreign currency translation difference is recorded in:","opts":["Income","Equity","Liabilities","Assets"],"a":1,"why":"Translation differences go to equity, unlike remeasurement differences."},
-    {"q":"Hedge accounting requires:","opts":["Documentation at inception","Auditor approval","Insurance","Cash"],"a":0,"why":"Without documentation at inception there is no hedge accounting."},
-    {"q":"Actuarial losses are recognised in:","opts":["Income directly","Other comprehensive income","Equity as capital","The notes only"],"a":1,"why":"They are recognised in other comprehensive income and recycled over time."},
-    {"q":"After the grant date, options are:","opts":["Remeasured annually","Not adjusted upward for value increases","Cancelled","Converted to shares"],"a":1,"why":"Increases in fair value after the grant date are not recognised."}
-   ]}
+ "ar": {
+  "title": "موضوعات محاسبية متقدمة",
+  "sub": "الجزء الرابع · القسم ب — الإيراد المتغير، تصنيف الإيجارات، مستويات القيمة العادلة، المشتقات والتحوط، والخيارات",
+  "tree": [
+   {
+    "t": "الإيراد",
+    "kids": [
+     "مقابل متغير",
+     "تقييد",
+     "التزامات منفصلة"
+    ]
+   },
+   {
+    "t": "الإيجارات",
+    "kids": [
+     "تمويلي",
+     "تشغيلي",
+     "اختبارات التصنيف"
+    ]
+   },
+   {
+    "t": "القياس",
+    "kids": [
+     "مستويات القيمة العادلة",
+     "المشتقات",
+     "التحوط"
+    ]
+   },
+   {
+    "t": "التعويض والعملات",
+    "kids": [
+     "الخيارات",
+     "المعاشات",
+     "الترجمة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المقابل المتغير يُقيَّد بهدف:",
+    "opts": [
+     "زيادة الإيراد",
+     "منع انعكاس كبير محتمل",
+     "تقليل التكلفة",
+     "تأجيل الضريبة"
+    ],
+    "a": 1,
+    "why": "التقييد يمنع الاعتراف بمبلغ قد يُعكس لاحقًا."
+   },
+   {
+    "q": "قيمة حالية للدفوعات ٥٥٠٫٠٠٠ وقيمة عادلة ٦٠٠٫٠٠٠. التصنيف:",
+    "opts": [
+     "تشغيلي",
+     "تمويلي لأن النسبة ٩٢٪",
+     "قصير المدة",
+     "لا يُصنّف"
+    ],
+    "a": 1,
+    "why": "القيمة الحالية تغطي معظم القيمة العادلة، فيُصنّف تمويليًا."
+   },
+   {
+    "q": "خيارات بقيمة ٩٠٫٠٠٠ على ٣ سنوات. المصروف السنوي:",
+    "opts": [
+     "٩٠٫٠٠٠",
+     "٤٥٫٠٠٠",
+     "٣٠٫٠٠٠",
+     "١٠٫٠٠٠"
+    ],
+    "a": 2,
+    "why": "٩٠٫٠٠٠ ÷ ٣ = ٣٠٫٠٠٠ ريال سنويًا."
+   },
+   {
+    "q": "المستوى الثالث في القيمة العادلة يعني:",
+    "opts": [
+     "سعر سوق نشط",
+     "مدخلات قابلة للملاحظة",
+     "مدخلات غير قابلة للملاحظة",
+     "قيمة دفترية"
+    ],
+    "a": 2,
+    "why": "المستوى الثالث يعتمد على مدخلات غير قابلة للملاحظة ونماذج داخلية."
+   },
+   {
+    "q": "فرق ترجمة العملة يُسجل في:",
+    "opts": [
+     "الدخل",
+     "حقوق الملكية",
+     "الالتزامات",
+     "الأصول"
+    ],
+    "a": 1,
+    "why": "فروق الترجمة تُسجل في حقوق الملكية، بخلاف فروق إعادة القياس."
+   },
+   {
+    "q": "التحوط المحاسبي يتطلب:",
+    "opts": [
+     "وثائق في تاريخ البدء",
+     "موافقة المدقق",
+     "تأمينًا",
+     "نقدًا"
+    ],
+    "a": 0,
+    "why": "بلا وثائق في تاريخ البدء لا يوجد تحوط محاسبي."
+   },
+   {
+    "q": "الخسائر الاكتوارية تُعترف في:",
+    "opts": [
+     "الدخل مباشرة",
+     "الدخل الشامل الآخر",
+     "حقوق الملكية كرأس مال",
+     "المذكرة فقط"
+    ],
+    "a": 1,
+    "why": "تُعترف في الدخل الشامل الآخر وتُعاد دوريًا."
+   },
+   {
+    "q": "الخيارات بعد تاريخ المنح:",
+    "opts": [
+     "تُعاد قياسها سنويًا",
+     "لا تُعدّل بزيادة قيمتها",
+     "تُلغى",
+     "تُحوّل إلى أسهم"
+    ],
+    "a": 1,
+    "why": "لا تُعترف الزيادة في القيمة العادلة بعد تاريخ المنح."
+   }
+  ]
+ },
+ "en": {
+  "title": "Advanced technical accounting topics",
+  "sub": "Part 4 · Section B — variable consideration, lease classification, fair value levels, derivatives and hedging, and options",
+  "tree": [
+   {
+    "t": "Revenue",
+    "kids": [
+     "Variable consideration",
+     "Constraint",
+     "Distinct obligations"
+    ]
+   },
+   {
+    "t": "Leases",
+    "kids": [
+     "Finance",
+     "Operating",
+     "Classification tests"
+    ]
+   },
+   {
+    "t": "Measurement",
+    "kids": [
+     "Fair value levels",
+     "Derivatives",
+     "Hedging"
+    ]
+   },
+   {
+    "t": "Compensation and currency",
+    "kids": [
+     "Options",
+     "Pensions",
+     "Translation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Variable consideration is constrained in order to:",
+    "opts": [
+     "Increase revenue",
+     "Prevent a probable significant reversal",
+     "Reduce cost",
+     "Defer tax"
+    ],
+    "a": 1,
+    "why": "The constraint prevents recognising an amount that may later reverse."
+   },
+   {
+    "q": "Present value of payments 550,000 against fair value of 600,000. The lease is:",
+    "opts": [
+     "Operating",
+     "Finance because the ratio is 92%",
+     "Short-term",
+     "Unclassified"
+    ],
+    "a": 1,
+    "why": "The present value covers most of fair value, so it is a finance lease."
+   },
+   {
+    "q": "Options with fair value of 90,000 vesting over three years give annual expense of:",
+    "opts": [
+     "90,000",
+     "45,000",
+     "30,000",
+     "10,000"
+    ],
+    "a": 2,
+    "why": "90,000 ÷ 3 = SAR 30,000 a year."
+   },
+   {
+    "q": "Level 3 fair value means:",
+    "opts": [
+     "An active market price",
+     "Observable inputs",
+     "Unobservable inputs",
+     "Carrying amount"
+    ],
+    "a": 2,
+    "why": "Level 3 relies on unobservable inputs and internal models."
+   },
+   {
+    "q": "A foreign currency translation difference is recorded in:",
+    "opts": [
+     "Income",
+     "Equity",
+     "Liabilities",
+     "Assets"
+    ],
+    "a": 1,
+    "why": "Translation differences go to equity, unlike remeasurement differences."
+   },
+   {
+    "q": "Hedge accounting requires:",
+    "opts": [
+     "Documentation at inception",
+     "Auditor approval",
+     "Insurance",
+     "Cash"
+    ],
+    "a": 0,
+    "why": "Without documentation at inception there is no hedge accounting."
+   },
+   {
+    "q": "Actuarial losses are recognised in:",
+    "opts": [
+     "Income directly",
+     "Other comprehensive income",
+     "Equity as capital",
+     "The notes only"
+    ],
+    "a": 1,
+    "why": "They are recognised in other comprehensive income and recycled over time."
+   },
+   {
+    "q": "After the grant date, options are:",
+    "opts": [
+     "Remeasured annually",
+     "Not adjusted upward for value increases",
+     "Cancelled",
+     "Converted to shares"
+    ],
+    "a": 1,
+    "why": "Increases in fair value after the grant date are not recognised."
+   }
+  ]
+ }
 }
