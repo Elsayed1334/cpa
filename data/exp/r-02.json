@@ -1,0 +1,488 @@
+{
+ "sections": [
+  {
+   "h_ar": "تكوين العقد وأركانه والإخلال",
+   "h_en": "Forming a contract, its elements and breach",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العقد لا يقوم بالنوايا بل بأربعة أركان: إيجاب، وقبول مطابق، ومقابل، وأهلية وموضوع مشروع. وأي نقص في ركن يعني عقدًا غير قابل للتنفيذ، لا عقدًا ضعيفًا."
+    },
+    {
+     "type": "table",
+     "title": "الأركان وحالات الفشل",
+     "head": [
+      "الركن",
+      "الفشل يعني",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "الإيجاب",
+       "دعوة للتفاوض لا إيجاب",
+       "لا يُنشئ التزامًا بالقبول"
+      ],
+      [
+       "القبول المطابق",
+       "تعديل جوهري في الرد",
+       "قبول معاكس = إيجاب جديد"
+      ],
+      [
+       "المقابل",
+       "لا شيء مقابل الوعد",
+       "وعد بلا مقابل غير قابل للتنفيذ"
+      ],
+      [
+       "الأهلية",
+       "قاصر أو محجور",
+       "قابل للإبطال"
+      ],
+      [
+       "الموضوع المشروع",
+       "غرض مخالف للقانون",
+       "باطل لا يُنفَّذ"
+      ],
+      [
+       "الشكل",
+       "نص يطلب كتابة ولم تُكتب",
+       "غير قابل للتنفيذ في مواضع محددة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الإخلال وأنواعه"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إخلال جوهري: يحرم الطرف الآخر من جوهر ما تعاقد عليه، فيحق له الفسخ والتعويض.",
+      "إخلال جزئي: يمنح تعويضًا لا فسخًا، ما لم يتكرر أو يتجاوز حدًا.",
+      "إخلال مسبق (Anticipatory): إعلان عدم التنفيذ قبل الموعد، ويعطي حق المطالبة فورًا.",
+      "الإعفاء من المسؤولية: القوة القاهرة، أو استحالة التنفيذ، أو شرط إعفاء صريح في حدود القانون.",
+      "التعويض يقاس بالخسارة المتوقعة فعليًا، لا بالعقوبة، إلا إن كان الشرط الجزائي معقولًا.",
+      "واجب التخفيف: الطرف المتضرر ملزم بتقليل الخسارة، ولا يُعوَّض عن ما كان يمكن تجنبه."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: قياس التعويض",
+     "lines": [
+      [
+       "عقد توريد ١٠٠٠ وحدة بـ٥٠ ريالًا، والمورد نفّذ ٦٠٠ وحدة ثم توقف",
+       "بيانات"
+      ],
+      [
+       "الشراء البديل ٤٠٠ وحدة بـ٦٢ ريالًا = فرق ١٢ × ٤٠٠ = ٤٨٠٠ ريال",
+       "تعويض مباشر"
+      ],
+      [
+       "خسائر إضافية موثقة: ١٥٠٠ ريال غرامات تأخير للعميل النهائي",
+       "تعويض تبعي"
+      ],
+      [
+       "إجمالي المطالبة ٦٣٠٠ ريال، بشرط أن يكون التخفيف موثقًا",
+       "حساب"
+      ],
+      [
+       "لو تأخر المشتري في الشراء البديل وارتفع السعر: الفرق غير القابل للتجنب لا يُعوَّض",
+       "حد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تعويض بلا سبب، ولا سبب بلا خسارة قابلة للإثبات. والشرط الجزائي المبالغ فيه يُخفَّض قضائيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A contract rests not on intentions but on four elements: offer, matching acceptance, consideration, and capacity with a lawful purpose. Missing any element makes it unenforceable, not merely weak."
+    },
+    {
+     "type": "table",
+     "title": "Elements and failure modes",
+     "head": [
+      "Element",
+      "Failure means",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Offer",
+       "An invitation to negotiate, not an offer",
+       "Creates no right to acceptance"
+      ],
+      [
+       "Matching acceptance",
+       "A material change in the reply",
+       "A counter-offer is a new offer"
+      ],
+      [
+       "Consideration",
+       "Nothing in exchange for the promise",
+       "A promise without consideration is unenforceable"
+      ],
+      [
+       "Capacity",
+       "Minor or incapacitated",
+       "Voidable"
+      ],
+      [
+       "Lawful purpose",
+       "An illegal object",
+       "Void, not enforceable"
+      ],
+      [
+       "Form",
+       "Writing required by statute and absent",
+       "Unenforceable in specific cases"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Breach and its types"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Material breach: deprives the other party of the substance of the bargain, giving a right to terminate and claim damages.",
+      "Partial breach: gives damages, not termination, unless repeated or beyond a threshold.",
+      "Anticipatory breach: a declared intention not to perform before the date, giving an immediate right to claim.",
+      "Excuses: force majeure, impossibility, or an express exclusion clause within legal limits.",
+      "Damages measure the loss actually expected, not punishment, unless a liquidated damages clause is reasonable.",
+      "Duty to mitigate: the injured party must reduce the loss and is not compensated for what could have been avoided."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: measuring damages",
+     "lines": [
+      [
+       "A supply contract for 1,000 units at 50; the supplier delivered 600 and stopped",
+       "Data"
+      ],
+      [
+       "Cover purchase of 400 units at 62 = 12 x 400 = 4,800 of direct damages",
+       "Direct damages"
+      ],
+      [
+       "Documented further loss: 1,500 of penalties owed to the end customer",
+       "Consequential damages"
+      ],
+      [
+       "Total claim 6,300, provided mitigation is documented",
+       "Computation"
+      ],
+      [
+       "If the buyer delayed the cover purchase and prices rose, the avoidable difference is not compensated",
+       "Limit"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: no damages without cause, and no cause without provable loss. An excessive liquidated damages clause is reduced by the court."
+    }
+   ]
+  },
+  {
+   "h_ar": "الوكالة: أنواع الصلاحية وحدود المسؤولية",
+   "h_en": "Agency: types of authority and the limits of liability",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الوكالة علاقة يُنشئها تفويض، وحدودها ثلاثة أنواع: صلاحية فعلية صريحة، وصلاحية فعلية ضمنية (ما يلزم لتنفيذ الصريح)، وصلاحية ظاهرة (ما يُظهره الوكيل للغير). والخطأ الشائع: الاعتقاد أن الصلاحية الظاهرة تُنشئ حقًا للوكيل — هي تُلزم الموكِّل تجاه الغير لا تجاه الوكيل."
+    },
+    {
+     "type": "table",
+     "title": "الأنواع والأثر",
+     "head": [
+      "النوع",
+      "المصدر",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "صريحة",
+       "نص التوكيل",
+       "تُلزم الموكِّل في حدودها"
+      ],
+      [
+       "ضمنية",
+       "طبيعة العمل والضرورة",
+       "تُلزم في الأفعال اللازمة"
+      ],
+      [
+       "ظاهرة",
+       "تصرف الموكِّل أمام الغير",
+       "تُلزم الموكِّل ولو تجاوز الوكيل"
+      ],
+      [
+       "بلا صلاحية",
+       "تجاوز كامل",
+       "الوكيل مسؤول شخصيًا"
+      ],
+      [
+       "بعد العزل",
+       "استمرار الوكيل بالتصرف",
+       "يُسأل الموكِّل إن لم يُبلّغ الغير"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الواجبات المتبادلة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الوكيل: الطاعة في حدود التوكيل، العناية، الإفصاح عن أي تعارض مصلحة، عدم التفويض لغيره إلا بإذن.",
+      "الموكِّل: الأجر المتفق عليه، والتعويض عن المصروفات، وتسهيل التنفيذ.",
+      "الوكيل لا يستفيد من فرصة كانت للموكِّل دون إفصاح (منع المنفعة الشخصية).",
+      "المسؤولية المهنية تبقى مع الوكيل في الإهمال ولو كان الفعل داخل الصلاحية.",
+      "إن تجاوز الوكيل صلاحيته وأجاز الموكِّل التصرف، يصبح نافذًا بأثر رجعي."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: تجاوز صلاحية",
+     "lines": [
+      [
+       "توكيل ببيع أرض بحد أدنى ٢ مليون",
+       "تفويض"
+      ],
+      [
+       "الوكيل باع بـ١٫٨ مليون",
+       "تجاوز"
+      ],
+      [
+       "النتيجة: التصرف غير ملزم للموكِّل، والوكيل مسؤول عن الفرق ٢٠٠ ألف",
+       "مسؤولية"
+      ],
+      [
+       "لو أجاز الموكِّل البيع: ينفذ ويُطالب الوكيل بالفرق إن كان الإذن مشروطًا",
+       "إجازة"
+      ],
+      [
+       "الحماية: توكيل مكتوب بحدود واضحة وتوثيق كل تصرف",
+       "وقاية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الصلاحية الظاهرة تحمي الغير لا الوكيل. ومن تجاوز، حمل أثر تجاوزه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Agency is created by authority, and its limits come in three forms: express actual authority, implied actual authority (what the express grant requires), and apparent authority (what the agent appears to have). The common error is believing apparent authority creates rights for the agent: it binds the principal toward third parties, not toward the agent."
+    },
+    {
+     "type": "table",
+     "title": "Types and effect",
+     "head": [
+      "Type",
+      "Source",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Express",
+       "The terms of the appointment",
+       "Binds the principal within its limits"
+      ],
+      [
+       "Implied",
+       "The nature of the work and necessity",
+       "Binds for acts necessarily incidental"
+      ],
+      [
+       "Apparent",
+       "The principal's conduct toward third parties",
+       "Binds the principal even if the agent exceeded"
+      ],
+      [
+       "None",
+       "A complete excess of authority",
+       "The agent is personally liable"
+      ],
+      [
+       "After termination",
+       "The agent continues to act",
+       "The principal may be liable if third parties were not told"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Mutual duties"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Agent: obedience within the authority, care, disclosure of any conflict, and no delegation without permission.",
+      "Principal: the agreed fee, reimbursement of expenses, and cooperation in performance.",
+      "An agent may not take a corporate opportunity belonging to the principal without disclosure.",
+      "Professional liability stays with the agent for negligence even where the act is within authority.",
+      "If the agent exceeds authority and the principal ratifies, the act becomes effective retroactively."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: exceeding authority",
+     "lines": [
+      [
+       "Authority to sell land with a minimum of 2m",
+       "Authority"
+      ],
+      [
+       "The agent sold at 1.8m",
+       "Excess"
+      ],
+      [
+       "Result: the act does not bind the principal, and the agent is liable for the 200k difference",
+       "Liability"
+      ],
+      [
+       "If the principal ratifies the sale, it stands and the agent owes the difference where the grant was conditional",
+       "Ratification"
+      ],
+      [
+       "Protection: a written appointment with clear limits and documented acts",
+       "Prevention"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: apparent authority protects third parties, not the agent. Whoever exceeds authority carries the consequence."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات",
+     "lines": [
+      [
+       "التعويض = الخسارة المباشرة + الخسارة التبعية − ما كان يمكن تجنبه",
+       "قياس"
+      ],
+      [
+       "فرق الشراء البديل = (السعر البديل − سعر العقد) × الكمية",
+       "تعويض"
+      ],
+      [
+       "حد الأدنى للبيع = السعر المتفق كحد أدنى في التوكيل",
+       "وكالة"
+      ],
+      [
+       "مسؤولية الوكيل = الفرق بين المتفق والمنفذ",
+       "تجاوز"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا عقد بلا مقابل",
+       "قاعدة"
+      ],
+      [
+       "القبول المعدّل إيجاب جديد",
+       "قاعدة"
+      ],
+      [
+       "التخفيف واجب على المتضرر",
+       "قاعدة"
+      ],
+      [
+       "الوكالة تحتاج تفويضًا محددًا",
+       "قاعدة"
+      ],
+      [
+       "تجاوز الصلاحية يحمّل الوكيل",
+       "قاعدة"
+      ],
+      [
+       "الإجازة تُنفذ بأثر رجعي",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة في كل نزاع تعاقدي: هل العقد صحيح؟ من أخل؟ وما الخسارة القابلة للإثبات؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Computations",
+     "lines": [
+      [
+       "Damages = direct loss + consequential loss - avoidable loss",
+       "Measurement"
+      ],
+      [
+       "Cover difference = (cover price - contract price) x quantity",
+       "Damages"
+      ],
+      [
+       "Minimum sale price = the agreed floor in the appointment",
+       "Agency"
+      ],
+      [
+       "Agent liability = the difference between agreed and performed",
+       "Excess of authority"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No contract without consideration",
+       "Rule"
+      ],
+      [
+       "A modified acceptance is a new offer",
+       "Rule"
+      ],
+      [
+       "Mitigation is the injured party's duty",
+       "Rule"
+      ],
+      [
+       "Agency needs defined authority",
+       "Rule"
+      ],
+      [
+       "Exceeding authority makes the agent liable",
+       "Rule"
+      ],
+      [
+       "Ratification operates retroactively",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three questions in every contract dispute: is the contract valid, who breached, and what loss is provable?"
+    }
+   ]
+  }
+ ]
+}

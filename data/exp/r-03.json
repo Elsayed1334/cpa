@@ -1,0 +1,510 @@
+{
+ "sections": [
+  {
+   "h_ar": "أشكال الكيانات: المسؤولية والحوكمة والضريبة",
+   "h_en": "Entity forms: liability, governance and tax",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اختيار شكل الكيان قرار قانوني وضريبي معًا. والفرق الجوهري ليس في الاسم بل في ثلاثة: من يتحمل المسؤولية، من يقرر، وكيف تُفرض الضريبة."
+    },
+    {
+     "type": "table",
+     "title": "المقارنة",
+     "head": [
+      "الشكل",
+      "المسؤولية",
+      "الضريبة",
+      "الحوكمة"
+     ],
+     "rows": [
+      [
+       "مؤسسة فردية",
+       "غير محدودة",
+       "على المالك مباشرة",
+       "المالك"
+      ],
+      [
+       "شركة أشخاص عامة",
+       "غير محدودة متضامنة",
+       "على الشركاء",
+       "اتفاقية الشراكة"
+      ],
+      [
+       "شركة توصية",
+       "شريك عام غير محدود وموصٍ محدود",
+       "حسب الفئة",
+       "اتفاقية"
+      ],
+      [
+       "شركة ذات مسؤولية محدودة",
+       "محدودة",
+       "غالبًا شفافة",
+       "عقد التأسيس"
+      ],
+      [
+       "شركة مساهمة",
+       "محدودة",
+       "على الكيان",
+       "مجلس وإدارة"
+      ],
+      [
+       "شركة مهنية",
+       "محدودة عادة مع استثناء الإهمال الشخصي",
+       "شفافة غالبًا",
+       "ترخيص مهني"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاث نقاط تُسأل دائمًا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المسؤولية المحدودة لا تحمي من الإهمال الشخصي ولا من الضمانات الشخصية ولا من مخالفة قانون.",
+      "الشفافية الضريبية تعني أن الضريبة على الملاك، والكيان يُقدّم إقرارًا معلوماتيًا.",
+      "الانفصال بين الملكية والإدارة يخلق وكالة: مصالح المدير قد تختلف عن المساهمين، فتُبنى الحوكمة على الرقابة والمساءلة.",
+      "الالتزامات الشكلية (محاضر، إفصاح، تدقيق) ليست إجراءات، بل شرط لحماية المسؤولية المحدودة.",
+      "من يخلط بين أموال الكيان وأموال المالك يعرّض الحماية للاختراق."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: أثر الشكل على الضريبة",
+     "lines": [
+      [
+       "ربح الكيان ٥٠٠ ألف، ومعدل ضريبة الكيان ٢٠٪، ومعدل المالك ٣٥٪",
+       "بيانات"
+      ],
+      [
+       "شركة مساهمة: ضريبة كيان ١٠٠ ألف، ثم توزيعات تُفرض عليها ضريبة المالك",
+       "ازدواج"
+      ],
+      [
+       "كيان شفاف: الضريبة على المالك ٥٠٠ × ٣٥٪ = ١٧٥ ألف مرة واحدة",
+       "شفافية"
+      ],
+      [
+       "الفرق ٧٥ ألفًا لصالح الشفافية، لكن المسؤولية المحدودة قد تُفضَّل",
+       "مقايضة"
+      ],
+      [
+       "القرار: يوازن المخاطرة والضريبة والاحتياجات التمويلية",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الشكل يحدد من يدفع ومن يقرر. ومن اختار شكلًا بلا فهم المسؤولية اختار مخاطرة لا ميزة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Choosing an entity form is a legal and tax decision at once. The real difference is not the name but three things: who bears liability, who decides, and how tax is imposed."
+    },
+    {
+     "type": "table",
+     "title": "Comparison",
+     "head": [
+      "Form",
+      "Liability",
+      "Tax",
+      "Governance"
+     ],
+     "rows": [
+      [
+       "Sole proprietorship",
+       "Unlimited",
+       "On the owner directly",
+       "The owner"
+      ],
+      [
+       "General partnership",
+       "Unlimited and joint",
+       "On the partners",
+       "The partnership agreement"
+      ],
+      [
+       "Limited partnership",
+       "General partner unlimited, limited partner limited",
+       "By class",
+       "Agreement"
+      ],
+      [
+       "Limited liability company",
+       "Limited",
+       "Usually transparent",
+       "The articles"
+      ],
+      [
+       "Corporation",
+       "Limited",
+       "On the entity",
+       "Board and management"
+      ],
+      [
+       "Professional corporation",
+       "Usually limited, except personal negligence",
+       "Often transparent",
+       "Professional licence"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three points always tested"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Limited liability does not protect against personal negligence, personal guarantees or a statutory breach.",
+      "Tax transparency means the tax falls on the owners while the entity files an information return.",
+      "Separation of ownership and management creates agency: manager interests may diverge from shareholders, so governance rests on oversight and accountability.",
+      "Formalities (minutes, disclosure, audit) are not paperwork but the condition that preserves limited liability.",
+      "Mixing entity and owner funds exposes the protection to being pierced."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: the form's tax effect",
+     "lines": [
+      [
+       "Entity profit 500k, entity tax rate 20%, owner rate 35%",
+       "Data"
+      ],
+      [
+       "Corporation: 100k entity tax, then distributions taxed again at the owner's rate",
+       "Double layer"
+      ],
+      [
+       "Transparent entity: tax on the owner 500 x 35% = 175k once",
+       "Transparency"
+      ],
+      [
+       "The 75k difference favours transparency, but limited liability may be preferred",
+       "Trade-off"
+      ],
+      [
+       "Decision: balances risk, tax and financing needs",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the form decides who pays and who decides. Choosing a form without understanding liability chooses risk, not advantage."
+    }
+   ]
+  },
+  {
+   "h_ar": "ترتيب الأولوية في الإفلاس وإفصاح الأوراق المالية",
+   "h_en": "Bankruptcy priority and securities disclosure",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عند التعثر لا تُقسَّم الأموال بالتساوي، بل بترتيب: المصروفات الإدارية للتصفية، ثم الديون المضمونة، ثم الديون ذات الأولوية النظامية، ثم الديون غير المضمونة، ثم المساهمون. وكل من نزل في الترتيب حمل مخاطرة أكبر."
+    },
+    {
+     "type": "table",
+     "title": "ترتيب الأولوية",
+     "head": [
+      "الترتيب",
+      "الفئة",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "١",
+       "مصروفات إدارة التصفية",
+       "تُدفع أولًا"
+      ],
+      [
+       "٢",
+       "الديون المضمونة بأصول",
+       "من حصيلة الأصل المضمون"
+      ],
+      [
+       "٣",
+       "الديون ذات الأولوية (رواتب، ضرائب)",
+       "في الحدود النظامية"
+      ],
+      [
+       "٤",
+       "الديون غير المضمونة (سندات، موردون)",
+       "تُقسَّم بنسبة"
+      ],
+      [
+       "٥",
+       "الأسهم الممتازة",
+       "بعد الدائنين"
+      ],
+      [
+       "٦",
+       "الأسهم العادية",
+       "الباقي، وقد لا يبقى شيء"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "إفصاح الأوراق المالية: ما يُلزم المُصدر"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الإفصاح الكامل والدقيق في نشرة الإصدار، ومسؤولية المُصدر عن أي إغفال جوهري.",
+      "الإفصاح المستمر: النتائج الدورية، والأحداث الجوهرية، وتغيّر السيطرة.",
+      "التداول بناءً على معلومة داخلية ممنوع، والمسؤولية تقع على من استفاد.",
+      "المراجعة الداخلية وحوكمة الشركات عناصر إفصاح لا زينة.",
+      "الإفصاح الخاطئ يُنتج مسؤولية مدنية وقد تُنتج مسؤولية جزائية، لا مجرد تصحيح."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: توزيع التصفية",
+     "lines": [
+      [
+       "حصيلة التصفية ١٠ ملايين: أصول مضمونة ٤ ملايين، مصروفات ٥٠٠ ألف، ديون ممتازة ٣٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "بعد المصروفات: ٩٫٥ مليون؛ المضمون ٤ ملايين يُسدد من أصله",
+       "ترتيب"
+      ],
+      [
+       "المتبقي ٥٫٥ مليون: ديون ممتازة ٣٠٠ ألف، ثم غير مضمونة ٧ ملايين تُقسَّم بنسبة ٧٤٪",
+       "توزيع"
+      ],
+      [
+       "لا يبقى شيء للمساهمين، فتُصفَّر الأسهم",
+       "نتيجة"
+      ],
+      [
+       "الإفصاح: بيان التوزيع والترتيب والقائمين عليه",
+       "شفافية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الأولوية تُحدد بالمضمون والنص، لا بحجم الدين. ومن أقرض بلا ضمان قبل غيره في الطابور."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "On insolvency funds are not shared equally but in order: administration costs of the liquidation, then secured debt, then statutorily preferred debt, then unsecured debt, then shareholders. Each step down carries more risk."
+    },
+    {
+     "type": "table",
+     "title": "Priority order",
+     "head": [
+      "Rank",
+      "Class",
+      "Note"
+     ],
+     "rows": [
+      [
+       "1",
+       "Liquidation administration costs",
+       "Paid first"
+      ],
+      [
+       "2",
+       "Debt secured on assets",
+       "From the proceeds of the secured asset"
+      ],
+      [
+       "3",
+       "Preferred debt (wages, taxes)",
+       "Within statutory limits"
+      ],
+      [
+       "4",
+       "Unsecured debt (bonds, suppliers)",
+       "Shared pro rata"
+      ],
+      [
+       "5",
+       "Preference shares",
+       "After creditors"
+      ],
+      [
+       "6",
+       "Ordinary shares",
+       "The remainder, which may be nothing"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Securities disclosure: what the issuer must do"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Full and accurate disclosure in the offering document, with issuer liability for any material omission.",
+      "Continuing disclosure: periodic results, material events, and changes of control.",
+      "Trading on inside information is prohibited, and liability falls on whoever benefited.",
+      "Internal audit and corporate governance are disclosure items, not decoration.",
+      "Incorrect disclosure creates civil and potentially criminal liability, not merely a correction."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: distributing a liquidation",
+     "lines": [
+      [
+       "Liquidation proceeds 10m: secured assets 4m, costs 500k, preferred debt 300k",
+       "Data"
+      ],
+      [
+       "After costs 9.5m; the secured 4m is settled from its own assets",
+       "Order"
+      ],
+      [
+       "The remaining 5.5m covers 300k preferred, then 7m unsecured at about 74%",
+       "Distribution"
+      ],
+      [
+       "Nothing remains for shareholders, so the shares are written off",
+       "Result"
+      ],
+      [
+       "Disclosure: the distribution statement, the order and who performed it",
+       "Transparency"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: priority follows security and statute, not the size of the debt. Whoever lends unsecured joins the queue behind others."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات",
+     "lines": [
+      [
+       "نسبة السداد للدائنين غير المضمونين = المتاح ÷ إجمالي الدين غير المضمون",
+       "توزيع"
+      ],
+      [
+       "حق الدائن المضمون = الأقل بين دينه وحصيلة الأصل المضمون",
+       "ترتيب"
+      ],
+      [
+       "الباقي للمساهمين = الحصيلة − (مصروفات + مضمون + ممتاز + غير مضمون)",
+       "ترتيب"
+      ],
+      [
+       "العبء الضريبي الكلي = ضريبة الكيان + ضريبة المالك على التوزيعات",
+       "مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "المصروفات الإدارية أولًا",
+       "قاعدة"
+      ],
+      [
+       "المضمون يُسدد من أصله",
+       "قاعدة"
+      ],
+      [
+       "المساهمون آخر من يُدفع",
+       "قاعدة"
+      ],
+      [
+       "التداول بمعلومة داخلية ممنوع",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح الجوهري إلزامي ومستمر",
+       "قاعدة"
+      ],
+      [
+       "المسؤولية المحدودة لا تحمي من الإهمال الشخصي",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات تُغلق الموضوع: أولوية، إفصاح، مسؤولية. ومن عرف الأولوية عرف من يخسر أولًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Computations",
+     "lines": [
+      [
+       "Unsecured recovery = available / total unsecured debt",
+       "Distribution"
+      ],
+      [
+       "Secured creditor's claim = the lower of its debt and the secured asset's proceeds",
+       "Priority"
+      ],
+      [
+       "Residual to shareholders = proceeds - (costs + secured + preferred + unsecured)",
+       "Priority"
+      ],
+      [
+       "Total tax burden = entity tax + owner tax on distributions",
+       "Comparison"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Administration costs first",
+       "Rule"
+      ],
+      [
+       "Secured debt is settled from its own asset",
+       "Rule"
+      ],
+      [
+       "Shareholders are paid last",
+       "Rule"
+      ],
+      [
+       "Trading on inside information is prohibited",
+       "Rule"
+      ],
+      [
+       "Material disclosure is mandatory and continuing",
+       "Rule"
+      ],
+      [
+       "Limited liability does not protect personal negligence",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words close the topic: priority, disclosure, liability. Whoever knows priority knows who loses first."
+    }
+   ]
+  }
+ ]
+}
