@@ -1,0 +1,464 @@
+{
+ "sections": [
+  {
+   "h_ar": "تصميم العينة: من المجتمع إلى الحكم",
+   "h_en": "Designing a sample: from population to conclusion",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العينة ليست اختيار ما يسهل الوصول إليه. الخطوات أربع: تحديد المجتمع بدقة (كل ما يمكن أن يحتوي الخطأ، لا كل ما هو متاح)، ثم تحديد وحدة العينة، ثم اختيار الطريقة، ثم تحديد الحجم. الخطأ في الخطوة الأولى يُفسد كل ما بعدها."
+    },
+    {
+     "type": "table",
+     "title": "طرق الاختيار ومتى تُستخدم",
+     "head": [
+      "الطريقة",
+      "الفكرة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "عشوائية بسيطة",
+       "كل وحدة لها فرصة متساوية",
+       "مجتمع متجانس"
+      ],
+      [
+       "طبقية",
+       "تقسيم المجتمع لمجموعات متشابهة داخليًا",
+       "مجتمع غير متجانس (أرصدة كبيرة/صغيرة)"
+      ],
+      [
+       "منهجية (كل رقم ن)",
+       "اختيار منتظم من قائمة مرتبة",
+       "مجتمع كبير بلا ترتيب خفي"
+      ],
+      [
+       "مبنية على القيمة (PPS)",
+       "احتمال الاختيار يتناسب مع القيمة",
+       "تغطية البنود الكبيرة تلقائيًا"
+      ],
+      [
+       "حكمية",
+       "اختيار بحكم المدقق",
+       "حالات محددة لا لعينة إحصائية"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاث قواعد تُغيّر الحكم"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المجتمع يجب أن يكون كاملًا: عينة من آخر ثلاثة أشهر لا تُثبت شيئًا عن السنة.",
+      "البنود فوق أهمية الأداء تُختبر كلها (بند ببند)، والعينة للباقي.",
+      "حجم العينة يزيد مع زيادة المخاطرة، وليس العكس: من يقلل العينة حين يشتد الخطر يعمل بلا أساس.",
+      "العينة المبنية على سهولة الوصول (أقرب ملف، أسرع نظام) ليست عينة بل اختيار متحيز."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: مجتمع مختلط",
+     "lines": [
+      [
+       "مجتمع المصروفات ٤٠٠٠ بند بقيمة ٢٠ مليون",
+       "مجتمع"
+      ],
+      [
+       "٦٠ بندًا قيمتها ٨ ملايين (٤٠٪ من القيمة) = تُختبر كلها بند ببند",
+       "تغطية"
+      ],
+      [
+       "الباقي ٣٩٤٠ بندًا بقيمة ١٢ مليون = عينة ٦٠ بندًا",
+       "عينة"
+      ],
+      [
+       "التقييم: البنود الكبيرة تُقيَّم فرديًا، والعينة تُسقط على الباقي فقط",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تُسقط نتيجة عينة على بنود اختبرتها كلها، ولا تُسقطها على مجتمع أكبر مما اختيرت منه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A sample is not a pick of whatever is easy to reach. Four steps: define the population precisely (everything that could contain the error, not everything available), define the sampling unit, choose the method, then set the size. An error in the first step spoils everything after it."
+    },
+    {
+     "type": "table",
+     "title": "Selection methods and when they fit",
+     "head": [
+      "Method",
+      "Idea",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Simple random",
+       "Every unit has an equal chance",
+       "Homogeneous population"
+      ],
+      [
+       "Stratified",
+       "Split the population into internally similar groups",
+       "Heterogeneous population (large and small balances)"
+      ],
+      [
+       "Systematic (every nth)",
+       "Regular selection from an ordered list",
+       "Large population without hidden order"
+      ],
+      [
+       "Value-weighted (PPS)",
+       "Selection probability proportional to value",
+       "Automatically covers large items"
+      ],
+      [
+       "Judgemental",
+       "Selected by the auditor's judgement",
+       "Specific items, not a statistical sample"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three rules that change the conclusion"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The population must be complete: a sample of the last three months proves nothing about the year.",
+      "Items above performance materiality are tested individually, and the sample covers the rest.",
+      "Sample size rises with risk, not falls: shrinking the sample as risk rises is work with no foundation.",
+      "A sample chosen for convenience (nearest file, fastest system) is a biased selection, not a sample."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a mixed population",
+     "lines": [
+      [
+       "Expense population of 4,000 items worth 20m",
+       "Population"
+      ],
+      [
+       "60 items worth 8m (40% of value) are tested individually",
+       "Coverage"
+      ],
+      [
+       "The remaining 3,940 items worth 12m get a sample of 60",
+       "Sample"
+      ],
+      [
+       "Evaluation: large items judged individually, the sample projects only to the remainder",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: never project a sample result onto items you tested in full, nor onto a population larger than the one sampled."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإسقاط وتقييم النتيجة، والتحليلات كدليل",
+   "h_en": "Projection and evaluation, and analytics as evidence",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخطأ في العينة لا يُقاس على العينة فقط، بل يُسقط على المجتمع: نسبة الخطأ في العينة × قيمة المجتمع = الخطأ المتوقع. ثم يُقارن بالخطأ المسموح. وإن تجاوز الخطأ المتوقع الحد، فالعينة لم تُثبت شيئًا: تُوسَّع أو يُطلب التصحيح."
+    },
+    {
+     "type": "calc",
+     "title": "الإسقاط خطوة بخطوة",
+     "lines": [
+      [
+       "قيمة العينة ٦٠٠ ألف، الخطأ المكتشف ٩ آلاف = نسبة خطأ ١٫٥٪",
+       "عينة"
+      ],
+      [
+       "الخطأ المتوقع في المجتمع = ١٫٥٪ × ١٢ مليون = ١٨٠ ألفًا",
+       "إسقاط"
+      ],
+      [
+       "الخطأ المسموح (أهمية الأداء) = ٤٥٠ ألفًا",
+       "حد"
+      ],
+      [
+       "١٨٠ < ٤٥٠: النتيجة مقبولة، مع هامش أمان",
+       "حكم"
+      ],
+      [
+       "لو كان الخطأ ٣٠٠ ألفًا في العينة (٥٠٪): متوقع ٦ ملايين = تجاوز صارخ",
+       "حالة أخرى"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "متى يصبح التحليل التحليلي دليلاً"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "حين تكون البيانات كاملة ودقيقة (لا عينة)، والمجتمع متجانس بما يكفي.",
+      "حين يكون الفرق المتوقع ضيقًا، فالفروق الصغيرة تصبح ذات معنى.",
+      "حين تكون العلاقة بين البنود مستقرة تاريخيًا (تكلفة المبيعات مع الإيراد مثلًا).",
+      "حين يُفسَّر كل فرق فوق الحد المسموح ويُوثَّق تفسيره.",
+      "التحليل لا يكفي وحده للبنود ذات المخاطرة العالية أو التقديرات أو المعاملات غير العادية."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "حدود التحليلات",
+     "head": [
+      "الحالة",
+      "هل يكفي التحليل؟",
+      "السبب"
+     ],
+     "rows": [
+      [
+       "إيراد متكرر بعقود قياسية، بيانات كاملة",
+       "نعم، كإجراء أساسي",
+       "مجتمع متجانس وبيانات كاملة"
+      ],
+      [
+       "تقدير مخصص warranties",
+       "لا",
+       "يعتمد على افتراضات لا يكشفها التحليل"
+      ],
+      [
+       "معاملات مع أطراف ذات علاقة",
+       "لا",
+       "تحتاج فحص مستندات وتأكيدات"
+      ],
+      [
+       "مصروفات إدارية صغيرة ومتكررة",
+       "نعم، مع عينة صغيرة",
+       "مخاطرة منخفضة وتجانس عالٍ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التحليل يكشف الشذوذ لا السبب. من يجد فرقًا ولم يفسّره لم يحصل على دليل، بل على سؤال جديد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A sample error is not measured on the sample alone but projected to the population: the error rate in the sample times the population value equals the expected error. That is then compared with the tolerable error. If expected error exceeds it, the sample proved nothing: extend it or request correction."
+    },
+    {
+     "type": "calc",
+     "title": "Projection step by step",
+     "lines": [
+      [
+       "Sample value 600k with 9k of error = 1.5% error rate",
+       "Sample"
+      ],
+      [
+       "Expected population error = 1.5% x 12m = 180k",
+       "Projection"
+      ],
+      [
+       "Tolerable error (performance materiality) = 450k",
+       "Limit"
+      ],
+      [
+       "180 < 450: the result is acceptable, with headroom",
+       "Judgement"
+      ],
+      [
+       "If the sample error had been 300k (50%): expected 6m, a glaring breach",
+       "Alternative case"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "When analytics becomes evidence"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "When the data is complete and accurate (not a sample) and the population is homogeneous enough.",
+      "When the expected variance is narrow, so small differences become meaningful.",
+      "When the relationship between items is historically stable (cost of sales against revenue, for instance).",
+      "When every difference above the tolerable threshold is explained and the explanation documented.",
+      "Analytics alone never suffices for high-risk items, estimates or unusual transactions."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Limits of analytics",
+     "head": [
+      "Case",
+      "Sufficient alone?",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Recurring revenue under standard contracts, complete data",
+       "Yes, as a primary procedure",
+       "Homogeneous population, complete data"
+      ],
+      [
+       "Warranty provision estimate",
+       "No",
+       "Rests on assumptions analytics cannot reveal"
+      ],
+      [
+       "Related party transactions",
+       "No",
+       "Needs document inspection and confirmations"
+      ],
+      [
+       "Small recurring administrative expenses",
+       "Yes, with a small sample",
+       "Low risk, high homogeneity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Analytics reveals the anomaly, not the cause. Finding a difference without explaining it yields a new question, not evidence."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "العينات",
+     "lines": [
+      [
+       "نسبة الخطأ = الخطأ المكتشف ÷ قيمة العينة",
+       "عينة"
+      ],
+      [
+       "الخطأ المتوقع = نسبة الخطأ × قيمة المجتمع",
+       "إسقاط"
+      ],
+      [
+       "الخطأ المسموح = أهمية الأداء",
+       "حد"
+      ],
+      [
+       "القرار: متوقع ≤ مسموح = مقبول؛ وإلا توسيع أو تصحيح",
+       "حكم"
+      ],
+      [
+       "حجم العينة يزيد مع المخاطرة وينقص مع التجانس",
+       "علاقة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "المجتمع كامل قبل العينة",
+       "قاعدة"
+      ],
+      [
+       "البنود فوق أهمية الأداء تُختبر كلها",
+       "قاعدة"
+      ],
+      [
+       "لا إسقاط على ما اختُبر كاملًا",
+       "قاعدة"
+      ],
+      [
+       "كل فرق تحليلي يُفسَّر أو يُختبر",
+       "قاعدة"
+      ],
+      [
+       "التحليل لا يكفي للبنود عالية المخاطرة",
+       "قاعدة"
+      ],
+      [
+       "العينة المريحة ليست عينة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام تحكم العينة: نسبة الخطأ، الخطأ المتوقع، الخطأ المسموح. الباقي تفاصيل طريقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Sampling",
+     "lines": [
+      [
+       "Error rate = error found / sample value",
+       "Sample"
+      ],
+      [
+       "Expected error = error rate x population value",
+       "Projection"
+      ],
+      [
+       "Tolerable error = performance materiality",
+       "Limit"
+      ],
+      [
+       "Decision: expected <= tolerable = acceptable; otherwise extend or correct",
+       "Judgement"
+      ],
+      [
+       "Sample size rises with risk and falls with homogeneity",
+       "Relationship"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "The population is complete before sampling",
+       "Rule"
+      ],
+      [
+       "Items above performance materiality are tested in full",
+       "Rule"
+      ],
+      [
+       "Never project onto what was tested in full",
+       "Rule"
+      ],
+      [
+       "Every analytical difference is explained or tested",
+       "Rule"
+      ],
+      [
+       "Analytics is not sufficient for high-risk items",
+       "Rule"
+      ],
+      [
+       "A convenient sample is not a sample",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three numbers govern sampling: the error rate, the expected error, the tolerable error. The rest is method detail."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "sections": [
+  {
+   "h_ar": "اختيار الإجراء بحسب التأكيد لا بحسب العادة",
+   "h_en": "Choosing the procedure by assertion, not by habit",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كل إجراء يجيب على سؤال مختلف. من يبدأ من «سنطلب تأكيدات» بدلًا من «أي تأكيد نحتاج إثباته؟» ينتهي بعمل كثير لا يغطي الخطر. الترتيب الصحيح: التأكيد ← الخطر ← الإجراء ← حجم العينة ← التوقيت."
+    },
+    {
+     "type": "table",
+     "title": "التأكيد والإجراء الذي يثبته",
+     "head": [
+      "التأكيد",
+      "السؤال",
+      "الإجراء الأقوى"
+     ],
+     "rows": [
+      [
+       "الوجود",
+       "هل البند موجود فعلًا؟",
+       "تأكيد خارجي، معاينة مادية"
+      ],
+      [
+       "الاكتمال",
+       "هل هناك بند لم يُسجل؟",
+       "اختبار من السجلات المستقلة إلى الدفاتر، بحثًا عن بنود غير مسجلة"
+      ],
+      [
+       "الحقوق والالتزامات",
+       "هل نملك الأصل؟",
+       "فحص مستندات الملكية والعقود"
+      ],
+      [
+       "التقييم والتخصيص",
+       "هل الرقم صحيح رياضيًا واقتصاديًا؟",
+       "إعادة حساب، تقييم مستقل، اختبار صافي القيمة"
+      ],
+      [
+       "الاستحقاق (Cut-off)",
+       "هل سُجل في الفترة الصحيحة؟",
+       "فحص مستندات الشحن قبل وبعد نهاية الفترة"
+      ],
+      [
+       "التصنيف",
+       "هل في البند الصحيح؟",
+       "فحص دليل الحسابات ومقارنة بالسياسة"
+      ],
+      [
+       "العرض والإفصاح",
+       "هل الإفصاح كافٍ وواضح؟",
+       "فحص الإفصاح مقابل متطلبات المعيار"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "كفاية الدليل وملاءمته"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الملاءمة: هل الدليل يخص التأكيد المطلوب؟ (فاتورة تثبت الوجود لا تثبت التقييم).",
+      "الكفاية: هل الكمية كافية لتقليل المخاطرة إلى المستوى المقبول؟",
+      "الأدلة من مصدر خارجي ومستقل أقوى من الأدلة الداخلية.",
+      "الأدلة التي حصل عليها المدقق بنفسه أقوى من الإفادات الشفهية.",
+      "الأدلة الأصلية أقوى من الصور، والصور أقوى من الإفادات.",
+      "لا يكفي دليل واحد لأي تأكيد جوهري: الأدلة تتجمع من مصادر مختلفة وتتفق."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: من التأكيد إلى الإجراء",
+     "lines": [
+      [
+       "التأكيد: اكتمال الذمم الدائنة (خطر بنود غير مسجلة)",
+       "تأكيد"
+      ],
+      [
+       "الإجراء: عينة من إشعارات الاستلام ومطابقتها بفواتير مسجلة، بحثًا عن استلام بلا فاتورة",
+       "إجراء"
+      ],
+      [
+       "إجراء مساعد: فحص مدفوعات ما بعد نهاية الفترة ومطابقتها بالالتزامات المسجلة",
+       "إجراء"
+      ],
+      [
+       "إجراء غير مفيد هنا: تأكيد من الموردين الذين لهم أرصدة مسجلة (لا يكشف غير المسجل)",
+       "تحذير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة ذهنية: التأكيد الذي يخص «ما لم يُسجل» يُختبر من المصدر الخارجي إلى الدفاتر، لا من الدفاتر إلى الخارج."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Every procedure answers a different question. Starting from 'we will send confirmations' instead of 'which assertion needs proving?' ends in a lot of work that does not cover the risk. The right order: assertion, risk, procedure, sample size, timing."
+    },
+    {
+     "type": "table",
+     "title": "Assertion and the procedure that proves it",
+     "head": [
+      "Assertion",
+      "Question",
+      "Strongest procedure"
+     ],
+     "rows": [
+      [
+       "Existence",
+       "Does the item exist?",
+       "External confirmation, physical inspection"
+      ],
+      [
+       "Completeness",
+       "Is there an item not recorded?",
+       "Test from independent records to the ledger, looking for unrecorded items"
+      ],
+      [
+       "Rights and obligations",
+       "Do we own the asset?",
+       "Inspect title documents and contracts"
+      ],
+      [
+       "Valuation and allocation",
+       "Is the number arithmetically and economically right?",
+       "Recalculation, independent valuation, net realisable value testing"
+      ],
+      [
+       "Cut-off",
+       "Was it recorded in the right period?",
+       "Inspect shipping documents before and after period end"
+      ],
+      [
+       "Classification",
+       "Is it in the right line?",
+       "Inspect the chart of accounts against policy"
+      ],
+      [
+       "Presentation and disclosure",
+       "Is disclosure adequate and clear?",
+       "Inspect disclosure against the standard's requirements"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Sufficiency and appropriateness of evidence"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Appropriateness: does the evidence address the assertion? (An invoice proves existence, not valuation.)",
+      "Sufficiency: is the quantity enough to reduce risk to an acceptable level?",
+      "Evidence from an independent external source is stronger than internal evidence.",
+      "Evidence the auditor obtained directly is stronger than oral assurance.",
+      "Originals are stronger than copies, and copies stronger than assurances.",
+      "No single piece of evidence suffices for a material assertion: evidence accumulates from several sources and agrees."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: from assertion to procedure",
+     "lines": [
+      [
+       "Assertion: completeness of accounts payable (risk of unrecorded items)",
+       "Assertion"
+      ],
+      [
+       "Procedure: sample receiving notes and match to recorded invoices, looking for receipts without invoices",
+       "Procedure"
+      ],
+      [
+       "Supporting procedure: inspect post-period payments and match to recorded liabilities",
+       "Procedure"
+      ],
+      [
+       "Useless here: confirming with suppliers who already have recorded balances (it cannot reveal what is unrecorded)",
+       "Caution"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Mental rule: an assertion about 'what is not recorded' is tested from the external source into the ledger, never from the ledger outwards."
+    }
+   ]
+  },
+  {
+   "h_ar": "التأكيدات الخارجية والجرد: تنفيذ يقلّل المخاطرة فعلًا",
+   "h_en": "External confirmations and inventory counts: execution that actually reduces risk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التأكيد الخارجي دليل قوي لأنه من مصدر مستقل، لكن قوته تُفقد بأربعة أخطاء: إرسال الطلب من العميل، اختيار عينة مبنية على أرصدة كبيرة فقط، تجاهل عدم الرد، وقبول رد غير موثوق. كل خطأ من هذه يُحوّل الدليل القوي إلى ورقة في ملف."
+    },
+    {
+     "type": "table",
+     "title": "أخطاء التأكيد ومعالجتها",
+     "head": [
+      "الخطأ",
+      "الأثر",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "الطلب يُرسل عبر العميل",
+       "احتمال تدخل في الرد",
+       "المدقق يرسل ويستقبل مباشرة"
+      ],
+      [
+       "عينة من الأرصدة الكبيرة فقط",
+       "إغفال أرصدة صغيرة مجمعة جوهرية",
+       "عينة تشمل الصغيرة + تحليل المجموع"
+      ],
+      [
+       "عدم الرد يُعتبر موافقة",
+       "دليل مفقود يُفترض",
+       "إجراءات بديلة: فحص المدفوعات اللاحقة والمستندات"
+      ],
+      [
+       "رد بفروق غير مفسّرة",
+       "تحريف محتمل",
+       "توسيع الفحص وطلب التصحيح"
+      ],
+      [
+       "رد إلكتروني بلا تحقق",
+       "احتمال تزوير",
+       "التحقق من المصدر والاتصال بالمُوقِّع"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "حضور الجرد: ما يُشاهد فعلًا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "هل إجراءات العميل مكتوبة ومنفَّذة كما كُتبت؟",
+      "هل العد يشمل البضائع في الطريق والأمانة لدى الغير؟",
+      "هل هناك بضائع تالفة أو بطيئة الحركة لم تُعزل؟",
+      "هل أرقام العد تُسجَّل مباشرة أم تُنقل لاحقًا (فرصة للتحريف)؟",
+      "خذ عينات عدّ بنفسك وقارنها بسجلات العميل، وسجّل الفروق فورًا.",
+      "إذا تعذّر الحضور، فالإجراء البديل يحدده حجم المخزون وأهميته، لا راحة الفريق."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: تحويل عدم الرد إلى دليل",
+     "lines": [
+      [
+       "٤٠ طلب تأكيد، ٩ بلا رد = ٢٢٪ من العينة",
+       "واقع"
+      ],
+      [
+       "البديل: فحص المدفوعات اللاحقة للـ ٩ أرصدة + فواتير الشحن + عقد البيع",
+       "إجراء"
+      ],
+      [
+       "النتيجة: ٧ أرصدة مؤكدة بالأدلة البديلة، ٢ بلا دليل كافٍ",
+       "تقييم"
+      ],
+      [
+       "القرار: توسيع العينة بـ ١٠ أرصدة إضافية لتغطية الفراغ",
+       "توسيع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الدليل لا يُفترض: كل فراغ يُملأ بإجراء بديل موثق، أو يُذكر كحد في نطاق العمل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An external confirmation is strong evidence because it comes from an independent source, but its strength is lost through four errors: sending the request through the client, sampling only large balances, ignoring non-responses, and accepting an unreliable reply. Each turns strong evidence into a sheet of paper in a file."
+    },
+    {
+     "type": "table",
+     "title": "Confirmation errors and their fix",
+     "head": [
+      "Error",
+      "Effect",
+      "Fix"
+     ],
+     "rows": [
+      [
+       "The request is sent through the client",
+       "Risk of interference with the reply",
+       "The auditor sends and receives directly"
+      ],
+      [
+       "A sample of large balances only",
+       "Small but collectively material balances missed",
+       "Sample small items too plus analyse the total"
+      ],
+      [
+       "Non-response treated as agreement",
+       "Missing evidence assumed",
+       "Alternative procedures: subsequent payments and documents"
+      ],
+      [
+       "A reply with unexplained differences",
+       "Probable misstatement",
+       "Extend testing and request correction"
+      ],
+      [
+       "An unverified electronic reply",
+       "Risk of forgery",
+       "Verify the source and contact the signatory"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Inventory count attendance: what is actually observed"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Are the client's count procedures written and followed as written?",
+      "Does the count include goods in transit and goods held on consignment?",
+      "Is damaged or slow-moving stock identified and segregated?",
+      "Are counts recorded at the point of counting, or transferred later (an opportunity for manipulation)?",
+      "Perform your own test counts and compare with the client's records, recording differences immediately.",
+      "If attendance is impossible, the alternative is set by the size and materiality of inventory, not by team convenience."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: turning non-response into evidence",
+     "lines": [
+      [
+       "40 confirmations sent, 9 without reply = 22% of the sample",
+       "Fact"
+      ],
+      [
+       "Alternative: inspect subsequent payments for the 9, shipping invoices and the sale contract",
+       "Procedure"
+      ],
+      [
+       "Result: 7 balances supported by alternative evidence, 2 with insufficient evidence",
+       "Assessment"
+      ],
+      [
+       "Decision: extend the sample by 10 more balances to cover the gap",
+       "Extension"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Evidence is not assumed: every gap is filled with a documented alternative procedure, or reported as a scope limitation."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس الأدلة",
+     "lines": [
+      [
+       "نسبة تغطية العينة = قيمة العينة ÷ قيمة المجتمع",
+       "تغطية"
+      ],
+      [
+       "نسبة عدم الرد = الطلبات بلا رد ÷ الطلبات المرسلة",
+       "جودة"
+      ],
+      [
+       "قوة الدليل: خارجي مستقل > داخلي > إفادة شفهية",
+       "ترتيب"
+      ],
+      [
+       "عدد مصادر الدليل لكل تأكيد جوهري = ٢ على الأقل",
+       "كفاية"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الإجراء يُختار من التأكيد لا من العادة",
+       "قاعدة"
+      ],
+      [
+       "الاكتمال يُختبر من الخارج إلى الدفاتر",
+       "قاعدة"
+      ],
+      [
+       "عدم الرد ليس موافقة",
+       "قاعدة"
+      ],
+      [
+       "الطلب يُرسل ويُستقبل من المدقق مباشرة",
+       "قاعدة"
+      ],
+      [
+       "الجرد يُحضَر إن كان المخزون جوهريًا",
+       "قاعدة"
+      ],
+      [
+       "كل فراغ دليل يُوثَّق كإجراء بديل أو كحد في النطاق",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أربعة أسئلة لكل دليل: أي تأكيد يثبت؟ من أي مصدر؟ هل هو أصلي؟ وهل يتفق مع دليل آخر؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Measuring evidence",
+     "lines": [
+      [
+       "Sample coverage = sample value / population value",
+       "Coverage"
+      ],
+      [
+       "Non-response rate = unanswered requests / requests sent",
+       "Quality"
+      ],
+      [
+       "Evidence strength: independent external > internal > oral assurance",
+       "Ranking"
+      ],
+      [
+       "Sources of evidence per material assertion = at least two",
+       "Sufficiency"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "The procedure is chosen from the assertion, not from habit",
+       "Rule"
+      ],
+      [
+       "Completeness is tested from outside into the ledger",
+       "Rule"
+      ],
+      [
+       "Non-response is not agreement",
+       "Rule"
+      ],
+      [
+       "Requests are sent and received directly by the auditor",
+       "Rule"
+      ],
+      [
+       "Counts are attended where inventory is material",
+       "Rule"
+      ],
+      [
+       "Every evidence gap is documented as an alternative procedure or a scope limit",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Four questions per piece of evidence: which assertion does it prove, from what source, is it original, and does it agree with another piece?"
+    }
+   ]
+  }
+ ]
+}
