@@ -1,0 +1,486 @@
+{
+ "sections": [
+  {
+   "h_ar": "معايير المركز الضريبي: مستويات الثقة والتوثيق",
+   "h_en": "Tax position standards: levels of confidence and documentation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الممارس الضريبي لا يوقّع على مركز ضريبي لأنه «يعتقد أنه صحيح»، بل لأن مستوى الثقة يسمح به. والمستويات عادة ثلاثة: مركز له أساس معقول، ومركز يمكن الدفاع عنه، ومركز لا يصلح. وكل مستوى يحدد الإفصاح والتوثيق."
+    },
+    {
+     "type": "table",
+     "title": "المستويات وما يترتب عليها",
+     "head": [
+      "المستوى",
+      "المعنى",
+      "الإفصاح والتوثيق"
+     ],
+     "rows": [
+      [
+       "ثقة عالية",
+       "الأساس القانوني واضح ومدعوم",
+       "لا إفصاح خاص، توثيق عادي"
+      ],
+      [
+       "أساس معقول",
+       "الحجة معقولة ولو لم تكن مسلّمة",
+       "إفصاح كافٍ في الإقرار"
+      ],
+      [
+       "يمكن الدفاع عنه",
+       "المركز محتمل النجاح لكنه معرّض",
+       "إفصاح موسّع + موافقة العميل"
+      ],
+      [
+       "لا أساس",
+       "لا سند قانوني معقول",
+       "لا يُوقَّع ولا يُقدَّم"
+      ],
+      [
+       "مركز كشف (Disclosure)",
+       "إبلاغ الجهة بالمركز المختلف",
+       "صياغة محددة وتوقيت محدد"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الواجبات الثلاثة التي تُسأل دائمًا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الاستقلال الفكري عن رغبة العميل: لا مركز يُقدَّم لأنه يخفض الضريبة فقط.",
+      "التوثيق: الأساس القانوني، والوقائع، والحكم، ومن اعتمد. الملف هو ما يحمي الممارس.",
+      "الإفصاح للعميل: مخاطر المركز، والعقوبات المحتملة، وما يحتاجه العميل ليقرر.",
+      "السرية: لا إفصاح لجهة خارجية إلا بموافقة أو نص قانوني.",
+      "المواعيد: التقادم والمواعيد النظامية تُحسب بالتاريخ، والجهل بها ليس عذرًا."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: توثيق مركز",
+     "lines": [
+      [
+       "العميل يريد خصم مصروف بلا مستند كافٍ",
+       "طلب"
+      ],
+      [
+       "الأساس: لا مستند ولا حجة قانونية = مستوى «لا أساس»",
+       "تصنيف"
+      ],
+      [
+       "القرار: لا يُوقَّع، ويُشرح للعميل السبب كتابةً",
+       "رفض"
+      ],
+      [
+       "البديل: تصحيح المعالجة أو تقديم المركز كما هو",
+       "مسار بديل"
+      ],
+      [
+       "التوثيق: الطلب، والرفض، والسبب، وتاريخ الإبلاغ",
+       "ملف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الممارس يحمي العميل من نفسه حين يرفض. والملف الموثق يحمي الممارس حين يُسأل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A tax practitioner does not sign a position because 'it feels right' but because the confidence level permits it. Levels are usually three: a position with a reasonable basis, one that is defensible, and one with no basis. Each level sets disclosure and documentation."
+    },
+    {
+     "type": "table",
+     "title": "Levels and their consequences",
+     "head": [
+      "Level",
+      "Meaning",
+      "Disclosure and documentation"
+     ],
+     "rows": [
+      [
+       "High confidence",
+       "The legal basis is clear and supported",
+       "No special disclosure, normal documentation"
+      ],
+      [
+       "Reasonable basis",
+       "The argument is reasonable if not settled",
+       "Adequate disclosure on the return"
+      ],
+      [
+       "Defensible",
+       "The position may succeed but is exposed",
+       "Extended disclosure plus client consent"
+      ],
+      [
+       "No basis",
+       "No reasonable legal support",
+       "Neither signed nor filed"
+      ],
+      [
+       "Disclosure position",
+       "Tell the authority the different position",
+       "Specific wording and timing"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three duties always tested"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Intellectual independence from what the client wants: no position is filed merely because it lowers tax.",
+      "Documentation: the legal basis, the facts, the judgement and who approved it. The file is what protects the practitioner.",
+      "Client disclosure: the risks of the position, the likely penalties, and what the client needs to decide.",
+      "Confidentiality: no disclosure to a third party without consent or a legal requirement.",
+      "Deadlines: limitation periods and statutory dates are counted by date, and ignorance is not an excuse."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: documenting a position",
+     "lines": [
+      [
+       "The client wants an expense deducted with insufficient support",
+       "Request"
+      ],
+      [
+       "The basis: no document and no legal argument = the 'no basis' level",
+       "Classification"
+      ],
+      [
+       "Decision: do not sign, and explain the reason in writing",
+       "Refusal"
+      ],
+      [
+       "Alternative: correct the treatment, or file the position as it is",
+       "Alternative path"
+      ],
+      [
+       "Documentation: the request, the refusal, the reason and the date reported",
+       "File"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the practitioner protects the client from himself by refusing. A documented file protects the practitioner when questioned."
+    }
+   ]
+  },
+  {
+   "h_ar": "العقوبات والتمثيل: من يتحمل ماذا",
+   "h_en": "Penalties and representation: who carries what",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الممارسة الضريبية ثلاثة أطراف: العميل، والممارس، والجهة. والخطأ قد يكون من العميل (معلومات ناقصة) أو من الممارس (إهمال أو مركز بلا أساس) أو من الجهة. وتوزيع المسؤولية يُبنى على من قدّم المعلومة ومن وقّع."
+    },
+    {
+     "type": "table",
+     "title": "توزيع المسؤولية",
+     "head": [
+      "الحالة",
+      "المسؤول",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "معلومة ناقصة قدّمها العميل",
+       "العميل",
+       "عقوبة على الإقرار لا على الممارس"
+      ],
+      [
+       "مركز بلا أساس وقّعه الممارس",
+       "الممارس",
+       "مسؤولية مهنية وتعويض"
+      ],
+      [
+       "إهمال في موعد",
+       "الممارس",
+       "تعويض العميل عن الغرامة الناتجة"
+      ],
+      [
+       "إفصاح خاطئ متعمد",
+       "العميل مع الممارس إن شارك",
+       "مسؤولية مشتركة"
+      ],
+      [
+       "تأخير من الجهة",
+       "لا أحد",
+       "توثيق الطلب والتاريخ"
+      ],
+      [
+       "تمثيل أمام الجهة بلا تفويض مكتوب",
+       "الممارس",
+       "مخالفة مهنية"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التمثيل أمام الجهة: ما يُطلب"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تفويض مكتوب من العميل يحدد نطاق التمثيل (مرحلة، موضوع، سنة).",
+      "معرفة حدود الدور: التمثيل لا يعني تقديم معلومة غير صحيحة ولو طلب العميل.",
+      "الالتزام بطلبات المعلومات في مواعيدها، وتوثيق كل مراسلة.",
+      "إبلاغ العميل بنتيجة التمثيل، لا الاحتفاظ بها.",
+      "إذا اكتشف الممارس خطأً في إقرار سابق، يُبلغ العميل بضرورة التصحيح، ولا يصحح من تلقاء نفسه بلا تفويض."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: من يتحمل الغرامة",
+     "lines": [
+      [
+       "إقرار تأخر تقديمه ٢٠ يومًا لأن الممارس انتظر معلومة من العميل",
+       "واقعة"
+      ],
+      [
+       "العميل أرسل المعلومة متأخرة مع توثيق",
+       "دليل"
+      ],
+      [
+       "التوزيع: التأخير من العميل، والمسؤولية المهنية على الممارس في المتابعة الموثقة",
+       "تحليل"
+      ],
+      [
+       "الحماية: تذكيرات موثقة وطلب معلومة بتاريخ محدد",
+       "إجراء وقائي"
+      ],
+      [
+       "الدرس: الملف يقرر من يتحمل، لا الرواية الشفهية",
+       "خلاصة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تمثيل بلا تفويض، ولا تصحيح بلا إذن، ولا ملف بلا تواريخ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In tax practice there are three parties: the client, the practitioner and the authority. An error may come from the client (incomplete information), the practitioner (negligence or a baseless position) or the authority. Responsibility follows who provided the information and who signed."
+    },
+    {
+     "type": "table",
+     "title": "Allocation of responsibility",
+     "head": [
+      "Case",
+      "Responsible",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Incomplete information from the client",
+       "The client",
+       "A penalty on the return, not on the practitioner"
+      ],
+      [
+       "A baseless position signed by the practitioner",
+       "The practitioner",
+       "Professional liability and compensation"
+      ],
+      [
+       "A missed deadline",
+       "The practitioner",
+       "Compensating the client for the resulting penalty"
+      ],
+      [
+       "Deliberate misstatement",
+       "The client, and the practitioner if complicit",
+       "Joint liability"
+      ],
+      [
+       "Delay by the authority",
+       "No one",
+       "Document the request and the date"
+      ],
+      [
+       "Representation without written authority",
+       "The practitioner",
+       "A professional breach"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Representation before the authority: what is required"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Written client authority defining the scope of representation (stage, matter, year).",
+      "Knowing the limits of the role: representation never means submitting incorrect information even if the client asks.",
+      "Responding to information requests on time, documenting every exchange.",
+      "Reporting the outcome to the client rather than keeping it.",
+      "If the practitioner finds an error in a prior return, the client is told to correct it, and it is not corrected without authority."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: who carries the penalty",
+     "lines": [
+      [
+       "A return filed 20 days late because the practitioner awaited client information",
+       "Event"
+      ],
+      [
+       "The client sent the information late, with evidence",
+       "Evidence"
+      ],
+      [
+       "Allocation: the delay came from the client, but the practitioner's documented follow-up is the professional defence",
+       "Analysis"
+      ],
+      [
+       "Protection: documented reminders and a request with a fixed date",
+       "Preventive action"
+      ],
+      [
+       "Lesson: the file decides who carries it, not the verbal account",
+       "Conclusion"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: no representation without authority, no correction without consent, and no file without dates."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات المواعيد والمسؤولية",
+     "lines": [
+      [
+       "أيام التأخير = تاريخ التقديم − تاريخ الاستحقاق",
+       "موعد"
+      ],
+      [
+       "فترة التقادم = تاريخ الإقرار + المدة النظامية",
+       "تقادم"
+      ],
+      [
+       "أثر الغرامة = الغرامة + الفائدة على المبلغ",
+       "قياس"
+      ],
+      [
+       "نسبة الاكتمال = المستندات المقدمة ÷ المطلوبة",
+       "جودة ملف"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا مركز بلا أساس معقول",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح للعميل بالمخاطر إلزامي",
+       "قاعدة"
+      ],
+      [
+       "لا تمثيل بلا تفويض مكتوب",
+       "قاعدة"
+      ],
+      [
+       "كل تواصل موثق بتاريخ",
+       "قاعدة"
+      ],
+      [
+       "التصحيح يحتاج إذن العميل",
+       "قاعدة"
+      ],
+      [
+       "السرية تُكسر بنص قانوني لا بطلب شفهي",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أعمدة للممارسة الضريبية: أساس معقول، إفصاح صريح، توثيق مؤرخ."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Deadlines and liability",
+     "lines": [
+      [
+       "Days late = filing date - due date",
+       "Deadline"
+      ],
+      [
+       "Limitation period = filing date + statutory period",
+       "Limitation"
+      ],
+      [
+       "Penalty effect = penalty + interest on the amount",
+       "Measurement"
+      ],
+      [
+       "File completeness = documents provided / documents required",
+       "File quality"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No position without a reasonable basis",
+       "Rule"
+      ],
+      [
+       "Disclosing risks to the client is mandatory",
+       "Rule"
+      ],
+      [
+       "No representation without written authority",
+       "Rule"
+      ],
+      [
+       "Every communication is documented with a date",
+       "Rule"
+      ],
+      [
+       "Correction needs the client's consent",
+       "Rule"
+      ],
+      [
+       "Confidentiality is broken by law, not by a verbal request",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three pillars of tax practice: a reasonable basis, explicit disclosure, dated documentation."
+    }
+   ]
+  }
+ ]
+}

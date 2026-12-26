@@ -2,111 +2,1350 @@
  "slug": "i-03",
  "crumb_ar": "الجزء الخامس · القسم ج · الموضوع ٣٢",
  "crumb_en": "Part 5 · Section C · Topic 32",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "SOC 1 وSOC 2 وSOC 3: لمن يُكتب كل تقرير",
+   "SOC 1, SOC 2 and SOC 3: who each report is written for"
+  ],
+  [
+   "ضوابط المستخدم المكمّلة وحدود الاعتماد",
+   "Complementary user entity controls and the limits of reliance"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"تقرير SOC هو جواب مزود الخدمة على سؤال عميله: هل ضوابطك تعمل؟ والنوع يحدد لمن يُكتب: SOC 1 للمدققين وأصحاب القوائم المالية، وSOC 2 للعملاء ومسؤولي المخاطر، وSOC 3 للعموم بشكل مختصر."},
-        {"type":"p","t":"الفكرة الثانية: نوعان من التقرير يخطئ الناس بينهما دائمًا. التقرير من النوع الأول يصف التصميم في تاريخ محدد، والنوع الثاني يختبر التشغيل الفعلي على مدى فترة. الأول لا يقول شيئًا عن الالتزام اليومي."},
-        {"type":"note","t":"قاعدة القرار: قبل الاعتماد على تقرير SOC، اسأل: أي نوع؟ وما الفترة؟ وما نطاق الأنظمة؟ وهل هناك استثناءات؟ وما الضوابط المطلوبة منك أنت؟"}],
-   "en":[{"type":"p","t":"A SOC report is the service provider’s answer to its client’s question: do your controls work? The type determines the audience: SOC 1 for auditors and users of financial statements, SOC 2 for customers and risk officers, and SOC 3 for the public in summary form."},
-        {"type":"p","t":"The second idea: two report types are constantly confused. A Type 1 describes design at a point in time, while Type 2 tests operating effectiveness over a period. A Type 1 says nothing about day-to-day adherence."},
-        {"type":"note","t":"Decision rule: before relying on a SOC report, ask which type, which period, which systems are in scope, whether exceptions exist, and what controls are required of you."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقرير SOC هو جواب مزود الخدمة على سؤال عميله: هل ضوابطك تعمل؟ والنوع يحدد لمن يُكتب: SOC 1 للمدققين وأصحاب القوائم المالية، وSOC 2 للعملاء ومسؤولي المخاطر، وSOC 3 للعموم بشكل مختصر."
+    },
+    {
+     "type": "p",
+     "t": "الفكرة الثانية: نوعان من التقرير يخطئ الناس بينهما دائمًا. التقرير من النوع الأول يصف التصميم في تاريخ محدد، والنوع الثاني يختبر التشغيل الفعلي على مدى فترة. الأول لا يقول شيئًا عن الالتزام اليومي."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: قبل الاعتماد على تقرير SOC، اسأل: أي نوع؟ وما الفترة؟ وما نطاق الأنظمة؟ وهل هناك استثناءات؟ وما الضوابط المطلوبة منك أنت؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A SOC report is the service provider’s answer to its client’s question: do your controls work? The type determines the audience: SOC 1 for auditors and users of financial statements, SOC 2 for customers and risk officers, and SOC 3 for the public in summary form."
+    },
+    {
+     "type": "p",
+     "t": "The second idea: two report types are constantly confused. A Type 1 describes design at a point in time, while Type 2 tests operating effectiveness over a period. A Type 1 says nothing about day-to-day adherence."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: before relying on a SOC report, ask which type, which period, which systems are in scope, whether exceptions exist, and what controls are required of you."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"أنواع التقارير"},
-        {"type":"ul","items":["SOC 1: ضوابط داخلية ذات صلة بالتقارير المالية، ويُستخدم من مدققي العميل.","SOC 2: ضوابط الأمن والتوافر وسلامة المعالجة والسرية والخصوصية، ويُستخدم من العملاء والإدارة.","SOC 3: ملخص عام بدون تفاصيل الضوابط والاختبارات.","SOC for cybersecurity: تقرير عن برنامج إدارة مخاطر الأمن على مستوى المنشأة.","التقرير من النوع الأول: وصف التصميم في تاريخ محدد.","التقرير من النوع الثاني: وصف التصميم واختبار التشغيل على فترة، وهو الأقوى في الاستخدام."]},
-        {"type":"h","t":"محتوى تقرير النوع الثاني"},
-        {"type":"ul","items":["وصف النظام: الخدمات، والبنية، والبرمجيات، والإجراءات، والبيانات، والأشخاص.","معايير الثقة أو أهداف الضوابط التي يغطيها التقرير.","وصف الضوابط والاختبارات والنتائج لكل ضابط.","الاستثناءات: ضابط لم يعمل كما هو مصمم في بعض الحالات.","الضوابط التكميلية المطلوبة من الجهة المستخدمة، وهي شرط لتحقق الأهداف.","رأي المدقق على وصف النظام وملاءمة التصميم وفعالية التشغيل."]},
-        {"type":"h","t":"حدود التقرير"},
-        {"type":"ul","items":["الفترة: لا يغطي التقرير ما بعد تاريخه، وقد يُطلب خطاب جسر للفترة اللاحقة.","النطاق: أنظمة أو خدمات قد تُستثنى، والاستثناء يقلل قيمة التقرير.","طريقة التناول: التقرير الشامل يشمل مزود الخدمة الفرعي داخل نطاقه، والتقرير المستثنى يستثني ضوابط المزود الفرعي.","المزود الفرعي نفسه يحتاج تقريرًا مستقلًا عند الاستثناء.","التقرير لا يحل محل فهم العميل لبيئته ولا محل اختباره لضوابط جهته."]},
-        {"type":"h","t":"استخدام التقرير في التدقيق"},
-        {"type":"ul","items":["تحديد الضوابط ذات الصلة بالتأكيدات المالية.","تقييم ملاءمة التصميم من التقرير.","تقييم فعالية التشغيل من نتائج الاختبارات والاستثناءات.","تحديد الضوابط التكميلية المطلوبة من العميل والتأكد من تطبيقها.","تحديد ما يجب اختباره مباشرة إذا كان التقرير ناقص التغطية.","توثيق الاستنتاج: الاعتماد كامل، أو جزئي، أو لا اعتماد."]},
-        {"type":"h","t":"ضوابط التغيير والتشغيل"},
-        {"type":"ul","items":["دورة التغيير: طلب، تقييم أثر، موافقة، اختبار، نشر، تحقق بعد النشر.","فصل بيئات التطوير والاختبار والإنتاج، وفصل من ينشر عن من يطور.","الوصول إلى الإنتاج مقيد ومُسجل، والتغيير الطارئ يُراجع لاحقًا.","جدولة المهام ومراقبة فشلها، ومعالجة الأخطاء بتذاكر.","مراقبة الأداء والسعة، والنسخ الاحتياطي المُختبَر، وخطة استمرارية مختبرة."]},
-        {"type":"h","t":"الثقة في المزود"},
-        {"type":"p","t":"اختيار المزود يشمل تقييمًا أوليًا (تقرير SOC، استبيان أمني، مراجع)، ومراقبة مستمرة (تقارير دورية، حوادث، تغييرات)، وحقًا تعاقديًا في الوصول والتدقيق، وخطة خروج عند انتهاء العلاقة."}],
-   "en":[{"type":"h","t":"Report types"},
-        {"type":"ul","items":["SOC 1: internal controls relevant to financial reporting, used by the user entity’s auditors.","SOC 2: controls over security, availability, processing integrity, confidentiality and privacy, used by customers and management.","SOC 3: a general summary without control or test detail.","SOC for cybersecurity: a report on the entity-wide cybersecurity risk management programme.","Type 1: describes design at a point in time.","Type 2: describes design and tests operating effectiveness over a period, and is the stronger basis for reliance."]},
-        {"type":"h","t":"Content of a Type 2 report"},
-        {"type":"ul","items":["System description: services, infrastructure, software, procedures, data and people.","The trust services criteria or control objectives covered.","Description of each control, the tests performed and the results.","Exceptions: controls that did not operate as designed in some instances.","Complementary user entity controls that the user must apply for the objectives to be met.","The practitioner’s opinion on the description, the suitability of design and operating effectiveness."]},
-        {"type":"h","t":"Limits of the report"},
-        {"type":"ul","items":["Period: the report does not cover time after its date, and a bridge letter may be needed for the gap.","Scope: systems or services may be excluded, which reduces the report’s value.","Method: an inclusive report covers the subservice organisation within scope, while a carve-out report excludes its controls.","A carved-out subservice organisation needs its own separate report.","The report does not replace the user’s understanding of its own environment or its testing of its own controls."]},
-        {"type":"h","t":"Using the report in audit"},
-        {"type":"ul","items":["Identify controls relevant to the financial statement assertions.","Assess the suitability of design from the report.","Assess operating effectiveness from the test results and exceptions.","Identify complementary user entity controls and confirm the client applies them.","Determine what must be tested directly where coverage is incomplete.","Document the conclusion: full reliance, partial reliance or none."]},
-        {"type":"h","t":"Change and operations controls"},
-        {"type":"ul","items":["Change cycle: request, impact assessment, approval, testing, deployment and post-implementation verification.","Separate development, test and production environments, and separate the deployer from the developer.","Production access is restricted and logged, and emergency changes are reviewed afterwards.","Job scheduling with failure monitoring and error handling through tickets.","Performance and capacity monitoring, tested backups and a tested continuity plan."]},
-        {"type":"h","t":"Vendor assurance"},
-        {"type":"p","t":"Vendor selection includes initial assessment (SOC report, security questionnaire, references), ongoing monitoring (periodic reports, incidents, changes), a contractual right of access and audit, and an exit plan at the end of the relationship."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أنواع التقارير"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "SOC 1: ضوابط داخلية ذات صلة بالتقارير المالية، ويُستخدم من مدققي العميل.",
+      "SOC 2: ضوابط الأمن والتوافر وسلامة المعالجة والسرية والخصوصية، ويُستخدم من العملاء والإدارة.",
+      "SOC 3: ملخص عام بدون تفاصيل الضوابط والاختبارات.",
+      "SOC for cybersecurity: تقرير عن برنامج إدارة مخاطر الأمن على مستوى المنشأة.",
+      "التقرير من النوع الأول: وصف التصميم في تاريخ محدد.",
+      "التقرير من النوع الثاني: وصف التصميم واختبار التشغيل على فترة، وهو الأقوى في الاستخدام."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "محتوى تقرير النوع الثاني"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "وصف النظام: الخدمات، والبنية، والبرمجيات، والإجراءات، والبيانات، والأشخاص.",
+      "معايير الثقة أو أهداف الضوابط التي يغطيها التقرير.",
+      "وصف الضوابط والاختبارات والنتائج لكل ضابط.",
+      "الاستثناءات: ضابط لم يعمل كما هو مصمم في بعض الحالات.",
+      "الضوابط التكميلية المطلوبة من الجهة المستخدمة، وهي شرط لتحقق الأهداف.",
+      "رأي المدقق على وصف النظام وملاءمة التصميم وفعالية التشغيل."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "حدود التقرير"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الفترة: لا يغطي التقرير ما بعد تاريخه، وقد يُطلب خطاب جسر للفترة اللاحقة.",
+      "النطاق: أنظمة أو خدمات قد تُستثنى، والاستثناء يقلل قيمة التقرير.",
+      "طريقة التناول: التقرير الشامل يشمل مزود الخدمة الفرعي داخل نطاقه، والتقرير المستثنى يستثني ضوابط المزود الفرعي.",
+      "المزود الفرعي نفسه يحتاج تقريرًا مستقلًا عند الاستثناء.",
+      "التقرير لا يحل محل فهم العميل لبيئته ولا محل اختباره لضوابط جهته."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "استخدام التقرير في التدقيق"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تحديد الضوابط ذات الصلة بالتأكيدات المالية.",
+      "تقييم ملاءمة التصميم من التقرير.",
+      "تقييم فعالية التشغيل من نتائج الاختبارات والاستثناءات.",
+      "تحديد الضوابط التكميلية المطلوبة من العميل والتأكد من تطبيقها.",
+      "تحديد ما يجب اختباره مباشرة إذا كان التقرير ناقص التغطية.",
+      "توثيق الاستنتاج: الاعتماد كامل، أو جزئي، أو لا اعتماد."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ضوابط التغيير والتشغيل"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "دورة التغيير: طلب، تقييم أثر، موافقة، اختبار، نشر، تحقق بعد النشر.",
+      "فصل بيئات التطوير والاختبار والإنتاج، وفصل من ينشر عن من يطور.",
+      "الوصول إلى الإنتاج مقيد ومُسجل، والتغيير الطارئ يُراجع لاحقًا.",
+      "جدولة المهام ومراقبة فشلها، ومعالجة الأخطاء بتذاكر.",
+      "مراقبة الأداء والسعة، والنسخ الاحتياطي المُختبَر، وخطة استمرارية مختبرة."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الثقة في المزود"
+    },
+    {
+     "type": "p",
+     "t": "اختيار المزود يشمل تقييمًا أوليًا (تقرير SOC، استبيان أمني، مراجع)، ومراقبة مستمرة (تقارير دورية، حوادث، تغييرات)، وحقًا تعاقديًا في الوصول والتدقيق، وخطة خروج عند انتهاء العلاقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "Report types"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "SOC 1: internal controls relevant to financial reporting, used by the user entity’s auditors.",
+      "SOC 2: controls over security, availability, processing integrity, confidentiality and privacy, used by customers and management.",
+      "SOC 3: a general summary without control or test detail.",
+      "SOC for cybersecurity: a report on the entity-wide cybersecurity risk management programme.",
+      "Type 1: describes design at a point in time.",
+      "Type 2: describes design and tests operating effectiveness over a period, and is the stronger basis for reliance."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Content of a Type 2 report"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "System description: services, infrastructure, software, procedures, data and people.",
+      "The trust services criteria or control objectives covered.",
+      "Description of each control, the tests performed and the results.",
+      "Exceptions: controls that did not operate as designed in some instances.",
+      "Complementary user entity controls that the user must apply for the objectives to be met.",
+      "The practitioner’s opinion on the description, the suitability of design and operating effectiveness."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Limits of the report"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Period: the report does not cover time after its date, and a bridge letter may be needed for the gap.",
+      "Scope: systems or services may be excluded, which reduces the report’s value.",
+      "Method: an inclusive report covers the subservice organisation within scope, while a carve-out report excludes its controls.",
+      "A carved-out subservice organisation needs its own separate report.",
+      "The report does not replace the user’s understanding of its own environment or its testing of its own controls."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Using the report in audit"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Identify controls relevant to the financial statement assertions.",
+      "Assess the suitability of design from the report.",
+      "Assess operating effectiveness from the test results and exceptions.",
+      "Identify complementary user entity controls and confirm the client applies them.",
+      "Determine what must be tested directly where coverage is incomplete.",
+      "Document the conclusion: full reliance, partial reliance or none."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Change and operations controls"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Change cycle: request, impact assessment, approval, testing, deployment and post-implementation verification.",
+      "Separate development, test and production environments, and separate the deployer from the developer.",
+      "Production access is restricted and logged, and emergency changes are reviewed afterwards.",
+      "Job scheduling with failure monitoring and error handling through tickets.",
+      "Performance and capacity monitoring, tested backups and a tested continuity plan."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Vendor assurance"
+    },
+    {
+     "type": "p",
+     "t": "Vendor selection includes initial assessment (SOC report, security questionnaire, references), ongoing monitoring (periodic reports, incidents, changes), a contractual right of access and audit, and an exit plan at the end of the relationship."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"الخطأ الأشهر في الممارسة هو الاعتماد على تقرير النوع الأول كأنه إثبات تشغيل. النوع الأول يقول إن الضابط مصمم بشكل مناسب، ولا يقول إنه عمل خلال السنة."},
-        {"type":"p","t":"الثاني هو إغفال الضوابط التكميلية المطلوبة من العميل. تقرير المزود يفترض أن العميل يطبق ضوابط معينة، وإذا لم تكن مطبقة فإن أهداف التقرير غير محققة."},
-        {"type":"p","t":"الثالث هو تجاهل الفترة. تقرير ينتهي في سبتمبر وسنة مالية تنتهي في ديسمبر يترك فجوة ثلاثة أشهر تحتاج تغطية بخطاب جسر أو إجراءات إضافية."},
-        {"type":"note","t":"قاعدة عملية: التقرير بلا قراءة الاستثناءات والضوابط التكميلية ليس تقريرًا، بل غلافًا."}],
-   "en":[{"type":"p","t":"The most common practice error is relying on a Type 1 report as proof of operation. A Type 1 says the control is suitably designed and says nothing about whether it operated during the year."},
-        {"type":"p","t":"The second is ignoring complementary user entity controls. The provider’s report assumes the client applies certain controls, and if they are not applied the report’s objectives are not met."},
-        {"type":"p","t":"The third is ignoring the period. A report ending in September for a December year end leaves a three-month gap needing a bridge letter or additional procedures."},
-        {"type":"note","t":"A workable rule: a report read without its exceptions and complementary controls is not a report but a cover page."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخطأ الأشهر في الممارسة هو الاعتماد على تقرير النوع الأول كأنه إثبات تشغيل. النوع الأول يقول إن الضابط مصمم بشكل مناسب، ولا يقول إنه عمل خلال السنة."
+    },
+    {
+     "type": "p",
+     "t": "الثاني هو إغفال الضوابط التكميلية المطلوبة من العميل. تقرير المزود يفترض أن العميل يطبق ضوابط معينة، وإذا لم تكن مطبقة فإن أهداف التقرير غير محققة."
+    },
+    {
+     "type": "p",
+     "t": "الثالث هو تجاهل الفترة. تقرير ينتهي في سبتمبر وسنة مالية تنتهي في ديسمبر يترك فجوة ثلاثة أشهر تحتاج تغطية بخطاب جسر أو إجراءات إضافية."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: التقرير بلا قراءة الاستثناءات والضوابط التكميلية ليس تقريرًا، بل غلافًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The most common practice error is relying on a Type 1 report as proof of operation. A Type 1 says the control is suitably designed and says nothing about whether it operated during the year."
+    },
+    {
+     "type": "p",
+     "t": "The second is ignoring complementary user entity controls. The provider’s report assumes the client applies certain controls, and if they are not applied the report’s objectives are not met."
+    },
+    {
+     "type": "p",
+     "t": "The third is ignoring the period. A report ending in September for a December year end leaves a three-month gap needing a bridge letter or additional procedures."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: a report read without its exceptions and complementary controls is not a report but a cover page."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"عميل يستخدم مزود خدمة سحابي لمعالجة الفواتير. قدّم المزود تقرير SOC 1 من النوع الثاني يغطي ١ يناير إلى ٣٠ سبتمبر، وفيه استثناءان: مراجعة صلاحيات ربع سنوية لم تُنفذ في الربع الثالث، وتغيير طارئ واحد نُشر بلا موافقة مسبقة. السنة المالية للعميل تنتهي ٣١ ديسمبر، وعدد الفواتير المعالجة ١٫٢٠٠٫٠٠٠ سنويًا، والفواتير في فترة الاستثناء ٢٤٠٫٠٠٠."},
-        {"type":"calc","title":"أثر الاستثناء والفجوة","lines":[["فترة التغطية","٩ أشهر من ١٢ = ٧٥٪"],["الفجوة","٣ أشهر تحتاج خطاب جسر أو إجراءات بديلة"],["الفواتير في فترة الاستثناء","٢٤٠٫٠٠٠ من ١٫٢٠٠٫٠٠٠ = ٢٠٪"],["الاستثناء الأول","مراجعة صلاحيات غائبة ربعًا كاملًا"],["الاستثناء الثاني","تغيير طارئ واحد بلا موافقة مسبقة"],["نطاق الاختبار الإضافي المقترح","٢٠٪ من المعاملات كعينة موجهة"]]},
-        {"type":"ol","items":["التقرير يغطي ٧٥٪ من السنة، فلا يمكن الاعتماد عليه للفترة المتبقية بلا خطاب جسر أو اختبار مباشر.","غياب مراجعة الصلاحيات ربعًا كاملًا يعني أن ضابط الوصول لم يعمل في تلك الفترة، ويجب اختبار الوصول مباشرة في نطاقه.","تغيير طارئ واحد بلا موافقة لا يُسقط التقرير، لكنه يستدعي فحصًا لعملية الموافقة اللاحقة وهل تمت.","٢٠٪ من المعاملات وقعت في فترة الاستثناء، وهي نسبة كافية لتوجيه عينة اختبار إليها لا لتجاهلها.","الاستنتاج: اعتماد جزئي مع إجراءات إضافية موثقة، لا اعتماد كامل ولا رفض كامل."]},
-        {"type":"p","t":"الدرس: تقرير SOC يُقرأ كوثيقة لها حدود: نوع وفترة ونطاق واستثناءات وضوابط تكميلية. الاستنتاج دائمًا جزئي بحسب ما تغطيه."}],
-   "en":[{"type":"p","t":"A client uses a cloud provider to process invoices. The provider supplies a SOC 1 Type 2 report covering 1 January to 30 September with two exceptions: the quarterly access review was not performed in the third quarter, and one emergency change was deployed without prior approval. The client’s year ends 31 December, it processes 1,200,000 invoices a year, and 240,000 invoices fall in the exception period."},
-        {"type":"calc","title":"Impact of the exception and the gap","lines":[["Coverage period","Nine months of twelve = 75%"],["Gap","Three months needing a bridge letter or alternative procedures"],["Invoices in the exception period","240,000 of 1,200,000 = 20%"],["First exception","Access review missing for a full quarter"],["Second exception","One emergency change without prior approval"],["Proposed additional testing","20% of transactions as a targeted sample"]]},
-        {"type":"ol","items":["The report covers 75% of the year, so it cannot support reliance for the remaining period without a bridge letter or direct testing.","A missing quarterly access review means the access control did not operate in that period, and access must be tested directly within that scope.","One emergency change without approval does not invalidate the report but requires checking whether the subsequent approval happened.","Twenty percent of transactions fell in the exception period, enough to direct a sample there rather than ignore it.","The conclusion is partial reliance with documented additional procedures, neither full reliance nor outright rejection."]},
-        {"type":"p","t":"The lesson: a SOC report is read as a document with limits of type, period, scope, exceptions and complementary controls. The conclusion is always partial to what it covers."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عميل يستخدم مزود خدمة سحابي لمعالجة الفواتير. قدّم المزود تقرير SOC 1 من النوع الثاني يغطي ١ يناير إلى ٣٠ سبتمبر، وفيه استثناءان: مراجعة صلاحيات ربع سنوية لم تُنفذ في الربع الثالث، وتغيير طارئ واحد نُشر بلا موافقة مسبقة. السنة المالية للعميل تنتهي ٣١ ديسمبر، وعدد الفواتير المعالجة ١٫٢٠٠٫٠٠٠ سنويًا، والفواتير في فترة الاستثناء ٢٤٠٫٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "أثر الاستثناء والفجوة",
+     "lines": [
+      [
+       "فترة التغطية",
+       "٩ أشهر من ١٢ = ٧٥٪"
+      ],
+      [
+       "الفجوة",
+       "٣ أشهر تحتاج خطاب جسر أو إجراءات بديلة"
+      ],
+      [
+       "الفواتير في فترة الاستثناء",
+       "٢٤٠٫٠٠٠ من ١٫٢٠٠٫٠٠٠ = ٢٠٪"
+      ],
+      [
+       "الاستثناء الأول",
+       "مراجعة صلاحيات غائبة ربعًا كاملًا"
+      ],
+      [
+       "الاستثناء الثاني",
+       "تغيير طارئ واحد بلا موافقة مسبقة"
+      ],
+      [
+       "نطاق الاختبار الإضافي المقترح",
+       "٢٠٪ من المعاملات كعينة موجهة"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "التقرير يغطي ٧٥٪ من السنة، فلا يمكن الاعتماد عليه للفترة المتبقية بلا خطاب جسر أو اختبار مباشر.",
+      "غياب مراجعة الصلاحيات ربعًا كاملًا يعني أن ضابط الوصول لم يعمل في تلك الفترة، ويجب اختبار الوصول مباشرة في نطاقه.",
+      "تغيير طارئ واحد بلا موافقة لا يُسقط التقرير، لكنه يستدعي فحصًا لعملية الموافقة اللاحقة وهل تمت.",
+      "٢٠٪ من المعاملات وقعت في فترة الاستثناء، وهي نسبة كافية لتوجيه عينة اختبار إليها لا لتجاهلها.",
+      "الاستنتاج: اعتماد جزئي مع إجراءات إضافية موثقة، لا اعتماد كامل ولا رفض كامل."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: تقرير SOC يُقرأ كوثيقة لها حدود: نوع وفترة ونطاق واستثناءات وضوابط تكميلية. الاستنتاج دائمًا جزئي بحسب ما تغطيه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A client uses a cloud provider to process invoices. The provider supplies a SOC 1 Type 2 report covering 1 January to 30 September with two exceptions: the quarterly access review was not performed in the third quarter, and one emergency change was deployed without prior approval. The client’s year ends 31 December, it processes 1,200,000 invoices a year, and 240,000 invoices fall in the exception period."
+    },
+    {
+     "type": "calc",
+     "title": "Impact of the exception and the gap",
+     "lines": [
+      [
+       "Coverage period",
+       "Nine months of twelve = 75%"
+      ],
+      [
+       "Gap",
+       "Three months needing a bridge letter or alternative procedures"
+      ],
+      [
+       "Invoices in the exception period",
+       "240,000 of 1,200,000 = 20%"
+      ],
+      [
+       "First exception",
+       "Access review missing for a full quarter"
+      ],
+      [
+       "Second exception",
+       "One emergency change without prior approval"
+      ],
+      [
+       "Proposed additional testing",
+       "20% of transactions as a targeted sample"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "The report covers 75% of the year, so it cannot support reliance for the remaining period without a bridge letter or direct testing.",
+      "A missing quarterly access review means the access control did not operate in that period, and access must be tested directly within that scope.",
+      "One emergency change without approval does not invalidate the report but requires checking whether the subsequent approval happened.",
+      "Twenty percent of transactions fell in the exception period, enough to direct a sample there rather than ignore it.",
+      "The conclusion is partial reliance with documented additional procedures, neither full reliance nor outright rejection."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: a SOC report is read as a document with limits of type, period, scope, exceptions and complementary controls. The conclusion is always partial to what it covers."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["SOC 1 للمدققين، SOC 2 للعملاء، SOC 3 ملخص عام.","النوع الأول تصميم في تاريخ، والنوع الثاني تشغيل على فترة.","معايير الثقة في SOC 2: أمن، توافر، سلامة معالجة، سرية، خصوصية.","الضوابط التكميلية شرط لتحقق الأهداف.","الاستثناءات تُقرأ قبل الاستنتاج.","الفجوة الزمنية تحتاج خطاب جسر أو إجراءات بديلة.","التقرير الشامل يشمل المزود الفرعي، والمستثنى يستثنيه."]},
-        {"type":"ul","items":["خطأ شائع: الاعتماد على النوع الأول كإثبات تشغيل.","خطأ شائع: تجاهل الفترة المتبقية بعد تاريخ التقرير.","خطأ شائع: قراءة التقرير بلا الاستثناءات.","خطأ شائع: افتراض أن الضوابط التكميلية مطبقة عند العميل.","خطأ شائع: اعتبار التقرير الشامل يغطي مزودًا فرعيًا غير مذكور.","خطأ شائع: اعتبار SOC 2 تقريرًا عن الضوابط المالية."]},
-        {"type":"note","t":"سؤال متكرر: «ما الفرق بين النوع الأول والثاني؟» الأول تصميم في لحظة، والثاني اختبار تشغيل على فترة."}],
-   "en":[{"type":"ul","items":["SOC 1 for auditors, SOC 2 for customers, SOC 3 as a public summary.","Type 1 is design at a date and Type 2 is operation over a period.","SOC 2 trust services criteria: security, availability, processing integrity, confidentiality, privacy.","Complementary controls are a condition for the objectives to be met.","Exceptions are read before any conclusion.","A time gap needs a bridge letter or alternative procedures.","An inclusive report covers the subservice organisation and a carve-out excludes it."]},
-        {"type":"ul","items":["Common mistake: relying on a Type 1 as proof of operation.","Common mistake: ignoring the period after the report date.","Common mistake: reading the report without its exceptions.","Common mistake: assuming complementary controls are applied at the client.","Common mistake: treating an inclusive report as covering an unlisted subservice provider.","Common mistake: treating SOC 2 as a report on financial controls."]},
-        {"type":"note","t":"A recurring question asks the difference between Type 1 and Type 2: design at a moment versus tested operation over a period."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "SOC 1 للمدققين، SOC 2 للعملاء، SOC 3 ملخص عام.",
+      "النوع الأول تصميم في تاريخ، والنوع الثاني تشغيل على فترة.",
+      "معايير الثقة في SOC 2: أمن، توافر، سلامة معالجة، سرية، خصوصية.",
+      "الضوابط التكميلية شرط لتحقق الأهداف.",
+      "الاستثناءات تُقرأ قبل الاستنتاج.",
+      "الفجوة الزمنية تحتاج خطاب جسر أو إجراءات بديلة.",
+      "التقرير الشامل يشمل المزود الفرعي، والمستثنى يستثنيه."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: الاعتماد على النوع الأول كإثبات تشغيل.",
+      "خطأ شائع: تجاهل الفترة المتبقية بعد تاريخ التقرير.",
+      "خطأ شائع: قراءة التقرير بلا الاستثناءات.",
+      "خطأ شائع: افتراض أن الضوابط التكميلية مطبقة عند العميل.",
+      "خطأ شائع: اعتبار التقرير الشامل يغطي مزودًا فرعيًا غير مذكور.",
+      "خطأ شائع: اعتبار SOC 2 تقريرًا عن الضوابط المالية."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «ما الفرق بين النوع الأول والثاني؟» الأول تصميم في لحظة، والثاني اختبار تشغيل على فترة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "SOC 1 for auditors, SOC 2 for customers, SOC 3 as a public summary.",
+      "Type 1 is design at a date and Type 2 is operation over a period.",
+      "SOC 2 trust services criteria: security, availability, processing integrity, confidentiality, privacy.",
+      "Complementary controls are a condition for the objectives to be met.",
+      "Exceptions are read before any conclusion.",
+      "A time gap needs a bridge letter or alternative procedures.",
+      "An inclusive report covers the subservice organisation and a carve-out excludes it."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: relying on a Type 1 as proof of operation.",
+      "Common mistake: ignoring the period after the report date.",
+      "Common mistake: reading the report without its exceptions.",
+      "Common mistake: assuming complementary controls are applied at the client.",
+      "Common mistake: treating an inclusive report as covering an unlisted subservice provider.",
+      "Common mistake: treating SOC 2 as a report on financial controls."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks the difference between Type 1 and Type 2: design at a moment versus tested operation over a period."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"تقارير SOC تُصنّف بحسب الجمهور (١ للمدققين، ٢ للعملاء، ٣ للعموم) وبحسب العمق (نوع أول للتصميم، نوع ثانٍ للتشغيل). الاستخدام السليم يبدأ بقراءة الوصف والنطاق والفترة والاستثناءات والضوابط التكميلية، وينتهي باستنتاج اعتماد كامل أو جزئي أو عدم اعتماد، مع إجراءات إضافية عند نقص التغطية. ضوابط التغيير والتشغيل هي ما يختبره التقرير عادةً، وأي ضعف فيها يعني خطرًا مباشرًا على القوائم."},
-        {"type":"p","t":"القاعدة الجامعة: النوع يحدد ما يُثبت، والفترة تحدد ما يُغطى، والاستثناءات تحدد ما يُعتمد عليه."}],
-   "en":[{"type":"p","t":"SOC reports are classified by audience (SOC 1 for auditors, SOC 2 for customers, SOC 3 for the public) and by depth (Type 1 for design, Type 2 for operation). Proper use begins with the description, scope, period, exceptions and complementary controls, and ends with a conclusion of full, partial or no reliance, with additional procedures where coverage is incomplete. Change and operations controls are what the report usually tests, and weakness there is direct risk to the statements."},
-        {"type":"p","t":"The unifying rule: the type determines what is proven, the period determines what is covered, and the exceptions determine what may be relied on."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقارير SOC تُصنّف بحسب الجمهور (١ للمدققين، ٢ للعملاء، ٣ للعموم) وبحسب العمق (نوع أول للتصميم، نوع ثانٍ للتشغيل). الاستخدام السليم يبدأ بقراءة الوصف والنطاق والفترة والاستثناءات والضوابط التكميلية، وينتهي باستنتاج اعتماد كامل أو جزئي أو عدم اعتماد، مع إجراءات إضافية عند نقص التغطية. ضوابط التغيير والتشغيل هي ما يختبره التقرير عادةً، وأي ضعف فيها يعني خطرًا مباشرًا على القوائم."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: النوع يحدد ما يُثبت، والفترة تحدد ما يُغطى، والاستثناءات تحدد ما يُعتمد عليه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "SOC reports are classified by audience (SOC 1 for auditors, SOC 2 for customers, SOC 3 for the public) and by depth (Type 1 for design, Type 2 for operation). Proper use begins with the description, scope, period, exceptions and complementary controls, and ends with a conclusion of full, partial or no reliance, with additional procedures where coverage is incomplete. Change and operations controls are what the report usually tests, and weakness there is direct risk to the statements."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: the type determines what is proven, the period determines what is covered, and the exceptions determine what may be relied on."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"calc","title":"حسابات متكررة","lines":[["نسبة التغطية الزمنية","أشهر التغطية ÷ ١٢"],["نسبة المعاملات في فترة الاستثناء","معاملات الفترة ÷ إجمالي المعاملات"],["فجوة التغطية","تاريخ نهاية السنة − تاريخ نهاية التقرير"],["نسبة الاستثناءات","الضوابط ذات الاستثناء ÷ إجمالي الضوابط المختبرة"],["حجم العينة المطلوب","بحسب الأهمية النسبية ومستوى الثقة"]]},
-        {"type":"table","title":"متى يُستخدم كل نوع","head":["التقرير","الجمهور","ما يثبته"],"rows":[["SOC 1 نوع ١","مدققو العميل","تصميم ضوابط التقارير المالية"],["SOC 1 نوع ٢","مدققو العميل","تصميم وتشغيل على فترة"],["SOC 2 نوع ٢","العملاء ومسؤولو المخاطر","ضوابط الثقة الخمسة"],["SOC 3","العموم","ملخص بدون تفاصيل"]]}],
-   "en":[{"type":"calc","title":"Recurring computations","lines":[["Time coverage ratio","months covered ÷ 12"],["Share of transactions in the exception period","period transactions ÷ total transactions"],["Coverage gap","year-end date − report end date"],["Exception ratio","controls with exceptions ÷ total controls tested"],["Sample size","driven by materiality and the level of assurance"]]},
-        {"type":"table","title":"When each type is used","head":["Report","Audience","What it proves"],"rows":[["SOC 1 Type 1","User auditors","Design of financial reporting controls"],["SOC 1 Type 2","User auditors","Design and operation over a period"],["SOC 2 Type 2","Customers and risk officers","The five trust services criteria"],["SOC 3","The public","A summary without detail"]]}]
+  {
+   "h_ar": "SOC 1 وSOC 2 وSOC 3: لمن يُكتب كل تقرير",
+   "h_en": "SOC 1, SOC 2 and SOC 3: who each report is written for",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقارير SOC ليست شهادة أمن واحدة، بل ثلاثة أنواع لأغراض مختلفة. SOC 1 يخص الرقابة على التقارير المالية، وSOC 2 يخص الثقة والخدمات (أمن، توافر، سرية، خصوصية، سلامة المعالجة)، وSOC 3 نسخة عامة موجزة من SOC 2 لا تحتوي تفاصيل الضوابط."
+    },
+    {
+     "type": "table",
+     "title": "الأنواع والاستخدام",
+     "head": [
+      "التقرير",
+      "لمن",
+      "المحتوى",
+      "الاستخدام في التدقيق"
+     ],
+     "rows": [
+      [
+       "SOC 1",
+       "مدققو العميل والجهات المالية",
+       "ضوابط تؤثر في التقارير المالية",
+       "اعتماد على ضوابط مزود الخدمة"
+      ],
+      [
+       "SOC 2",
+       "إدارة العميل وعملاؤها",
+       "ضوابط الثقة بخمسة معايير",
+       "تقييم مخاطر مزود الخدمة"
+      ],
+      [
+       "SOC 3",
+       "الجمهور العام",
+       "ملخص بلا تفاصيل ضوابط",
+       "تسويقي، لا يكفي للاعتماد"
+      ],
+      [
+       "SOC 1 النوع ١",
+       "—",
+       "وصف التصميم في تاريخ محدد",
+       "يفيد التصميم لا التشغيل"
+      ],
+      [
+       "SOC 1 النوع ٢",
+       "—",
+       "التصميم والتشغيل عبر فترة",
+       "الأساس الصحيح للاعتماد"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ما لا يقوله تقرير SOC"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "لا يقول إن العميل آمن: يقول إن ضوابط المزود الموصوفة صُممت وعملت، ضمن نطاق محدد.",
+      "لا يغطي ضوابط العميل نفسها، وهي المسماة «ضوابط مكمّلة لكيانات المستخدم» (CUEC).",
+      "لا يغطي فترة لاحقة لتاريخ التقرير؛ ومن يعتمد عليه بعد أشهر يعتمد على تاريخ منقضٍ.",
+      "لا يحل محل فهم المدقق للعملية؛ هو دليل يُقيَّم لا استنتاج جاهز.",
+      "استثناءات في التقرير لا تُقرأ كتفاصيل: كل استثناء يجب أن يُقيَّم أثره على تأكيدات العميل."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: هل نعتمد على SOC 1؟",
+     "lines": [
+      [
+       "المزود يعالج ٦٥٪ من معاملات الإيراد، وتقريره SOC 1 نوع ٢ يغطي ٩ أشهر من ١٢",
+       "بيانات"
+      ],
+      [
+       "الفجوة ٣ أشهر: لا تغطية، فتُوسَّع الإجراءات على تلك الفترة",
+       "تحليل"
+      ],
+      [
+       "استثناء واحد في ضابط الاعتماد المسبق خلال الفترة",
+       "استثناء"
+      ],
+      [
+       "القرار: اعتماد جزئي على الضوابط مع اختبار إضافي من العميل في الفجوة",
+       "حكم"
+      ],
+      [
+       "الإفصاح في الملف: ما اعتُمد، وعلى أي تغطية، وما استُثني",
+       "توثيق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التقرير دليل بحدود. من قرأ التقرير ولم يقرأ النطاق والفترة والاستثناءات لم يعتمد على شيء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "SOC reports are not one security certificate but three types for different purposes. SOC 1 covers controls over financial reporting, SOC 2 covers trust services (security, availability, confidentiality, privacy, processing integrity), and SOC 3 is a short public version of SOC 2 without control detail."
+    },
+    {
+     "type": "table",
+     "title": "Types and use",
+     "head": [
+      "Report",
+      "For whom",
+      "Content",
+      "Use in audit"
+     ],
+     "rows": [
+      [
+       "SOC 1",
+       "Client auditors and finance parties",
+       "Controls affecting financial reporting",
+       "Reliance on the service provider's controls"
+      ],
+      [
+       "SOC 2",
+       "Client management and its customers",
+       "Controls across five trust criteria",
+       "Assessing provider risk"
+      ],
+      [
+       "SOC 3",
+       "The general public",
+       "A summary with no control detail",
+       "Marketing; not enough for reliance"
+      ],
+      [
+       "SOC 1 Type 1",
+       "-",
+       "Design description at a point in time",
+       "Useful for design, not operation"
+      ],
+      [
+       "SOC 1 Type 2",
+       "-",
+       "Design and operation over a period",
+       "The proper basis for reliance"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "What a SOC report does not say"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "It does not say the client is secure: it says the provider's described controls were designed and operated, within a defined scope.",
+      "It does not cover the client's own controls, the complementary user entity controls (CUEC).",
+      "It does not cover any period after its report date; relying on it months later relies on an expired date.",
+      "It does not replace the auditor's understanding of the process; it is evidence to be assessed, not a ready conclusion.",
+      "Exceptions are not footnotes: each one must be assessed for its effect on the client's assertions."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: can we rely on the SOC 1?",
+     "lines": [
+      [
+       "The provider processes 65% of revenue transactions and its SOC 1 Type 2 covers 9 of 12 months",
+       "Data"
+      ],
+      [
+       "The 3-month gap has no coverage, so procedures are extended for that period",
+       "Analysis"
+      ],
+      [
+       "One exception in the prior-approval control during the period",
+       "Exception"
+      ],
+      [
+       "Decision: partial reliance with additional client-side testing in the gap",
+       "Judgement"
+      ],
+      [
+       "File note: what was relied on, over what coverage, and what was excluded",
+       "Documentation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a report is evidence with boundaries. Reading it without the scope, period and exceptions means relying on nothing."
+    }
+   ]
+  },
+  {
+   "h_ar": "ضوابط المستخدم المكمّلة وحدود الاعتماد",
+   "h_en": "Complementary user entity controls and the limits of reliance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مزود الخدمة لا يستطيع حماية ما لا يملكه. لذلك يفترض التقرير أن العميل ينفّذ ضوابط معينة: صلاحيات المستخدمين، مراجعة التقارير، اعتماد الإعدادات. وهذه الضوابط هي التي يُسأل عنها المدقق في بيئة العميل."
+    },
+    {
+     "type": "table",
+     "title": "ضوابط مكمّلة نموذجية",
+     "head": [
+      "الضابط",
+      "مسؤولية المزود",
+      "مسؤولية العميل"
+     ],
+     "rows": [
+      [
+       "إنشاء المستخدمين",
+       "البنية والمنصة",
+       "منح الصلاحية ومراجعتها"
+      ],
+      [
+       "تغيير الإعدادات",
+       "سجل التغيير",
+       "الاعتماد قبل التغيير"
+      ],
+      [
+       "تقارير المعالجة",
+       "إنتاج التقارير",
+       "مراجعة التقارير ومعالجة الأخطاء"
+      ],
+      [
+       "النسخ الاحتياطي",
+       "التنفيذ",
+       "اختبار الاسترجاع في بيئة العميل"
+      ],
+      [
+       "الوصول عن بعد",
+       "التحكم في القناة",
+       "اعتماد الوصول ومراقبته"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "تسلسل قرار الاعتماد"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "هل التقرير يغطي الخدمة التي نستخدمها فعلًا، لا خدمات أخرى للمزود؟",
+      "هل الفترة تغطي الفترة المالية التي نراجعها بالكامل؟",
+      "هل الضوابط الموصوفة تعالج التأكيدات التي تهمنا (وجود، دقة، اكتمال)؟",
+      "هل ضوابط المستخدم المكمّلة منفَّذة عند العميل، وهل اختُبرت؟",
+      "هل هناك استثناءات، وما أثرها؟ وهل نحتاج اختبارًا إضافيًا؟",
+      "النتيجة تُوثَّق كاستنتاج: اعتماد كامل، جزئي، أو لا اعتماد، مع السبب."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: ضابط مكمّل غير منفَّذ",
+     "lines": [
+      [
+       "التقرير يفترض أن العميل يراجع تقرير الأخطاء شهريًا",
+       "افتراض المزود"
+      ],
+      [
+       "الاختبار: لا مراجعة موثقة لـ٧ من ١٢ شهرًا",
+       "نتيجة"
+      ],
+      [
+       "الأثر: أخطاء معالجة قد تمر بلا اكتشاف، فمخاطر التحريف ترتفع",
+       "تقييم"
+      ],
+      [
+       "الإجراء: اختبار إضافي على المعاملات المعالجة في تلك الأشهر",
+       "توسيع"
+      ],
+      [
+       "الاستنتاج: لا اعتماد كامل على الضابط طوال الفترة",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التقرير يوزّع المسؤولية، لا ينقلها. ضابط مكمّل غير منفَّذ يُسقط الاعتماد مهما كان التقرير نظيفًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A service provider cannot protect what it does not own. The report therefore assumes the client performs certain controls: user access, report review, configuration approval. Those are what the auditor examines in the client's environment."
+    },
+    {
+     "type": "table",
+     "title": "Typical complementary controls",
+     "head": [
+      "Control",
+      "Provider responsibility",
+      "Client responsibility"
+     ],
+     "rows": [
+      [
+       "Creating users",
+       "The platform and infrastructure",
+       "Granting and reviewing access"
+      ],
+      [
+       "Changing configuration",
+       "The change log",
+       "Approving before the change"
+      ],
+      [
+       "Processing reports",
+       "Producing the reports",
+       "Reviewing reports and resolving errors"
+      ],
+      [
+       "Backups",
+       "Execution",
+       "Restore testing in the client environment"
+      ],
+      [
+       "Remote access",
+       "Securing the channel",
+       "Approving and monitoring access"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "The reliance decision sequence"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Does the report cover the service we actually use, not other services of the provider?",
+      "Does the period cover the whole financial period under audit?",
+      "Do the described controls address the assertions that matter to us (existence, accuracy, completeness)?",
+      "Are the complementary user controls implemented at the client, and tested?",
+      "Are there exceptions, and what is their effect? Do we need additional testing?",
+      "The result is documented as a conclusion: full reliance, partial, or none, with the reason."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a complementary control not performed",
+     "lines": [
+      [
+       "The report assumes the client reviews the error report monthly",
+       "Provider assumption"
+      ],
+      [
+       "Testing: no documented review in 7 of 12 months",
+       "Result"
+      ],
+      [
+       "Effect: processing errors may pass undetected, so the risk of misstatement rises",
+       "Assessment"
+      ],
+      [
+       "Action: additional testing of transactions processed in those months",
+       "Extension"
+      ],
+      [
+       "Conclusion: no full reliance on the control across the period",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the report allocates responsibility, it does not transfer it. An unimplemented complementary control ends reliance however clean the report."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس التغطية",
+     "lines": [
+      [
+       "تغطية الفترة = أشهر التقرير ÷ أشهر الفترة المراجعة",
+       "تغطية"
+      ],
+      [
+       "تغطية المعاملات = معاملات المزود ÷ إجمالي المعاملات",
+       "أهمية"
+      ],
+      [
+       "نسبة الاستثناءات = الحالات المستثناة ÷ الحالات المختبرة",
+       "جودة"
+      ],
+      [
+       "فجوة الاعتماد = الفترة غير المغطاة × حجم المعاملات",
+       "مخاطرة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "SOC 1 للتقارير المالية، SOC 2 للثقة، SOC 3 للعموم",
+       "قاعدة"
+      ],
+      [
+       "النوع ٢ أساس الاعتماد لا النوع ١",
+       "قاعدة"
+      ],
+      [
+       "لا اعتماد على فترة غير مغطاة",
+       "قاعدة"
+      ],
+      [
+       "الضوابط المكمّلة تُختبر عند العميل",
+       "قاعدة"
+      ],
+      [
+       "كل استثناء يُقيَّم أثره",
+       "قاعدة"
+      ],
+      [
+       "الاستنتاج يُوثَّق بسببه",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة قبل الاعتماد: أي خدمة؟ أي فترة؟ وأي ضوابط عندنا؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Coverage measurement",
+     "lines": [
+      [
+       "Period coverage = months in the report / months in the audited period",
+       "Coverage"
+      ],
+      [
+       "Transaction coverage = provider transactions / total transactions",
+       "Significance"
+      ],
+      [
+       "Exception rate = exceptions / items tested",
+       "Quality"
+      ],
+      [
+       "Reliance gap = uncovered period x transaction volume",
+       "Risk"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "SOC 1 for financial reporting, SOC 2 for trust, SOC 3 for the public",
+       "Rule"
+      ],
+      [
+       "Type 2 is the basis for reliance, not Type 1",
+       "Rule"
+      ],
+      [
+       "No reliance on an uncovered period",
+       "Rule"
+      ],
+      [
+       "Complementary controls are tested at the client",
+       "Rule"
+      ],
+      [
+       "Every exception is assessed for effect",
+       "Rule"
+      ],
+      [
+       "The conclusion is documented with its reason",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three questions before relying: which service, which period, and which controls sit with us?"
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات متكررة",
+     "lines": [
+      [
+       "نسبة التغطية الزمنية",
+       "أشهر التغطية ÷ ١٢"
+      ],
+      [
+       "نسبة المعاملات في فترة الاستثناء",
+       "معاملات الفترة ÷ إجمالي المعاملات"
+      ],
+      [
+       "فجوة التغطية",
+       "تاريخ نهاية السنة − تاريخ نهاية التقرير"
+      ],
+      [
+       "نسبة الاستثناءات",
+       "الضوابط ذات الاستثناء ÷ إجمالي الضوابط المختبرة"
+      ],
+      [
+       "حجم العينة المطلوب",
+       "بحسب الأهمية النسبية ومستوى الثقة"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "متى يُستخدم كل نوع",
+     "head": [
+      "التقرير",
+      "الجمهور",
+      "ما يثبته"
+     ],
+     "rows": [
+      [
+       "SOC 1 نوع ١",
+       "مدققو العميل",
+       "تصميم ضوابط التقارير المالية"
+      ],
+      [
+       "SOC 1 نوع ٢",
+       "مدققو العميل",
+       "تصميم وتشغيل على فترة"
+      ],
+      [
+       "SOC 2 نوع ٢",
+       "العملاء ومسؤولو المخاطر",
+       "ضوابط الثقة الخمسة"
+      ],
+      [
+       "SOC 3",
+       "العموم",
+       "ملخص بدون تفاصيل"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Recurring computations",
+     "lines": [
+      [
+       "Time coverage ratio",
+       "months covered ÷ 12"
+      ],
+      [
+       "Share of transactions in the exception period",
+       "period transactions ÷ total transactions"
+      ],
+      [
+       "Coverage gap",
+       "year-end date − report end date"
+      ],
+      [
+       "Exception ratio",
+       "controls with exceptions ÷ total controls tested"
+      ],
+      [
+       "Sample size",
+       "driven by materiality and the level of assurance"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "When each type is used",
+     "head": [
+      "Report",
+      "Audience",
+      "What it proves"
+     ],
+     "rows": [
+      [
+       "SOC 1 Type 1",
+       "User auditors",
+       "Design of financial reporting controls"
+      ],
+      [
+       "SOC 1 Type 2",
+       "User auditors",
+       "Design and operation over a period"
+      ],
+      [
+       "SOC 2 Type 2",
+       "Customers and risk officers",
+       "The five trust services criteria"
+      ],
+      [
+       "SOC 3",
+       "The public",
+       "A summary without detail"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"تقارير SOC وضوابط التغيير والتشغيل","sub":"الجزء الخامس · القسم ج — أنواع التقارير، حدودها، واستخدامها في تقييم ضوابط مزود الخدمة",
-   "tree":[{"t":"الأنواع","kids":["SOC 1","SOC 2","SOC 3","الأمن السيبراني"]},
-           {"t":"العمق","kids":["النوع الأول","النوع الثاني","الاستثناءات"]},
-           {"t":"الحدود","kids":["الفترة","النطاق","الضوابط التكميلية"]},
-           {"t":"الضوابط","kids":["إدارة التغيير","التشغيل","المزود الفرعي"]}],
-   "mcq":[
-    {"q":"تقرير SOC 1 يُستخدم أساسًا من:","opts":["الجمهور","مدققي العميل","الموردين","الجهة التنظيمية"],"a":1,"why":"SOC 1 يغطي ضوابط التقارير المالية ويُستخدم من مدققي الجهة المستخدمة."},
-    {"q":"النوع الأول يثبت:","opts":["فعالية التشغيل","ملاءمة التصميم في تاريخ محدد","التغطية السنوية","الاستثناءات"],"a":1,"why":"النوع الأول يصف التصميم في تاريخ، ولا يختبر التشغيل على فترة."},
-    {"q":"تقرير يغطي ٩ أشهر من ١٢ نسبة التغطية:","opts":["٥٠٪","٧٥٪","٩٠٪","١٠٠٪"],"a":1,"why":"٩ ÷ ١٢ = ٧٥٪، والفترة المتبقية تحتاج تغطية إضافية."},
-    {"q":"الضوابط التكميلية المطلوبة من الجهة المستخدمة:","opts":["اختيارية","شرط لتحقق أهداف الضوابط","تُحددها الجهة التنظيمية","لا تُذكر في التقرير"],"a":1,"why":"أهداف التقرير لا تتحقق إلا إذا طبّق العميل ضوابطه التكميلية."},
-    {"q":"أي معيار ليس من معايير الثقة في SOC 2؟","opts":["الأمن","التوافر","الربحية","الخصوصية"],"a":2,"why":"المعايير الخمسة: أمن، توافر، سلامة معالجة، سرية، خصوصية."},
-    {"q":"تقرير مستثنى (carve-out) يعني:","opts":["تغطية المزود الفرعي","استثناء ضوابط المزود الفرعي","إلغاء التقرير","توسيع النطاق"],"a":1,"why":"طريقة الاستثناء تستثني ضوابط المزود الفرعي، فيحتاج تقريرًا مستقلًا."},
-    {"q":"استثناء في ضابط مراجعة الصلاحيات ربعًا كاملًا يستلزم:","opts":["إسقاط التقرير","اختبار الوصول مباشرة في تلك الفترة","لا إجراء","تأجيل التقرير"],"a":1,"why":"الاستثناء يعني أن الضابط لم يعمل في تلك الفترة، فيُختبر مباشرة."},
-    {"q":"الفجوة بين تاريخ التقرير ونهاية السنة تُغطى بـ:","opts":["لا شيء","خطاب جسر أو إجراءات بديلة","تقرير SOC 3","إقرار الإدارة فقط"],"a":1,"why":"الفترة غير المغطاة تحتاج خطاب جسر أو إجراءات اختبار بديلة."}
-   ]},
- "en": {"title":"SOC engagements and change and operations controls","sub":"Part 5 · Section C — report types, their limits, and their use in assessing a service provider’s controls",
-   "tree":[{"t":"Types","kids":["SOC 1","SOC 2","SOC 3","Cybersecurity"]},
-           {"t":"Depth","kids":["Type 1","Type 2","Exceptions"]},
-           {"t":"Limits","kids":["Period","Scope","Complementary controls"]},
-           {"t":"Controls","kids":["Change management","Operations","Subservice organisation"]}],
-   "mcq":[
-    {"q":"A SOC 1 report is primarily used by:","opts":["The public","The user entity’s auditors","Suppliers","The regulator"],"a":1,"why":"SOC 1 covers financial reporting controls and is used by the user entity’s auditors."},
-    {"q":"A Type 1 report proves:","opts":["Operating effectiveness","Suitability of design at a date","Annual coverage","Exceptions"],"a":1,"why":"Type 1 describes design at a point in time and does not test operation."},
-    {"q":"A report covering nine months of twelve has coverage of:","opts":["50%","75%","90%","100%"],"a":1,"why":"9 ÷ 12 = 75%, and the remaining period needs additional coverage."},
-    {"q":"Complementary user entity controls are:","opts":["Optional","A condition for the control objectives to be met","Set by the regulator","Not mentioned in the report"],"a":1,"why":"The objectives are met only if the user applies its complementary controls."},
-    {"q":"Which is not a SOC 2 trust services criterion?","opts":["Security","Availability","Profitability","Privacy"],"a":2,"why":"The five criteria are security, availability, processing integrity, confidentiality and privacy."},
-    {"q":"A carve-out report means:","opts":["The subservice organisation is covered","The subservice organisation’s controls are excluded","The report is cancelled","The scope is widened"],"a":1,"why":"The carve-out method excludes the subservice organisation, which then needs its own report."},
-    {"q":"An exception where the access review was missed for a full quarter requires:","opts":["Discarding the report","Testing access directly for that period","No action","Deferring the report"],"a":1,"why":"The exception means the control did not operate in that period, so it is tested directly."},
-    {"q":"The gap between the report date and year end is covered by:","opts":["Nothing","A bridge letter or alternative procedures","A SOC 3 report","Management representation only"],"a":1,"why":"The uncovered period needs a bridge letter or alternative testing."}
-   ]}
+ "ar": {
+  "title": "تقارير SOC وضوابط التغيير والتشغيل",
+  "sub": "الجزء الخامس · القسم ج — أنواع التقارير، حدودها، واستخدامها في تقييم ضوابط مزود الخدمة",
+  "tree": [
+   {
+    "t": "الأنواع",
+    "kids": [
+     "SOC 1",
+     "SOC 2",
+     "SOC 3",
+     "الأمن السيبراني"
+    ]
+   },
+   {
+    "t": "العمق",
+    "kids": [
+     "النوع الأول",
+     "النوع الثاني",
+     "الاستثناءات"
+    ]
+   },
+   {
+    "t": "الحدود",
+    "kids": [
+     "الفترة",
+     "النطاق",
+     "الضوابط التكميلية"
+    ]
+   },
+   {
+    "t": "الضوابط",
+    "kids": [
+     "إدارة التغيير",
+     "التشغيل",
+     "المزود الفرعي"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "تقرير SOC 1 يُستخدم أساسًا من:",
+    "opts": [
+     "الجمهور",
+     "مدققي العميل",
+     "الموردين",
+     "الجهة التنظيمية"
+    ],
+    "a": 1,
+    "why": "SOC 1 يغطي ضوابط التقارير المالية ويُستخدم من مدققي الجهة المستخدمة."
+   },
+   {
+    "q": "النوع الأول يثبت:",
+    "opts": [
+     "فعالية التشغيل",
+     "ملاءمة التصميم في تاريخ محدد",
+     "التغطية السنوية",
+     "الاستثناءات"
+    ],
+    "a": 1,
+    "why": "النوع الأول يصف التصميم في تاريخ، ولا يختبر التشغيل على فترة."
+   },
+   {
+    "q": "تقرير يغطي ٩ أشهر من ١٢ نسبة التغطية:",
+    "opts": [
+     "٥٠٪",
+     "٧٥٪",
+     "٩٠٪",
+     "١٠٠٪"
+    ],
+    "a": 1,
+    "why": "٩ ÷ ١٢ = ٧٥٪، والفترة المتبقية تحتاج تغطية إضافية."
+   },
+   {
+    "q": "الضوابط التكميلية المطلوبة من الجهة المستخدمة:",
+    "opts": [
+     "اختيارية",
+     "شرط لتحقق أهداف الضوابط",
+     "تُحددها الجهة التنظيمية",
+     "لا تُذكر في التقرير"
+    ],
+    "a": 1,
+    "why": "أهداف التقرير لا تتحقق إلا إذا طبّق العميل ضوابطه التكميلية."
+   },
+   {
+    "q": "أي معيار ليس من معايير الثقة في SOC 2؟",
+    "opts": [
+     "الأمن",
+     "التوافر",
+     "الربحية",
+     "الخصوصية"
+    ],
+    "a": 2,
+    "why": "المعايير الخمسة: أمن، توافر، سلامة معالجة، سرية، خصوصية."
+   },
+   {
+    "q": "تقرير مستثنى (carve-out) يعني:",
+    "opts": [
+     "تغطية المزود الفرعي",
+     "استثناء ضوابط المزود الفرعي",
+     "إلغاء التقرير",
+     "توسيع النطاق"
+    ],
+    "a": 1,
+    "why": "طريقة الاستثناء تستثني ضوابط المزود الفرعي، فيحتاج تقريرًا مستقلًا."
+   },
+   {
+    "q": "استثناء في ضابط مراجعة الصلاحيات ربعًا كاملًا يستلزم:",
+    "opts": [
+     "إسقاط التقرير",
+     "اختبار الوصول مباشرة في تلك الفترة",
+     "لا إجراء",
+     "تأجيل التقرير"
+    ],
+    "a": 1,
+    "why": "الاستثناء يعني أن الضابط لم يعمل في تلك الفترة، فيُختبر مباشرة."
+   },
+   {
+    "q": "الفجوة بين تاريخ التقرير ونهاية السنة تُغطى بـ:",
+    "opts": [
+     "لا شيء",
+     "خطاب جسر أو إجراءات بديلة",
+     "تقرير SOC 3",
+     "إقرار الإدارة فقط"
+    ],
+    "a": 1,
+    "why": "الفترة غير المغطاة تحتاج خطاب جسر أو إجراءات اختبار بديلة."
+   }
+  ]
+ },
+ "en": {
+  "title": "SOC engagements and change and operations controls",
+  "sub": "Part 5 · Section C — report types, their limits, and their use in assessing a service provider’s controls",
+  "tree": [
+   {
+    "t": "Types",
+    "kids": [
+     "SOC 1",
+     "SOC 2",
+     "SOC 3",
+     "Cybersecurity"
+    ]
+   },
+   {
+    "t": "Depth",
+    "kids": [
+     "Type 1",
+     "Type 2",
+     "Exceptions"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "Period",
+     "Scope",
+     "Complementary controls"
+    ]
+   },
+   {
+    "t": "Controls",
+    "kids": [
+     "Change management",
+     "Operations",
+     "Subservice organisation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A SOC 1 report is primarily used by:",
+    "opts": [
+     "The public",
+     "The user entity’s auditors",
+     "Suppliers",
+     "The regulator"
+    ],
+    "a": 1,
+    "why": "SOC 1 covers financial reporting controls and is used by the user entity’s auditors."
+   },
+   {
+    "q": "A Type 1 report proves:",
+    "opts": [
+     "Operating effectiveness",
+     "Suitability of design at a date",
+     "Annual coverage",
+     "Exceptions"
+    ],
+    "a": 1,
+    "why": "Type 1 describes design at a point in time and does not test operation."
+   },
+   {
+    "q": "A report covering nine months of twelve has coverage of:",
+    "opts": [
+     "50%",
+     "75%",
+     "90%",
+     "100%"
+    ],
+    "a": 1,
+    "why": "9 ÷ 12 = 75%, and the remaining period needs additional coverage."
+   },
+   {
+    "q": "Complementary user entity controls are:",
+    "opts": [
+     "Optional",
+     "A condition for the control objectives to be met",
+     "Set by the regulator",
+     "Not mentioned in the report"
+    ],
+    "a": 1,
+    "why": "The objectives are met only if the user applies its complementary controls."
+   },
+   {
+    "q": "Which is not a SOC 2 trust services criterion?",
+    "opts": [
+     "Security",
+     "Availability",
+     "Profitability",
+     "Privacy"
+    ],
+    "a": 2,
+    "why": "The five criteria are security, availability, processing integrity, confidentiality and privacy."
+   },
+   {
+    "q": "A carve-out report means:",
+    "opts": [
+     "The subservice organisation is covered",
+     "The subservice organisation’s controls are excluded",
+     "The report is cancelled",
+     "The scope is widened"
+    ],
+    "a": 1,
+    "why": "The carve-out method excludes the subservice organisation, which then needs its own report."
+   },
+   {
+    "q": "An exception where the access review was missed for a full quarter requires:",
+    "opts": [
+     "Discarding the report",
+     "Testing access directly for that period",
+     "No action",
+     "Deferring the report"
+    ],
+    "a": 1,
+    "why": "The exception means the control did not operate in that period, so it is tested directly."
+   },
+   {
+    "q": "The gap between the report date and year end is covered by:",
+    "opts": [
+     "Nothing",
+     "A bridge letter or alternative procedures",
+     "A SOC 3 report",
+     "Management representation only"
+    ],
+    "a": 1,
+    "why": "The uncovered period needs a bridge letter or alternative testing."
+   }
+  ]
+ }
 }

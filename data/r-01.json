@@ -2,111 +2,1322 @@
  "slug": "r-01",
  "crumb_ar": "الجزء الثالث · القسم أ · الموضوع ١٩",
  "crumb_en": "Part 3 · Section A · Topic 19",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "معايير المركز الضريبي: مستويات الثقة والتوثيق",
+   "Tax position standards: levels of confidence and documentation"
+  ],
+  [
+   "العقوبات والتمثيل: من يتحمل ماذا",
+   "Penalties and representation: who carries what"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"المحاسب الضريبي يعمل بيدين: يد مسؤولية مهنية أمام العميل والمهنة، ويد إجراءات أمام مصلحة الضرائب. المسؤولية تسبق الإجراء، لأن الإجراء بلا معيار أخلاقي يصبح توفيرًا ضريبيًا عدوانيًا."},
-        {"type":"p","t":"الفكرة الثانية: كل موقف ضريبي يُقاس بمعيار قوة المركز. المعيار يحدد ماذا تكتب في الإقرار، وماذا تكتب في مذكرة الملف، وماذا تقول للعميل. وكلما ضعف المركز زادت الحاجة إلى الإفصاح."},
-        {"type":"note","t":"قاعدة القرار: اسأل: ما المعيار الذي يطلبه القانون لهذا المركز؟ ومن يتحمّل العقوبة إذا انهار؟ ثم اكتب الملف بما يثبت أنك تحققت."}],
-   "en":[{"type":"p","t":"A tax accountant works with two hands: a professional responsibility toward the client and the profession, and a procedure toward the tax authority. Responsibility comes first, because procedure without an ethical standard becomes aggressive tax minimisation."},
-        {"type":"p","t":"The second idea: every tax position is judged by the strength of its support. The standard determines what goes on the return, what goes in the file memo, and what you tell the client. The weaker the position, the more disclosure is needed."},
-        {"type":"note","t":"Decision rule: ask which standard the law requires for this position, and who bears the penalty if it fails. Then document the file to show you checked."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المحاسب الضريبي يعمل بيدين: يد مسؤولية مهنية أمام العميل والمهنة، ويد إجراءات أمام مصلحة الضرائب. المسؤولية تسبق الإجراء، لأن الإجراء بلا معيار أخلاقي يصبح توفيرًا ضريبيًا عدوانيًا."
+    },
+    {
+     "type": "p",
+     "t": "الفكرة الثانية: كل موقف ضريبي يُقاس بمعيار قوة المركز. المعيار يحدد ماذا تكتب في الإقرار، وماذا تكتب في مذكرة الملف، وماذا تقول للعميل. وكلما ضعف المركز زادت الحاجة إلى الإفصاح."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: اسأل: ما المعيار الذي يطلبه القانون لهذا المركز؟ ومن يتحمّل العقوبة إذا انهار؟ ثم اكتب الملف بما يثبت أنك تحققت."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A tax accountant works with two hands: a professional responsibility toward the client and the profession, and a procedure toward the tax authority. Responsibility comes first, because procedure without an ethical standard becomes aggressive tax minimisation."
+    },
+    {
+     "type": "p",
+     "t": "The second idea: every tax position is judged by the strength of its support. The standard determines what goes on the return, what goes in the file memo, and what you tell the client. The weaker the position, the more disclosure is needed."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: ask which standard the law requires for this position, and who bears the penalty if it fails. Then document the file to show you checked."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"واجبات الممارس"},
-        {"type":"ul","items":["الكفاءة: لا تقبل مهمة خارج معرفتك دون بحث أو استعانة بغيرك.","العناية الواجبة: تحقق من المعلومات، ولا تعتمد على أرقام العميل بلا فحص.","سرية معلومات العميل، مع استثناءات الإفصاح المصرّح بها قانونًا.","تجنّب تضارب المصالح، والإفصاح عنه والحصول على موافقة مكتوبة عند وجوده.","عدم احتساب أتعاب على أساس نسبة من الاسترداد الضريبي في الحالات المحظورة.","عدم تعليق الأتعاب على نتيجة غير معلومة يمكن أن تتحقق بسلوك الممارس."]},
-        {"type":"h","t":"معايير المركز الضريبي"},
-        {"type":"ul","items":["الاحتمال الواقعي (realistic possibility): مركز بدرجة معقولة من الدعم، ويُستخدم لتفادي عقوبة الإهمال.","السلطة الجوهرية (substantial authority): دعم يتجاوز الاحتمال الواقعي لكنه أقل من «الأرجح»؛ يحمي من عقوبة عدم الدقة.","الأرجح صوابًا (more likely than not): أكثر من ٥٠٪ احتمالًا للنجاح، ويُستخدم في الإفصاح عن المراكز المكشوفة.","الإفصاح الكافي: يجب الإفصاح في الإقرار عن المركز المكشوف مع دعم معقول، وإلا فلا يجوز توقيع الإقرار."]},
-        {"type":"h","t":"العقوبات على الممارس"},
-        {"type":"ul","items":["عقوبة إعداد إقرار يتضمن مركزًا غير مدعوم بأساس معقول.","عقوبة عدم العناية الواجبة والرفض المتعمد للتحقق.","عقوبة تعطيل إدارة الضرائب أو تقديم معلومات مضللة.","العقوبات تُقيَّم على الممارس نفسه، ولا تُنقل إلى العميل.","إيقاف أو تعليق حق التمثيل أمام المصلحة في المخالفات الجسيمة."]},
-        {"type":"h","t":"عقوبات العميل"},
-        {"type":"ul","items":["عقوبة عدم الدقة المرتبطة بالإهمال: نسبة من النقص في الضريبة.","عقوبة الغش: نسبة أعلى بكثير عند إثبات النية.","عقوبة تقدير الضريبة التقريبي عند عدم تقديم الإقرار.","إعفاء جزئي عند الإفصاح الكافي وحسن النية."]},
-        {"type":"h","t":"مدة التقادم والإجراءات"},
-        {"type":"ul","items":["المدة العامة لتقييم الضريبة ثلاث سنوات من تاريخ التقديم.","تُمد إلى ست سنوات عند إغفال دخل يتجاوز ٢٥٪ من الدخل المعلن.","لا تنتهي المدة عند عدم تقديم الإقرار أو عند تقديم إقرار كاذب بنية الغش.","التمثيل أمام المصلحة يتطلب توكيلًا رسميًا يحدد نطاقه.","للعميل حق الاعتراض والاستئناف وإجراءات التقاضي، وله حقوق مكفولة في الفحص والتحصيل.","التحصيل له إجراءات وإشعارات ومواعيد، والإهمال فيها يفقد حقوقًا."]},
-        {"type":"h","t":"قاعدة استمرار المهمة"},
-        {"type":"p","t":"لا تقبل مهمة إذا كان العميل يصر على مركز غير مدعوم؛ فحينها إما تُعدّل المهمة أو تنسحب، والإنسحاب نفسه له إجراءات يجب توثيقها."}],
-   "en":[{"type":"h","t":"Practitioner duties"},
-        {"type":"ul","items":["Competence: do not accept work beyond your knowledge without research or another professional.","Due diligence: verify information rather than accepting client figures unexamined.","Confidentiality of client information, subject to disclosures the law requires.","Avoid conflicts of interest, disclose them, and obtain written consent where they exist.","No contingent fees based on a percentage of a tax refund where prohibited.","No fee contingent on an outcome the practitioner can influence."]},
-        {"type":"h","t":"Standards of tax position"},
-        {"type":"ul","items":["Realistic possibility: a position with a reasonable degree of support, used to avoid the negligence penalty.","Substantial authority: support stronger than realistic possibility but below more likely than not, protecting against the accuracy penalty.","More likely than not: better than a 50% chance of success, used when disclosing an uncertain position.","Adequate disclosure: a questionable position must be disclosed on the return with reasonable support, otherwise the return may not be signed."]},
-        {"type":"h","t":"Penalties on the practitioner"},
-        {"type":"ul","items":["Penalty for preparing a return with a position lacking a reasonable basis.","Penalty for failing due diligence or intentionally ignoring facts.","Penalty for impeding the tax administration or providing misleading information.","Penalties fall on the practitioner and are not shifted to the client.","Suspension or disbarment from practice before the authority for serious misconduct."]},
-        {"type":"h","t":"Penalties on the client"},
-        {"type":"ul","items":["Accuracy-related penalty for negligence: a percentage of the underpayment.","Fraud penalty at a much higher rate where intent is established.","Estimated tax penalty for failing to file or pay as required.","Partial relief where there is adequate disclosure and good faith."]},
-        {"type":"h","t":"Statute of limitations and procedure"},
-        {"type":"ul","items":["The general assessment period is three years from filing.","It extends to six years where omitted income exceeds 25% of reported income.","It never closes where no return was filed or where a fraudulent return was filed.","Representation before the authority requires a formal power of attorney that defines its scope.","The client has rights to protest, appeal and litigate, and protected rights during examination and collection.","Collection follows notices and deadlines, and missing them forfeits rights."]},
-        {"type":"h","t":"Engagement continuity"},
-        {"type":"p","t":"Do not accept an engagement where the client insists on an unsupported position. Either the engagement changes or you withdraw, and withdrawal itself follows documented steps."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "واجبات الممارس"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الكفاءة: لا تقبل مهمة خارج معرفتك دون بحث أو استعانة بغيرك.",
+      "العناية الواجبة: تحقق من المعلومات، ولا تعتمد على أرقام العميل بلا فحص.",
+      "سرية معلومات العميل، مع استثناءات الإفصاح المصرّح بها قانونًا.",
+      "تجنّب تضارب المصالح، والإفصاح عنه والحصول على موافقة مكتوبة عند وجوده.",
+      "عدم احتساب أتعاب على أساس نسبة من الاسترداد الضريبي في الحالات المحظورة.",
+      "عدم تعليق الأتعاب على نتيجة غير معلومة يمكن أن تتحقق بسلوك الممارس."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "معايير المركز الضريبي"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الاحتمال الواقعي (realistic possibility): مركز بدرجة معقولة من الدعم، ويُستخدم لتفادي عقوبة الإهمال.",
+      "السلطة الجوهرية (substantial authority): دعم يتجاوز الاحتمال الواقعي لكنه أقل من «الأرجح»؛ يحمي من عقوبة عدم الدقة.",
+      "الأرجح صوابًا (more likely than not): أكثر من ٥٠٪ احتمالًا للنجاح، ويُستخدم في الإفصاح عن المراكز المكشوفة.",
+      "الإفصاح الكافي: يجب الإفصاح في الإقرار عن المركز المكشوف مع دعم معقول، وإلا فلا يجوز توقيع الإقرار."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "العقوبات على الممارس"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "عقوبة إعداد إقرار يتضمن مركزًا غير مدعوم بأساس معقول.",
+      "عقوبة عدم العناية الواجبة والرفض المتعمد للتحقق.",
+      "عقوبة تعطيل إدارة الضرائب أو تقديم معلومات مضللة.",
+      "العقوبات تُقيَّم على الممارس نفسه، ولا تُنقل إلى العميل.",
+      "إيقاف أو تعليق حق التمثيل أمام المصلحة في المخالفات الجسيمة."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "عقوبات العميل"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "عقوبة عدم الدقة المرتبطة بالإهمال: نسبة من النقص في الضريبة.",
+      "عقوبة الغش: نسبة أعلى بكثير عند إثبات النية.",
+      "عقوبة تقدير الضريبة التقريبي عند عدم تقديم الإقرار.",
+      "إعفاء جزئي عند الإفصاح الكافي وحسن النية."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "مدة التقادم والإجراءات"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المدة العامة لتقييم الضريبة ثلاث سنوات من تاريخ التقديم.",
+      "تُمد إلى ست سنوات عند إغفال دخل يتجاوز ٢٥٪ من الدخل المعلن.",
+      "لا تنتهي المدة عند عدم تقديم الإقرار أو عند تقديم إقرار كاذب بنية الغش.",
+      "التمثيل أمام المصلحة يتطلب توكيلًا رسميًا يحدد نطاقه.",
+      "للعميل حق الاعتراض والاستئناف وإجراءات التقاضي، وله حقوق مكفولة في الفحص والتحصيل.",
+      "التحصيل له إجراءات وإشعارات ومواعيد، والإهمال فيها يفقد حقوقًا."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "قاعدة استمرار المهمة"
+    },
+    {
+     "type": "p",
+     "t": "لا تقبل مهمة إذا كان العميل يصر على مركز غير مدعوم؛ فحينها إما تُعدّل المهمة أو تنسحب، والإنسحاب نفسه له إجراءات يجب توثيقها."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "Practitioner duties"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Competence: do not accept work beyond your knowledge without research or another professional.",
+      "Due diligence: verify information rather than accepting client figures unexamined.",
+      "Confidentiality of client information, subject to disclosures the law requires.",
+      "Avoid conflicts of interest, disclose them, and obtain written consent where they exist.",
+      "No contingent fees based on a percentage of a tax refund where prohibited.",
+      "No fee contingent on an outcome the practitioner can influence."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Standards of tax position"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Realistic possibility: a position with a reasonable degree of support, used to avoid the negligence penalty.",
+      "Substantial authority: support stronger than realistic possibility but below more likely than not, protecting against the accuracy penalty.",
+      "More likely than not: better than a 50% chance of success, used when disclosing an uncertain position.",
+      "Adequate disclosure: a questionable position must be disclosed on the return with reasonable support, otherwise the return may not be signed."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Penalties on the practitioner"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Penalty for preparing a return with a position lacking a reasonable basis.",
+      "Penalty for failing due diligence or intentionally ignoring facts.",
+      "Penalty for impeding the tax administration or providing misleading information.",
+      "Penalties fall on the practitioner and are not shifted to the client.",
+      "Suspension or disbarment from practice before the authority for serious misconduct."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Penalties on the client"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Accuracy-related penalty for negligence: a percentage of the underpayment.",
+      "Fraud penalty at a much higher rate where intent is established.",
+      "Estimated tax penalty for failing to file or pay as required.",
+      "Partial relief where there is adequate disclosure and good faith."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Statute of limitations and procedure"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The general assessment period is three years from filing.",
+      "It extends to six years where omitted income exceeds 25% of reported income.",
+      "It never closes where no return was filed or where a fraudulent return was filed.",
+      "Representation before the authority requires a formal power of attorney that defines its scope.",
+      "The client has rights to protest, appeal and litigate, and protected rights during examination and collection.",
+      "Collection follows notices and deadlines, and missing them forfeits rights."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Engagement continuity"
+    },
+    {
+     "type": "p",
+     "t": "Do not accept an engagement where the client insists on an unsupported position. Either the engagement changes or you withdraw, and withdrawal itself follows documented steps."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"في الممارسة، أكبر خطر ليس العقوبة المالية بل فقدان حق التمثيل. لذلك يُوثّق الملف على ثلاثة مستويات: ما قاله العميل، وما تحققت منه، وما استندت إليه من سلطة."},
-        {"type":"p","t":"عند إعداد إقرار، الممارس مسؤول عن العناية الواجبة لا عن صحة كل رقم. لكن إذا اعتمد على رقم بلا سؤال، أو تجاهل تناقضًا واضحًا، صار مسؤولًا عن المركز نفسه."},
-        {"type":"p","t":"عند وجود مركز مكشوف، الخيارات ثلاثة: الإفصاح الكافي، أو تغيير المركز، أو الانسحاب. لا يوجد خيار رابع اسمه «التوقيع والانتظار»."},
-        {"type":"note","t":"قاعدة عملية: أي مركز لن تكتب مذكرته بيدك لو سُئلت بعد سنتين، لا توقّع عليه اليوم."}],
-   "en":[{"type":"p","t":"In practice, the greatest risk is not the monetary penalty but losing the right to represent clients. The file is therefore documented at three levels: what the client said, what you verified, and what authority you relied on."},
-        {"type":"p","t":"When preparing a return, the practitioner is responsible for due diligence rather than for every figure being correct. But relying on a figure without asking, or ignoring an obvious inconsistency, makes the position the practitioner’s own."},
-        {"type":"p","t":"For an uncertain position there are three options: adequate disclosure, changing the position, or withdrawing. There is no fourth option called sign and wait."},
-        {"type":"note","t":"A workable rule: any position whose memo you would not want to write by hand two years from now is a position not to sign today."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الممارسة، أكبر خطر ليس العقوبة المالية بل فقدان حق التمثيل. لذلك يُوثّق الملف على ثلاثة مستويات: ما قاله العميل، وما تحققت منه، وما استندت إليه من سلطة."
+    },
+    {
+     "type": "p",
+     "t": "عند إعداد إقرار، الممارس مسؤول عن العناية الواجبة لا عن صحة كل رقم. لكن إذا اعتمد على رقم بلا سؤال، أو تجاهل تناقضًا واضحًا، صار مسؤولًا عن المركز نفسه."
+    },
+    {
+     "type": "p",
+     "t": "عند وجود مركز مكشوف، الخيارات ثلاثة: الإفصاح الكافي، أو تغيير المركز، أو الانسحاب. لا يوجد خيار رابع اسمه «التوقيع والانتظار»."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: أي مركز لن تكتب مذكرته بيدك لو سُئلت بعد سنتين، لا توقّع عليه اليوم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice, the greatest risk is not the monetary penalty but losing the right to represent clients. The file is therefore documented at three levels: what the client said, what you verified, and what authority you relied on."
+    },
+    {
+     "type": "p",
+     "t": "When preparing a return, the practitioner is responsible for due diligence rather than for every figure being correct. But relying on a figure without asking, or ignoring an obvious inconsistency, makes the position the practitioner’s own."
+    },
+    {
+     "type": "p",
+     "t": "For an uncertain position there are three options: adequate disclosure, changing the position, or withdrawing. There is no fourth option called sign and wait."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: any position whose memo you would not want to write by hand two years from now is a position not to sign today."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"عميل يريد خصم ٢٤٠٫٠٠٠ ريال كمصروف أعمال بلا مستندات، ويقول: «كل منافسيّ يفعلون ذلك». دخله المعلن ٩٠٠٫٠٠٠ ريال، وضريبة الإقرار المقدَّم ١٠٠٫٠٠٠ ريال. سأل الممارس: ما الخطر؟ وما البديل؟"},
-        {"type":"calc","title":"أثر الإغفال والعقوبات","lines":[["الدخل المعلن","٩٠٠٫٠٠٠ ريال"],["حد الإغفال الذي يمد المدة","٩٠٠٫٠٠٠ × ٢٥٪ = ٢٢٥٫٠٠٠ ريال"],["الخصم المطلوب بلا مستند","٢٤٠٫٠٠٠ وهو أكبر من الحد، فقد تمد المدة إلى ٦ سنوات"],["الضريبة الناقصة لو رُفض الخصم","١٠٠٫٠٠٠ ريال"],["عقوبة عدم الدقة ٢٠٪","١٠٠٫٠٠٠ × ٢٠٪ = ٢٠٫٠٠٠ ريال"]]},
-        {"type":"ol","items":["المركز بلا أساس معقول: لا مستندات ولا سند قانوني، فالتوقيع عليه يعرّض الممارس لعقوبة إعداد إقرار بمركز غير مدعوم.","٢٤٠٫٠٠٠ تتجاوز ٢٥٪ من الدخل المعلن، فيصبح الإغفال سببًا لتمديد مدة التقادم إلى ست سنوات، أي تعرّض أطول للفحص.","البديل الصحيح: رفض الخصم بلا مستند، وإذا أراد العميل المضي فعليه الإفصاح الكافي مع دعم معقول، وإلا ينسحب الممارس موثّقًا سبب الانسحاب.","الإفصاح للعميل: العقوبة على المركز غير المدعوم تُقدَّر على الممارس أيضًا، والتوقيع ليس خدمة للعميل بل خطر عليه."]},
-        {"type":"p","t":"الدرس: رقم واحد بلا مستند يمكن أن يفتح ست سنوات من الفحص، ويكلّف الممارس حقه في التمثيل."}],
-   "en":[{"type":"p","t":"A client wants to deduct 240,000 of business expense with no documentation, saying that competitors all do it. Reported income is 900,000 and the tax on the return filed is 100,000. The practitioner asks what the risk is and what the alternative is."},
-        {"type":"calc","title":"Effect of the omission and penalties","lines":[["Reported income","SAR 900,000"],["Omission threshold that extends the period","900,000 × 25% = SAR 225,000"],["Deduction requested with no support","240,000, above the threshold, so the period may extend to six years"],["Understated tax if the deduction is denied","SAR 100,000"],["Accuracy penalty at 20%","100,000 × 20% = SAR 20,000"]]},
-        {"type":"ol","items":["The position has no reasonable basis: no documentation and no legal support, so signing exposes the practitioner to the penalty for an unsupported position.","At 240,000 the item exceeds 25% of reported income, so the omission can extend the assessment period to six years, a longer exposure to examination.","The right alternative is to refuse the undocumented deduction; if the client insists, the position requires adequate disclosure with reasonable support, otherwise the practitioner withdraws and documents why.","Disclose to the client that penalties for an unsupported position also fall on the practitioner, and that signing is a risk to the client rather than a service."]},
-        {"type":"p","t":"The lesson: one undocumented figure can open six years of examination and cost the practitioner the right to practise."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عميل يريد خصم ٢٤٠٫٠٠٠ ريال كمصروف أعمال بلا مستندات، ويقول: «كل منافسيّ يفعلون ذلك». دخله المعلن ٩٠٠٫٠٠٠ ريال، وضريبة الإقرار المقدَّم ١٠٠٫٠٠٠ ريال. سأل الممارس: ما الخطر؟ وما البديل؟"
+    },
+    {
+     "type": "calc",
+     "title": "أثر الإغفال والعقوبات",
+     "lines": [
+      [
+       "الدخل المعلن",
+       "٩٠٠٫٠٠٠ ريال"
+      ],
+      [
+       "حد الإغفال الذي يمد المدة",
+       "٩٠٠٫٠٠٠ × ٢٥٪ = ٢٢٥٫٠٠٠ ريال"
+      ],
+      [
+       "الخصم المطلوب بلا مستند",
+       "٢٤٠٫٠٠٠ وهو أكبر من الحد، فقد تمد المدة إلى ٦ سنوات"
+      ],
+      [
+       "الضريبة الناقصة لو رُفض الخصم",
+       "١٠٠٫٠٠٠ ريال"
+      ],
+      [
+       "عقوبة عدم الدقة ٢٠٪",
+       "١٠٠٫٠٠٠ × ٢٠٪ = ٢٠٫٠٠٠ ريال"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "المركز بلا أساس معقول: لا مستندات ولا سند قانوني، فالتوقيع عليه يعرّض الممارس لعقوبة إعداد إقرار بمركز غير مدعوم.",
+      "٢٤٠٫٠٠٠ تتجاوز ٢٥٪ من الدخل المعلن، فيصبح الإغفال سببًا لتمديد مدة التقادم إلى ست سنوات، أي تعرّض أطول للفحص.",
+      "البديل الصحيح: رفض الخصم بلا مستند، وإذا أراد العميل المضي فعليه الإفصاح الكافي مع دعم معقول، وإلا ينسحب الممارس موثّقًا سبب الانسحاب.",
+      "الإفصاح للعميل: العقوبة على المركز غير المدعوم تُقدَّر على الممارس أيضًا، والتوقيع ليس خدمة للعميل بل خطر عليه."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: رقم واحد بلا مستند يمكن أن يفتح ست سنوات من الفحص، ويكلّف الممارس حقه في التمثيل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A client wants to deduct 240,000 of business expense with no documentation, saying that competitors all do it. Reported income is 900,000 and the tax on the return filed is 100,000. The practitioner asks what the risk is and what the alternative is."
+    },
+    {
+     "type": "calc",
+     "title": "Effect of the omission and penalties",
+     "lines": [
+      [
+       "Reported income",
+       "SAR 900,000"
+      ],
+      [
+       "Omission threshold that extends the period",
+       "900,000 × 25% = SAR 225,000"
+      ],
+      [
+       "Deduction requested with no support",
+       "240,000, above the threshold, so the period may extend to six years"
+      ],
+      [
+       "Understated tax if the deduction is denied",
+       "SAR 100,000"
+      ],
+      [
+       "Accuracy penalty at 20%",
+       "100,000 × 20% = SAR 20,000"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "The position has no reasonable basis: no documentation and no legal support, so signing exposes the practitioner to the penalty for an unsupported position.",
+      "At 240,000 the item exceeds 25% of reported income, so the omission can extend the assessment period to six years, a longer exposure to examination.",
+      "The right alternative is to refuse the undocumented deduction; if the client insists, the position requires adequate disclosure with reasonable support, otherwise the practitioner withdraws and documents why.",
+      "Disclose to the client that penalties for an unsupported position also fall on the practitioner, and that signing is a risk to the client rather than a service."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: one undocumented figure can open six years of examination and cost the practitioner the right to practise."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["العناية الواجبة والكفاءة والسرية وتجنب التضارب: أربعة أركان دائمة.","الاحتمال الواقعي أقل من السلطة الجوهرية، والسلطة الجوهرية أقل من الأرجح صوابًا.","عقوبات الممارس على الممارس، وعقوبات العميل على العميل.","مدة التقادم ٣ سنوات، و٦ عند إغفال أكثر من ٢٥٪، ولا تنتهي عند الغش أو عدم التقديم.","التمثيل يحتاج توكيلًا محدد النطاق.","الإفصاح الكافي شرط لتوقيع إقرار بمركز مكشوف."]},
-        {"type":"ul","items":["خطأ شائع: اعتبار توقيع العميل على الإقرار ينقل المسؤولية للممارس وحده أو للعميل وحده؛ المسؤولية تتوزع.","خطأ شائع: الاعتقاد أن الإفصاح يحمي مركزًا بلا أساس معقول؛ الإفصاح يحتاج دعمًا.","خطأ شائع: تعليق الأتعاب على نتيجة يمكن للممارس التأثير فيها.","خطأ شائع: نسيان أن تمديد المدة إلى ٦ سنوات يعتمد على نسبة الإغفال من الدخل المعلن.","خطأ شائع: الاستمرار في المهمة بعد إصرار العميل على مركز غير مدعوم بلا توثيق للانسحاب."]},
-        {"type":"note","t":"سؤال متكرر: «هل الإفصاح وحده يكفي لمركز ضعيف؟» لا؛ الإفصاح يحتاج أساسًا معقولًا."}],
-   "en":[{"type":"ul","items":["Due diligence, competence, confidentiality and avoiding conflicts are the four permanent pillars.","Realistic possibility sits below substantial authority, which sits below more likely than not.","Practitioner penalties fall on the practitioner and client penalties on the client.","The assessment period is three years, six where more than 25% of income is omitted, and never closes for fraud or non-filing.","Representation requires a power of attorney with a defined scope.","Adequate disclosure is the condition for signing a return with an uncertain position."]},
-        {"type":"ul","items":["Common mistake: assuming the client’s signature moves responsibility entirely to one side; it is shared.","Common mistake: believing disclosure rescues a position with no reasonable basis; disclosure needs support.","Common mistake: making fees contingent on an outcome the practitioner can influence.","Common mistake: forgetting that the six-year extension depends on the omitted percentage of reported income.","Common mistake: continuing an engagement after the client insists on an unsupported position without documenting withdrawal."]},
-        {"type":"note","t":"A recurring question asks whether disclosure alone is enough for a weak position. It is not; disclosure requires a reasonable basis."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "العناية الواجبة والكفاءة والسرية وتجنب التضارب: أربعة أركان دائمة.",
+      "الاحتمال الواقعي أقل من السلطة الجوهرية، والسلطة الجوهرية أقل من الأرجح صوابًا.",
+      "عقوبات الممارس على الممارس، وعقوبات العميل على العميل.",
+      "مدة التقادم ٣ سنوات، و٦ عند إغفال أكثر من ٢٥٪، ولا تنتهي عند الغش أو عدم التقديم.",
+      "التمثيل يحتاج توكيلًا محدد النطاق.",
+      "الإفصاح الكافي شرط لتوقيع إقرار بمركز مكشوف."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: اعتبار توقيع العميل على الإقرار ينقل المسؤولية للممارس وحده أو للعميل وحده؛ المسؤولية تتوزع.",
+      "خطأ شائع: الاعتقاد أن الإفصاح يحمي مركزًا بلا أساس معقول؛ الإفصاح يحتاج دعمًا.",
+      "خطأ شائع: تعليق الأتعاب على نتيجة يمكن للممارس التأثير فيها.",
+      "خطأ شائع: نسيان أن تمديد المدة إلى ٦ سنوات يعتمد على نسبة الإغفال من الدخل المعلن.",
+      "خطأ شائع: الاستمرار في المهمة بعد إصرار العميل على مركز غير مدعوم بلا توثيق للانسحاب."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «هل الإفصاح وحده يكفي لمركز ضعيف؟» لا؛ الإفصاح يحتاج أساسًا معقولًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Due diligence, competence, confidentiality and avoiding conflicts are the four permanent pillars.",
+      "Realistic possibility sits below substantial authority, which sits below more likely than not.",
+      "Practitioner penalties fall on the practitioner and client penalties on the client.",
+      "The assessment period is three years, six where more than 25% of income is omitted, and never closes for fraud or non-filing.",
+      "Representation requires a power of attorney with a defined scope.",
+      "Adequate disclosure is the condition for signing a return with an uncertain position."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: assuming the client’s signature moves responsibility entirely to one side; it is shared.",
+      "Common mistake: believing disclosure rescues a position with no reasonable basis; disclosure needs support.",
+      "Common mistake: making fees contingent on an outcome the practitioner can influence.",
+      "Common mistake: forgetting that the six-year extension depends on the omitted percentage of reported income.",
+      "Common mistake: continuing an engagement after the client insists on an unsupported position without documenting withdrawal."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks whether disclosure alone is enough for a weak position. It is not; disclosure requires a reasonable basis."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"الممارسة الضريبية تُبنى على واجبات مهنية (كفاءة، عناية، سرية، تضارب) وعلى معايير للمركز الضريبي تُقاس بقوة الدعم. العقوبات مزدوجة: على الممارس عند إعداد إقرار بلا أساس معقول، وعلى العميل عند النقص أو الغش. الإجراءات تحكمها مواعيد التقادم والفحص والاعتراض والتحصيل، والتمثيل يحتاج توكيلًا."},
-        {"type":"p","t":"القاعدة الجامعة: المعيار يحدد ما توقّعه، والملف يثبت أنك تحققت، والإفصاح يحمي ما لا تستطيع إثباته."}],
-   "en":[{"type":"p","t":"Tax practice rests on professional duties (competence, diligence, confidentiality, conflicts) and on standards for a tax position measured by the strength of its support. Penalties are two-sided: on the practitioner for a return with no reasonable basis, and on the client for underpayment or fraud. Procedure is governed by limitation periods, examination, protest and collection, and representation requires a power of attorney."},
-        {"type":"p","t":"The unifying rule: the standard determines what you sign, the file proves you checked, and disclosure protects what you cannot prove."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الممارسة الضريبية تُبنى على واجبات مهنية (كفاءة، عناية، سرية، تضارب) وعلى معايير للمركز الضريبي تُقاس بقوة الدعم. العقوبات مزدوجة: على الممارس عند إعداد إقرار بلا أساس معقول، وعلى العميل عند النقص أو الغش. الإجراءات تحكمها مواعيد التقادم والفحص والاعتراض والتحصيل، والتمثيل يحتاج توكيلًا."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: المعيار يحدد ما توقّعه، والملف يثبت أنك تحققت، والإفصاح يحمي ما لا تستطيع إثباته."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Tax practice rests on professional duties (competence, diligence, confidentiality, conflicts) and on standards for a tax position measured by the strength of its support. Penalties are two-sided: on the practitioner for a return with no reasonable basis, and on the client for underpayment or fraud. Procedure is governed by limitation periods, examination, protest and collection, and representation requires a power of attorney."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: the standard determines what you sign, the file proves you checked, and disclosure protects what you cannot prove."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"calc","title":"حسابات متكررة","lines":[["حد تمديد المدة إلى ٦ سنوات","٢٥٪ × الدخل المعلن"],["عقوبة عدم الدقة (تقديرية)","٢٠٪ × النقص في الضريبة"],["عقوبة الغش (تقديرية)","٧٥٪ × النقص في الضريبة"],["صافي المستحق بعد العقوبة","الضريبة الناقصة + العقوبة − المدفوع"]]},
-        {"type":"table","title":"المعايير ومستوى الدعم","head":["المعيار","مستوى الدعم","الأثر"],"rows":[["أساس معقول","أدنى مستوى مقبول","يمنع عقوبة الإعداد بلا أساس"],["احتمال واقعي","دعم معقول","يمنع عقوبة الإهمال"],["سلطة جوهرية","دعم يتجاوز الاحتمال الواقعي","يمنع عقوبة عدم الدقة"],["أرجح صوابًا","أكثر من ٥٠٪","يسمح بالمركز بلا إفصاح في حالات محددة"]]}],
-   "en":[{"type":"calc","title":"Recurring computations","lines":[["Threshold for the six-year extension","25% × reported income"],["Accuracy penalty (illustrative)","20% × tax underpayment"],["Fraud penalty (illustrative)","75% × tax underpayment"],["Net due after penalty","understated tax + penalty − amounts paid"]]},
-        {"type":"table","title":"Standards and level of support","head":["Standard","Level of support","Effect"],"rows":[["Reasonable basis","Lowest acceptable level","Avoids the unsupported-position penalty"],["Realistic possibility","Reasonable degree of support","Avoids the negligence penalty"],["Substantial authority","Stronger than realistic possibility","Avoids the accuracy penalty"],["More likely than not","Better than 50%","Allows a position without disclosure in defined cases"]]}]
+  {
+   "h_ar": "معايير المركز الضريبي: مستويات الثقة والتوثيق",
+   "h_en": "Tax position standards: levels of confidence and documentation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الممارس الضريبي لا يوقّع على مركز ضريبي لأنه «يعتقد أنه صحيح»، بل لأن مستوى الثقة يسمح به. والمستويات عادة ثلاثة: مركز له أساس معقول، ومركز يمكن الدفاع عنه، ومركز لا يصلح. وكل مستوى يحدد الإفصاح والتوثيق."
+    },
+    {
+     "type": "table",
+     "title": "المستويات وما يترتب عليها",
+     "head": [
+      "المستوى",
+      "المعنى",
+      "الإفصاح والتوثيق"
+     ],
+     "rows": [
+      [
+       "ثقة عالية",
+       "الأساس القانوني واضح ومدعوم",
+       "لا إفصاح خاص، توثيق عادي"
+      ],
+      [
+       "أساس معقول",
+       "الحجة معقولة ولو لم تكن مسلّمة",
+       "إفصاح كافٍ في الإقرار"
+      ],
+      [
+       "يمكن الدفاع عنه",
+       "المركز محتمل النجاح لكنه معرّض",
+       "إفصاح موسّع + موافقة العميل"
+      ],
+      [
+       "لا أساس",
+       "لا سند قانوني معقول",
+       "لا يُوقَّع ولا يُقدَّم"
+      ],
+      [
+       "مركز كشف (Disclosure)",
+       "إبلاغ الجهة بالمركز المختلف",
+       "صياغة محددة وتوقيت محدد"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الواجبات الثلاثة التي تُسأل دائمًا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الاستقلال الفكري عن رغبة العميل: لا مركز يُقدَّم لأنه يخفض الضريبة فقط.",
+      "التوثيق: الأساس القانوني، والوقائع، والحكم، ومن اعتمد. الملف هو ما يحمي الممارس.",
+      "الإفصاح للعميل: مخاطر المركز، والعقوبات المحتملة، وما يحتاجه العميل ليقرر.",
+      "السرية: لا إفصاح لجهة خارجية إلا بموافقة أو نص قانوني.",
+      "المواعيد: التقادم والمواعيد النظامية تُحسب بالتاريخ، والجهل بها ليس عذرًا."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: توثيق مركز",
+     "lines": [
+      [
+       "العميل يريد خصم مصروف بلا مستند كافٍ",
+       "طلب"
+      ],
+      [
+       "الأساس: لا مستند ولا حجة قانونية = مستوى «لا أساس»",
+       "تصنيف"
+      ],
+      [
+       "القرار: لا يُوقَّع، ويُشرح للعميل السبب كتابةً",
+       "رفض"
+      ],
+      [
+       "البديل: تصحيح المعالجة أو تقديم المركز كما هو",
+       "مسار بديل"
+      ],
+      [
+       "التوثيق: الطلب، والرفض، والسبب، وتاريخ الإبلاغ",
+       "ملف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الممارس يحمي العميل من نفسه حين يرفض. والملف الموثق يحمي الممارس حين يُسأل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A tax practitioner does not sign a position because 'it feels right' but because the confidence level permits it. Levels are usually three: a position with a reasonable basis, one that is defensible, and one with no basis. Each level sets disclosure and documentation."
+    },
+    {
+     "type": "table",
+     "title": "Levels and their consequences",
+     "head": [
+      "Level",
+      "Meaning",
+      "Disclosure and documentation"
+     ],
+     "rows": [
+      [
+       "High confidence",
+       "The legal basis is clear and supported",
+       "No special disclosure, normal documentation"
+      ],
+      [
+       "Reasonable basis",
+       "The argument is reasonable if not settled",
+       "Adequate disclosure on the return"
+      ],
+      [
+       "Defensible",
+       "The position may succeed but is exposed",
+       "Extended disclosure plus client consent"
+      ],
+      [
+       "No basis",
+       "No reasonable legal support",
+       "Neither signed nor filed"
+      ],
+      [
+       "Disclosure position",
+       "Tell the authority the different position",
+       "Specific wording and timing"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three duties always tested"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Intellectual independence from what the client wants: no position is filed merely because it lowers tax.",
+      "Documentation: the legal basis, the facts, the judgement and who approved it. The file is what protects the practitioner.",
+      "Client disclosure: the risks of the position, the likely penalties, and what the client needs to decide.",
+      "Confidentiality: no disclosure to a third party without consent or a legal requirement.",
+      "Deadlines: limitation periods and statutory dates are counted by date, and ignorance is not an excuse."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: documenting a position",
+     "lines": [
+      [
+       "The client wants an expense deducted with insufficient support",
+       "Request"
+      ],
+      [
+       "The basis: no document and no legal argument = the 'no basis' level",
+       "Classification"
+      ],
+      [
+       "Decision: do not sign, and explain the reason in writing",
+       "Refusal"
+      ],
+      [
+       "Alternative: correct the treatment, or file the position as it is",
+       "Alternative path"
+      ],
+      [
+       "Documentation: the request, the refusal, the reason and the date reported",
+       "File"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the practitioner protects the client from himself by refusing. A documented file protects the practitioner when questioned."
+    }
+   ]
+  },
+  {
+   "h_ar": "العقوبات والتمثيل: من يتحمل ماذا",
+   "h_en": "Penalties and representation: who carries what",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الممارسة الضريبية ثلاثة أطراف: العميل، والممارس، والجهة. والخطأ قد يكون من العميل (معلومات ناقصة) أو من الممارس (إهمال أو مركز بلا أساس) أو من الجهة. وتوزيع المسؤولية يُبنى على من قدّم المعلومة ومن وقّع."
+    },
+    {
+     "type": "table",
+     "title": "توزيع المسؤولية",
+     "head": [
+      "الحالة",
+      "المسؤول",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "معلومة ناقصة قدّمها العميل",
+       "العميل",
+       "عقوبة على الإقرار لا على الممارس"
+      ],
+      [
+       "مركز بلا أساس وقّعه الممارس",
+       "الممارس",
+       "مسؤولية مهنية وتعويض"
+      ],
+      [
+       "إهمال في موعد",
+       "الممارس",
+       "تعويض العميل عن الغرامة الناتجة"
+      ],
+      [
+       "إفصاح خاطئ متعمد",
+       "العميل مع الممارس إن شارك",
+       "مسؤولية مشتركة"
+      ],
+      [
+       "تأخير من الجهة",
+       "لا أحد",
+       "توثيق الطلب والتاريخ"
+      ],
+      [
+       "تمثيل أمام الجهة بلا تفويض مكتوب",
+       "الممارس",
+       "مخالفة مهنية"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التمثيل أمام الجهة: ما يُطلب"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تفويض مكتوب من العميل يحدد نطاق التمثيل (مرحلة، موضوع، سنة).",
+      "معرفة حدود الدور: التمثيل لا يعني تقديم معلومة غير صحيحة ولو طلب العميل.",
+      "الالتزام بطلبات المعلومات في مواعيدها، وتوثيق كل مراسلة.",
+      "إبلاغ العميل بنتيجة التمثيل، لا الاحتفاظ بها.",
+      "إذا اكتشف الممارس خطأً في إقرار سابق، يُبلغ العميل بضرورة التصحيح، ولا يصحح من تلقاء نفسه بلا تفويض."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: من يتحمل الغرامة",
+     "lines": [
+      [
+       "إقرار تأخر تقديمه ٢٠ يومًا لأن الممارس انتظر معلومة من العميل",
+       "واقعة"
+      ],
+      [
+       "العميل أرسل المعلومة متأخرة مع توثيق",
+       "دليل"
+      ],
+      [
+       "التوزيع: التأخير من العميل، والمسؤولية المهنية على الممارس في المتابعة الموثقة",
+       "تحليل"
+      ],
+      [
+       "الحماية: تذكيرات موثقة وطلب معلومة بتاريخ محدد",
+       "إجراء وقائي"
+      ],
+      [
+       "الدرس: الملف يقرر من يتحمل، لا الرواية الشفهية",
+       "خلاصة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تمثيل بلا تفويض، ولا تصحيح بلا إذن، ولا ملف بلا تواريخ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In tax practice there are three parties: the client, the practitioner and the authority. An error may come from the client (incomplete information), the practitioner (negligence or a baseless position) or the authority. Responsibility follows who provided the information and who signed."
+    },
+    {
+     "type": "table",
+     "title": "Allocation of responsibility",
+     "head": [
+      "Case",
+      "Responsible",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Incomplete information from the client",
+       "The client",
+       "A penalty on the return, not on the practitioner"
+      ],
+      [
+       "A baseless position signed by the practitioner",
+       "The practitioner",
+       "Professional liability and compensation"
+      ],
+      [
+       "A missed deadline",
+       "The practitioner",
+       "Compensating the client for the resulting penalty"
+      ],
+      [
+       "Deliberate misstatement",
+       "The client, and the practitioner if complicit",
+       "Joint liability"
+      ],
+      [
+       "Delay by the authority",
+       "No one",
+       "Document the request and the date"
+      ],
+      [
+       "Representation without written authority",
+       "The practitioner",
+       "A professional breach"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Representation before the authority: what is required"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Written client authority defining the scope of representation (stage, matter, year).",
+      "Knowing the limits of the role: representation never means submitting incorrect information even if the client asks.",
+      "Responding to information requests on time, documenting every exchange.",
+      "Reporting the outcome to the client rather than keeping it.",
+      "If the practitioner finds an error in a prior return, the client is told to correct it, and it is not corrected without authority."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: who carries the penalty",
+     "lines": [
+      [
+       "A return filed 20 days late because the practitioner awaited client information",
+       "Event"
+      ],
+      [
+       "The client sent the information late, with evidence",
+       "Evidence"
+      ],
+      [
+       "Allocation: the delay came from the client, but the practitioner's documented follow-up is the professional defence",
+       "Analysis"
+      ],
+      [
+       "Protection: documented reminders and a request with a fixed date",
+       "Preventive action"
+      ],
+      [
+       "Lesson: the file decides who carries it, not the verbal account",
+       "Conclusion"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: no representation without authority, no correction without consent, and no file without dates."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات المواعيد والمسؤولية",
+     "lines": [
+      [
+       "أيام التأخير = تاريخ التقديم − تاريخ الاستحقاق",
+       "موعد"
+      ],
+      [
+       "فترة التقادم = تاريخ الإقرار + المدة النظامية",
+       "تقادم"
+      ],
+      [
+       "أثر الغرامة = الغرامة + الفائدة على المبلغ",
+       "قياس"
+      ],
+      [
+       "نسبة الاكتمال = المستندات المقدمة ÷ المطلوبة",
+       "جودة ملف"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا مركز بلا أساس معقول",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح للعميل بالمخاطر إلزامي",
+       "قاعدة"
+      ],
+      [
+       "لا تمثيل بلا تفويض مكتوب",
+       "قاعدة"
+      ],
+      [
+       "كل تواصل موثق بتاريخ",
+       "قاعدة"
+      ],
+      [
+       "التصحيح يحتاج إذن العميل",
+       "قاعدة"
+      ],
+      [
+       "السرية تُكسر بنص قانوني لا بطلب شفهي",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أعمدة للممارسة الضريبية: أساس معقول، إفصاح صريح، توثيق مؤرخ."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Deadlines and liability",
+     "lines": [
+      [
+       "Days late = filing date - due date",
+       "Deadline"
+      ],
+      [
+       "Limitation period = filing date + statutory period",
+       "Limitation"
+      ],
+      [
+       "Penalty effect = penalty + interest on the amount",
+       "Measurement"
+      ],
+      [
+       "File completeness = documents provided / documents required",
+       "File quality"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No position without a reasonable basis",
+       "Rule"
+      ],
+      [
+       "Disclosing risks to the client is mandatory",
+       "Rule"
+      ],
+      [
+       "No representation without written authority",
+       "Rule"
+      ],
+      [
+       "Every communication is documented with a date",
+       "Rule"
+      ],
+      [
+       "Correction needs the client's consent",
+       "Rule"
+      ],
+      [
+       "Confidentiality is broken by law, not by a verbal request",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three pillars of tax practice: a reasonable basis, explicit disclosure, dated documentation."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات متكررة",
+     "lines": [
+      [
+       "حد تمديد المدة إلى ٦ سنوات",
+       "٢٥٪ × الدخل المعلن"
+      ],
+      [
+       "عقوبة عدم الدقة (تقديرية)",
+       "٢٠٪ × النقص في الضريبة"
+      ],
+      [
+       "عقوبة الغش (تقديرية)",
+       "٧٥٪ × النقص في الضريبة"
+      ],
+      [
+       "صافي المستحق بعد العقوبة",
+       "الضريبة الناقصة + العقوبة − المدفوع"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "المعايير ومستوى الدعم",
+     "head": [
+      "المعيار",
+      "مستوى الدعم",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "أساس معقول",
+       "أدنى مستوى مقبول",
+       "يمنع عقوبة الإعداد بلا أساس"
+      ],
+      [
+       "احتمال واقعي",
+       "دعم معقول",
+       "يمنع عقوبة الإهمال"
+      ],
+      [
+       "سلطة جوهرية",
+       "دعم يتجاوز الاحتمال الواقعي",
+       "يمنع عقوبة عدم الدقة"
+      ],
+      [
+       "أرجح صوابًا",
+       "أكثر من ٥٠٪",
+       "يسمح بالمركز بلا إفصاح في حالات محددة"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Recurring computations",
+     "lines": [
+      [
+       "Threshold for the six-year extension",
+       "25% × reported income"
+      ],
+      [
+       "Accuracy penalty (illustrative)",
+       "20% × tax underpayment"
+      ],
+      [
+       "Fraud penalty (illustrative)",
+       "75% × tax underpayment"
+      ],
+      [
+       "Net due after penalty",
+       "understated tax + penalty − amounts paid"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Standards and level of support",
+     "head": [
+      "Standard",
+      "Level of support",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Reasonable basis",
+       "Lowest acceptable level",
+       "Avoids the unsupported-position penalty"
+      ],
+      [
+       "Realistic possibility",
+       "Reasonable degree of support",
+       "Avoids the negligence penalty"
+      ],
+      [
+       "Substantial authority",
+       "Stronger than realistic possibility",
+       "Avoids the accuracy penalty"
+      ],
+      [
+       "More likely than not",
+       "Better than 50%",
+       "Allows a position without disclosure in defined cases"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة","sub":"الجزء الثالث · القسم أ — الواجبات المهنية، معايير المركز الضريبي، العقوبات، ومواعيد التقادم",
-   "tree":[{"t":"الواجبات","kids":["الكفاءة","العناية الواجبة","السرية","تضارب المصالح"]},
-           {"t":"معايير المركز","kids":["أساس معقول","احتمال واقعي","سلطة جوهرية","أرجح صوابًا"]},
-           {"t":"العقوبات","kids":["على الممارس","على العميل","الإفصاح الكافي"]},
-           {"t":"الإجراءات","kids":["التقادم","الفحص","الاعتراض","التحصيل"]}],
-   "mcq":[
-    {"q":"أي معيار يتجاوز «الاحتمال الواقعي» ويحمي من عقوبة عدم الدقة؟","opts":["الأساس المعقول","السلطة الجوهرية","الأرجح صوابًا","الإفصاح الكافي"],"a":1,"why":"السلطة الجوهرية أعلى من الاحتمال الواقعي وتحمي من عقوبة عدم الدقة."},
-    {"q":"دخل معلن ٩٠٠٫٠٠٠. الحد الذي يمد مدة التقادم إلى ٦ سنوات:","opts":["٩٠٫٠٠٠","٢٢٥٫٠٠٠","٢٤٠٫٠٠٠","٤٥٠٫٠٠٠"],"a":1,"why":"٩٠٠٫٠٠٠ × ٢٥٪ = ٢٢٥٫٠٠٠ ريال."},
-    {"q":"عقوبة الغش تُفرض على:","opts":["الممارس","العميل","كلاهما بالتساوي","المصلحة"],"a":1,"why":"عقوبة الغش على العميل عند إثبات النية، وللممارس عقوبات مستقلة."},
-    {"q":"توكيل التمثيل أمام المصلحة يجب أن:","opts":["يكون شفهيًا","يحدد نطاقه","يشمل كل السنوات","يُجدد سنويًا"],"a":1,"why":"التوكيل الرسمي يحدد نطاق التمثيل وصلاحياته."},
-    {"q":"مركز بلا أساس معقول مع إفصاح كافٍ:","opts":["مقبول","غير مقبول لأن الإفصاح يحتاج أساسًا معقولًا","مقبول إذا وافق العميل","مقبول إذا كان المبلغ صغيرًا"],"a":1,"why":"الإفصاح لا يعالج غياب الأساس المعقول."},
-    {"q":"مدة التقادم العامة لتقييم الضريبة:","opts":["سنتان","٣ سنوات","٦ سنوات","١٠ سنوات"],"a":1,"why":"ثلاث سنوات من التقديم، وتُمد إلى ست عند إغفال أكثر من ٢٥٪."},
-    {"q":"تعليق الأتعاب على نتيجة يمكن للممارس التأثير فيها:","opts":["مسموح دائمًا","محظور","مسموح بموافقة العميل","مسموح في الشركات"],"a":1,"why":"الأتعاب الاحتمالية على نتيجة يمكن للممارس التأثير فيها محظورة."},
-    {"q":"أي واجب يمنع الاعتماد على أرقام العميل دون فحص؟","opts":["السرية","العناية الواجبة","الاستقلالية","الكفاءة"],"a":1,"why":"العناية الواجبة تفرض التحقق من المعلومات لا قبولها كما هي."}
-   ]},
- "en": {"title":"Tax practice ethics and representing clients before the tax authority","sub":"Part 3 · Section A — professional duties, standards for a tax position, penalties, and limitation periods",
-   "tree":[{"t":"Duties","kids":["Competence","Due diligence","Confidentiality","Conflicts"]},
-           {"t":"Standards","kids":["Reasonable basis","Realistic possibility","Substantial authority","More likely than not"]},
-           {"t":"Penalties","kids":["On the practitioner","On the client","Adequate disclosure"]},
-           {"t":"Procedure","kids":["Limitation period","Examination","Protest","Collection"]}],
-   "mcq":[
-    {"q":"Which standard sits above realistic possibility and protects against the accuracy penalty?","opts":["Reasonable basis","Substantial authority","More likely than not","Adequate disclosure"],"a":1,"why":"Substantial authority is stronger than realistic possibility and avoids the accuracy penalty."},
-    {"q":"Reported income is 900,000. The threshold that extends the assessment period to six years is:","opts":["90,000","225,000","240,000","450,000"],"a":1,"why":"900,000 × 25% = SAR 225,000."},
-    {"q":"The fraud penalty is imposed on:","opts":["The practitioner","The client","Both equally","The authority"],"a":1,"why":"The fraud penalty applies to the client where intent is proven, while separate penalties apply to the practitioner."},
-    {"q":"A power of attorney for representation must:","opts":["Be verbal","Define its scope","Cover all years","Be renewed annually"],"a":1,"why":"A formal power of attorney defines the scope and limits of representation."},
-    {"q":"A position with no reasonable basis but with adequate disclosure is:","opts":["Acceptable","Not acceptable because disclosure needs a reasonable basis","Acceptable with client consent","Acceptable if the amount is small"],"a":1,"why":"Disclosure does not cure the absence of a reasonable basis."},
-    {"q":"The general assessment limitation period is:","opts":["Two years","Three years","Six years","Ten years"],"a":1,"why":"Three years from filing, extended to six where more than 25% of income is omitted."},
-    {"q":"A fee contingent on an outcome the practitioner can influence is:","opts":["Always allowed","Prohibited","Allowed with client consent","Allowed for companies"],"a":1,"why":"Contingent fees on outcomes the practitioner can influence are prohibited."},
-    {"q":"Which duty prevents relying on client figures without checking?","opts":["Confidentiality","Due diligence","Independence","Competence"],"a":1,"why":"Due diligence requires verifying information rather than accepting it."}
-   ]}
+ "ar": {
+  "title": "أخلاقيات الممارسة الضريبية والتمثيل أمام المصلحة",
+  "sub": "الجزء الثالث · القسم أ — الواجبات المهنية، معايير المركز الضريبي، العقوبات، ومواعيد التقادم",
+  "tree": [
+   {
+    "t": "الواجبات",
+    "kids": [
+     "الكفاءة",
+     "العناية الواجبة",
+     "السرية",
+     "تضارب المصالح"
+    ]
+   },
+   {
+    "t": "معايير المركز",
+    "kids": [
+     "أساس معقول",
+     "احتمال واقعي",
+     "سلطة جوهرية",
+     "أرجح صوابًا"
+    ]
+   },
+   {
+    "t": "العقوبات",
+    "kids": [
+     "على الممارس",
+     "على العميل",
+     "الإفصاح الكافي"
+    ]
+   },
+   {
+    "t": "الإجراءات",
+    "kids": [
+     "التقادم",
+     "الفحص",
+     "الاعتراض",
+     "التحصيل"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أي معيار يتجاوز «الاحتمال الواقعي» ويحمي من عقوبة عدم الدقة؟",
+    "opts": [
+     "الأساس المعقول",
+     "السلطة الجوهرية",
+     "الأرجح صوابًا",
+     "الإفصاح الكافي"
+    ],
+    "a": 1,
+    "why": "السلطة الجوهرية أعلى من الاحتمال الواقعي وتحمي من عقوبة عدم الدقة."
+   },
+   {
+    "q": "دخل معلن ٩٠٠٫٠٠٠. الحد الذي يمد مدة التقادم إلى ٦ سنوات:",
+    "opts": [
+     "٩٠٫٠٠٠",
+     "٢٢٥٫٠٠٠",
+     "٢٤٠٫٠٠٠",
+     "٤٥٠٫٠٠٠"
+    ],
+    "a": 1,
+    "why": "٩٠٠٫٠٠٠ × ٢٥٪ = ٢٢٥٫٠٠٠ ريال."
+   },
+   {
+    "q": "عقوبة الغش تُفرض على:",
+    "opts": [
+     "الممارس",
+     "العميل",
+     "كلاهما بالتساوي",
+     "المصلحة"
+    ],
+    "a": 1,
+    "why": "عقوبة الغش على العميل عند إثبات النية، وللممارس عقوبات مستقلة."
+   },
+   {
+    "q": "توكيل التمثيل أمام المصلحة يجب أن:",
+    "opts": [
+     "يكون شفهيًا",
+     "يحدد نطاقه",
+     "يشمل كل السنوات",
+     "يُجدد سنويًا"
+    ],
+    "a": 1,
+    "why": "التوكيل الرسمي يحدد نطاق التمثيل وصلاحياته."
+   },
+   {
+    "q": "مركز بلا أساس معقول مع إفصاح كافٍ:",
+    "opts": [
+     "مقبول",
+     "غير مقبول لأن الإفصاح يحتاج أساسًا معقولًا",
+     "مقبول إذا وافق العميل",
+     "مقبول إذا كان المبلغ صغيرًا"
+    ],
+    "a": 1,
+    "why": "الإفصاح لا يعالج غياب الأساس المعقول."
+   },
+   {
+    "q": "مدة التقادم العامة لتقييم الضريبة:",
+    "opts": [
+     "سنتان",
+     "٣ سنوات",
+     "٦ سنوات",
+     "١٠ سنوات"
+    ],
+    "a": 1,
+    "why": "ثلاث سنوات من التقديم، وتُمد إلى ست عند إغفال أكثر من ٢٥٪."
+   },
+   {
+    "q": "تعليق الأتعاب على نتيجة يمكن للممارس التأثير فيها:",
+    "opts": [
+     "مسموح دائمًا",
+     "محظور",
+     "مسموح بموافقة العميل",
+     "مسموح في الشركات"
+    ],
+    "a": 1,
+    "why": "الأتعاب الاحتمالية على نتيجة يمكن للممارس التأثير فيها محظورة."
+   },
+   {
+    "q": "أي واجب يمنع الاعتماد على أرقام العميل دون فحص؟",
+    "opts": [
+     "السرية",
+     "العناية الواجبة",
+     "الاستقلالية",
+     "الكفاءة"
+    ],
+    "a": 1,
+    "why": "العناية الواجبة تفرض التحقق من المعلومات لا قبولها كما هي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Tax practice ethics and representing clients before the tax authority",
+  "sub": "Part 3 · Section A — professional duties, standards for a tax position, penalties, and limitation periods",
+  "tree": [
+   {
+    "t": "Duties",
+    "kids": [
+     "Competence",
+     "Due diligence",
+     "Confidentiality",
+     "Conflicts"
+    ]
+   },
+   {
+    "t": "Standards",
+    "kids": [
+     "Reasonable basis",
+     "Realistic possibility",
+     "Substantial authority",
+     "More likely than not"
+    ]
+   },
+   {
+    "t": "Penalties",
+    "kids": [
+     "On the practitioner",
+     "On the client",
+     "Adequate disclosure"
+    ]
+   },
+   {
+    "t": "Procedure",
+    "kids": [
+     "Limitation period",
+     "Examination",
+     "Protest",
+     "Collection"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Which standard sits above realistic possibility and protects against the accuracy penalty?",
+    "opts": [
+     "Reasonable basis",
+     "Substantial authority",
+     "More likely than not",
+     "Adequate disclosure"
+    ],
+    "a": 1,
+    "why": "Substantial authority is stronger than realistic possibility and avoids the accuracy penalty."
+   },
+   {
+    "q": "Reported income is 900,000. The threshold that extends the assessment period to six years is:",
+    "opts": [
+     "90,000",
+     "225,000",
+     "240,000",
+     "450,000"
+    ],
+    "a": 1,
+    "why": "900,000 × 25% = SAR 225,000."
+   },
+   {
+    "q": "The fraud penalty is imposed on:",
+    "opts": [
+     "The practitioner",
+     "The client",
+     "Both equally",
+     "The authority"
+    ],
+    "a": 1,
+    "why": "The fraud penalty applies to the client where intent is proven, while separate penalties apply to the practitioner."
+   },
+   {
+    "q": "A power of attorney for representation must:",
+    "opts": [
+     "Be verbal",
+     "Define its scope",
+     "Cover all years",
+     "Be renewed annually"
+    ],
+    "a": 1,
+    "why": "A formal power of attorney defines the scope and limits of representation."
+   },
+   {
+    "q": "A position with no reasonable basis but with adequate disclosure is:",
+    "opts": [
+     "Acceptable",
+     "Not acceptable because disclosure needs a reasonable basis",
+     "Acceptable with client consent",
+     "Acceptable if the amount is small"
+    ],
+    "a": 1,
+    "why": "Disclosure does not cure the absence of a reasonable basis."
+   },
+   {
+    "q": "The general assessment limitation period is:",
+    "opts": [
+     "Two years",
+     "Three years",
+     "Six years",
+     "Ten years"
+    ],
+    "a": 1,
+    "why": "Three years from filing, extended to six where more than 25% of income is omitted."
+   },
+   {
+    "q": "A fee contingent on an outcome the practitioner can influence is:",
+    "opts": [
+     "Always allowed",
+     "Prohibited",
+     "Allowed with client consent",
+     "Allowed for companies"
+    ],
+    "a": 1,
+    "why": "Contingent fees on outcomes the practitioner can influence are prohibited."
+   },
+   {
+    "q": "Which duty prevents relying on client figures without checking?",
+    "opts": [
+     "Confidentiality",
+     "Due diligence",
+     "Independence",
+     "Competence"
+    ],
+    "a": 1,
+    "why": "Due diligence requires verifying information rather than accepting it."
+   }
+  ]
+ }
 }
