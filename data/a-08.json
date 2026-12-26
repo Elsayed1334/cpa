@@ -2,106 +2,1263 @@
  "slug": "a-08",
  "crumb_ar": "الجزء الأول · القسم ج · الموضوع ٨",
  "crumb_en": "Part 1 · Section C · Topic 8",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "مراجعة التقدير المحاسبي: ثلاث خطوات واختبار خلفي",
+   "Auditing an accounting estimate: three steps and a back-test"
+  ],
+  [
+   "الأطراف ذات العلاقة والغش: الإجراءات التي لا تُترك للإدارة",
+   "Related parties and fraud: the procedures not left to management"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "o":[],
-   "ar":[{"type":"p","t":"ثلاثة موضوعات تبدو منفصلة وتجمعها فكرة واحدة: الأرقام التي لا يراها المدقق بعينه. التقديرات تُبنى على افتراضات، والأطراف ذات العلاقة تُخفي معاملات وراء علاقات، والغش يخفي نية. في الحالات الثلاث لا يكفي أن تطلب رقمًا، بل تسأل: من بناه، وعلى أي أساس، ومن يستفيد من شكله؟"},
-        {"type":"p","t":"في التقديرات، الخطر ليس في الحساب بل في الافتراض. في الأطراف ذات العلاقة، الخطر ليس في المعاملة بل في عدم الإفصاح. في الغش، الخطر ليس في القيد بل في النية والتحايل. لذلك تُصمَّم الإجراءات لتستهدف النية والافتراض، لا الشكل."},
-        {"type":"note","t":"قاعدة القرار: كل تقدير له بديل (توقع مستقل)، وكل طرف ذي علاقة له أثر مالي (سعر، ضمان، تمويل)، وكل غش له مسار (قيد، تقدير، معاملة غير اعتيادية). ابحث عن المسار."}],
-   "en":[{"type":"p","t":"Three topics look separate but share one idea: numbers the auditor cannot see directly. Estimates rest on assumptions, related parties hide transactions behind relationships, and fraud hides intent. In all three, asking for a figure is not enough; you ask who built it, on what basis, and who benefits from its shape."},
-        {"type":"p","t":"With estimates the risk is in the assumption, not the arithmetic. With related parties the risk is in the non-disclosure, not the transaction. With fraud the risk is in intent and concealment, not the entry. So procedures are designed to attack the assumption and the intent, not the form."},
-        {"type":"note","t":"Decision rule: every estimate has an alternative (an independent expectation), every related party has a financial effect (price, guarantee, financing), and every fraud has a path (an entry, an estimate, an unusual transaction). Look for the path."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "o": [],
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاثة موضوعات تبدو منفصلة وتجمعها فكرة واحدة: الأرقام التي لا يراها المدقق بعينه. التقديرات تُبنى على افتراضات، والأطراف ذات العلاقة تُخفي معاملات وراء علاقات، والغش يخفي نية. في الحالات الثلاث لا يكفي أن تطلب رقمًا، بل تسأل: من بناه، وعلى أي أساس، ومن يستفيد من شكله؟"
+    },
+    {
+     "type": "p",
+     "t": "في التقديرات، الخطر ليس في الحساب بل في الافتراض. في الأطراف ذات العلاقة، الخطر ليس في المعاملة بل في عدم الإفصاح. في الغش، الخطر ليس في القيد بل في النية والتحايل. لذلك تُصمَّم الإجراءات لتستهدف النية والافتراض، لا الشكل."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: كل تقدير له بديل (توقع مستقل)، وكل طرف ذي علاقة له أثر مالي (سعر، ضمان، تمويل)، وكل غش له مسار (قيد، تقدير، معاملة غير اعتيادية). ابحث عن المسار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three topics look separate but share one idea: numbers the auditor cannot see directly. Estimates rest on assumptions, related parties hide transactions behind relationships, and fraud hides intent. In all three, asking for a figure is not enough; you ask who built it, on what basis, and who benefits from its shape."
+    },
+    {
+     "type": "p",
+     "t": "With estimates the risk is in the assumption, not the arithmetic. With related parties the risk is in the non-disclosure, not the transaction. With fraud the risk is in intent and concealment, not the entry. So procedures are designed to attack the assumption and the intent, not the form."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: every estimate has an alternative (an independent expectation), every related party has a financial effect (price, guarantee, financing), and every fraud has a path (an entry, an estimate, an unusual transaction). Look for the path."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"التقديرات المحاسبية"},
-        {"type":"ul","items":["أمثلة: مخصص التقادم، مخصص الضمان، الخسائر الائتمانية المتوقعة، القيمة العادلة، الالتزامات المحتملة، الإهلاك.","خطر التقدير يرتفع بالذاتية وعدم اليقين والتغيير في الطريقة.","إشارات التحيّز الإداري: تغيير الافتراضات بلا سبب، تقديرات تقع دائمًا في الحد المواتي، اختيار نقاط في نهاية المدى، تأخير الاعتراف بالخسائر."]},
-        {"type":"p","t":"ثلاثة أساليب لاختبار التقدير: تقييم عملية الإدارة (كيف بُنيت الافتراضات)، أو بناء توقع مستقل يقارن بتقدير الإدارة، أو مراجعة أحداث لاحقة تُثبت النتيجة. الأقوى عمليًا: الجمع بين تقييم العملية وتوقع مستقل."},
-        {"type":"h","t":"الأطراف ذات العلاقة"},
-        {"type":"ul","items":["تحديد الأطراف: هيكل الملكية، مجلس الإدارة، الإفصاحات، سجلات المعاملات، الاستفسار عن العلاقات غير المعلنة.","تقييم المعاملات: هل هي في سياق العمل العادي؟ هل بشروط مماثلة لمعاملة مع طرف مستقل؟","الإفصاح: الاسم والعلاقة والمبلغ والشروط والأرصدة القائمة.","إشارات الخطر: أسعار غير منطقية، ضمانات متبادلة، تمويل بلا فائدة، معاملات في نهاية السنة، أطراف لم تكن معروفة سابقًا."]},
-        {"type":"h","t":"إجراءات الغش"},
-        {"type":"ol","items":["تقييم مخاطر الغش في كل مهمة، مع الافتراضين: الاعتراف بالإيراد وتجاوز الإدارة.","عصف ذهني للفريق حول كيف وأين يمكن تحريف القوائم في هذه المنشأة تحديدًا.","إجراءات موجهة: اختبار قيود اليومية، مراجعة التقديرات للتحيّز، فحص المعاملات غير الاعتيادية، اختبار صحة الاعتراف بالإيراد.","الاستجابة عند وجود دليل: توسيع الإجراءات، إبلاغ المستوى المناسب، والنظر في الآثار على التقرير."]},
-        {"type":"h","t":"الإبلاغ"},
-        {"type":"p","t":"الغش الذي يشمل الإدارة العليا يُبلَّغ لمن يتولى الحوكمة، والقانون يحدد ما يُبلَّغ للجهات التنظيمية. لا يجوز إخفاء الغش بحجة السرية، ولا إبلاغ أطراف خارجية بلا أساس قانوني."}],
-   "en":[{"type":"h","t":"Accounting estimates"},
-        {"type":"ul","items":["Examples: inventory obsolescence allowance, warranty provision, expected credit losses, fair value, contingent liabilities, depreciation.","Estimation risk rises with subjectivity, uncertainty and change in method.","Indicators of management bias: assumptions changed without reason, estimates that always land at the favourable end, picking points at the edge of a range, delaying loss recognition."]},
-        {"type":"p","t":"Three ways to test an estimate: evaluate management’s process (how the assumptions were built), develop an independent expectation and compare it with management’s, or review subsequent events that reveal the outcome. Practically the strongest is combining process evaluation with an independent expectation."},
-        {"type":"h","t":"Related parties"},
-        {"type":"ul","items":["Identifying them: ownership structure, board, disclosures, transaction records, inquiry about undisclosed relationships.","Evaluating transactions: are they in the normal course of business, and on terms similar to an arm’s-length transaction?","Disclosure: name, relationship, amount, terms and outstanding balances.","Risk indicators: implausible prices, mutual guarantees, interest-free financing, year-end transactions, previously unknown parties."]},
-        {"type":"h","t":"Fraud procedures"},
-        {"type":"ol","items":["Assess fraud risk on every engagement, with the two presumptions: revenue recognition and management override.","Brainstorm with the team about how and where the statements could be misstated in this specific entity.","Targeted procedures: journal entry testing, reviewing estimates for bias, inspecting unusual transactions, testing revenue recognition.","Response when evidence appears: expand procedures, communicate at the right level, and consider the effect on the report."]},
-        {"type":"h","t":"Communication"},
-        {"type":"p","t":"Fraud involving senior management is communicated to those charged with governance, and law determines what goes to regulators. Concealing fraud under the label of confidentiality is not permitted, and reporting to outside parties requires a legal basis."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "التقديرات المحاسبية"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "أمثلة: مخصص التقادم، مخصص الضمان، الخسائر الائتمانية المتوقعة، القيمة العادلة، الالتزامات المحتملة، الإهلاك.",
+      "خطر التقدير يرتفع بالذاتية وعدم اليقين والتغيير في الطريقة.",
+      "إشارات التحيّز الإداري: تغيير الافتراضات بلا سبب، تقديرات تقع دائمًا في الحد المواتي، اختيار نقاط في نهاية المدى، تأخير الاعتراف بالخسائر."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ثلاثة أساليب لاختبار التقدير: تقييم عملية الإدارة (كيف بُنيت الافتراضات)، أو بناء توقع مستقل يقارن بتقدير الإدارة، أو مراجعة أحداث لاحقة تُثبت النتيجة. الأقوى عمليًا: الجمع بين تقييم العملية وتوقع مستقل."
+    },
+    {
+     "type": "h",
+     "t": "الأطراف ذات العلاقة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تحديد الأطراف: هيكل الملكية، مجلس الإدارة، الإفصاحات، سجلات المعاملات، الاستفسار عن العلاقات غير المعلنة.",
+      "تقييم المعاملات: هل هي في سياق العمل العادي؟ هل بشروط مماثلة لمعاملة مع طرف مستقل؟",
+      "الإفصاح: الاسم والعلاقة والمبلغ والشروط والأرصدة القائمة.",
+      "إشارات الخطر: أسعار غير منطقية، ضمانات متبادلة، تمويل بلا فائدة، معاملات في نهاية السنة، أطراف لم تكن معروفة سابقًا."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "إجراءات الغش"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "تقييم مخاطر الغش في كل مهمة، مع الافتراضين: الاعتراف بالإيراد وتجاوز الإدارة.",
+      "عصف ذهني للفريق حول كيف وأين يمكن تحريف القوائم في هذه المنشأة تحديدًا.",
+      "إجراءات موجهة: اختبار قيود اليومية، مراجعة التقديرات للتحيّز، فحص المعاملات غير الاعتيادية، اختبار صحة الاعتراف بالإيراد.",
+      "الاستجابة عند وجود دليل: توسيع الإجراءات، إبلاغ المستوى المناسب، والنظر في الآثار على التقرير."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الإبلاغ"
+    },
+    {
+     "type": "p",
+     "t": "الغش الذي يشمل الإدارة العليا يُبلَّغ لمن يتولى الحوكمة، والقانون يحدد ما يُبلَّغ للجهات التنظيمية. لا يجوز إخفاء الغش بحجة السرية، ولا إبلاغ أطراف خارجية بلا أساس قانوني."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "Accounting estimates"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Examples: inventory obsolescence allowance, warranty provision, expected credit losses, fair value, contingent liabilities, depreciation.",
+      "Estimation risk rises with subjectivity, uncertainty and change in method.",
+      "Indicators of management bias: assumptions changed without reason, estimates that always land at the favourable end, picking points at the edge of a range, delaying loss recognition."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Three ways to test an estimate: evaluate management’s process (how the assumptions were built), develop an independent expectation and compare it with management’s, or review subsequent events that reveal the outcome. Practically the strongest is combining process evaluation with an independent expectation."
+    },
+    {
+     "type": "h",
+     "t": "Related parties"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Identifying them: ownership structure, board, disclosures, transaction records, inquiry about undisclosed relationships.",
+      "Evaluating transactions: are they in the normal course of business, and on terms similar to an arm’s-length transaction?",
+      "Disclosure: name, relationship, amount, terms and outstanding balances.",
+      "Risk indicators: implausible prices, mutual guarantees, interest-free financing, year-end transactions, previously unknown parties."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Fraud procedures"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Assess fraud risk on every engagement, with the two presumptions: revenue recognition and management override.",
+      "Brainstorm with the team about how and where the statements could be misstated in this specific entity.",
+      "Targeted procedures: journal entry testing, reviewing estimates for bias, inspecting unusual transactions, testing revenue recognition.",
+      "Response when evidence appears: expand procedures, communicate at the right level, and consider the effect on the report."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Communication"
+    },
+    {
+     "type": "p",
+     "t": "Fraud involving senior management is communicated to those charged with governance, and law determines what goes to regulators. Concealing fraud under the label of confidentiality is not permitted, and reporting to outside parties requires a legal basis."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"في التقديرات، ابدأ بالسؤال: ما الذي يحرّك الرقم؟ إن كان معدل تقادم، فما تاريخ المبيعات لكل صنف؟ وإن كان مخصص ضمان، فما بيانات المطالبات الفعلية؟ ثم اطلب من الإدارة الافتراضات مكتوبة، لا شفهية."},
-        {"type":"p","t":"في الأطراف ذات العلاقة، الفحص الأقوى ليس الاستفسار بل التقاطع: مطابقة أسماء الموردين مع سجلات الملكية، وفحص المدفوعات لشركات يملكها أعضاء مجلس الإدارة، ومقارنة الأسعار بالسوق. المعاملة غير المعلنة تُكشف بالبيانات لا بالإقرار."},
-        {"type":"p","t":"في الغش، الاختبار الأكثر إنتاجًا هو قيود اليومية: القيود اليدوية في نهاية الفترة، والقيود ذات الأرقام المستديرة، والقيود التي تعكس اتجاهًا، والقيود على حسابات غير معتادة، والقيود التي أُعدّت بعد الإغلاق."},
-        {"type":"note","t":"قاعدة عملية: إذا كان تفسير الإدارة للتقدير أو للمعاملة منطقيًا لكنه غير موثق، فاطلب التوثيق قبل قبوله — الافتراض غير المكتوب لا يمكن اختباره."}],
-   "en":[{"type":"p","t":"With estimates, start by asking what drives the number. If it is an obsolescence rate, what is the sales history by product line? If it is a warranty provision, what do actual claims show? Then ask for management’s assumptions in writing, not orally."},
-        {"type":"p","t":"With related parties the strongest work is cross-checking, not inquiry: matching supplier names to ownership records, inspecting payments to companies owned by directors, and comparing prices with the market. An undisclosed transaction is revealed by data, not by a representation."},
-        {"type":"p","t":"For fraud, the most productive test is journal entries: manual entries at period end, round-number entries, entries that reverse a trend, entries to unusual accounts, and entries posted after close."},
-        {"type":"note","t":"A workable rule: if management’s explanation is logical but undocumented, ask for the documentation before accepting it. An unwritten assumption cannot be tested."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في التقديرات، ابدأ بالسؤال: ما الذي يحرّك الرقم؟ إن كان معدل تقادم، فما تاريخ المبيعات لكل صنف؟ وإن كان مخصص ضمان، فما بيانات المطالبات الفعلية؟ ثم اطلب من الإدارة الافتراضات مكتوبة، لا شفهية."
+    },
+    {
+     "type": "p",
+     "t": "في الأطراف ذات العلاقة، الفحص الأقوى ليس الاستفسار بل التقاطع: مطابقة أسماء الموردين مع سجلات الملكية، وفحص المدفوعات لشركات يملكها أعضاء مجلس الإدارة، ومقارنة الأسعار بالسوق. المعاملة غير المعلنة تُكشف بالبيانات لا بالإقرار."
+    },
+    {
+     "type": "p",
+     "t": "في الغش، الاختبار الأكثر إنتاجًا هو قيود اليومية: القيود اليدوية في نهاية الفترة، والقيود ذات الأرقام المستديرة، والقيود التي تعكس اتجاهًا، والقيود على حسابات غير معتادة، والقيود التي أُعدّت بعد الإغلاق."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: إذا كان تفسير الإدارة للتقدير أو للمعاملة منطقيًا لكنه غير موثق، فاطلب التوثيق قبل قبوله — الافتراض غير المكتوب لا يمكن اختباره."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "With estimates, start by asking what drives the number. If it is an obsolescence rate, what is the sales history by product line? If it is a warranty provision, what do actual claims show? Then ask for management’s assumptions in writing, not orally."
+    },
+    {
+     "type": "p",
+     "t": "With related parties the strongest work is cross-checking, not inquiry: matching supplier names to ownership records, inspecting payments to companies owned by directors, and comparing prices with the market. An undisclosed transaction is revealed by data, not by a representation."
+    },
+    {
+     "type": "p",
+     "t": "For fraud, the most productive test is journal entries: manual entries at period end, round-number entries, entries that reverse a trend, entries to unusual accounts, and entries posted after close."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: if management’s explanation is logical but undocumented, ask for the documentation before accepting it. An unwritten assumption cannot be tested."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"شركة تبيع أجهزة بضمان سنتين. الإيراد ١٢٠ مليون ريال، والأهمية الكلية ٣٠٠٫٠٠٠ ريال. قدّرت الإدارة مخصص الضمان بـ ١٫٢٪ من الإيراد = ١٫٤٤٠٫٠٠٠ ريال. بيانات ثلاث سنوات تُظهر معدل مطالبات فعلي ١٫٥٪، وارتفع في السنة الحالية إلى ١٫٨٪ بعد تغيير أحد المكونات. كما منحت الشركة قرضًا بلا فائدة لشركة يملكها عضو مجلس إدارة بمبلغ ٢٫٠٠٠٫٠٠٠ ريال، ولم يُفصح عنه ولم يُحتسب له عائد."},
-        {"type":"calc","title":"الأرقام قبل الحكم","lines":[["مخصص الإدارة","١٢٠٫٠٠٠٫٠٠٠ × ١٫٢٪ = ١٫٤٤٠٫٠٠٠ ريال"],["التوقع المستقل بناءً على المعدل الحالي","١٢٠٫٠٠٠٫٠٠٠ × ١٫٨٪ = ٢٫١٦٠٫٠٠٠ ريال"],["الفرق","٧٢٠٫٠٠٠ ريال"],["الفرق مقابل الأهمية الكلية","٧٢٠٫٠٠٠ ÷ ٣٠٠٫٠٠٠ = ٢٫٤ مرة"],["عائد سوقي مفقود على القرض (٦٪)","٢٫٠٠٠٫٠٠٠ × ٦٪ = ١٢٠٫٠٠٠ ريال سنويًا"]]},
-        {"type":"ol","items":["فرق التقدير ٧٢٠٫٠٠٠ ريال يتجاوز الأهمية الكلية بأكثر من مرتين، فهو تحريف جوهري في المخصص ويحتاج تعديلًا أو تأثيرًا في الرأي.","سبب الفرق واضح: ارتفاع معدل المطالبات وتغيير مكوّن، وعدم تحديث الافتراض يُعد تحيّزًا إداريًا يحتاج إبلاغًا.","القرض للشركة المرتبطة: عدم الإفصاح تحريف جوهري نوعيًا حتى لو كان العائد ١٢٠٫٠٠٠ ريال فقط، لأنه يخفي معاملة مع طرف ذي علاقة ويخالف معيار الإفصاح.","المطلوب: الإفصاح عن المعاملة وشروطها والأرصدة، واحتساب العائد أو تفسير استبعاده، وتوثيق التقييم.","التوثيق: التوقع المستقل ومصادره، وأثر الفرق، ومراسلات الإدارة، وأساس الحكم النوعي على القرض."]},
-        {"type":"p","t":"الدرس: التقدير والطرف ذو العلاقة يُحكمان برقم ونوع معًا. من يجمع الأرقام فقط يفوّت الإفصاح، ومن يبحث عن الإفصاح فقط يفوّت المبلغ."}],
-   "en":[{"type":"p","t":"A company sells devices with a two-year warranty. Revenue is SAR 120 million and overall materiality is SAR 300,000. Management estimates the warranty provision at 1.2% of revenue, or SAR 1,440,000. Three years of data show an actual claims rate of 1.5%, rising to 1.8% this year after a component change. The company also made an interest-free loan of SAR 2,000,000 to a company owned by a director, undisclosed, with no imputed interest."},
-        {"type":"calc","title":"The numbers before the judgment","lines":[["Management’s provision","120,000,000 × 1.2% = SAR 1,440,000"],["Independent expectation at the current rate","120,000,000 × 1.8% = SAR 2,160,000"],["Difference","SAR 720,000"],["Difference against overall materiality","720,000 ÷ 300,000 = 2.4 times"],["Forgone market interest on the loan (6%)","2,000,000 × 6% = SAR 120,000 a year"]]},
-        {"type":"ol","items":["The SAR 720,000 estimate difference is more than twice materiality, so it is a material misstatement in the provision requiring adjustment or an effect on the opinion.","The cause is clear: a rising claims rate and a component change, and not updating the assumption is management bias that must be communicated.","The loan to the related company: non-disclosure is qualitatively material even though the interest is only SAR 120,000, because it hides a related-party transaction and breaches disclosure.","Required: disclose the transaction, its terms and balances, recognise interest or explain its omission, and document the assessment.","Documentation: the independent expectation and its sources, the effect of the difference, correspondence with management, and the basis of the qualitative judgment."]},
-        {"type":"p","t":"The lesson: estimates and related parties are judged by number and nature together. Adding the figures only misses disclosure; hunting only disclosure misses the amount."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة تبيع أجهزة بضمان سنتين. الإيراد ١٢٠ مليون ريال، والأهمية الكلية ٣٠٠٫٠٠٠ ريال. قدّرت الإدارة مخصص الضمان بـ ١٫٢٪ من الإيراد = ١٫٤٤٠٫٠٠٠ ريال. بيانات ثلاث سنوات تُظهر معدل مطالبات فعلي ١٫٥٪، وارتفع في السنة الحالية إلى ١٫٨٪ بعد تغيير أحد المكونات. كما منحت الشركة قرضًا بلا فائدة لشركة يملكها عضو مجلس إدارة بمبلغ ٢٫٠٠٠٫٠٠٠ ريال، ولم يُفصح عنه ولم يُحتسب له عائد."
+    },
+    {
+     "type": "calc",
+     "title": "الأرقام قبل الحكم",
+     "lines": [
+      [
+       "مخصص الإدارة",
+       "١٢٠٫٠٠٠٫٠٠٠ × ١٫٢٪ = ١٫٤٤٠٫٠٠٠ ريال"
+      ],
+      [
+       "التوقع المستقل بناءً على المعدل الحالي",
+       "١٢٠٫٠٠٠٫٠٠٠ × ١٫٨٪ = ٢٫١٦٠٫٠٠٠ ريال"
+      ],
+      [
+       "الفرق",
+       "٧٢٠٫٠٠٠ ريال"
+      ],
+      [
+       "الفرق مقابل الأهمية الكلية",
+       "٧٢٠٫٠٠٠ ÷ ٣٠٠٫٠٠٠ = ٢٫٤ مرة"
+      ],
+      [
+       "عائد سوقي مفقود على القرض (٦٪)",
+       "٢٫٠٠٠٫٠٠٠ × ٦٪ = ١٢٠٫٠٠٠ ريال سنويًا"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "فرق التقدير ٧٢٠٫٠٠٠ ريال يتجاوز الأهمية الكلية بأكثر من مرتين، فهو تحريف جوهري في المخصص ويحتاج تعديلًا أو تأثيرًا في الرأي.",
+      "سبب الفرق واضح: ارتفاع معدل المطالبات وتغيير مكوّن، وعدم تحديث الافتراض يُعد تحيّزًا إداريًا يحتاج إبلاغًا.",
+      "القرض للشركة المرتبطة: عدم الإفصاح تحريف جوهري نوعيًا حتى لو كان العائد ١٢٠٫٠٠٠ ريال فقط، لأنه يخفي معاملة مع طرف ذي علاقة ويخالف معيار الإفصاح.",
+      "المطلوب: الإفصاح عن المعاملة وشروطها والأرصدة، واحتساب العائد أو تفسير استبعاده، وتوثيق التقييم.",
+      "التوثيق: التوقع المستقل ومصادره، وأثر الفرق، ومراسلات الإدارة، وأساس الحكم النوعي على القرض."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: التقدير والطرف ذو العلاقة يُحكمان برقم ونوع معًا. من يجمع الأرقام فقط يفوّت الإفصاح، ومن يبحث عن الإفصاح فقط يفوّت المبلغ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company sells devices with a two-year warranty. Revenue is SAR 120 million and overall materiality is SAR 300,000. Management estimates the warranty provision at 1.2% of revenue, or SAR 1,440,000. Three years of data show an actual claims rate of 1.5%, rising to 1.8% this year after a component change. The company also made an interest-free loan of SAR 2,000,000 to a company owned by a director, undisclosed, with no imputed interest."
+    },
+    {
+     "type": "calc",
+     "title": "The numbers before the judgment",
+     "lines": [
+      [
+       "Management’s provision",
+       "120,000,000 × 1.2% = SAR 1,440,000"
+      ],
+      [
+       "Independent expectation at the current rate",
+       "120,000,000 × 1.8% = SAR 2,160,000"
+      ],
+      [
+       "Difference",
+       "SAR 720,000"
+      ],
+      [
+       "Difference against overall materiality",
+       "720,000 ÷ 300,000 = 2.4 times"
+      ],
+      [
+       "Forgone market interest on the loan (6%)",
+       "2,000,000 × 6% = SAR 120,000 a year"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "The SAR 720,000 estimate difference is more than twice materiality, so it is a material misstatement in the provision requiring adjustment or an effect on the opinion.",
+      "The cause is clear: a rising claims rate and a component change, and not updating the assumption is management bias that must be communicated.",
+      "The loan to the related company: non-disclosure is qualitatively material even though the interest is only SAR 120,000, because it hides a related-party transaction and breaches disclosure.",
+      "Required: disclose the transaction, its terms and balances, recognise interest or explain its omission, and document the assessment.",
+      "Documentation: the independent expectation and its sources, the effect of the difference, correspondence with management, and the basis of the qualitative judgment."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: estimates and related parties are judged by number and nature together. Adding the figures only misses disclosure; hunting only disclosure misses the amount."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["ثلاثة أساليب لاختبار التقدير: تقييم العملية، توقع مستقل، أحداث لاحقة.","إشارات التحيّز: افتراضات تتغير بلا سبب، نتائج دائمًا في الحد المواتي، تأخير الاعتراف بالخسائر.","الطرف ذو العلاقة يُفصح عن الاسم والعلاقة والمبلغ والشروط والأرصدة.","الافتراضان في الغش: الاعتراف بالإيراد وتجاوز الإدارة.","اختبار قيود اليومية هو الإجراء الأكثر إنتاجًا لكشف التجاوز.","الغش المتعلق بالإدارة العليا يُبلَّغ لمن يتولى الحوكمة."]},
-        {"type":"ul","items":["خطأ شائع: مقارنة التقدير بالسنة الماضية فقط بدل بناء توقع مستقل من بيانات حالية.","خطأ شائع: قبول افتراضات الإدارة شفهيًا.","خطأ شائع: اعتبار المعاملة مع طرف ذي علاقة مقبولة لأن سعرها «قريب» من السوق دون فحص الشروط.","خطأ شائع: اعتبار الغش مستبعدًا لغياب المؤشرات، مع أن التقييم مطلوب في كل مهمة.","خطأ شائع: إخفاء الغش بحجة السرية المهنية."]},
-        {"type":"note","t":"سؤال متكرر: «ما الإجراء الأفضل لكشف تجاوز الإدارة؟» اختبار قيود اليومية والتقديرات، لا الاعتماد على الضوابط."}],
-   "en":[{"type":"ul","items":["Three ways to test an estimate: process evaluation, independent expectation, subsequent events.","Bias indicators: assumptions changed without reason, results always at the favourable end, delayed loss recognition.","Related-party disclosure covers name, relationship, amount, terms and balances.","The two fraud presumptions: revenue recognition and management override.","Journal entry testing is the most productive procedure against override.","Fraud involving senior management is communicated to those charged with governance."]},
-        {"type":"ul","items":["Common mistake: comparing the estimate with last year instead of building an independent expectation from current data.","Common mistake: accepting management’s assumptions orally.","Common mistake: accepting a related-party transaction because the price looks “close” to market without testing terms.","Common mistake: ruling out fraud because no red flags appeared, though assessment is required every time.","Common mistake: concealing fraud under professional confidentiality."]},
-        {"type":"note","t":"A recurring question asks the best procedure against management override: journal entry and estimate testing, not reliance on controls."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "ثلاثة أساليب لاختبار التقدير: تقييم العملية، توقع مستقل، أحداث لاحقة.",
+      "إشارات التحيّز: افتراضات تتغير بلا سبب، نتائج دائمًا في الحد المواتي، تأخير الاعتراف بالخسائر.",
+      "الطرف ذو العلاقة يُفصح عن الاسم والعلاقة والمبلغ والشروط والأرصدة.",
+      "الافتراضان في الغش: الاعتراف بالإيراد وتجاوز الإدارة.",
+      "اختبار قيود اليومية هو الإجراء الأكثر إنتاجًا لكشف التجاوز.",
+      "الغش المتعلق بالإدارة العليا يُبلَّغ لمن يتولى الحوكمة."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: مقارنة التقدير بالسنة الماضية فقط بدل بناء توقع مستقل من بيانات حالية.",
+      "خطأ شائع: قبول افتراضات الإدارة شفهيًا.",
+      "خطأ شائع: اعتبار المعاملة مع طرف ذي علاقة مقبولة لأن سعرها «قريب» من السوق دون فحص الشروط.",
+      "خطأ شائع: اعتبار الغش مستبعدًا لغياب المؤشرات، مع أن التقييم مطلوب في كل مهمة.",
+      "خطأ شائع: إخفاء الغش بحجة السرية المهنية."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «ما الإجراء الأفضل لكشف تجاوز الإدارة؟» اختبار قيود اليومية والتقديرات، لا الاعتماد على الضوابط."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Three ways to test an estimate: process evaluation, independent expectation, subsequent events.",
+      "Bias indicators: assumptions changed without reason, results always at the favourable end, delayed loss recognition.",
+      "Related-party disclosure covers name, relationship, amount, terms and balances.",
+      "The two fraud presumptions: revenue recognition and management override.",
+      "Journal entry testing is the most productive procedure against override.",
+      "Fraud involving senior management is communicated to those charged with governance."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: comparing the estimate with last year instead of building an independent expectation from current data.",
+      "Common mistake: accepting management’s assumptions orally.",
+      "Common mistake: accepting a related-party transaction because the price looks “close” to market without testing terms.",
+      "Common mistake: ruling out fraud because no red flags appeared, though assessment is required every time.",
+      "Common mistake: concealing fraud under professional confidentiality."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks the best procedure against management override: journal entry and estimate testing, not reliance on controls."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"التقديرات تُختبر بتقييم العملية أو بتوقع مستقل أو بأحداث لاحقة، وتُراقب فيها إشارات التحيّز. الأطراف ذات العلاقة تُحدد وتُقيَّم معاملاتها وتُفصح عنها بالكامل، وعدم الإفصاح تحريف جوهري نوعيًا. الغش يُقيَّم في كل مهمة مع افتراضَي الإيراد وتجاوز الإدارة، وتُصمَّم له إجراءات موجهة أهمها اختبار القيود والتقديرات، ويُبلَّغ لمن يتولى الحوكمة."},
-        {"type":"p","t":"القاعدة الجامعة: في هذه الموضوعات الثلاثة، الدليل لا يأتي من الإقرار بل من البيانات المتقاطعة والافتراض المستقل."}],
-   "en":[{"type":"p","t":"Estimates are tested by process evaluation, an independent expectation or subsequent events, with bias indicators watched. Related parties are identified, their transactions assessed and fully disclosed, and non-disclosure is qualitatively material. Fraud is assessed on every engagement with the revenue and override presumptions, targeted procedures are designed with journal entry and estimate testing at the core, and findings go to those charged with governance."},
-        {"type":"p","t":"The unifying rule: on all three topics, evidence comes not from representations but from cross-checked data and independent expectations."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقديرات تُختبر بتقييم العملية أو بتوقع مستقل أو بأحداث لاحقة، وتُراقب فيها إشارات التحيّز. الأطراف ذات العلاقة تُحدد وتُقيَّم معاملاتها وتُفصح عنها بالكامل، وعدم الإفصاح تحريف جوهري نوعيًا. الغش يُقيَّم في كل مهمة مع افتراضَي الإيراد وتجاوز الإدارة، وتُصمَّم له إجراءات موجهة أهمها اختبار القيود والتقديرات، ويُبلَّغ لمن يتولى الحوكمة."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: في هذه الموضوعات الثلاثة، الدليل لا يأتي من الإقرار بل من البيانات المتقاطعة والافتراض المستقل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Estimates are tested by process evaluation, an independent expectation or subsequent events, with bias indicators watched. Related parties are identified, their transactions assessed and fully disclosed, and non-disclosure is qualitatively material. Fraud is assessed on every engagement with the revenue and override presumptions, targeted procedures are designed with journal entry and estimate testing at the core, and findings go to those charged with governance."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: on all three topics, evidence comes not from representations but from cross-checked data and independent expectations."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"table","title":"إجراءات موجهة لكل موضوع","head":["الموضوع","الإجراء الأقوى","ما يكشفه"],"rows":[["تقدير الإدارة","توقع مستقل من بيانات حديثة","تحيّز الافتراض"],["تقدير عالي اليقين","مراجعة أحداث لاحقة","دقة النتيجة"],["طرف ذو علاقة","تقاطع سجلات الملكية والمدفوعات","معاملة غير معلنة"],["تجاوز الإدارة","اختبار قيود اليومية","قيد يدوي في نهاية الفترة"],["الاعتراف بالإيراد","اختبار شروط التسليم والقطع","إيراد مُقدَّم أو مُبكَّر"]]},
-        {"type":"calc","title":"حسابات متكررة","lines":[["فرق التقدير","تقدير الإدارة − التوقع المستقل"],["نسبة الفرق للأهمية","الفرق ÷ الأهمية الكلية"],["العائد المفقود على قرض بلا فائدة","المبلغ × سعر السوق"],["أثر التحيّز على الربح","فرق التقدير بعد الضريبة"]]}],
-   "en":[{"type":"table","title":"Targeted procedures by topic","head":["Topic","Strongest procedure","What it reveals"],"rows":[["Management estimate","Independent expectation from current data","Assumption bias"],["High-uncertainty estimate","Review of subsequent events","Outcome accuracy"],["Related party","Cross-checking ownership and payment records","Undisclosed transaction"],["Management override","Journal entry testing","Manual period-end entry"],["Revenue recognition","Testing delivery terms and cut-off","Deferred or accelerated revenue"]]},
-        {"type":"calc","title":"Recurring calculations","lines":[["Estimate difference","management estimate − independent expectation"],["Difference against materiality","difference ÷ overall materiality"],["Forgone interest on an interest-free loan","amount × market rate"],["Bias effect on profit","estimate difference after tax"]]}]
+  {
+   "h_ar": "مراجعة التقدير المحاسبي: ثلاث خطوات واختبار خلفي",
+   "h_en": "Auditing an accounting estimate: three steps and a back-test",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقدير ليس رقمًا يُطابق، بل حكم يُختبر. والاختبار يمر بثلاث خطوات: فهم الطريقة التي استخدمتها الإدارة، اختبار البيانات والافتراضات التي بُني عليها، ثم اختبار الحساب نفسه. الأخطاء الحقيقية تقع في الخطوة الثانية أكثر من الثالثة."
+    },
+    {
+     "type": "table",
+     "title": "الخطوات وما يُفحص فيها",
+     "head": [
+      "الخطوة",
+      "السؤال",
+      "مثال مخصص الضمانات"
+     ],
+     "rows": [
+      [
+       "فهم الطريقة",
+       "كيف تُحسب؟ ومن يعتمدها؟",
+       "نسبة من المبيعات × معدل مطالبات تاريخي"
+      ],
+      [
+       "اختبار البيانات",
+       "هل بيانات الأساس كاملة ودقيقة؟",
+       "هل يشمل رقم المبيعات كل الفواتير بما فيها المرتجعات؟"
+      ],
+      [
+       "اختبار الافتراضات",
+       "هل الافتراض معقول ومتسق مع السوق؟",
+       "هل معدل المطالبات التاريخي ما زال ملائمًا بعد تغيّر المنتج؟"
+      ],
+      [
+       "اختبار الحساب",
+       "هل الرياضيات صحيحة؟",
+       "إعادة حساب النسبة × الأساس ومقارنتها"
+      ],
+      [
+       "الاختبار الخلفي",
+       "ماذا حدث لتقديرات السنوات السابقة؟",
+       "مقارنة مخصص كل سنة بالمطالبات الفعلية بعدها"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "متى يُستعان بخبير"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "حين يحتاج التقييم معرفة لا توجد داخل فريق التدقيق (عقارات، آلات، مشتقات، تأمين).",
+      "الخبير مسؤول عن مجاله، والمدقق مسؤول عن تقييم مدى ملاءمة عمله للغرض.",
+      "يُفحص: كفاءة الخبير واستقلاله، وافتراضاته، وبياناته، وطريقة عمله، ونتيجته.",
+      "استنتاج الخبير ليس رأيًا نهائيًا: قد يختلف المدقق معه إذا كان الدليل يدعم ذلك."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: اختبار خلفي يكشف تحيّزًا",
+     "lines": [
+      [
+       "مخصص الضمانات ٢٠٢٣: ٣٠٠ ألف، المطالبات الفعلية ٢٠٢٤: ٤١٠ ألف",
+       "مقارنة"
+      ],
+      [
+       "مخصص ٢٠٢٤: ٣٢٠ ألف، المطالبات الفعلية ٢٠٢٥: ٤٦٠ ألف",
+       "تكرار"
+      ],
+      [
+       "النمط: تقدير أقل من الفعلي بنحو ٣٥٪ في سنتين متتاليتين",
+       "تحيّز"
+      ],
+      [
+       "الأثر: تحريف محتمل ١١٠–١٤٠ ألفًا هذا العام + سؤال عن التحيّز",
+       "حكم"
+      ],
+      [
+       "الإجراء: توسيع الاختبار، طلب تعديل، وإبلاغ اللجنة بالنمط لا بالحالة",
+       "إجراء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التقدير الذي يخطئ دائمًا في اتجاه واحد ليس خطأً حسابيًا، بل تحيّزًا إداريًا. والتحيّز يُقاس بالنمط لا بالحالة الواحدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An estimate is not a number to be matched but a judgement to be tested. Testing passes three steps: understand the method management used, test the data and assumptions behind it, then test the calculation. Real errors sit in the second step far more than the third."
+    },
+    {
+     "type": "table",
+     "title": "Steps and what each examines",
+     "head": [
+      "Step",
+      "Question",
+      "Warranty provision example"
+     ],
+     "rows": [
+      [
+       "Understand the method",
+       "How is it computed, and who approves it?",
+       "A percentage of sales times the historical claim rate"
+      ],
+      [
+       "Test the data",
+       "Is the underlying data complete and accurate?",
+       "Does the sales figure include all invoices, including returns?"
+      ],
+      [
+       "Test the assumptions",
+       "Is the assumption reasonable and consistent with the market?",
+       "Does the historical claim rate still fit after a product change?"
+      ],
+      [
+       "Test the calculation",
+       "Is the arithmetic right?",
+       "Recalculate the rate times the base and compare"
+      ],
+      [
+       "Back-test",
+       "What happened to prior years' estimates?",
+       "Compare each year's provision with claims that followed it"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "When an expert is engaged"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Where valuation needs knowledge the audit team does not hold (property, plant, derivatives, insurance).",
+      "The expert is responsible for their field; the auditor is responsible for judging whether their work fits the purpose.",
+      "What is examined: the expert's competence and objectivity, their assumptions, data, method and conclusion.",
+      "An expert's conclusion is not final: the auditor may disagree where the evidence supports it."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a back-test that reveals bias",
+     "lines": [
+      [
+       "2023 provision 300k, actual 2024 claims 410k",
+       "Comparison"
+      ],
+      [
+       "2024 provision 320k, actual 2025 claims 460k",
+       "Repeat"
+      ],
+      [
+       "Pattern: estimates below actuals by about 35% two years running",
+       "Bias"
+      ],
+      [
+       "Effect: a probable 110k-140k misstatement this year plus a question about bias",
+       "Judgement"
+      ],
+      [
+       "Action: extend testing, request adjustment, report the pattern (not the case) to the committee",
+       "Action"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "An estimate that always errs in one direction is not an arithmetic error but management bias. Bias is measured by the pattern, not by a single case."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأطراف ذات العلاقة والغش: الإجراءات التي لا تُترك للإدارة",
+   "h_en": "Related parties and fraud: the procedures not left to management",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في هذين الموضوعين تحديدًا لا يكفي السؤال، لأن الخطر هو أن تُخفى الحقيقة. لذلك تُضاف إجراءات لا تعتمد على ما تقوله الإدارة: فحص سجلات المجلس، مراجعة القيود غير العادية، فحص تحويلات بنكية، ومقارنة أطراف ذات علاقة بقوائم خارجية."
+    },
+    {
+     "type": "table",
+     "title": "إجراءات إلزامية في مخاطر الغش",
+     "head": [
+      "الإجراء",
+      "ما يكشفه",
+      "لماذا لا يُترك للإدارة"
+     ],
+     "rows": [
+      [
+       "فحص قيود اليومية غير العادية (نهاية الفترة، أرقام مستديرة، مستخدم غير معتاد)",
+       "تلاعب في الأرقام",
+       "لأن من يتلاعب لن يُبلغ عنه"
+      ],
+      [
+       "مراجعة التقديرات للتحيّز",
+       "تسوية النتائج بالتحيّز",
+       "التحيّز يظهر في النمط لا في الإفصاح"
+      ],
+      [
+       "فحص المعاملات غير العادية، خصوصًا قرب نهاية السنة",
+       "إيراد أو مصروف مُدار",
+       "لأن التوقيت هو أداة التلاعب الأولى"
+      ],
+      [
+       "مراجعة تحويلات الأطراف ذات العلاقة مقابل قوائم معروفة",
+       "علاقات غير مفصح عنها",
+       "الإخفاء هو جوهر المشكلة"
+      ],
+      [
+       "إجراءات غير متوقعة (توقيت أو عينة أو نطاق غير معلن)",
+       "التلاعب المُعدّ مسبقًا",
+       "لأن التلاعب يُعدّ لتوقعات معلومة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "مؤشرات تستحق تعميقًا لا تسجيلًا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "فروق غير مفسّرة بين السجلات والواقع تتكرر في نفس الفرع.",
+      "موظف واحد يملك من البداية للنهاية (إنشاء مورد + اعتماد + دفع).",
+      "ضغط غير معتاد على الفريق لإنهاء الأرقام في تاريخ محدد.",
+      "معاملات بمبالغ مستديرة أو متكررة بنفس القيمة.",
+      "تغيير مدقق أو مدير مالي بعد خلاف على معالجة محاسبية.",
+      "كل مؤشر ليس دليلًا، لكنه يُلزم بإجراء إضافي موثق. ومن لا يفعل يترك الخطر بلا جواب."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: من مؤشر إلى إجراء",
+     "lines": [
+      [
+       "مؤشر: مورد جديد يعمل مع الشركة ٣ أشهر فقط، ومعه ٤ فواتير بمبالغ متساوية",
+       "إشارة"
+      ],
+      [
+       "إجراء: فحص سجل المورد، عنوانه، حسابه البنكي، ومن اعتمده",
+       "تحقق"
+      ],
+      [
+       "نتيجة: الحساب البنكي مطابق لحساب موظف في قسم المشتريات",
+       "اكتشاف"
+      ],
+      [
+       "أثر: مدفوعات ٢٨٠ ألفًا لأطراف ذات علاقة غير مفصح عنها = تحريف جوهري",
+       "تقييم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل مؤشر غش يُقابله إجراء موثق، أو يُذكر في الملف سبب عدم الحاجة إليه. الصمت ليس استنتاجًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In these two areas in particular, asking is not enough, because the risk is that the truth is hidden. So procedures are added that do not rest on what management says: inspecting board records, reviewing unusual journal entries, examining bank transfers, and matching related parties against external registers."
+    },
+    {
+     "type": "table",
+     "title": "Mandatory procedures for fraud risk",
+     "head": [
+      "Procedure",
+      "What it reveals",
+      "Why it is not left to management"
+     ],
+     "rows": [
+      [
+       "Review unusual journal entries (period end, round amounts, unusual user)",
+       "Manipulation of the numbers",
+       "Whoever manipulates will not report it"
+      ],
+      [
+       "Review estimates for bias",
+       "Managing the result through bias",
+       "Bias shows in the pattern, not the disclosure"
+      ],
+      [
+       "Inspect unusual transactions, especially near year end",
+       "Managed revenue or expense",
+       "Timing is the first tool of manipulation"
+      ],
+      [
+       "Match related party transfers to known lists",
+       "Undisclosed relationships",
+       "Concealment is the essence of the problem"
+      ],
+      [
+       "Unpredictable procedures (timing, sample, unannounced scope)",
+       "Pre-planned manipulation",
+       "Manipulation is built around known expectations"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Indicators that deserve deepening, not a note"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Unexplained record-to-reality differences repeating in the same branch.",
+      "One employee controlling the whole chain (create vendor, approve, pay).",
+      "Unusual pressure on the team to close the numbers by a given date.",
+      "Transactions in round amounts, or repeated at the same value.",
+      "A change of auditor or CFO after a disagreement on accounting treatment.",
+      "No indicator is proof, but each requires a documented additional procedure. Not doing so leaves the risk unanswered."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: from indicator to procedure",
+     "lines": [
+      [
+       "Indicator: a vendor trading for only three months with four equal invoices",
+       "Signal"
+      ],
+      [
+       "Procedure: inspect the vendor file, address, bank account and who approved it",
+       "Verification"
+      ],
+      [
+       "Result: the bank account matches an employee's account in procurement",
+       "Discovery"
+      ],
+      [
+       "Effect: 280,000 paid to an undisclosed related party = material misstatement",
+       "Assessment"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: every fraud indicator gets a documented procedure, or the file states why none was needed. Silence is not a conclusion."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "اختبار التقدير والتحيّز",
+     "lines": [
+      [
+       "انحراف التقدير = (الفعلي − المقدَّر) ÷ المقدَّر",
+       "دقة"
+      ],
+      [
+       "تحيّز = انحراف بنفس الاتجاه في أكثر من سنة",
+       "نمط"
+      ],
+      [
+       "أثر التحريف = الفرق × صافي الأثر الضريبي",
+       "قياس"
+      ],
+      [
+       "حد التدخل = الفرق فوق أهمية الأداء",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "التقدير يُختبر بثلاث خطوات لا واحدة",
+       "قاعدة"
+      ],
+      [
+       "الاختبار الخلفي إلزامي في التقديرات المتكررة",
+       "قاعدة"
+      ],
+      [
+       "الإجراءات غير المتوقعة جزء من الاستجابة لمخاطر الغش",
+       "قاعدة"
+      ],
+      [
+       "الأطراف ذات العلاقة تُكتشف من سجلات لا من إفادة",
+       "قاعدة"
+      ],
+      [
+       "كل مؤشر غش له إجراء موثق",
+       "قاعدة"
+      ],
+      [
+       "التحيّز يُبلَّغ للنمط لا للحالة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات في مخاطر الغش: استقلال المصدر، توقيت غير متوقع، وتوثيق الإجراء."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Estimate and bias testing",
+     "lines": [
+      [
+       "Estimate deviation = (actual - estimate) / estimate",
+       "Accuracy"
+      ],
+      [
+       "Bias = deviation in the same direction across more than one year",
+       "Pattern"
+      ],
+      [
+       "Misstatement effect = difference x net tax effect",
+       "Measurement"
+      ],
+      [
+       "Intervention threshold = difference above performance materiality",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "An estimate is tested in three steps, not one",
+       "Rule"
+      ],
+      [
+       "Back-testing is mandatory for recurring estimates",
+       "Rule"
+      ],
+      [
+       "Unpredictable procedures are part of the fraud response",
+       "Rule"
+      ],
+      [
+       "Related parties are found in records, not in assurances",
+       "Rule"
+      ],
+      [
+       "Every fraud indicator has a documented procedure",
+       "Rule"
+      ],
+      [
+       "Bias is reported as a pattern, not as a case",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words in fraud risk: independent source, unpredictable timing, documented procedure."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "table",
+     "title": "إجراءات موجهة لكل موضوع",
+     "head": [
+      "الموضوع",
+      "الإجراء الأقوى",
+      "ما يكشفه"
+     ],
+     "rows": [
+      [
+       "تقدير الإدارة",
+       "توقع مستقل من بيانات حديثة",
+       "تحيّز الافتراض"
+      ],
+      [
+       "تقدير عالي اليقين",
+       "مراجعة أحداث لاحقة",
+       "دقة النتيجة"
+      ],
+      [
+       "طرف ذو علاقة",
+       "تقاطع سجلات الملكية والمدفوعات",
+       "معاملة غير معلنة"
+      ],
+      [
+       "تجاوز الإدارة",
+       "اختبار قيود اليومية",
+       "قيد يدوي في نهاية الفترة"
+      ],
+      [
+       "الاعتراف بالإيراد",
+       "اختبار شروط التسليم والقطع",
+       "إيراد مُقدَّم أو مُبكَّر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "حسابات متكررة",
+     "lines": [
+      [
+       "فرق التقدير",
+       "تقدير الإدارة − التوقع المستقل"
+      ],
+      [
+       "نسبة الفرق للأهمية",
+       "الفرق ÷ الأهمية الكلية"
+      ],
+      [
+       "العائد المفقود على قرض بلا فائدة",
+       "المبلغ × سعر السوق"
+      ],
+      [
+       "أثر التحيّز على الربح",
+       "فرق التقدير بعد الضريبة"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Targeted procedures by topic",
+     "head": [
+      "Topic",
+      "Strongest procedure",
+      "What it reveals"
+     ],
+     "rows": [
+      [
+       "Management estimate",
+       "Independent expectation from current data",
+       "Assumption bias"
+      ],
+      [
+       "High-uncertainty estimate",
+       "Review of subsequent events",
+       "Outcome accuracy"
+      ],
+      [
+       "Related party",
+       "Cross-checking ownership and payment records",
+       "Undisclosed transaction"
+      ],
+      [
+       "Management override",
+       "Journal entry testing",
+       "Manual period-end entry"
+      ],
+      [
+       "Revenue recognition",
+       "Testing delivery terms and cut-off",
+       "Deferred or accelerated revenue"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Recurring calculations",
+     "lines": [
+      [
+       "Estimate difference",
+       "management estimate − independent expectation"
+      ],
+      [
+       "Difference against materiality",
+       "difference ÷ overall materiality"
+      ],
+      [
+       "Forgone interest on an interest-free loan",
+       "amount × market rate"
+      ],
+      [
+       "Bias effect on profit",
+       "estimate difference after tax"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"التقديرات والأطراف ذات العلاقة وإجراءات الغش","sub":"الجزء الأول · القسم ج — الأرقام التي لا تُرى مباشرة: الافتراض والعلاقة والنية",
-   "tree":[{"t":"التقديرات","kids":["مصادر الخطر","التحيّز الإداري","تقييم العملية","توقع مستقل","أحداث لاحقة"]},
-           {"t":"الأطراف ذات العلاقة","kids":["التحديد","تقييم المعاملة","الإفصاح","مؤشرات الخطر"]},
-           {"t":"الغش","kids":["تقييم المخاطر","افتراضان إلزاميان","إجراءات موجهة","قيود اليومية"]},
-           {"t":"الاستجابة والإبلاغ","kids":["توسيع الإجراءات","الحوكمة","الجهات التنظيمية"]}],
-   "mcq":[
-    {"q":"أي مما يلي إشارة على تحيّز إداري في التقديرات؟","opts":["تحديث الافتراضات بناءً على بيانات جديدة","نتائج التقدير دائمًا في الحد المواتي للإدارة","مراجعة الأحداث اللاحقة","استخدام خبير تقييم"],"a":1,"why":"وقوع التقدير دائمًا في الحد المواتي نمط يرجّح التحيّز، بخلاف التحديث المبني على بيانات."},
-    {"q":"أقوى إجراء لاختبار مخصص ضمان بمعدل مطالبات متغير:","opts":["مقارنة المخصص بالسنة الماضية","بناء توقع مستقل من بيانات المطالبات الفعلية","الاستفسار من المدير المالي","فحص سياسة الضمان"],"a":1,"why":"التوقع المستقل من بيانات حالية يكشف الفرق في الافتراض، أما المقارنة بالسنة الماضية فلا تكفي."},
-    {"q":"عدم الإفصاح عن قرض لشركة يملكها عضو مجلس إدارة:","opts":["غير جوهري إذا كان المبلغ صغيرًا","تحريف جوهري نوعيًا","يُعالج بالإفصاح الشفهي","لا يخص المدقق"],"a":1,"why":"إخفاء معاملة مع طرف ذي علاقة جوهري بطبيعته لأنه يخالف الإفصاح ويغيّر قرار القارئ."},
-    {"q":"ما الافتراضان الإلزاميان في تقييم مخاطر الغش؟","opts":["المخزون والنقد","الاعتراف بالإيراد وتجاوز الإدارة","الأطراف ذات العلاقة والضرائب","التقديرات والرواتب"],"a":1,"why":"المعايير تفترض خطر تحريف الاعتراف بالإيراد وخطر تجاوز الإدارة في كل مهمة."},
-    {"q":"أي إجراء هو الأكثر إنتاجًا لكشف تجاوز الإدارة؟","opts":["الاعتماد على ضوابط الاعتماد","اختبار قيود اليومية","الاستفسار من الإدارة","مراجعة الميزانية"],"a":1,"why":"تجاوز الإدارة لا يُكتشف بالضوابط التي يملكها، بل بفحص القيود اليدوية والتقديرات."},
-    {"q":"عند اكتشاف غش يشمل الإدارة العليا، المطلوب:","opts":["إخفاؤه للسرية","إبلاغ من يتولى الحوكمة","إبلاغ الموظفين","تجاهله إذا كان المبلغ صغيرًا"],"a":1,"why":"الغش المتعلق بالإدارة العليا يُبلَّغ لمن يتولى الحوكمة، والسرية ليست مبررًا للإخفاء."},
-    {"q":"أي مما يلي إشارة خطر في المعاملات مع الأطراف ذات العلاقة؟","opts":["معاملة بسعر السوق مع طرف مستقل","تمويل بلا فائدة لشركة مملوكة لمدير","عقد إيجار موثق بسعر السوق","شراء بمزاد علني"],"a":1,"why":"التمويل بلا فائدة لشركة مرتبطة مؤشر على شروط غير تجارية ويحتاج فحصًا وإفصاحًا."},
-    {"q":"ما الذي يعنيه «تقييم عملية الإدارة» في التقديرات؟","opts":["قبول التقدير كما هو","فحص كيف بُنيت الافتراضات ومن راجعها","مقارنة التقدير بالربح","إعادة حساب الضريبة"],"a":1,"why":"تقييم العملية يعني فحص منهجية البناء والافتراضات والمراجعة الإدارية لها."}
-   ]},
- "en": {"title":"Estimates, related parties and fraud procedures","sub":"Part 1 · Section C — the numbers you cannot see: assumption, relationship and intent",
-   "tree":[{"t":"Estimates","kids":["Sources of risk","Management bias","Process evaluation","Independent expectation","Subsequent events"]},
-           {"t":"Related parties","kids":["Identification","Transaction assessment","Disclosure","Risk indicators"]},
-           {"t":"Fraud","kids":["Risk assessment","Two presumptions","Targeted procedures","Journal entries"]},
-           {"t":"Response and reporting","kids":["Expand procedures","Governance","Regulators"]}],
-   "mcq":[
-    {"q":"Which indicates management bias in estimates?","opts":["Updating assumptions for new data","Estimates that always land at management’s favourable end","Reviewing subsequent events","Using a valuation specialist"],"a":1,"why":"A pattern of estimates at the favourable end suggests bias, unlike updating based on data."},
-    {"q":"The strongest procedure for a warranty provision with a changing claims rate is:","opts":["Comparing the provision with last year","Building an independent expectation from actual claims data","Inquiring of the CFO","Inspecting the warranty policy"],"a":1,"why":"An independent expectation from current data exposes the assumption difference; a prior-year comparison does not."},
-    {"q":"Not disclosing a loan to a company owned by a director is:","opts":["Immaterial if the amount is small","Qualitatively material misstatement","Cured by oral disclosure","Not the auditor’s concern"],"a":1,"why":"Hiding a related-party transaction is material by nature as it breaches disclosure and changes a reader’s decision."},
-    {"q":"What are the two required fraud risk presumptions?","opts":["Inventory and cash","Revenue recognition and management override","Related parties and taxes","Estimates and payroll"],"a":1,"why":"The standards presume revenue recognition misstatement and management override on every engagement."},
-    {"q":"Which procedure is most productive against management override?","opts":["Relying on approval controls","Journal entry testing","Inquiring of management","Reviewing the budget"],"a":1,"why":"Override cannot be caught by controls management owns; manual entries and estimates must be tested."},
-    {"q":"On discovering fraud involving senior management, the requirement is:","opts":["Conceal it for confidentiality","Communicate to those charged with governance","Tell the staff","Ignore it if the amount is small"],"a":1,"why":"Fraud involving senior management is communicated to those charged with governance; confidentiality is no basis for concealment."},
-    {"q":"Which is a related-party risk indicator?","opts":["An arm’s-length transaction at market price","Interest-free financing for a director-owned company","A documented lease at market rent","A public auction purchase"],"a":1,"why":"Interest-free financing for a related company suggests non-commercial terms needing testing and disclosure."},
-    {"q":"What does evaluating management’s process for an estimate mean?","opts":["Accepting the estimate as presented","Examining how the assumptions were built and reviewed","Comparing the estimate with profit","Recalculating tax"],"a":1,"why":"Process evaluation examines the methodology, the assumptions and management’s review of them."}
-   ]}
+ "ar": {
+  "title": "التقديرات والأطراف ذات العلاقة وإجراءات الغش",
+  "sub": "الجزء الأول · القسم ج — الأرقام التي لا تُرى مباشرة: الافتراض والعلاقة والنية",
+  "tree": [
+   {
+    "t": "التقديرات",
+    "kids": [
+     "مصادر الخطر",
+     "التحيّز الإداري",
+     "تقييم العملية",
+     "توقع مستقل",
+     "أحداث لاحقة"
+    ]
+   },
+   {
+    "t": "الأطراف ذات العلاقة",
+    "kids": [
+     "التحديد",
+     "تقييم المعاملة",
+     "الإفصاح",
+     "مؤشرات الخطر"
+    ]
+   },
+   {
+    "t": "الغش",
+    "kids": [
+     "تقييم المخاطر",
+     "افتراضان إلزاميان",
+     "إجراءات موجهة",
+     "قيود اليومية"
+    ]
+   },
+   {
+    "t": "الاستجابة والإبلاغ",
+    "kids": [
+     "توسيع الإجراءات",
+     "الحوكمة",
+     "الجهات التنظيمية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أي مما يلي إشارة على تحيّز إداري في التقديرات؟",
+    "opts": [
+     "تحديث الافتراضات بناءً على بيانات جديدة",
+     "نتائج التقدير دائمًا في الحد المواتي للإدارة",
+     "مراجعة الأحداث اللاحقة",
+     "استخدام خبير تقييم"
+    ],
+    "a": 1,
+    "why": "وقوع التقدير دائمًا في الحد المواتي نمط يرجّح التحيّز، بخلاف التحديث المبني على بيانات."
+   },
+   {
+    "q": "أقوى إجراء لاختبار مخصص ضمان بمعدل مطالبات متغير:",
+    "opts": [
+     "مقارنة المخصص بالسنة الماضية",
+     "بناء توقع مستقل من بيانات المطالبات الفعلية",
+     "الاستفسار من المدير المالي",
+     "فحص سياسة الضمان"
+    ],
+    "a": 1,
+    "why": "التوقع المستقل من بيانات حالية يكشف الفرق في الافتراض، أما المقارنة بالسنة الماضية فلا تكفي."
+   },
+   {
+    "q": "عدم الإفصاح عن قرض لشركة يملكها عضو مجلس إدارة:",
+    "opts": [
+     "غير جوهري إذا كان المبلغ صغيرًا",
+     "تحريف جوهري نوعيًا",
+     "يُعالج بالإفصاح الشفهي",
+     "لا يخص المدقق"
+    ],
+    "a": 1,
+    "why": "إخفاء معاملة مع طرف ذي علاقة جوهري بطبيعته لأنه يخالف الإفصاح ويغيّر قرار القارئ."
+   },
+   {
+    "q": "ما الافتراضان الإلزاميان في تقييم مخاطر الغش؟",
+    "opts": [
+     "المخزون والنقد",
+     "الاعتراف بالإيراد وتجاوز الإدارة",
+     "الأطراف ذات العلاقة والضرائب",
+     "التقديرات والرواتب"
+    ],
+    "a": 1,
+    "why": "المعايير تفترض خطر تحريف الاعتراف بالإيراد وخطر تجاوز الإدارة في كل مهمة."
+   },
+   {
+    "q": "أي إجراء هو الأكثر إنتاجًا لكشف تجاوز الإدارة؟",
+    "opts": [
+     "الاعتماد على ضوابط الاعتماد",
+     "اختبار قيود اليومية",
+     "الاستفسار من الإدارة",
+     "مراجعة الميزانية"
+    ],
+    "a": 1,
+    "why": "تجاوز الإدارة لا يُكتشف بالضوابط التي يملكها، بل بفحص القيود اليدوية والتقديرات."
+   },
+   {
+    "q": "عند اكتشاف غش يشمل الإدارة العليا، المطلوب:",
+    "opts": [
+     "إخفاؤه للسرية",
+     "إبلاغ من يتولى الحوكمة",
+     "إبلاغ الموظفين",
+     "تجاهله إذا كان المبلغ صغيرًا"
+    ],
+    "a": 1,
+    "why": "الغش المتعلق بالإدارة العليا يُبلَّغ لمن يتولى الحوكمة، والسرية ليست مبررًا للإخفاء."
+   },
+   {
+    "q": "أي مما يلي إشارة خطر في المعاملات مع الأطراف ذات العلاقة؟",
+    "opts": [
+     "معاملة بسعر السوق مع طرف مستقل",
+     "تمويل بلا فائدة لشركة مملوكة لمدير",
+     "عقد إيجار موثق بسعر السوق",
+     "شراء بمزاد علني"
+    ],
+    "a": 1,
+    "why": "التمويل بلا فائدة لشركة مرتبطة مؤشر على شروط غير تجارية ويحتاج فحصًا وإفصاحًا."
+   },
+   {
+    "q": "ما الذي يعنيه «تقييم عملية الإدارة» في التقديرات؟",
+    "opts": [
+     "قبول التقدير كما هو",
+     "فحص كيف بُنيت الافتراضات ومن راجعها",
+     "مقارنة التقدير بالربح",
+     "إعادة حساب الضريبة"
+    ],
+    "a": 1,
+    "why": "تقييم العملية يعني فحص منهجية البناء والافتراضات والمراجعة الإدارية لها."
+   }
+  ]
+ },
+ "en": {
+  "title": "Estimates, related parties and fraud procedures",
+  "sub": "Part 1 · Section C — the numbers you cannot see: assumption, relationship and intent",
+  "tree": [
+   {
+    "t": "Estimates",
+    "kids": [
+     "Sources of risk",
+     "Management bias",
+     "Process evaluation",
+     "Independent expectation",
+     "Subsequent events"
+    ]
+   },
+   {
+    "t": "Related parties",
+    "kids": [
+     "Identification",
+     "Transaction assessment",
+     "Disclosure",
+     "Risk indicators"
+    ]
+   },
+   {
+    "t": "Fraud",
+    "kids": [
+     "Risk assessment",
+     "Two presumptions",
+     "Targeted procedures",
+     "Journal entries"
+    ]
+   },
+   {
+    "t": "Response and reporting",
+    "kids": [
+     "Expand procedures",
+     "Governance",
+     "Regulators"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Which indicates management bias in estimates?",
+    "opts": [
+     "Updating assumptions for new data",
+     "Estimates that always land at management’s favourable end",
+     "Reviewing subsequent events",
+     "Using a valuation specialist"
+    ],
+    "a": 1,
+    "why": "A pattern of estimates at the favourable end suggests bias, unlike updating based on data."
+   },
+   {
+    "q": "The strongest procedure for a warranty provision with a changing claims rate is:",
+    "opts": [
+     "Comparing the provision with last year",
+     "Building an independent expectation from actual claims data",
+     "Inquiring of the CFO",
+     "Inspecting the warranty policy"
+    ],
+    "a": 1,
+    "why": "An independent expectation from current data exposes the assumption difference; a prior-year comparison does not."
+   },
+   {
+    "q": "Not disclosing a loan to a company owned by a director is:",
+    "opts": [
+     "Immaterial if the amount is small",
+     "Qualitatively material misstatement",
+     "Cured by oral disclosure",
+     "Not the auditor’s concern"
+    ],
+    "a": 1,
+    "why": "Hiding a related-party transaction is material by nature as it breaches disclosure and changes a reader’s decision."
+   },
+   {
+    "q": "What are the two required fraud risk presumptions?",
+    "opts": [
+     "Inventory and cash",
+     "Revenue recognition and management override",
+     "Related parties and taxes",
+     "Estimates and payroll"
+    ],
+    "a": 1,
+    "why": "The standards presume revenue recognition misstatement and management override on every engagement."
+   },
+   {
+    "q": "Which procedure is most productive against management override?",
+    "opts": [
+     "Relying on approval controls",
+     "Journal entry testing",
+     "Inquiring of management",
+     "Reviewing the budget"
+    ],
+    "a": 1,
+    "why": "Override cannot be caught by controls management owns; manual entries and estimates must be tested."
+   },
+   {
+    "q": "On discovering fraud involving senior management, the requirement is:",
+    "opts": [
+     "Conceal it for confidentiality",
+     "Communicate to those charged with governance",
+     "Tell the staff",
+     "Ignore it if the amount is small"
+    ],
+    "a": 1,
+    "why": "Fraud involving senior management is communicated to those charged with governance; confidentiality is no basis for concealment."
+   },
+   {
+    "q": "Which is a related-party risk indicator?",
+    "opts": [
+     "An arm’s-length transaction at market price",
+     "Interest-free financing for a director-owned company",
+     "A documented lease at market rent",
+     "A public auction purchase"
+    ],
+    "a": 1,
+    "why": "Interest-free financing for a related company suggests non-commercial terms needing testing and disclosure."
+   },
+   {
+    "q": "What does evaluating management’s process for an estimate mean?",
+    "opts": [
+     "Accepting the estimate as presented",
+     "Examining how the assumptions were built and reviewed",
+     "Comparing the estimate with profit",
+     "Recalculating tax"
+    ],
+    "a": 1,
+    "why": "Process evaluation examines the methodology, the assumptions and management’s review of them."
+   }
+  ]
+ }
 }

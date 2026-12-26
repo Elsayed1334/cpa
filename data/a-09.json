@@ -2,107 +2,1258 @@
  "slug": "a-09",
  "crumb_ar": "الجزء الأول · القسم د · الموضوع ٩",
  "crumb_en": "Part 1 · Section D · Topic 9",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "الأحداث اللاحقة: جدول تصنيف يقرر القيد",
+   "Subsequent events: a classification table that decides the entry"
+  ],
+  [
+   "الاستمرارية: اختبار الفرضية لا التسليم بها",
+   "Going concern: testing the assumption, not accepting it"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"إغلاق المهمة ليس تجميلًا للملف، بل آخر فرصة للإجابة عن ثلاثة أسئلة: هل تغيّر شيء بعد تاريخ الميزانية يجعل الأرقام خاطئة؟ هل تستطيع المنشأة الاستمرار؟ وهل حصلنا على إقرارات الإدارة المكتوبة قبل أن نوقّع؟"},
-        {"type":"p","t":"الخطر في هذه المرحلة أن يكون كل شيء قد سار على ما يرام، فيُستعجل الإغلاق. لكن معظم الدعاوى المهنية تُبنى على أحداث لاحقة لم تُقرأ، أو على شك في الاستمرارية ظهر في رقم ولم يُتابع، أو على إقرار لم يُطلب."},
-        {"type":"note","t":"قاعدة القرار: تاريخ التقرير هو حد المسؤولية. كل ما تعلمته قبل هذا التاريخ يجب أن يُعالج؛ وما تعلمته بعده يُدار بحذر، وإن كان جوهريًا فالقوائم تحتاج تعديلًا وتقريرًا جديدًا."}],
-   "en":[{"type":"p","t":"Completing an engagement is not tidying a file; it is the last chance to answer three questions: did something after the balance sheet date make the numbers wrong, can the entity continue, and do we hold management’s written representations before signing?"},
-        {"type":"p","t":"The risk at this stage is that everything went smoothly, so completion is rushed. Yet most professional claims rest on a subsequent event nobody read, a going concern doubt visible in one ratio and never pursued, or a representation never requested."},
-        {"type":"note","t":"Decision rule: the report date is the limit of responsibility. Anything learned before it must be dealt with; anything learned after is handled carefully, and if material the statements need revision and a new report."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إغلاق المهمة ليس تجميلًا للملف، بل آخر فرصة للإجابة عن ثلاثة أسئلة: هل تغيّر شيء بعد تاريخ الميزانية يجعل الأرقام خاطئة؟ هل تستطيع المنشأة الاستمرار؟ وهل حصلنا على إقرارات الإدارة المكتوبة قبل أن نوقّع؟"
+    },
+    {
+     "type": "p",
+     "t": "الخطر في هذه المرحلة أن يكون كل شيء قد سار على ما يرام، فيُستعجل الإغلاق. لكن معظم الدعاوى المهنية تُبنى على أحداث لاحقة لم تُقرأ، أو على شك في الاستمرارية ظهر في رقم ولم يُتابع، أو على إقرار لم يُطلب."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: تاريخ التقرير هو حد المسؤولية. كل ما تعلمته قبل هذا التاريخ يجب أن يُعالج؛ وما تعلمته بعده يُدار بحذر، وإن كان جوهريًا فالقوائم تحتاج تعديلًا وتقريرًا جديدًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Completing an engagement is not tidying a file; it is the last chance to answer three questions: did something after the balance sheet date make the numbers wrong, can the entity continue, and do we hold management’s written representations before signing?"
+    },
+    {
+     "type": "p",
+     "t": "The risk at this stage is that everything went smoothly, so completion is rushed. Yet most professional claims rest on a subsequent event nobody read, a going concern doubt visible in one ratio and never pursued, or a representation never requested."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: the report date is the limit of responsibility. Anything learned before it must be dealt with; anything learned after is handled carefully, and if material the statements need revision and a new report."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"الأحداث اللاحقة"},
-        {"type":"ul","items":["الأحداث المعدِّلة: ظروف كانت موجودة في تاريخ الميزانية وتظهر لاحقًا (إفلاس عميل كان متعثرًا، تسوية قضية قائمة، بيع مخزون بسعر يكشف تقادمه). تُعدَّل الأرقام.","الأحداث غير المعدِّلة: ظروف نشأت بعد التاريخ (حريق في مستودع، انخفاض سعر صرف، استحواذ جديد). تُفصح إذا كانت جوهرية.","الفترة المشمولة: من تاريخ الميزانية إلى تاريخ التقرير، مع إجراءات حتى هذا التاريخ."]},
-        {"type":"p","t":"إجراءات الفترة اللاحقة: استفسار الإدارة عن أحداث جوهرية، قراءة محاضر الاجتماعات، مراجعة القوائم المرحلية الأخيرة، فحص التحصيلات والمدفوعات بعد نهاية السنة، ومراجعة التقديرات مقابل نتائجها الفعلية."},
-        {"type":"h","t":"الاستمرارية"},
-        {"type":"p","t":"مؤشرات مالية: صافي التزامات متجاوز للأصول، خسائر متكررة، نسبة تداول أقل من ١، تعثر في السداد، اختراق تعهدات القروض. مؤشرات تشغيلية: فقدان عميل رئيسي أو موظف مفتاحي، نقص قطع الغيار، مشاكل عمالية. مؤشرات أخرى: دعاوى، تغيّر تشريعي، فقدان ترخيص."},
-        {"type":"p","t":"التسلسل: تقييم خطة الإدارة (بيع أصول، إعادة تمويل، تقليص تكاليف، دعم المالكين) ← هل الخطة قابلة للتنفيذ ونتائجها محتملة؟ ← هل الإفصاح كافٍ؟ ← إن بقي شك جوهري فالتقرير يتضمن فقرة توضيحية، وإن كان الإفصاح غير كافٍ فالرأي معدَّل."},
-        {"type":"h","t":"إقرارات الإدارة"},
-        {"type":"ul","items":["مطلوبة في كل مهمة، مكتوبة، موجهة للمدقق، وبتاريخ قريب من تاريخ التقرير.","تغطي: المسؤولية عن القوائم، اكتمال المعلومات، اكتمال المعاملات والأطراف ذات العلاقة، التقديرات، الغش، المخالفات، الأحداث اللاحقة، والاستمرارية عند الحاجة.","إذا رفضت الإدارة تقديم إقرار مطلوب: منع من إصدار الرأي، أو الانسحاب حيث يسمح القانون."]},
-        {"type":"h","t":"إغلاق الملف"},
-        {"type":"p","t":"مراجعة نهائية للملف: هل كل خطر له إجراء موثق؟ هل التحريفات جُمعت وقُيّمت؟ هل الاستقلالية مؤكدة؟ هل الإقرارات موجودة؟ ثم تجميع الملف النهائي خلال المدة النظامية (شائع للمنشآت غير العامة: ٦٠ يومًا من تاريخ إصدار التقرير) والاحتفاظ به للمدة المطلوبة (شائع: ٥ سنوات، و٧ للشركات العامة)."}],
-   "en":[{"type":"h","t":"Subsequent events"},
-        {"type":"ul","items":["Adjusting events: conditions that existed at the balance sheet date and became apparent later (a customer already in difficulty becomes insolvent, a pending case is settled, inventory sells at a price revealing obsolescence). The numbers are adjusted.","Non-adjusting events: conditions arising after the date (a warehouse fire, a currency devaluation, a new acquisition). Disclosed if material.","Period covered: from the balance sheet date to the report date, with procedures performed up to that date."]},
-        {"type":"p","t":"Procedures for the later period: inquiry of management about significant events, reading minutes, reviewing the latest interim statements, inspecting post-year-end collections and payments, and comparing estimates with actual outcomes."},
-        {"type":"h","t":"Going concern"},
-        {"type":"p","t":"Financial indicators: net liabilities exceeding assets, recurring losses, a current ratio below 1, payment defaults, breached loan covenants. Operational indicators: loss of a major customer or key person, parts shortages, labour problems. Other indicators: litigation, legislative change, loss of a licence."},
-        {"type":"p","t":"The sequence: evaluate management’s plan (asset sales, refinancing, cost cuts, owner support), ask whether the plan is feasible and its results probable, then whether disclosure is adequate. If substantial doubt remains, the report includes an explanatory paragraph; if disclosure is inadequate, the opinion is modified."},
-        {"type":"h","t":"Written representations"},
-        {"type":"ul","items":["Required on every engagement, in writing, addressed to the auditor and dated close to the report date.","They cover responsibility for the statements, completeness of information, completeness of transactions and related parties, estimates, fraud, non-compliance, subsequent events and going concern where relevant.","If management refuses a required representation: disclaim the opinion, or withdraw where law permits."]},
-        {"type":"h","t":"Closing the file"},
-        {"type":"p","t":"A final file review: does every risk have a documented procedure, were misstatements accumulated and evaluated, is independence confirmed, are representations present? The final file is then assembled within the required period (commonly 60 days from the report release date for nonissuers) and retained for the required period (commonly five years, and seven for public companies)."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "الأحداث اللاحقة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الأحداث المعدِّلة: ظروف كانت موجودة في تاريخ الميزانية وتظهر لاحقًا (إفلاس عميل كان متعثرًا، تسوية قضية قائمة، بيع مخزون بسعر يكشف تقادمه). تُعدَّل الأرقام.",
+      "الأحداث غير المعدِّلة: ظروف نشأت بعد التاريخ (حريق في مستودع، انخفاض سعر صرف، استحواذ جديد). تُفصح إذا كانت جوهرية.",
+      "الفترة المشمولة: من تاريخ الميزانية إلى تاريخ التقرير، مع إجراءات حتى هذا التاريخ."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "إجراءات الفترة اللاحقة: استفسار الإدارة عن أحداث جوهرية، قراءة محاضر الاجتماعات، مراجعة القوائم المرحلية الأخيرة، فحص التحصيلات والمدفوعات بعد نهاية السنة، ومراجعة التقديرات مقابل نتائجها الفعلية."
+    },
+    {
+     "type": "h",
+     "t": "الاستمرارية"
+    },
+    {
+     "type": "p",
+     "t": "مؤشرات مالية: صافي التزامات متجاوز للأصول، خسائر متكررة، نسبة تداول أقل من ١، تعثر في السداد، اختراق تعهدات القروض. مؤشرات تشغيلية: فقدان عميل رئيسي أو موظف مفتاحي، نقص قطع الغيار، مشاكل عمالية. مؤشرات أخرى: دعاوى، تغيّر تشريعي، فقدان ترخيص."
+    },
+    {
+     "type": "p",
+     "t": "التسلسل: تقييم خطة الإدارة (بيع أصول، إعادة تمويل، تقليص تكاليف، دعم المالكين) ← هل الخطة قابلة للتنفيذ ونتائجها محتملة؟ ← هل الإفصاح كافٍ؟ ← إن بقي شك جوهري فالتقرير يتضمن فقرة توضيحية، وإن كان الإفصاح غير كافٍ فالرأي معدَّل."
+    },
+    {
+     "type": "h",
+     "t": "إقرارات الإدارة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "مطلوبة في كل مهمة، مكتوبة، موجهة للمدقق، وبتاريخ قريب من تاريخ التقرير.",
+      "تغطي: المسؤولية عن القوائم، اكتمال المعلومات، اكتمال المعاملات والأطراف ذات العلاقة، التقديرات، الغش، المخالفات، الأحداث اللاحقة، والاستمرارية عند الحاجة.",
+      "إذا رفضت الإدارة تقديم إقرار مطلوب: منع من إصدار الرأي، أو الانسحاب حيث يسمح القانون."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "إغلاق الملف"
+    },
+    {
+     "type": "p",
+     "t": "مراجعة نهائية للملف: هل كل خطر له إجراء موثق؟ هل التحريفات جُمعت وقُيّمت؟ هل الاستقلالية مؤكدة؟ هل الإقرارات موجودة؟ ثم تجميع الملف النهائي خلال المدة النظامية (شائع للمنشآت غير العامة: ٦٠ يومًا من تاريخ إصدار التقرير) والاحتفاظ به للمدة المطلوبة (شائع: ٥ سنوات، و٧ للشركات العامة)."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "Subsequent events"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Adjusting events: conditions that existed at the balance sheet date and became apparent later (a customer already in difficulty becomes insolvent, a pending case is settled, inventory sells at a price revealing obsolescence). The numbers are adjusted.",
+      "Non-adjusting events: conditions arising after the date (a warehouse fire, a currency devaluation, a new acquisition). Disclosed if material.",
+      "Period covered: from the balance sheet date to the report date, with procedures performed up to that date."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Procedures for the later period: inquiry of management about significant events, reading minutes, reviewing the latest interim statements, inspecting post-year-end collections and payments, and comparing estimates with actual outcomes."
+    },
+    {
+     "type": "h",
+     "t": "Going concern"
+    },
+    {
+     "type": "p",
+     "t": "Financial indicators: net liabilities exceeding assets, recurring losses, a current ratio below 1, payment defaults, breached loan covenants. Operational indicators: loss of a major customer or key person, parts shortages, labour problems. Other indicators: litigation, legislative change, loss of a licence."
+    },
+    {
+     "type": "p",
+     "t": "The sequence: evaluate management’s plan (asset sales, refinancing, cost cuts, owner support), ask whether the plan is feasible and its results probable, then whether disclosure is adequate. If substantial doubt remains, the report includes an explanatory paragraph; if disclosure is inadequate, the opinion is modified."
+    },
+    {
+     "type": "h",
+     "t": "Written representations"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Required on every engagement, in writing, addressed to the auditor and dated close to the report date.",
+      "They cover responsibility for the statements, completeness of information, completeness of transactions and related parties, estimates, fraud, non-compliance, subsequent events and going concern where relevant.",
+      "If management refuses a required representation: disclaim the opinion, or withdraw where law permits."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Closing the file"
+    },
+    {
+     "type": "p",
+     "t": "A final file review: does every risk have a documented procedure, were misstatements accumulated and evaluated, is independence confirmed, are representations present? The final file is then assembled within the required period (commonly 60 days from the report release date for nonissuers) and retained for the required period (commonly five years, and seven for public companies)."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"أكثر إجراء يُهمل في هذه المرحلة هو قراءة المحاضر. محاضر مجلس الإدارة ولجنة المراجعة تحتوي قرارات وتعهدات ودعاوى لا تظهر في دفتر الأستاذ، وقراءتها إجراء رخيص يكشف أحداثًا جوهرية."},
-        {"type":"p","t":"في الاستمرارية، لا تقبل «سنتدبّر الأمر» خطة. الخطة تحتاج رقمًا: كم سيُدرّ من بيع الأصل؟ متى؟ وهل هناك اتفاق تمويل موقّع؟ بلا هذه التفاصيل يبقى الشك قائمًا ويجب أن يظهر في التقرير."},
-        {"type":"p","t":"الإقرارات ليست إجراءً شكليًا: هي إقرار بالمسؤولية، وغيابها يعني أن الرأي بلا سند كامل. لذلك تُوقَّع قبل التقرير لا بعده، وتُرفض الإدارة على إقرار جوهري لا يُكمل الملف."},
-        {"type":"note","t":"قاعدة عملية: في كل مهمة، اسأل قبل التوقيع: ما آخر تاريخ فحصت فيه أحداثًا لاحقة؟ إن لم تكن تعرف، فأنت لا تعرف ما الذي وقّعت عليه."}],
-   "en":[{"type":"p","t":"The most neglected procedure at this stage is reading minutes. Board and audit committee minutes carry decisions, commitments and claims that never appear in the ledger, and reading them is cheap work that uncovers material events."},
-        {"type":"p","t":"On going concern, do not accept “we will manage” as a plan. A plan needs numbers: how much will the asset sale realise, when, and is there a signed financing agreement? Without those details the doubt remains and must appear in the report."},
-        {"type":"p","t":"Representations are not a formality: they are management’s acknowledgement of responsibility, and their absence leaves the opinion incompletely supported. They are signed before the report, never after, and refusal on a material representation leaves the file incomplete."},
-        {"type":"note","t":"A workable habit: before signing, ask when you last tested subsequent events. If you do not know, you do not know what you signed."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أكثر إجراء يُهمل في هذه المرحلة هو قراءة المحاضر. محاضر مجلس الإدارة ولجنة المراجعة تحتوي قرارات وتعهدات ودعاوى لا تظهر في دفتر الأستاذ، وقراءتها إجراء رخيص يكشف أحداثًا جوهرية."
+    },
+    {
+     "type": "p",
+     "t": "في الاستمرارية، لا تقبل «سنتدبّر الأمر» خطة. الخطة تحتاج رقمًا: كم سيُدرّ من بيع الأصل؟ متى؟ وهل هناك اتفاق تمويل موقّع؟ بلا هذه التفاصيل يبقى الشك قائمًا ويجب أن يظهر في التقرير."
+    },
+    {
+     "type": "p",
+     "t": "الإقرارات ليست إجراءً شكليًا: هي إقرار بالمسؤولية، وغيابها يعني أن الرأي بلا سند كامل. لذلك تُوقَّع قبل التقرير لا بعده، وتُرفض الإدارة على إقرار جوهري لا يُكمل الملف."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: في كل مهمة، اسأل قبل التوقيع: ما آخر تاريخ فحصت فيه أحداثًا لاحقة؟ إن لم تكن تعرف، فأنت لا تعرف ما الذي وقّعت عليه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The most neglected procedure at this stage is reading minutes. Board and audit committee minutes carry decisions, commitments and claims that never appear in the ledger, and reading them is cheap work that uncovers material events."
+    },
+    {
+     "type": "p",
+     "t": "On going concern, do not accept “we will manage” as a plan. A plan needs numbers: how much will the asset sale realise, when, and is there a signed financing agreement? Without those details the doubt remains and must appear in the report."
+    },
+    {
+     "type": "p",
+     "t": "Representations are not a formality: they are management’s acknowledgement of responsibility, and their absence leaves the opinion incompletely supported. They are signed before the report, never after, and refusal on a material representation leaves the file incomplete."
+    },
+    {
+     "type": "note",
+     "t": "A workable habit: before signing, ask when you last tested subsequent events. If you do not know, you do not know what you signed."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"شركة، تاريخ الميزانية ٣١ ديسمبر، والأهمية الكلية ٣٠٠٫٠٠٠ ريال. في فبراير أعلن عميل يمثل رصيدًا ٤٥٠٫٠٠٠ ريال إفلاسه، وكان قد تأخر في السداد منذ نوفمبر. في يناير احترق مستودع يحتوي مخزونًا بـ ١٫٢٠٠٫٠٠٠ ريال، وهو مؤمَّن جزئيًا. القوائم الحالية: نسبة التداول ٠٫٨، خسائر للسنة الثالثة، وقرض breached تعهدًا ماليًا في نوفمبر."},
-        {"type":"calc","title":"تصنيف الأحداث وأثرها","lines":[["إفلاس العميل","ظرف موجود في ٣١ ديسمبر ⟹ حدث معدِّل"],["الأثر","٤٥٠٫٠٠٠ > ٣٠٠٫٠٠٠ ⟹ جوهري، يجب تعديل المخصص"],["حريق المستودع","ظرف نشأ بعد التاريخ ⟹ غير معدِّل"],["الأثر","١٫٢٠٠٫٠٠٠ جوهري ⟹ إفصاح مطلوب"],["الاستمرارية","نسبة تداول ٠٫٨ + خسائر + اختراق تعهد ⟹ شك جوهري"]]},
-        {"type":"ol","items":["إفلاس العميل حدث معدِّل: الشرط (التعثر) كان قائمًا في تاريخ الميزانية، فيُعدَّل مخصص الخسائر الائتمانية بمبلغ جوهري.","الحريق غير معدِّل: نشأ بعد التاريخ، ويُفصح عنه مع أثر التأمين المتوقع.","الاستمرارية: المؤشرات الثلاثة معًا تُنتج شكًا جوهريًا. يُقيَّم إفصاح الإدارة: إن كان كافيًا أُضيفت فقرة توضيحية، وإن كان غير كافٍ كان الرأي معدَّلًا.","إقرارات الإدارة يجب أن تشمل الأحداث اللاحقة وخطة الاستمرارية، وتُوقَّع قبل التقرير.","التوثيق: تحليل الحدثين، ومراسلات الإدارة، وتقييم الخطة، وأساس الاستنتاج."]},
-        {"type":"p","t":"الدرس: التصنيف هو المفتاح. حدثان متشابهان في الحجم يختلف حكمهما لأن أحدهما كان موجودًا في تاريخ الميزانية والآخر لم يكن."}],
-   "en":[{"type":"p","t":"A company with a 31 December balance sheet date and overall materiality of SAR 300,000. In February a customer holding a SAR 450,000 balance declares insolvency, having been late in paying since November. In January a warehouse fire destroyed SAR 1,200,000 of inventory, partly insured. Current figures: current ratio 0.8, losses for a third year, and a loan covenant breached in November."},
-        {"type":"calc","title":"Classifying events and their effect","lines":[["Customer insolvency","Condition existed at 31 December, so an adjusting event"],["Effect","450,000 > 300,000, material and the allowance must be adjusted"],["Warehouse fire","Condition arose after the date, so non-adjusting"],["Effect","1,200,000 is material and disclosure is required"],["Going concern","Current ratio 0.8 plus losses plus covenant breach means substantial doubt"]]},
-        {"type":"ol","items":["The customer insolvency is adjusting: the condition (difficulty paying) existed at the balance sheet date, so the credit loss allowance is increased by a material amount.","The fire is non-adjusting: it arose after the date and is disclosed with the expected insurance effect.","Going concern: the three indicators together create substantial doubt. Management’s disclosure is evaluated; if adequate, an explanatory paragraph is added, and if inadequate the opinion is modified.","Written representations must cover subsequent events and the going concern plan, signed before the report.","Document the analysis of both events, correspondence with management, evaluation of the plan and the basis of the conclusion."]},
-        {"type":"p","t":"The lesson: classification is the key. Two events of similar size are judged differently because one existed at the balance sheet date and the other did not."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة، تاريخ الميزانية ٣١ ديسمبر، والأهمية الكلية ٣٠٠٫٠٠٠ ريال. في فبراير أعلن عميل يمثل رصيدًا ٤٥٠٫٠٠٠ ريال إفلاسه، وكان قد تأخر في السداد منذ نوفمبر. في يناير احترق مستودع يحتوي مخزونًا بـ ١٫٢٠٠٫٠٠٠ ريال، وهو مؤمَّن جزئيًا. القوائم الحالية: نسبة التداول ٠٫٨، خسائر للسنة الثالثة، وقرض breached تعهدًا ماليًا في نوفمبر."
+    },
+    {
+     "type": "calc",
+     "title": "تصنيف الأحداث وأثرها",
+     "lines": [
+      [
+       "إفلاس العميل",
+       "ظرف موجود في ٣١ ديسمبر ⟹ حدث معدِّل"
+      ],
+      [
+       "الأثر",
+       "٤٥٠٫٠٠٠ > ٣٠٠٫٠٠٠ ⟹ جوهري، يجب تعديل المخصص"
+      ],
+      [
+       "حريق المستودع",
+       "ظرف نشأ بعد التاريخ ⟹ غير معدِّل"
+      ],
+      [
+       "الأثر",
+       "١٫٢٠٠٫٠٠٠ جوهري ⟹ إفصاح مطلوب"
+      ],
+      [
+       "الاستمرارية",
+       "نسبة تداول ٠٫٨ + خسائر + اختراق تعهد ⟹ شك جوهري"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "إفلاس العميل حدث معدِّل: الشرط (التعثر) كان قائمًا في تاريخ الميزانية، فيُعدَّل مخصص الخسائر الائتمانية بمبلغ جوهري.",
+      "الحريق غير معدِّل: نشأ بعد التاريخ، ويُفصح عنه مع أثر التأمين المتوقع.",
+      "الاستمرارية: المؤشرات الثلاثة معًا تُنتج شكًا جوهريًا. يُقيَّم إفصاح الإدارة: إن كان كافيًا أُضيفت فقرة توضيحية، وإن كان غير كافٍ كان الرأي معدَّلًا.",
+      "إقرارات الإدارة يجب أن تشمل الأحداث اللاحقة وخطة الاستمرارية، وتُوقَّع قبل التقرير.",
+      "التوثيق: تحليل الحدثين، ومراسلات الإدارة، وتقييم الخطة، وأساس الاستنتاج."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: التصنيف هو المفتاح. حدثان متشابهان في الحجم يختلف حكمهما لأن أحدهما كان موجودًا في تاريخ الميزانية والآخر لم يكن."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company with a 31 December balance sheet date and overall materiality of SAR 300,000. In February a customer holding a SAR 450,000 balance declares insolvency, having been late in paying since November. In January a warehouse fire destroyed SAR 1,200,000 of inventory, partly insured. Current figures: current ratio 0.8, losses for a third year, and a loan covenant breached in November."
+    },
+    {
+     "type": "calc",
+     "title": "Classifying events and their effect",
+     "lines": [
+      [
+       "Customer insolvency",
+       "Condition existed at 31 December, so an adjusting event"
+      ],
+      [
+       "Effect",
+       "450,000 > 300,000, material and the allowance must be adjusted"
+      ],
+      [
+       "Warehouse fire",
+       "Condition arose after the date, so non-adjusting"
+      ],
+      [
+       "Effect",
+       "1,200,000 is material and disclosure is required"
+      ],
+      [
+       "Going concern",
+       "Current ratio 0.8 plus losses plus covenant breach means substantial doubt"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "The customer insolvency is adjusting: the condition (difficulty paying) existed at the balance sheet date, so the credit loss allowance is increased by a material amount.",
+      "The fire is non-adjusting: it arose after the date and is disclosed with the expected insurance effect.",
+      "Going concern: the three indicators together create substantial doubt. Management’s disclosure is evaluated; if adequate, an explanatory paragraph is added, and if inadequate the opinion is modified.",
+      "Written representations must cover subsequent events and the going concern plan, signed before the report.",
+      "Document the analysis of both events, correspondence with management, evaluation of the plan and the basis of the conclusion."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: classification is the key. Two events of similar size are judged differently because one existed at the balance sheet date and the other did not."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["الحدث المعدِّل: شرط موجود في تاريخ الميزانية ⟹ تعديل الأرقام.","الحدث غير المعدِّل: شرط نشأ بعده ⟹ إفصاح إن كان جوهريًا.","فترة الأحداث اللاحقة: من تاريخ الميزانية إلى تاريخ التقرير.","مؤشرات الاستمرارية: مالي، تشغيلي، أخرى.","إفصاح كافٍ مع شك جوهري ⟹ فقرة توضيحية؛ إفصاح غير كافٍ ⟹ رأي معدَّل.","رفض إقرار جوهري ⟹ منع الرأي أو الانسحاب.","تجميع الملف النهائي خلال ٦٠ يومًا (غير العامة) والاحتفاظ ٥ سنوات (٧ للعامة)."]},
-        {"type":"ul","items":["خطأ شائع: معالجة كل حدث لاحق بالإفصاح دون تصنيف.","خطأ شائع: قبول خطة استمرارية بلا أرقام أو اتفاق تمويل.","خطأ شائع: توقيع التقرير قبل الحصول على الإقرارات.","خطأ شائع: تجاهل المحاضر كمصدر لأحداث جوهرية.","خطأ شائع: نسيان أن الأحداث بين تاريخ التقرير وتاريخ الإصدار تحتاج إجراءات إضافية."]},
-        {"type":"note","t":"سؤال متكرر: «حدث لاحق جوهري نشأ بعد التاريخ» — الجواب ليس تعديل الأرقام بل الإفصاح، إلا إذا كان الشرط موجودًا قبل التاريخ."}],
-   "en":[{"type":"ul","items":["Adjusting event: a condition existing at the balance sheet date, so adjust the numbers.","Non-adjusting event: a condition arising afterwards, so disclose if material.","Subsequent events period: balance sheet date to report date.","Going concern indicators: financial, operational, other.","Adequate disclosure with substantial doubt means an explanatory paragraph; inadequate disclosure means a modified opinion.","Refusal of a material representation means a disclaimer or withdrawal.","Final file assembly within 60 days for nonissuers and retention of five years, seven for public companies."]},
-        {"type":"ul","items":["Common mistake: treating every subsequent event as a disclosure item without classifying it.","Common mistake: accepting a going concern plan without figures or a financing agreement.","Common mistake: signing the report before obtaining representations.","Common mistake: ignoring minutes as a source of material events.","Common mistake: forgetting that events between the report date and issuance need further procedures."]},
-        {"type":"note","t":"A recurring question gives a material event arising after the date. The answer is disclosure, not adjustment, unless the condition predated the date."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الحدث المعدِّل: شرط موجود في تاريخ الميزانية ⟹ تعديل الأرقام.",
+      "الحدث غير المعدِّل: شرط نشأ بعده ⟹ إفصاح إن كان جوهريًا.",
+      "فترة الأحداث اللاحقة: من تاريخ الميزانية إلى تاريخ التقرير.",
+      "مؤشرات الاستمرارية: مالي، تشغيلي، أخرى.",
+      "إفصاح كافٍ مع شك جوهري ⟹ فقرة توضيحية؛ إفصاح غير كافٍ ⟹ رأي معدَّل.",
+      "رفض إقرار جوهري ⟹ منع الرأي أو الانسحاب.",
+      "تجميع الملف النهائي خلال ٦٠ يومًا (غير العامة) والاحتفاظ ٥ سنوات (٧ للعامة)."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: معالجة كل حدث لاحق بالإفصاح دون تصنيف.",
+      "خطأ شائع: قبول خطة استمرارية بلا أرقام أو اتفاق تمويل.",
+      "خطأ شائع: توقيع التقرير قبل الحصول على الإقرارات.",
+      "خطأ شائع: تجاهل المحاضر كمصدر لأحداث جوهرية.",
+      "خطأ شائع: نسيان أن الأحداث بين تاريخ التقرير وتاريخ الإصدار تحتاج إجراءات إضافية."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «حدث لاحق جوهري نشأ بعد التاريخ» — الجواب ليس تعديل الأرقام بل الإفصاح، إلا إذا كان الشرط موجودًا قبل التاريخ."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Adjusting event: a condition existing at the balance sheet date, so adjust the numbers.",
+      "Non-adjusting event: a condition arising afterwards, so disclose if material.",
+      "Subsequent events period: balance sheet date to report date.",
+      "Going concern indicators: financial, operational, other.",
+      "Adequate disclosure with substantial doubt means an explanatory paragraph; inadequate disclosure means a modified opinion.",
+      "Refusal of a material representation means a disclaimer or withdrawal.",
+      "Final file assembly within 60 days for nonissuers and retention of five years, seven for public companies."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: treating every subsequent event as a disclosure item without classifying it.",
+      "Common mistake: accepting a going concern plan without figures or a financing agreement.",
+      "Common mistake: signing the report before obtaining representations.",
+      "Common mistake: ignoring minutes as a source of material events.",
+      "Common mistake: forgetting that events between the report date and issuance need further procedures."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question gives a material event arising after the date. The answer is disclosure, not adjustment, unless the condition predated the date."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"إغلاق المهمة يقوم على ثلاثة محاور: تصنيف الأحداث اللاحقة إلى معدِّلة وغير معدِّلة، وتقييم الاستمرارية بمؤشرات وخطة وإفصاح، والحصول على إقرارات مكتوبة. ثم مراجعة نهائية للملف وتجميعه والاحتفاظ به. تاريخ التقرير هو حد المسؤولية، وكل معلومة جوهرية بعده تعيد فتح الملف."},
-        {"type":"p","t":"القاعدة الجامعة: لا توقيع قبل الإقرارات، ولا رأي قبل تقييم الاستمرارية، ولا إغلاق قبل قراءة الأحداث اللاحقة."}],
-   "en":[{"type":"p","t":"Completion rests on three pillars: classifying subsequent events as adjusting or non-adjusting, assessing going concern through indicators, a plan and disclosure, and obtaining written representations. Then a final file review, assembly and retention. The report date is the limit of responsibility, and any material information after it reopens the file."},
-        {"type":"p","t":"The unifying rule: no signature before representations, no opinion before the going concern assessment, and no closure before the subsequent events review."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إغلاق المهمة يقوم على ثلاثة محاور: تصنيف الأحداث اللاحقة إلى معدِّلة وغير معدِّلة، وتقييم الاستمرارية بمؤشرات وخطة وإفصاح، والحصول على إقرارات مكتوبة. ثم مراجعة نهائية للملف وتجميعه والاحتفاظ به. تاريخ التقرير هو حد المسؤولية، وكل معلومة جوهرية بعده تعيد فتح الملف."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: لا توقيع قبل الإقرارات، ولا رأي قبل تقييم الاستمرارية، ولا إغلاق قبل قراءة الأحداث اللاحقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Completion rests on three pillars: classifying subsequent events as adjusting or non-adjusting, assessing going concern through indicators, a plan and disclosure, and obtaining written representations. Then a final file review, assembly and retention. The report date is the limit of responsibility, and any material information after it reopens the file."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: no signature before representations, no opinion before the going concern assessment, and no closure before the subsequent events review."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"table","title":"تصنيف الأحداث اللاحقة","head":["الحدث","التصنيف","المعالجة"],"rows":[["إفلاس عميل متعثر قبل التاريخ","معدِّل","تعديل المخصص"],["تسوية قضية قائمة","معدِّل","تعديل الالتزام"],["حريق أو كارثة بعد التاريخ","غير معدِّل","إفصاح"],["استحواذ أو إصدار أسهم بعد التاريخ","غير معدِّل","إفصاح"],["انخفاض قيمة العملة بعد التاريخ","غير معدِّل","إفصاح إن كان جوهريًا"]]},
-        {"type":"table","title":"مؤشرات الاستمرارية","head":["النوع","أمثلة"],"rows":[["مالي","صافي التزامات، خسائر متكررة، نسبة تداول أقل من ١، تعثر سداد"],["تشغيلي","فقدان عميل أو موظف مفتاحي، نقص إمدادات، نزاعات عمالية"],["أخرى","دعاوى، تغيّر تشريعي، فقدان ترخيص"]]}],
-   "en":[{"type":"table","title":"Classifying subsequent events","head":["Event","Classification","Treatment"],"rows":[["Insolvency of a customer already in difficulty","Adjusting","Adjust the allowance"],["Settlement of an existing case","Adjusting","Adjust the liability"],["Fire or disaster after the date","Non-adjusting","Disclose"],["Acquisition or share issue after the date","Non-adjusting","Disclose"],["Currency devaluation after the date","Non-adjusting","Disclose if material"]]},
-        {"type":"table","title":"Going concern indicators","head":["Type","Examples"],"rows":[["Financial","Net liabilities, recurring losses, current ratio below 1, payment defaults"],["Operational","Loss of a key customer or person, supply shortages, labour disputes"],["Other","Litigation, legislative change, loss of a licence"]]}]
+  {
+   "h_ar": "الأحداث اللاحقة: جدول تصنيف يقرر القيد",
+   "h_en": "Subsequent events: a classification table that decides the entry",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الحدث اللاحق لا يُصنَّف بحسب أهميته بل بحسب سؤاله: هل يكشف حالة كانت قائمة في تاريخ القوائم؟ إن كان نعم، فهو حدث تعديلي يستوجب تعديل الأرقام. وإن كان يكشف حالة نشأت بعده، فهو غير تعديلي ويُفصح عنه إن كان جوهريًا."
+    },
+    {
+     "type": "table",
+     "title": "تصنيف وأثر",
+     "head": [
+      "الحدث",
+      "النوع",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "حكم قضائي في يناير على نزاع قائم في ديسمبر",
+       "تعديلي",
+       "تعديل المخصص في قوائم ديسمبر"
+      ],
+      [
+       "إفلاس عميل في يناير بسبب أزمة كانت قائمة",
+       "تعديلي",
+       "تعديل مخصص الذمم المشكوك فيها"
+      ],
+      [
+       "بيع مخزون بأقل من التكلفة في يناير يؤكد قيمته في ديسمبر",
+       "تعديلي",
+       "تعديل صافي القيمة القابلة للتحقق"
+      ],
+      [
+       "حريق مصنع في فبراير",
+       "غير تعديلي",
+       "إفصاح إن كان جوهريًا"
+      ],
+      [
+       "إصدار أسهم أو اندماج بعد نهاية السنة",
+       "غير تعديلي",
+       "إفصاح"
+      ],
+      [
+       "انخفاض قيمة عملة بعد نهاية السنة",
+       "غير تعديلي إلا إذا كشف حالة قائمة",
+       "تقييم دقيق للحالة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الفترة والإجراءات"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الفترة: من تاريخ القوائم إلى تاريخ تقرير المدقق (وهو أقرب تاريخ ممكن للقوائم).",
+      "الإجراءات: مراجعة محاضر الاجتماعات، استفسار عن أحداث لاحقة، فحص المدفوعات والتحصيلات اللاحقة، ومراجعة الميزانيات المرحلية.",
+      "إذا حدث أمر جوهري بعد التقرير وقبل الإصدار، تُعدَّل القوائم أو يُحدَّث التقرير.",
+      "التاريخ المزدوج (Dual dating) يُستخدم عند الحاجة لتحديد مسؤولية إضافية عن حدث بعينه، مع توضيح أثره على تاريخ التقرير.",
+      "الاستمرارية تُقيَّم حتى تاريخ التقرير أيضًا، لا في تاريخ الميزانية فقط."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حدث واحد، قراران",
+     "lines": [
+      [
+       "نزاع ضريبي قائم في ٣١ ديسمبر، وحكم نهائي في ٢٠ فبراير بمبلغ ٩٠٠ ألف",
+       "حدث"
+      ],
+      [
+       "الحالة كانت قائمة في تاريخ القوائم، والمبلغ جوهري مقابل أهمية ٦٠٠ ألف",
+       "تحليل"
+      ],
+      [
+       "القرار: تعديل المخصص في قوائم السنة المنتهية، لا إفصاح فقط",
+       "تعديلي"
+      ],
+      [
+       "لو كان النزاع نشأ في يناير نفسه: إفصاح فقط دون تعديل",
+       "مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "السؤال الحاكم دائمًا: هل كانت الحالة موجودة في تاريخ القوائم أم نشأت بعده؟ كل تصنيف آخر يبدأ من هنا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A subsequent event is classified not by its importance but by its question: does it reveal a condition that existed at the reporting date? If yes, it is an adjusting event and the numbers change. If it reveals a condition arising afterwards, it is non-adjusting and disclosed if material."
+    },
+    {
+     "type": "table",
+     "title": "Classification and effect",
+     "head": [
+      "Event",
+      "Type",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "A January court ruling on a dispute existing in December",
+       "Adjusting",
+       "Adjust the provision in the December statements"
+      ],
+      [
+       "A customer bankruptcy in January from a crisis that already existed",
+       "Adjusting",
+       "Adjust the doubtful debt provision"
+      ],
+      [
+       "Inventory sold below cost in January, confirming its December value",
+       "Adjusting",
+       "Adjust net realisable value"
+      ],
+      [
+       "A factory fire in February",
+       "Non-adjusting",
+       "Disclose if material"
+      ],
+      [
+       "A share issue or merger after year end",
+       "Non-adjusting",
+       "Disclose"
+      ],
+      [
+       "A currency devaluation after year end",
+       "Non-adjusting unless it reveals an existing condition",
+       "Careful assessment of the condition"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Period and procedures"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Period: from the reporting date to the date of the auditor's report (the earliest practicable date for the statements).",
+      "Procedures: review minutes, inquire about subsequent events, inspect later payments and collections, and review interim management accounts.",
+      "If something material happens after the report but before issue, the statements are amended or the report updated.",
+      "Dual dating is used where additional responsibility for a specific event must be signalled, with its effect on the report date made clear.",
+      "Going concern is assessed up to the report date too, not only at the balance sheet date."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: one event, two decisions",
+     "lines": [
+      [
+       "A tax dispute open at 31 December, final ruling on 20 February for 900k",
+       "Event"
+      ],
+      [
+       "The condition existed at the reporting date and the amount is material against 600k materiality",
+       "Analysis"
+      ],
+      [
+       "Decision: adjust the provision in the year-end statements, not merely disclose",
+       "Adjusting"
+      ],
+      [
+       "Had the dispute arisen in January: disclosure only, no adjustment",
+       "Comparison"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The governing question is always: did the condition exist at the reporting date, or arise after it? Every other classification starts here."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاستمرارية: اختبار الفرضية لا التسليم بها",
+   "h_en": "Going concern: testing the assumption, not accepting it",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستمرارية فرضية محاسبية، لكنها في التدقيق سؤال يُختبر. المراجع لا يسلّم بأن الشركة مستمرة لأن الإدارة قالت ذلك، بل يبني توقعًا من التدفقات والالتزامات، ثم يقارنه بما تقوله الإدارة."
+    },
+    {
+     "type": "table",
+     "title": "مؤشرات الشك وقراءتها",
+     "head": [
+      "المؤشر",
+      "ما يعنيه",
+      "إجراء"
+     ],
+     "rows": [
+      [
+       "صافي التزامات متداولة سالب لسنتين",
+       "ضغط سيولة هيكلي",
+       "فحص توقعات التدفق ١٢ شهرًا"
+      ],
+      [
+       "اعتماد على قرض يُجدَّد سنويًا",
+       "خطر انقطاع التمويل",
+       "فحص خطاب البنك ونواياه المكتوبة"
+      ],
+      [
+       "خسائر تشغيلية متكررة",
+       "نموذج عمل لا يغطي تكلفته",
+       "فحص خطة الإدارة ومدى واقعيتها"
+      ],
+      [
+       "تعثر في سداد أو تأخر مدفوعات",
+       "ضغط نقدي فعلي",
+       "فحص التدفقات الفعلية والتفاوض مع الدائنين"
+      ],
+      [
+       "فقدان عميل رئيسي",
+       "انخفاض إيراد جوهري",
+       "قياس الأثر على التدفق والعهود"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "تقييم خطة الإدارة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "هل الخطة قابلة للتنفيذ أم نوايا؟ يُفحص: من وافق عليها، وما الموارد، وما الافتراضات.",
+      "الافتراضات تُختبر مقابل الأداء التاريخي والسوق، لا مقابل تفاؤل الإدارة.",
+      "السيناريو الأسوأ يُحسب: ماذا لو لم يُجدد القرض أو تأخرت المبيعات؟",
+      "إن بقيت شكوك جوهرية بعد خطة الإدارة، فالإفصاح يجب أن يكون صريحًا، وقد يلزم رأي معدل.",
+      "إن كانت الشكوك جوهرية وانتشارها واسع، أو كانت الإفصاحات غير كافية، يُعبَّر عن رأي معاكس أو تحفظي بحسب الحالة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حساب الفجوة",
+     "lines": [
+      [
+       "النقد المتاح ١٫٢ مليون، والالتزامات خلال ١٢ شهرًا ٢٫١ مليون",
+       "فجوة"
+      ],
+      [
+       "الفجوة ٩٠٠ ألف، وخطة الإدارة: تجديد قرض ٧٠٠ ألف + بيع أصل ٣٠٠ ألف",
+       "خطة"
+      ],
+      [
+       "التحقق: خطاب البنك غير ملزم، وبيع الأصل غير موقّع",
+       "تحقق"
+      ],
+      [
+       "النتيجة: شك جوهري يستوجب إفصاحًا صريحًا، وإلا رأي معدل",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الاستمرارية لا تُثبت بشهادة نية، بل بأرقام واتفاقيات. والنوايا ليست دليلًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Going concern is an accounting assumption, but in audit it is a question to be tested. The auditor does not accept that the company continues because management says so, but builds an expectation from cash flows and obligations and compares it with what management claims."
+    },
+    {
+     "type": "table",
+     "title": "Doubt indicators and how to read them",
+     "head": [
+      "Indicator",
+      "What it means",
+      "Procedure"
+     ],
+     "rows": [
+      [
+       "Negative working capital for two years",
+       "Structural liquidity pressure",
+       "Test the 12-month cash flow forecast"
+      ],
+      [
+       "Reliance on a loan renewed annually",
+       "Risk of funding cut-off",
+       "Inspect the bank letter and written intentions"
+      ],
+      [
+       "Recurring operating losses",
+       "A business model that does not cover its cost",
+       "Test management's plan for realism"
+      ],
+      [
+       "Payment defaults or arrears",
+       "Actual cash pressure",
+       "Inspect actual flows and creditor negotiations"
+      ],
+      [
+       "Loss of a major customer",
+       "Material revenue decline",
+       "Measure the effect on cash flow and covenants"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Assessing management's plan"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Is the plan executable or aspirational? Examine who approved it, the resources, and the assumptions.",
+      "Assumptions are tested against historical performance and the market, not against management optimism.",
+      "Compute the downside: what if the loan is not renewed or sales slip?",
+      "If material uncertainty remains after management's plan, disclosure must be explicit and a modified opinion may be needed.",
+      "Where uncertainty is material and pervasive, or disclosures are inadequate, an adverse or qualified opinion follows as the case requires."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: computing the gap",
+     "lines": [
+      [
+       "Cash available 1.2m against obligations of 2.1m within 12 months",
+       "Gap"
+      ],
+      [
+       "A 900k gap; management's plan: 700k loan renewal plus 300k asset sale",
+       "Plan"
+      ],
+      [
+       "Verification: the bank letter is non-binding and the asset sale is unsigned",
+       "Testing"
+      ],
+      [
+       "Result: material uncertainty requiring explicit disclosure, otherwise a modified opinion",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Going concern is not proven by a statement of intent but by numbers and agreements. Intentions are not evidence."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الإكمال والاستمرارية",
+     "lines": [
+      [
+       "فجوة التدفق = الالتزامات خلال ١٢ شهرًا − (النقد + التدفق التشغيلي المتوقع)",
+       "سيولة"
+      ],
+      [
+       "نسبة التداول = الأصول المتداولة ÷ الالتزامات المتداولة",
+       "مؤشر"
+      ],
+      [
+       "الأحداث التعديلية = الحالة كانت قائمة في تاريخ القوائم",
+       "تصنيف"
+      ],
+      [
+       "تاريخ التقرير = أقرب تاريخ ممكن بعد اكتمال الأدلة",
+       "توقيت"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الحدث التعديلي يُعدّل، وغير التعديلي يُفصح عنه",
+       "قاعدة"
+      ],
+      [
+       "الاستمرارية تُختبر بأرقام لا بنوايا",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح عن الشك الجوهري صريح لا ضمني",
+       "قاعدة"
+      ],
+      [
+       "إقرارات الإدارة مكتوبة بتاريخ التقرير",
+       "قاعدة"
+      ],
+      [
+       "الأحداث حتى تاريخ التقرير مشمولة بالإجراءات",
+       "قاعدة"
+      ],
+      [
+       "خطة الإدارة تُختبر بسيناريو أسوأ",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "بوابتان قبل التوقيع: هل هناك حدث لاحق غيّر رقمًا؟ وهل ما زالت الاستمرارية قائمة بالأرقام؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Completion and going concern",
+     "lines": [
+      [
+       "Cash flow gap = obligations within 12 months - (cash + expected operating flow)",
+       "Liquidity"
+      ],
+      [
+       "Current ratio = current assets / current liabilities",
+       "Indicator"
+      ],
+      [
+       "Adjusting events = the condition existed at the reporting date",
+       "Classification"
+      ],
+      [
+       "Report date = the earliest practicable date after evidence is complete",
+       "Timing"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Adjusting events adjust; non-adjusting events are disclosed",
+       "Rule"
+      ],
+      [
+       "Going concern is tested with numbers, not intentions",
+       "Rule"
+      ],
+      [
+       "Material uncertainty is disclosed explicitly, not implicitly",
+       "Rule"
+      ],
+      [
+       "Written representations are dated as of the report date",
+       "Rule"
+      ],
+      [
+       "Events up to the report date are within scope",
+       "Rule"
+      ],
+      [
+       "Management's plan is tested against a downside scenario",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Two gates before signing: has a subsequent event changed a number, and does going concern still hold on the numbers?"
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "table",
+     "title": "تصنيف الأحداث اللاحقة",
+     "head": [
+      "الحدث",
+      "التصنيف",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "إفلاس عميل متعثر قبل التاريخ",
+       "معدِّل",
+       "تعديل المخصص"
+      ],
+      [
+       "تسوية قضية قائمة",
+       "معدِّل",
+       "تعديل الالتزام"
+      ],
+      [
+       "حريق أو كارثة بعد التاريخ",
+       "غير معدِّل",
+       "إفصاح"
+      ],
+      [
+       "استحواذ أو إصدار أسهم بعد التاريخ",
+       "غير معدِّل",
+       "إفصاح"
+      ],
+      [
+       "انخفاض قيمة العملة بعد التاريخ",
+       "غير معدِّل",
+       "إفصاح إن كان جوهريًا"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "مؤشرات الاستمرارية",
+     "head": [
+      "النوع",
+      "أمثلة"
+     ],
+     "rows": [
+      [
+       "مالي",
+       "صافي التزامات، خسائر متكررة، نسبة تداول أقل من ١، تعثر سداد"
+      ],
+      [
+       "تشغيلي",
+       "فقدان عميل أو موظف مفتاحي، نقص إمدادات، نزاعات عمالية"
+      ],
+      [
+       "أخرى",
+       "دعاوى، تغيّر تشريعي، فقدان ترخيص"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Classifying subsequent events",
+     "head": [
+      "Event",
+      "Classification",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Insolvency of a customer already in difficulty",
+       "Adjusting",
+       "Adjust the allowance"
+      ],
+      [
+       "Settlement of an existing case",
+       "Adjusting",
+       "Adjust the liability"
+      ],
+      [
+       "Fire or disaster after the date",
+       "Non-adjusting",
+       "Disclose"
+      ],
+      [
+       "Acquisition or share issue after the date",
+       "Non-adjusting",
+       "Disclose"
+      ],
+      [
+       "Currency devaluation after the date",
+       "Non-adjusting",
+       "Disclose if material"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Going concern indicators",
+     "head": [
+      "Type",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Financial",
+       "Net liabilities, recurring losses, current ratio below 1, payment defaults"
+      ],
+      [
+       "Operational",
+       "Loss of a key customer or person, supply shortages, labour disputes"
+      ],
+      [
+       "Other",
+       "Litigation, legislative change, loss of a licence"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"إكمال المهمة والاستمرارية والأحداث اللاحقة","sub":"الجزء الأول · القسم د — آخر ثلاث بوابات قبل التوقيع: تصنيف الأحداث، تقييم الاستمرارية، والإقرارات المكتوبة",
-   "tree":[{"t":"الأحداث اللاحقة","kids":["معدِّلة","غير معدِّلة","فترة المسؤولية","الإجراءات"]},
-           {"t":"الاستمرارية","kids":["مؤشرات مالية","مؤشرات تشغيلية","خطة الإدارة","كفاية الإفصاح"]},
-           {"t":"الإقرارات","kids":["محتواها","تاريخها","رفض الإدارة"]},
-           {"t":"إغلاق الملف","kids":["المراجعة النهائية","تجميع الملف","الاحتفاظ"]}],
-   "mcq":[
-    {"q":"عميل كان متعثرًا في السداد قبل تاريخ الميزانية وأعلن إفلاسه بعده. التصنيف:","opts":["غير معدِّل يُفصح عنه","معدِّل يُعدَّل به المخصص","لا يلزم إجراء","يُذكر في إقرار الإدارة فقط"],"a":1,"why":"الشرط كان قائمًا في تاريخ الميزانية، فالحدث معدِّل ويُعدَّل به المخصص."},
-    {"q":"حريق في مستودع بعد تاريخ الميزانية دمّر مخزونًا جوهريًا. المعالجة:","opts":["تعديل المخزون","إفصاح فقط لأنه غير معدِّل","تعديل الإيراد","لا إجراء إن كان مؤمَّنًا"],"a":1,"why":"الظرف نشأ بعد التاريخ، فالتصنيف غير معدِّل مع إفصاح جوهري."},
-    {"q":"أي مما يلي مؤشر استمرارية مالي؟","opts":["فقدان موظف مفتاحي","نسبة تداول أقل من ١","دعوى قضائية","تغيّر تشريعي"],"a":1,"why":"نسبة التداول أقل من ١ مؤشر مالي، بينما الباقي تشغيلي أو من نوع آخر."},
-    {"q":"شك جوهري في الاستمرارية مع إفصاح كافٍ في القوائم. أثر ذلك على التقرير:","opts":["رأي معارض","رأي متحفظ","فقرة توضيحية مع رأي غير معدَّل","لا أثر"],"a":2,"why":"الإفصاح الكافي مع الشك الجوهري يستدعي فقرة توضيحية دون تعديل الرأي."},
-    {"q":"رفضت الإدارة تقديم إقرار جوهري مطلوب. الإجراء:","opts":["إصدار رأي غير معدَّل مع إفصاح","منع إصدار الرأي أو الانسحاب حيث يسمح القانون","تأجيل التقرير سنة","الاعتماد على الإقرار الشفهي"],"a":1,"why":"رفض إقرار جوهري يمنع الرأي أو يستدعي الانسحاب بحسب ما يسمح به القانون."},
-    {"q":"ما الفترة التي تغطيها إجراءات الأحداث اللاحقة؟","opts":["السنة المالية","من تاريخ الميزانية إلى تاريخ التقرير","من تاريخ التقرير إلى تاريخ الإصدار فقط","شهر واحد بعد الميزانية"],"a":1,"why":"الفترة تمتد من تاريخ الميزانية إلى تاريخ التقرير، مع إجراءات لاحقة عند الحاجة."},
-    {"q":"أي إجراء رخيص يكشف أحداثًا جوهرية لم تظهر في الدفاتر؟","opts":["قراءة محاضر مجلس الإدارة ولجنة المراجعة","إعادة حساب الاستهلاك","فحص كشوف البنك","مراجعة الميزانية"],"a":0,"why":"المحاضر تحتوي قرارات وتعهدات ودعاوى لا تظهر في الأستاذ، وقراءتها إجراء أساسي."},
-    {"q":"متى تُوقَّع إقرارات الإدارة؟","opts":["بعد إصدار التقرير","قبل تاريخ التقرير بقرب","في بداية المهمة","لا تُوقَّع"],"a":1,"why":"الإقرارات تُوقَّع بتاريخ قريب من تاريخ التقرير وقبله، لا بعده."}
-   ]},
- "en": {"title":"Engagement completion, going concern and subsequent events","sub":"Part 1 · Section D — the last three gates before signing: classifying events, assessing going concern, and obtaining representations",
-   "tree":[{"t":"Subsequent events","kids":["Adjusting","Non-adjusting","Responsibility period","Procedures"]},
-           {"t":"Going concern","kids":["Financial indicators","Operational indicators","Management plan","Adequacy of disclosure"]},
-           {"t":"Representations","kids":["Content","Dating","Management refusal"]},
-           {"t":"Closing the file","kids":["Final review","Assembly","Retention"]}],
-   "mcq":[
-    {"q":"A customer already in payment difficulty before the balance sheet date becomes insolvent afterwards. Classification:","opts":["Non-adjusting and disclosed","Adjusting, so the allowance is adjusted","No action needed","Mentioned in representations only"],"a":1,"why":"The condition existed at the balance sheet date, so the event is adjusting and the allowance is adjusted."},
-    {"q":"A warehouse fire after the balance sheet date destroys material inventory. Treatment:","opts":["Adjust inventory","Disclose only, as it is non-adjusting","Adjust revenue","No action if insured"],"a":1,"why":"The condition arose after the date, so it is non-adjusting and disclosed if material."},
-    {"q":"Which is a financial going concern indicator?","opts":["Loss of a key person","A current ratio below 1","Litigation","Legislative change"],"a":1,"why":"A current ratio below 1 is financial, while the others are operational or other indicators."},
-    {"q":"Substantial doubt with adequate disclosure in the statements affects the report how?","opts":["Adverse opinion","Qualified opinion","An explanatory paragraph with an unmodified opinion","No effect"],"a":2,"why":"Adequate disclosure with substantial doubt leads to an explanatory paragraph without modifying the opinion."},
-    {"q":"Management refuses a required material representation. The response:","opts":["Issue an unmodified opinion with disclosure","Disclaim the opinion or withdraw where law permits","Delay the report a year","Rely on the oral representation"],"a":1,"why":"Refusing a material representation requires a disclaimer or withdrawal, as law allows."},
-    {"q":"What period do subsequent event procedures cover?","opts":["The financial year","From the balance sheet date to the report date","From report date to issuance only","One month after the balance sheet date"],"a":1,"why":"The period runs from the balance sheet date to the report date, with further procedures when needed."},
-    {"q":"Which cheap procedure uncovers material events never seen in the ledger?","opts":["Reading board and audit committee minutes","Recalculating depreciation","Inspecting bank statements","Reviewing the budget"],"a":0,"why":"Minutes record decisions, commitments and claims absent from the ledger, making them a basic procedure."},
-    {"q":"When are written representations dated?","opts":["After the report is issued","Close to and before the report date","At the start of the engagement","They are not dated"],"a":1,"why":"Representations are dated close to and no later than the report date."}
-   ]}
+ "ar": {
+  "title": "إكمال المهمة والاستمرارية والأحداث اللاحقة",
+  "sub": "الجزء الأول · القسم د — آخر ثلاث بوابات قبل التوقيع: تصنيف الأحداث، تقييم الاستمرارية، والإقرارات المكتوبة",
+  "tree": [
+   {
+    "t": "الأحداث اللاحقة",
+    "kids": [
+     "معدِّلة",
+     "غير معدِّلة",
+     "فترة المسؤولية",
+     "الإجراءات"
+    ]
+   },
+   {
+    "t": "الاستمرارية",
+    "kids": [
+     "مؤشرات مالية",
+     "مؤشرات تشغيلية",
+     "خطة الإدارة",
+     "كفاية الإفصاح"
+    ]
+   },
+   {
+    "t": "الإقرارات",
+    "kids": [
+     "محتواها",
+     "تاريخها",
+     "رفض الإدارة"
+    ]
+   },
+   {
+    "t": "إغلاق الملف",
+    "kids": [
+     "المراجعة النهائية",
+     "تجميع الملف",
+     "الاحتفاظ"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "عميل كان متعثرًا في السداد قبل تاريخ الميزانية وأعلن إفلاسه بعده. التصنيف:",
+    "opts": [
+     "غير معدِّل يُفصح عنه",
+     "معدِّل يُعدَّل به المخصص",
+     "لا يلزم إجراء",
+     "يُذكر في إقرار الإدارة فقط"
+    ],
+    "a": 1,
+    "why": "الشرط كان قائمًا في تاريخ الميزانية، فالحدث معدِّل ويُعدَّل به المخصص."
+   },
+   {
+    "q": "حريق في مستودع بعد تاريخ الميزانية دمّر مخزونًا جوهريًا. المعالجة:",
+    "opts": [
+     "تعديل المخزون",
+     "إفصاح فقط لأنه غير معدِّل",
+     "تعديل الإيراد",
+     "لا إجراء إن كان مؤمَّنًا"
+    ],
+    "a": 1,
+    "why": "الظرف نشأ بعد التاريخ، فالتصنيف غير معدِّل مع إفصاح جوهري."
+   },
+   {
+    "q": "أي مما يلي مؤشر استمرارية مالي؟",
+    "opts": [
+     "فقدان موظف مفتاحي",
+     "نسبة تداول أقل من ١",
+     "دعوى قضائية",
+     "تغيّر تشريعي"
+    ],
+    "a": 1,
+    "why": "نسبة التداول أقل من ١ مؤشر مالي، بينما الباقي تشغيلي أو من نوع آخر."
+   },
+   {
+    "q": "شك جوهري في الاستمرارية مع إفصاح كافٍ في القوائم. أثر ذلك على التقرير:",
+    "opts": [
+     "رأي معارض",
+     "رأي متحفظ",
+     "فقرة توضيحية مع رأي غير معدَّل",
+     "لا أثر"
+    ],
+    "a": 2,
+    "why": "الإفصاح الكافي مع الشك الجوهري يستدعي فقرة توضيحية دون تعديل الرأي."
+   },
+   {
+    "q": "رفضت الإدارة تقديم إقرار جوهري مطلوب. الإجراء:",
+    "opts": [
+     "إصدار رأي غير معدَّل مع إفصاح",
+     "منع إصدار الرأي أو الانسحاب حيث يسمح القانون",
+     "تأجيل التقرير سنة",
+     "الاعتماد على الإقرار الشفهي"
+    ],
+    "a": 1,
+    "why": "رفض إقرار جوهري يمنع الرأي أو يستدعي الانسحاب بحسب ما يسمح به القانون."
+   },
+   {
+    "q": "ما الفترة التي تغطيها إجراءات الأحداث اللاحقة؟",
+    "opts": [
+     "السنة المالية",
+     "من تاريخ الميزانية إلى تاريخ التقرير",
+     "من تاريخ التقرير إلى تاريخ الإصدار فقط",
+     "شهر واحد بعد الميزانية"
+    ],
+    "a": 1,
+    "why": "الفترة تمتد من تاريخ الميزانية إلى تاريخ التقرير، مع إجراءات لاحقة عند الحاجة."
+   },
+   {
+    "q": "أي إجراء رخيص يكشف أحداثًا جوهرية لم تظهر في الدفاتر؟",
+    "opts": [
+     "قراءة محاضر مجلس الإدارة ولجنة المراجعة",
+     "إعادة حساب الاستهلاك",
+     "فحص كشوف البنك",
+     "مراجعة الميزانية"
+    ],
+    "a": 0,
+    "why": "المحاضر تحتوي قرارات وتعهدات ودعاوى لا تظهر في الأستاذ، وقراءتها إجراء أساسي."
+   },
+   {
+    "q": "متى تُوقَّع إقرارات الإدارة؟",
+    "opts": [
+     "بعد إصدار التقرير",
+     "قبل تاريخ التقرير بقرب",
+     "في بداية المهمة",
+     "لا تُوقَّع"
+    ],
+    "a": 1,
+    "why": "الإقرارات تُوقَّع بتاريخ قريب من تاريخ التقرير وقبله، لا بعده."
+   }
+  ]
+ },
+ "en": {
+  "title": "Engagement completion, going concern and subsequent events",
+  "sub": "Part 1 · Section D — the last three gates before signing: classifying events, assessing going concern, and obtaining representations",
+  "tree": [
+   {
+    "t": "Subsequent events",
+    "kids": [
+     "Adjusting",
+     "Non-adjusting",
+     "Responsibility period",
+     "Procedures"
+    ]
+   },
+   {
+    "t": "Going concern",
+    "kids": [
+     "Financial indicators",
+     "Operational indicators",
+     "Management plan",
+     "Adequacy of disclosure"
+    ]
+   },
+   {
+    "t": "Representations",
+    "kids": [
+     "Content",
+     "Dating",
+     "Management refusal"
+    ]
+   },
+   {
+    "t": "Closing the file",
+    "kids": [
+     "Final review",
+     "Assembly",
+     "Retention"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A customer already in payment difficulty before the balance sheet date becomes insolvent afterwards. Classification:",
+    "opts": [
+     "Non-adjusting and disclosed",
+     "Adjusting, so the allowance is adjusted",
+     "No action needed",
+     "Mentioned in representations only"
+    ],
+    "a": 1,
+    "why": "The condition existed at the balance sheet date, so the event is adjusting and the allowance is adjusted."
+   },
+   {
+    "q": "A warehouse fire after the balance sheet date destroys material inventory. Treatment:",
+    "opts": [
+     "Adjust inventory",
+     "Disclose only, as it is non-adjusting",
+     "Adjust revenue",
+     "No action if insured"
+    ],
+    "a": 1,
+    "why": "The condition arose after the date, so it is non-adjusting and disclosed if material."
+   },
+   {
+    "q": "Which is a financial going concern indicator?",
+    "opts": [
+     "Loss of a key person",
+     "A current ratio below 1",
+     "Litigation",
+     "Legislative change"
+    ],
+    "a": 1,
+    "why": "A current ratio below 1 is financial, while the others are operational or other indicators."
+   },
+   {
+    "q": "Substantial doubt with adequate disclosure in the statements affects the report how?",
+    "opts": [
+     "Adverse opinion",
+     "Qualified opinion",
+     "An explanatory paragraph with an unmodified opinion",
+     "No effect"
+    ],
+    "a": 2,
+    "why": "Adequate disclosure with substantial doubt leads to an explanatory paragraph without modifying the opinion."
+   },
+   {
+    "q": "Management refuses a required material representation. The response:",
+    "opts": [
+     "Issue an unmodified opinion with disclosure",
+     "Disclaim the opinion or withdraw where law permits",
+     "Delay the report a year",
+     "Rely on the oral representation"
+    ],
+    "a": 1,
+    "why": "Refusing a material representation requires a disclaimer or withdrawal, as law allows."
+   },
+   {
+    "q": "What period do subsequent event procedures cover?",
+    "opts": [
+     "The financial year",
+     "From the balance sheet date to the report date",
+     "From report date to issuance only",
+     "One month after the balance sheet date"
+    ],
+    "a": 1,
+    "why": "The period runs from the balance sheet date to the report date, with further procedures when needed."
+   },
+   {
+    "q": "Which cheap procedure uncovers material events never seen in the ledger?",
+    "opts": [
+     "Reading board and audit committee minutes",
+     "Recalculating depreciation",
+     "Inspecting bank statements",
+     "Reviewing the budget"
+    ],
+    "a": 0,
+    "why": "Minutes record decisions, commitments and claims absent from the ledger, making them a basic procedure."
+   },
+   {
+    "q": "When are written representations dated?",
+    "opts": [
+     "After the report is issued",
+     "Close to and before the report date",
+     "At the start of the engagement",
+     "They are not dated"
+    ],
+    "a": 1,
+    "why": "Representations are dated close to and no later than the report date."
+   }
+  ]
+ }
 }

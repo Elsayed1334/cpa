@@ -1,0 +1,470 @@
+{
+ "sections": [
+  {
+   "h_ar": "الأحداث اللاحقة: جدول تصنيف يقرر القيد",
+   "h_en": "Subsequent events: a classification table that decides the entry",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الحدث اللاحق لا يُصنَّف بحسب أهميته بل بحسب سؤاله: هل يكشف حالة كانت قائمة في تاريخ القوائم؟ إن كان نعم، فهو حدث تعديلي يستوجب تعديل الأرقام. وإن كان يكشف حالة نشأت بعده، فهو غير تعديلي ويُفصح عنه إن كان جوهريًا."
+    },
+    {
+     "type": "table",
+     "title": "تصنيف وأثر",
+     "head": [
+      "الحدث",
+      "النوع",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "حكم قضائي في يناير على نزاع قائم في ديسمبر",
+       "تعديلي",
+       "تعديل المخصص في قوائم ديسمبر"
+      ],
+      [
+       "إفلاس عميل في يناير بسبب أزمة كانت قائمة",
+       "تعديلي",
+       "تعديل مخصص الذمم المشكوك فيها"
+      ],
+      [
+       "بيع مخزون بأقل من التكلفة في يناير يؤكد قيمته في ديسمبر",
+       "تعديلي",
+       "تعديل صافي القيمة القابلة للتحقق"
+      ],
+      [
+       "حريق مصنع في فبراير",
+       "غير تعديلي",
+       "إفصاح إن كان جوهريًا"
+      ],
+      [
+       "إصدار أسهم أو اندماج بعد نهاية السنة",
+       "غير تعديلي",
+       "إفصاح"
+      ],
+      [
+       "انخفاض قيمة عملة بعد نهاية السنة",
+       "غير تعديلي إلا إذا كشف حالة قائمة",
+       "تقييم دقيق للحالة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الفترة والإجراءات"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الفترة: من تاريخ القوائم إلى تاريخ تقرير المدقق (وهو أقرب تاريخ ممكن للقوائم).",
+      "الإجراءات: مراجعة محاضر الاجتماعات، استفسار عن أحداث لاحقة، فحص المدفوعات والتحصيلات اللاحقة، ومراجعة الميزانيات المرحلية.",
+      "إذا حدث أمر جوهري بعد التقرير وقبل الإصدار، تُعدَّل القوائم أو يُحدَّث التقرير.",
+      "التاريخ المزدوج (Dual dating) يُستخدم عند الحاجة لتحديد مسؤولية إضافية عن حدث بعينه، مع توضيح أثره على تاريخ التقرير.",
+      "الاستمرارية تُقيَّم حتى تاريخ التقرير أيضًا، لا في تاريخ الميزانية فقط."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حدث واحد، قراران",
+     "lines": [
+      [
+       "نزاع ضريبي قائم في ٣١ ديسمبر، وحكم نهائي في ٢٠ فبراير بمبلغ ٩٠٠ ألف",
+       "حدث"
+      ],
+      [
+       "الحالة كانت قائمة في تاريخ القوائم، والمبلغ جوهري مقابل أهمية ٦٠٠ ألف",
+       "تحليل"
+      ],
+      [
+       "القرار: تعديل المخصص في قوائم السنة المنتهية، لا إفصاح فقط",
+       "تعديلي"
+      ],
+      [
+       "لو كان النزاع نشأ في يناير نفسه: إفصاح فقط دون تعديل",
+       "مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "السؤال الحاكم دائمًا: هل كانت الحالة موجودة في تاريخ القوائم أم نشأت بعده؟ كل تصنيف آخر يبدأ من هنا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A subsequent event is classified not by its importance but by its question: does it reveal a condition that existed at the reporting date? If yes, it is an adjusting event and the numbers change. If it reveals a condition arising afterwards, it is non-adjusting and disclosed if material."
+    },
+    {
+     "type": "table",
+     "title": "Classification and effect",
+     "head": [
+      "Event",
+      "Type",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "A January court ruling on a dispute existing in December",
+       "Adjusting",
+       "Adjust the provision in the December statements"
+      ],
+      [
+       "A customer bankruptcy in January from a crisis that already existed",
+       "Adjusting",
+       "Adjust the doubtful debt provision"
+      ],
+      [
+       "Inventory sold below cost in January, confirming its December value",
+       "Adjusting",
+       "Adjust net realisable value"
+      ],
+      [
+       "A factory fire in February",
+       "Non-adjusting",
+       "Disclose if material"
+      ],
+      [
+       "A share issue or merger after year end",
+       "Non-adjusting",
+       "Disclose"
+      ],
+      [
+       "A currency devaluation after year end",
+       "Non-adjusting unless it reveals an existing condition",
+       "Careful assessment of the condition"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Period and procedures"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Period: from the reporting date to the date of the auditor's report (the earliest practicable date for the statements).",
+      "Procedures: review minutes, inquire about subsequent events, inspect later payments and collections, and review interim management accounts.",
+      "If something material happens after the report but before issue, the statements are amended or the report updated.",
+      "Dual dating is used where additional responsibility for a specific event must be signalled, with its effect on the report date made clear.",
+      "Going concern is assessed up to the report date too, not only at the balance sheet date."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: one event, two decisions",
+     "lines": [
+      [
+       "A tax dispute open at 31 December, final ruling on 20 February for 900k",
+       "Event"
+      ],
+      [
+       "The condition existed at the reporting date and the amount is material against 600k materiality",
+       "Analysis"
+      ],
+      [
+       "Decision: adjust the provision in the year-end statements, not merely disclose",
+       "Adjusting"
+      ],
+      [
+       "Had the dispute arisen in January: disclosure only, no adjustment",
+       "Comparison"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The governing question is always: did the condition exist at the reporting date, or arise after it? Every other classification starts here."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاستمرارية: اختبار الفرضية لا التسليم بها",
+   "h_en": "Going concern: testing the assumption, not accepting it",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستمرارية فرضية محاسبية، لكنها في التدقيق سؤال يُختبر. المراجع لا يسلّم بأن الشركة مستمرة لأن الإدارة قالت ذلك، بل يبني توقعًا من التدفقات والالتزامات، ثم يقارنه بما تقوله الإدارة."
+    },
+    {
+     "type": "table",
+     "title": "مؤشرات الشك وقراءتها",
+     "head": [
+      "المؤشر",
+      "ما يعنيه",
+      "إجراء"
+     ],
+     "rows": [
+      [
+       "صافي التزامات متداولة سالب لسنتين",
+       "ضغط سيولة هيكلي",
+       "فحص توقعات التدفق ١٢ شهرًا"
+      ],
+      [
+       "اعتماد على قرض يُجدَّد سنويًا",
+       "خطر انقطاع التمويل",
+       "فحص خطاب البنك ونواياه المكتوبة"
+      ],
+      [
+       "خسائر تشغيلية متكررة",
+       "نموذج عمل لا يغطي تكلفته",
+       "فحص خطة الإدارة ومدى واقعيتها"
+      ],
+      [
+       "تعثر في سداد أو تأخر مدفوعات",
+       "ضغط نقدي فعلي",
+       "فحص التدفقات الفعلية والتفاوض مع الدائنين"
+      ],
+      [
+       "فقدان عميل رئيسي",
+       "انخفاض إيراد جوهري",
+       "قياس الأثر على التدفق والعهود"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "تقييم خطة الإدارة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "هل الخطة قابلة للتنفيذ أم نوايا؟ يُفحص: من وافق عليها، وما الموارد، وما الافتراضات.",
+      "الافتراضات تُختبر مقابل الأداء التاريخي والسوق، لا مقابل تفاؤل الإدارة.",
+      "السيناريو الأسوأ يُحسب: ماذا لو لم يُجدد القرض أو تأخرت المبيعات؟",
+      "إن بقيت شكوك جوهرية بعد خطة الإدارة، فالإفصاح يجب أن يكون صريحًا، وقد يلزم رأي معدل.",
+      "إن كانت الشكوك جوهرية وانتشارها واسع، أو كانت الإفصاحات غير كافية، يُعبَّر عن رأي معاكس أو تحفظي بحسب الحالة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حساب الفجوة",
+     "lines": [
+      [
+       "النقد المتاح ١٫٢ مليون، والالتزامات خلال ١٢ شهرًا ٢٫١ مليون",
+       "فجوة"
+      ],
+      [
+       "الفجوة ٩٠٠ ألف، وخطة الإدارة: تجديد قرض ٧٠٠ ألف + بيع أصل ٣٠٠ ألف",
+       "خطة"
+      ],
+      [
+       "التحقق: خطاب البنك غير ملزم، وبيع الأصل غير موقّع",
+       "تحقق"
+      ],
+      [
+       "النتيجة: شك جوهري يستوجب إفصاحًا صريحًا، وإلا رأي معدل",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الاستمرارية لا تُثبت بشهادة نية، بل بأرقام واتفاقيات. والنوايا ليست دليلًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Going concern is an accounting assumption, but in audit it is a question to be tested. The auditor does not accept that the company continues because management says so, but builds an expectation from cash flows and obligations and compares it with what management claims."
+    },
+    {
+     "type": "table",
+     "title": "Doubt indicators and how to read them",
+     "head": [
+      "Indicator",
+      "What it means",
+      "Procedure"
+     ],
+     "rows": [
+      [
+       "Negative working capital for two years",
+       "Structural liquidity pressure",
+       "Test the 12-month cash flow forecast"
+      ],
+      [
+       "Reliance on a loan renewed annually",
+       "Risk of funding cut-off",
+       "Inspect the bank letter and written intentions"
+      ],
+      [
+       "Recurring operating losses",
+       "A business model that does not cover its cost",
+       "Test management's plan for realism"
+      ],
+      [
+       "Payment defaults or arrears",
+       "Actual cash pressure",
+       "Inspect actual flows and creditor negotiations"
+      ],
+      [
+       "Loss of a major customer",
+       "Material revenue decline",
+       "Measure the effect on cash flow and covenants"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Assessing management's plan"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Is the plan executable or aspirational? Examine who approved it, the resources, and the assumptions.",
+      "Assumptions are tested against historical performance and the market, not against management optimism.",
+      "Compute the downside: what if the loan is not renewed or sales slip?",
+      "If material uncertainty remains after management's plan, disclosure must be explicit and a modified opinion may be needed.",
+      "Where uncertainty is material and pervasive, or disclosures are inadequate, an adverse or qualified opinion follows as the case requires."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: computing the gap",
+     "lines": [
+      [
+       "Cash available 1.2m against obligations of 2.1m within 12 months",
+       "Gap"
+      ],
+      [
+       "A 900k gap; management's plan: 700k loan renewal plus 300k asset sale",
+       "Plan"
+      ],
+      [
+       "Verification: the bank letter is non-binding and the asset sale is unsigned",
+       "Testing"
+      ],
+      [
+       "Result: material uncertainty requiring explicit disclosure, otherwise a modified opinion",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Going concern is not proven by a statement of intent but by numbers and agreements. Intentions are not evidence."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الإكمال والاستمرارية",
+     "lines": [
+      [
+       "فجوة التدفق = الالتزامات خلال ١٢ شهرًا − (النقد + التدفق التشغيلي المتوقع)",
+       "سيولة"
+      ],
+      [
+       "نسبة التداول = الأصول المتداولة ÷ الالتزامات المتداولة",
+       "مؤشر"
+      ],
+      [
+       "الأحداث التعديلية = الحالة كانت قائمة في تاريخ القوائم",
+       "تصنيف"
+      ],
+      [
+       "تاريخ التقرير = أقرب تاريخ ممكن بعد اكتمال الأدلة",
+       "توقيت"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الحدث التعديلي يُعدّل، وغير التعديلي يُفصح عنه",
+       "قاعدة"
+      ],
+      [
+       "الاستمرارية تُختبر بأرقام لا بنوايا",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح عن الشك الجوهري صريح لا ضمني",
+       "قاعدة"
+      ],
+      [
+       "إقرارات الإدارة مكتوبة بتاريخ التقرير",
+       "قاعدة"
+      ],
+      [
+       "الأحداث حتى تاريخ التقرير مشمولة بالإجراءات",
+       "قاعدة"
+      ],
+      [
+       "خطة الإدارة تُختبر بسيناريو أسوأ",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "بوابتان قبل التوقيع: هل هناك حدث لاحق غيّر رقمًا؟ وهل ما زالت الاستمرارية قائمة بالأرقام؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Completion and going concern",
+     "lines": [
+      [
+       "Cash flow gap = obligations within 12 months - (cash + expected operating flow)",
+       "Liquidity"
+      ],
+      [
+       "Current ratio = current assets / current liabilities",
+       "Indicator"
+      ],
+      [
+       "Adjusting events = the condition existed at the reporting date",
+       "Classification"
+      ],
+      [
+       "Report date = the earliest practicable date after evidence is complete",
+       "Timing"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Adjusting events adjust; non-adjusting events are disclosed",
+       "Rule"
+      ],
+      [
+       "Going concern is tested with numbers, not intentions",
+       "Rule"
+      ],
+      [
+       "Material uncertainty is disclosed explicitly, not implicitly",
+       "Rule"
+      ],
+      [
+       "Written representations are dated as of the report date",
+       "Rule"
+      ],
+      [
+       "Events up to the report date are within scope",
+       "Rule"
+      ],
+      [
+       "Management's plan is tested against a downside scenario",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Two gates before signing: has a subsequent event changed a number, and does going concern still hold on the numbers?"
+    }
+   ]
+  }
+ ]
+}

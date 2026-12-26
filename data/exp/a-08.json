@@ -1,0 +1,468 @@
+{
+ "sections": [
+  {
+   "h_ar": "مراجعة التقدير المحاسبي: ثلاث خطوات واختبار خلفي",
+   "h_en": "Auditing an accounting estimate: three steps and a back-test",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقدير ليس رقمًا يُطابق، بل حكم يُختبر. والاختبار يمر بثلاث خطوات: فهم الطريقة التي استخدمتها الإدارة، اختبار البيانات والافتراضات التي بُني عليها، ثم اختبار الحساب نفسه. الأخطاء الحقيقية تقع في الخطوة الثانية أكثر من الثالثة."
+    },
+    {
+     "type": "table",
+     "title": "الخطوات وما يُفحص فيها",
+     "head": [
+      "الخطوة",
+      "السؤال",
+      "مثال مخصص الضمانات"
+     ],
+     "rows": [
+      [
+       "فهم الطريقة",
+       "كيف تُحسب؟ ومن يعتمدها؟",
+       "نسبة من المبيعات × معدل مطالبات تاريخي"
+      ],
+      [
+       "اختبار البيانات",
+       "هل بيانات الأساس كاملة ودقيقة؟",
+       "هل يشمل رقم المبيعات كل الفواتير بما فيها المرتجعات؟"
+      ],
+      [
+       "اختبار الافتراضات",
+       "هل الافتراض معقول ومتسق مع السوق؟",
+       "هل معدل المطالبات التاريخي ما زال ملائمًا بعد تغيّر المنتج؟"
+      ],
+      [
+       "اختبار الحساب",
+       "هل الرياضيات صحيحة؟",
+       "إعادة حساب النسبة × الأساس ومقارنتها"
+      ],
+      [
+       "الاختبار الخلفي",
+       "ماذا حدث لتقديرات السنوات السابقة؟",
+       "مقارنة مخصص كل سنة بالمطالبات الفعلية بعدها"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "متى يُستعان بخبير"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "حين يحتاج التقييم معرفة لا توجد داخل فريق التدقيق (عقارات، آلات، مشتقات، تأمين).",
+      "الخبير مسؤول عن مجاله، والمدقق مسؤول عن تقييم مدى ملاءمة عمله للغرض.",
+      "يُفحص: كفاءة الخبير واستقلاله، وافتراضاته، وبياناته، وطريقة عمله، ونتيجته.",
+      "استنتاج الخبير ليس رأيًا نهائيًا: قد يختلف المدقق معه إذا كان الدليل يدعم ذلك."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: اختبار خلفي يكشف تحيّزًا",
+     "lines": [
+      [
+       "مخصص الضمانات ٢٠٢٣: ٣٠٠ ألف، المطالبات الفعلية ٢٠٢٤: ٤١٠ ألف",
+       "مقارنة"
+      ],
+      [
+       "مخصص ٢٠٢٤: ٣٢٠ ألف، المطالبات الفعلية ٢٠٢٥: ٤٦٠ ألف",
+       "تكرار"
+      ],
+      [
+       "النمط: تقدير أقل من الفعلي بنحو ٣٥٪ في سنتين متتاليتين",
+       "تحيّز"
+      ],
+      [
+       "الأثر: تحريف محتمل ١١٠–١٤٠ ألفًا هذا العام + سؤال عن التحيّز",
+       "حكم"
+      ],
+      [
+       "الإجراء: توسيع الاختبار، طلب تعديل، وإبلاغ اللجنة بالنمط لا بالحالة",
+       "إجراء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التقدير الذي يخطئ دائمًا في اتجاه واحد ليس خطأً حسابيًا، بل تحيّزًا إداريًا. والتحيّز يُقاس بالنمط لا بالحالة الواحدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An estimate is not a number to be matched but a judgement to be tested. Testing passes three steps: understand the method management used, test the data and assumptions behind it, then test the calculation. Real errors sit in the second step far more than the third."
+    },
+    {
+     "type": "table",
+     "title": "Steps and what each examines",
+     "head": [
+      "Step",
+      "Question",
+      "Warranty provision example"
+     ],
+     "rows": [
+      [
+       "Understand the method",
+       "How is it computed, and who approves it?",
+       "A percentage of sales times the historical claim rate"
+      ],
+      [
+       "Test the data",
+       "Is the underlying data complete and accurate?",
+       "Does the sales figure include all invoices, including returns?"
+      ],
+      [
+       "Test the assumptions",
+       "Is the assumption reasonable and consistent with the market?",
+       "Does the historical claim rate still fit after a product change?"
+      ],
+      [
+       "Test the calculation",
+       "Is the arithmetic right?",
+       "Recalculate the rate times the base and compare"
+      ],
+      [
+       "Back-test",
+       "What happened to prior years' estimates?",
+       "Compare each year's provision with claims that followed it"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "When an expert is engaged"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Where valuation needs knowledge the audit team does not hold (property, plant, derivatives, insurance).",
+      "The expert is responsible for their field; the auditor is responsible for judging whether their work fits the purpose.",
+      "What is examined: the expert's competence and objectivity, their assumptions, data, method and conclusion.",
+      "An expert's conclusion is not final: the auditor may disagree where the evidence supports it."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a back-test that reveals bias",
+     "lines": [
+      [
+       "2023 provision 300k, actual 2024 claims 410k",
+       "Comparison"
+      ],
+      [
+       "2024 provision 320k, actual 2025 claims 460k",
+       "Repeat"
+      ],
+      [
+       "Pattern: estimates below actuals by about 35% two years running",
+       "Bias"
+      ],
+      [
+       "Effect: a probable 110k-140k misstatement this year plus a question about bias",
+       "Judgement"
+      ],
+      [
+       "Action: extend testing, request adjustment, report the pattern (not the case) to the committee",
+       "Action"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "An estimate that always errs in one direction is not an arithmetic error but management bias. Bias is measured by the pattern, not by a single case."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأطراف ذات العلاقة والغش: الإجراءات التي لا تُترك للإدارة",
+   "h_en": "Related parties and fraud: the procedures not left to management",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في هذين الموضوعين تحديدًا لا يكفي السؤال، لأن الخطر هو أن تُخفى الحقيقة. لذلك تُضاف إجراءات لا تعتمد على ما تقوله الإدارة: فحص سجلات المجلس، مراجعة القيود غير العادية، فحص تحويلات بنكية، ومقارنة أطراف ذات علاقة بقوائم خارجية."
+    },
+    {
+     "type": "table",
+     "title": "إجراءات إلزامية في مخاطر الغش",
+     "head": [
+      "الإجراء",
+      "ما يكشفه",
+      "لماذا لا يُترك للإدارة"
+     ],
+     "rows": [
+      [
+       "فحص قيود اليومية غير العادية (نهاية الفترة، أرقام مستديرة، مستخدم غير معتاد)",
+       "تلاعب في الأرقام",
+       "لأن من يتلاعب لن يُبلغ عنه"
+      ],
+      [
+       "مراجعة التقديرات للتحيّز",
+       "تسوية النتائج بالتحيّز",
+       "التحيّز يظهر في النمط لا في الإفصاح"
+      ],
+      [
+       "فحص المعاملات غير العادية، خصوصًا قرب نهاية السنة",
+       "إيراد أو مصروف مُدار",
+       "لأن التوقيت هو أداة التلاعب الأولى"
+      ],
+      [
+       "مراجعة تحويلات الأطراف ذات العلاقة مقابل قوائم معروفة",
+       "علاقات غير مفصح عنها",
+       "الإخفاء هو جوهر المشكلة"
+      ],
+      [
+       "إجراءات غير متوقعة (توقيت أو عينة أو نطاق غير معلن)",
+       "التلاعب المُعدّ مسبقًا",
+       "لأن التلاعب يُعدّ لتوقعات معلومة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "مؤشرات تستحق تعميقًا لا تسجيلًا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "فروق غير مفسّرة بين السجلات والواقع تتكرر في نفس الفرع.",
+      "موظف واحد يملك من البداية للنهاية (إنشاء مورد + اعتماد + دفع).",
+      "ضغط غير معتاد على الفريق لإنهاء الأرقام في تاريخ محدد.",
+      "معاملات بمبالغ مستديرة أو متكررة بنفس القيمة.",
+      "تغيير مدقق أو مدير مالي بعد خلاف على معالجة محاسبية.",
+      "كل مؤشر ليس دليلًا، لكنه يُلزم بإجراء إضافي موثق. ومن لا يفعل يترك الخطر بلا جواب."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: من مؤشر إلى إجراء",
+     "lines": [
+      [
+       "مؤشر: مورد جديد يعمل مع الشركة ٣ أشهر فقط، ومعه ٤ فواتير بمبالغ متساوية",
+       "إشارة"
+      ],
+      [
+       "إجراء: فحص سجل المورد، عنوانه، حسابه البنكي، ومن اعتمده",
+       "تحقق"
+      ],
+      [
+       "نتيجة: الحساب البنكي مطابق لحساب موظف في قسم المشتريات",
+       "اكتشاف"
+      ],
+      [
+       "أثر: مدفوعات ٢٨٠ ألفًا لأطراف ذات علاقة غير مفصح عنها = تحريف جوهري",
+       "تقييم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل مؤشر غش يُقابله إجراء موثق، أو يُذكر في الملف سبب عدم الحاجة إليه. الصمت ليس استنتاجًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In these two areas in particular, asking is not enough, because the risk is that the truth is hidden. So procedures are added that do not rest on what management says: inspecting board records, reviewing unusual journal entries, examining bank transfers, and matching related parties against external registers."
+    },
+    {
+     "type": "table",
+     "title": "Mandatory procedures for fraud risk",
+     "head": [
+      "Procedure",
+      "What it reveals",
+      "Why it is not left to management"
+     ],
+     "rows": [
+      [
+       "Review unusual journal entries (period end, round amounts, unusual user)",
+       "Manipulation of the numbers",
+       "Whoever manipulates will not report it"
+      ],
+      [
+       "Review estimates for bias",
+       "Managing the result through bias",
+       "Bias shows in the pattern, not the disclosure"
+      ],
+      [
+       "Inspect unusual transactions, especially near year end",
+       "Managed revenue or expense",
+       "Timing is the first tool of manipulation"
+      ],
+      [
+       "Match related party transfers to known lists",
+       "Undisclosed relationships",
+       "Concealment is the essence of the problem"
+      ],
+      [
+       "Unpredictable procedures (timing, sample, unannounced scope)",
+       "Pre-planned manipulation",
+       "Manipulation is built around known expectations"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Indicators that deserve deepening, not a note"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Unexplained record-to-reality differences repeating in the same branch.",
+      "One employee controlling the whole chain (create vendor, approve, pay).",
+      "Unusual pressure on the team to close the numbers by a given date.",
+      "Transactions in round amounts, or repeated at the same value.",
+      "A change of auditor or CFO after a disagreement on accounting treatment.",
+      "No indicator is proof, but each requires a documented additional procedure. Not doing so leaves the risk unanswered."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: from indicator to procedure",
+     "lines": [
+      [
+       "Indicator: a vendor trading for only three months with four equal invoices",
+       "Signal"
+      ],
+      [
+       "Procedure: inspect the vendor file, address, bank account and who approved it",
+       "Verification"
+      ],
+      [
+       "Result: the bank account matches an employee's account in procurement",
+       "Discovery"
+      ],
+      [
+       "Effect: 280,000 paid to an undisclosed related party = material misstatement",
+       "Assessment"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: every fraud indicator gets a documented procedure, or the file states why none was needed. Silence is not a conclusion."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "اختبار التقدير والتحيّز",
+     "lines": [
+      [
+       "انحراف التقدير = (الفعلي − المقدَّر) ÷ المقدَّر",
+       "دقة"
+      ],
+      [
+       "تحيّز = انحراف بنفس الاتجاه في أكثر من سنة",
+       "نمط"
+      ],
+      [
+       "أثر التحريف = الفرق × صافي الأثر الضريبي",
+       "قياس"
+      ],
+      [
+       "حد التدخل = الفرق فوق أهمية الأداء",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "التقدير يُختبر بثلاث خطوات لا واحدة",
+       "قاعدة"
+      ],
+      [
+       "الاختبار الخلفي إلزامي في التقديرات المتكررة",
+       "قاعدة"
+      ],
+      [
+       "الإجراءات غير المتوقعة جزء من الاستجابة لمخاطر الغش",
+       "قاعدة"
+      ],
+      [
+       "الأطراف ذات العلاقة تُكتشف من سجلات لا من إفادة",
+       "قاعدة"
+      ],
+      [
+       "كل مؤشر غش له إجراء موثق",
+       "قاعدة"
+      ],
+      [
+       "التحيّز يُبلَّغ للنمط لا للحالة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات في مخاطر الغش: استقلال المصدر، توقيت غير متوقع، وتوثيق الإجراء."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Estimate and bias testing",
+     "lines": [
+      [
+       "Estimate deviation = (actual - estimate) / estimate",
+       "Accuracy"
+      ],
+      [
+       "Bias = deviation in the same direction across more than one year",
+       "Pattern"
+      ],
+      [
+       "Misstatement effect = difference x net tax effect",
+       "Measurement"
+      ],
+      [
+       "Intervention threshold = difference above performance materiality",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "An estimate is tested in three steps, not one",
+       "Rule"
+      ],
+      [
+       "Back-testing is mandatory for recurring estimates",
+       "Rule"
+      ],
+      [
+       "Unpredictable procedures are part of the fraud response",
+       "Rule"
+      ],
+      [
+       "Related parties are found in records, not in assurances",
+       "Rule"
+      ],
+      [
+       "Every fraud indicator has a documented procedure",
+       "Rule"
+      ],
+      [
+       "Bias is reported as a pattern, not as a case",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words in fraud risk: independent source, unpredictable timing, documented procedure."
+    }
+   ]
+  }
+ ]
+}
