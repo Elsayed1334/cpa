@@ -1,0 +1,486 @@
+{
+ "sections": [
+  {
+   "h_ar": "الضوابط العامة مقابل التطبيقية: من يحمي من",
+   "h_en": "General versus application controls: who protects against what",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضوابط العامة تحمي البيئة كلها: الوصول، التغيير، التشغيل، النسخ الاحتياطي. والضوابط التطبيقية تحمي معاملة بعينها داخل تطبيق: إدخال صحيح، مطابقة، موافقة، تسلسل. والضعف في العامة يُسقط التطبيقية، وليس العكس."
+    },
+    {
+     "type": "table",
+     "title": "الفرق العملي",
+     "head": [
+      "البند",
+      "ضابط عام",
+      "ضابط تطبيقي"
+     ],
+     "rows": [
+      [
+       "من يستطيع تعديل حد الموافقة",
+       "صلاحيات الوصول",
+       "—"
+      ],
+      [
+       "رفض فاتورة بلا أمر شراء",
+       "—",
+       "تحقق إدخال ومنطق"
+      ],
+      [
+       "اختبار التعديل قبل النقل للإنتاج",
+       "إدارة التغيير",
+       "—"
+      ],
+      [
+       "منع ترحيل قيد غير متوازن",
+       "—",
+       "ضابط معالجة"
+      ],
+      [
+       "استرجاع نسخة احتياطية",
+       "الاستمرارية",
+       "—"
+      ],
+      [
+       "تسلسل أرقام الفواتير",
+       "—",
+       "ضابط اكتمال"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاثة أسئلة لتقييم أي ضابط تقني"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "هل يعمل تلقائيًا أم يعتمد على شخص؟ الضابط اليدوي يحتاج اختبارًا متكررًا.",
+      "من يستطيع تجاوزه أو إيقافه؟ إن كان هناك مسار تجاوز بلا رقابة، فالضابط ضعيف.",
+      "هل يُسجَّل التجاوز ويُراجَع؟ السجل بلا مراجعة ليس ضابطًا.",
+      "الضوابط الآلية تُختبر بإعادة التنفيذ مرة واحدة، لكنها تحتاج تأكيدًا أن الإعداد لم يتغيّر خلال الفترة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: ضعف عام يُسقط الاعتماد",
+     "lines": [
+      [
+       "ضابط تطبيقي يمنع ترحيل قيد بلا موافقة ثانية",
+       "تصميم"
+      ],
+      [
+       "اختبار الوصول: ٤ مستخدمين يستطيعون تعطيل الضابط دون اعتماد",
+       "ضعف عام"
+      ],
+      [
+       "النتيجة: لا اعتماد على الضابط التطبيقي طوال الفترة",
+       "قرار"
+      ],
+      [
+       "البديل: اختبار القيود اليدوية بعينة موسّعة + مراجعة سجل التجاوزات",
+       "إجراء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الضابط العام أرضية. من اختبر التطبيقي وحده بنى استنتاجًا على أرضية لم يفحصها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "General controls protect the whole environment: access, change, operations, backup. Application controls protect a specific transaction inside an application: valid input, matching, approval, sequence. A weakness in general controls brings down the application ones, not the reverse."
+    },
+    {
+     "type": "table",
+     "title": "The practical difference",
+     "head": [
+      "Item",
+      "General control",
+      "Application control"
+     ],
+     "rows": [
+      [
+       "Who can change the approval threshold",
+       "Access rights",
+       "-"
+      ],
+      [
+       "Rejecting an invoice with no purchase order",
+       "-",
+       "Input and logic validation"
+      ],
+      [
+       "Testing a change before production",
+       "Change management",
+       "-"
+      ],
+      [
+       "Blocking an unbalanced journal",
+       "-",
+       "Processing control"
+      ],
+      [
+       "Restoring a backup",
+       "Continuity",
+       "-"
+      ],
+      [
+       "Invoice number sequence",
+       "-",
+       "Completeness control"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three questions to assess any IT control"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Does it operate automatically or depend on a person? A manual control needs repeated testing.",
+      "Who can override or disable it? If there is an unsupervised override path, the control is weak.",
+      "Is the override logged and reviewed? A log without review is not a control.",
+      "Automated controls are tested by reperformance once, but still need confirmation that configuration did not change during the period."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a general weakness defeating reliance",
+     "lines": [
+      [
+       "An application control blocks posting a journal without second approval",
+       "Design"
+      ],
+      [
+       "Access testing: 4 users can disable the control without approval",
+       "General weakness"
+      ],
+      [
+       "Result: no reliance on the application control for the whole period",
+       "Decision"
+      ],
+      [
+       "Alternative: test manual journals with an extended sample plus a review of the override log",
+       "Procedure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the general control is the floor. Testing only the application control builds a conclusion on a floor nobody examined."
+    }
+   ]
+  },
+  {
+   "h_ar": "جودة البيانات ودورة حياة التطوير والاستمرارية",
+   "h_en": "Data quality, the development life cycle and continuity",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البيانات تُقاس بأربع خصائص: الاكتمال، والدقة، والتوقيت، والاتساق. وأي تقرير إداري مبني على بيانات ناقصة أو غير متسقة لا يُصحح بتحسين التقرير، بل بإصلاح المصدر."
+    },
+    {
+     "type": "table",
+     "title": "خصائص الجودة وأثر الفشل",
+     "head": [
+      "الخصيصة",
+      "الفشل يعني",
+      "الأثر على القرار"
+     ],
+     "rows": [
+      [
+       "الاكتمال",
+       "سجلات مفقودة",
+       "تقرير يخفي بنودًا"
+      ],
+      [
+       "الدقة",
+       "قيم خاطئة",
+       "قرار مبني على رقم غير صحيح"
+      ],
+      [
+       "التوقيت",
+       "بيانات متأخرة",
+       "قرار بالبيانات القديمة"
+      ],
+      [
+       "الاتساق",
+       "تعريفات مختلفة بين الأنظمة",
+       "أرقام لا تتطابق بين تقريرين"
+      ],
+      [
+       "الأصالة (Lineage)",
+       "لا نعرف مصدر الرقم",
+       "لا يمكن تتبع الخطأ"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "دورة حياة التطوير: البوابات الأربع"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الطلب والاعتماد: من طلب التغيير، ومن وافق، وبأي مبرر.",
+      "التطوير في بيئة منفصلة: لا تطوير على الإنتاج مباشرة.",
+      "الاختبار: اختبار المستخدم واختبار التكامل، بنتائج موثقة.",
+      "النقل والمراجعة بعد النقل: من نفّذ النقل، وماذا تغيّر، وهل تم التحقق.",
+      "فصل المهام: من يطوّر لا ينقل، ومن ينقل لا يعتمد.",
+      "استمرارية الأعمال: خطة استرجاع مُختبَرة، ونسخ احتياطية بعيدة عن الموقع، واختبار استرجاع دوري موثق."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: اختبار الاستمرارية",
+     "lines": [
+      [
+       "هدف زمن الاسترجاع (RTO) ٤ ساعات، وهدف نقطة الاسترجاع (RPO) ساعة",
+       "هدف"
+      ],
+      [
+       "اختبار فعلي: الاسترجاع استغرق ٩ ساعات والبيانات المفقودة ٣ ساعات",
+       "نتيجة"
+      ],
+      [
+       "الفجوة: +٥ ساعات في الزمن، وساعتان إضافيتان في البيانات",
+       "تحليل"
+      ],
+      [
+       "الأثر: تعطّل تشغيلي محتمل يمس الإيراد والالتزامات التعاقدية",
+       "مخاطرة"
+      ],
+      [
+       "الإجراء: ترقية البنية وخطة اختبار ربع سنوية موثقة",
+       "تصحيح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: خطة استمرارية لم تُختبر ليست خطة، بل وثيقة. والاختبار هو الدليل الوحيد على أنها تعمل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Data is measured on four characteristics: completeness, accuracy, timeliness and consistency. Any management report built on incomplete or inconsistent data is not fixed by improving the report but by fixing the source."
+    },
+    {
+     "type": "table",
+     "title": "Quality characteristics and the cost of failure",
+     "head": [
+      "Characteristic",
+      "Failure means",
+      "Effect on decisions"
+     ],
+     "rows": [
+      [
+       "Completeness",
+       "Missing records",
+       "A report that hides items"
+      ],
+      [
+       "Accuracy",
+       "Wrong values",
+       "A decision on a wrong number"
+      ],
+      [
+       "Timeliness",
+       "Late data",
+       "A decision on stale data"
+      ],
+      [
+       "Consistency",
+       "Different definitions across systems",
+       "Figures that do not agree"
+      ],
+      [
+       "Lineage",
+       "We cannot trace the number",
+       "The error cannot be traced"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "The development life cycle: four gates"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Request and approval: who asked for the change, who approved it, on what basis.",
+      "Development in a separate environment: never develop directly on production.",
+      "Testing: user and integration testing with documented results.",
+      "Promotion and post-implementation review: who promoted, what changed, and whether it was verified.",
+      "Segregation of duties: the developer does not promote, and the promoter does not approve.",
+      "Business continuity: a tested recovery plan, off-site backups, and documented periodic restore testing."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: continuity testing",
+     "lines": [
+      [
+       "Recovery time objective 4 hours and recovery point objective 1 hour",
+       "Target"
+      ],
+      [
+       "Actual test: recovery took 9 hours with 3 hours of data lost",
+       "Result"
+      ],
+      [
+       "Gap: 5 hours over on time and 2 hours more data lost",
+       "Analysis"
+      ],
+      [
+       "Effect: potential operational outage affecting revenue and contractual obligations",
+       "Risk"
+      ],
+      [
+       "Action: infrastructure upgrade and a documented quarterly test plan",
+       "Correction"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: an untested continuity plan is a document, not a plan. The test is the only evidence it works."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس",
+     "lines": [
+      [
+       "نسبة اكتمال البيانات = السجلات الموجودة ÷ السجلات المتوقعة",
+       "جودة"
+      ],
+      [
+       "نسبة دقة العينة = السجلات الصحيحة ÷ العينة",
+       "جودة"
+      ],
+      [
+       "فجوة الاستمرارية = الزمن الفعلي للاسترجاع − RTO",
+       "استمرارية"
+      ],
+      [
+       "فجوة البيانات = البيانات المفقودة − RPO",
+       "استمرارية"
+      ],
+      [
+       "نسبة التغييرات المعتمدة = التغييرات المعتمدة ÷ إجمالي التغييرات",
+       "رقابة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا اعتماد على ضابط تطبيقي فوق ضابط عام ضعيف",
+       "قاعدة"
+      ],
+      [
+       "لا تطوير على بيئة الإنتاج",
+       "قاعدة"
+      ],
+      [
+       "من يطوّر لا ينقل",
+       "قاعدة"
+      ],
+      [
+       "كل تجاوز يُسجّل ويُراجَع",
+       "قاعدة"
+      ],
+      [
+       "النسخ الاحتياطي يُختبر لا يُفترض",
+       "قاعدة"
+      ],
+      [
+       "كل رقم في تقرير له مصدر قابل للتتبع",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة لتقنية المعلومات: من يستطيع الدخول؟ من يستطيع التغيير؟ وهل نستطيع الاسترجاع؟ الإجابة بالأدلة لا بالوعود."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Measurement",
+     "lines": [
+      [
+       "Data completeness = records present / records expected",
+       "Quality"
+      ],
+      [
+       "Sample accuracy = correct records / sample",
+       "Quality"
+      ],
+      [
+       "Continuity gap = actual recovery time - RTO",
+       "Continuity"
+      ],
+      [
+       "Data gap = data lost - RPO",
+       "Continuity"
+      ],
+      [
+       "Approved change rate = approved changes / total changes",
+       "Control"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No reliance on an application control above a weak general control",
+       "Rule"
+      ],
+      [
+       "No development on production",
+       "Rule"
+      ],
+      [
+       "The developer does not promote",
+       "Rule"
+      ],
+      [
+       "Every override is logged and reviewed",
+       "Rule"
+      ],
+      [
+       "Backups are tested, not assumed",
+       "Rule"
+      ],
+      [
+       "Every figure in a report has a traceable source",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three questions for IT: who can get in, who can change it, and can we recover? Answers come from evidence, not promises."
+    }
+   ]
+  }
+ ]
+}

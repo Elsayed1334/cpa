@@ -1,0 +1,494 @@
+{
+ "sections": [
+  {
+   "h_ar": "إدارة مخاطر الأمن: خمس مراحل لا خامسة لها",
+   "h_en": "Security risk management: five stages",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأمن ليس جدار حماية، بل دورة: تحديد الأصول والمخاطر، الحماية، الاكتشاف، الاستجابة، التعافي. والاختبار في الامتحان يكون على المرحلة: أي إجراء ينتمي إلى أي مرحلة؟ الخلط بين الاكتشاف والاستجابة أشهر خطأ."
+    },
+    {
+     "type": "table",
+     "title": "المراحل وأمثلة",
+     "head": [
+      "المرحلة",
+      "أمثلة",
+      "مخرجها"
+     ],
+     "rows": [
+      [
+       "التحديد",
+       "جرد الأصول، تصنيف البيانات، تقييم المخاطر",
+       "سجل مخاطر أمنية"
+      ],
+      [
+       "الحماية",
+       "تشفير، صلاحيات، تدريب، تقسيم الشبكة",
+       "ضوابط وقائية"
+      ],
+      [
+       "الاكتشاف",
+       "مراقبة السجلات، أنظمة كشف التسلل، تنبيهات",
+       "إنذار مبكر"
+      ],
+      [
+       "الاستجابة",
+       "خطة استجابة، فريق، احتواء، إبلاغ",
+       "احتواء الحادث"
+      ],
+      [
+       "التعافي",
+       "استرجاع، تحليل السبب الجذري، تحسين",
+       "عودة آمنة + درس مستفاد"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاثة مفاهيم تُسأل دائمًا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "السرية: من يستطيع رؤية المعلومة؟ والخصوصية: هل جمعناها واستخدمناها وفق الأساس القانوني؟ الثانية أوسع من الأولى.",
+      "الحد الأدنى من الصلاحيات: كل مستخدم يأخذ ما يحتاجه لعمله فقط، وتُراجَع الصلاحيات دوريًا.",
+      "التشفير في السكون والنقل: الأول يحمي النسخ والوسائط، والثاني يحمي البيانات أثناء المرور.",
+      "الاستجابة للحادث تُقاس بالزمن: زمن الاكتشاف، وزمن الاحتواء، وزمن الإبلاغ.",
+      "الإبلاغ عن الحادث قد يكون إلزاميًا قانونيًا؛ ومن أخفاه أضاف مخالفة إلى حادث."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: قياس الاستجابة",
+     "lines": [
+      [
+       "الحادث بدأ الساعة ٢، واكتُشف الساعة ١١، واحتُوي الساعة ٤ عصرًا",
+       "بيانات"
+      ],
+      [
+       "زمن الاكتشاف ٩ ساعات، وزمن الاحتواء ٥ ساعات",
+       "قياس"
+      ],
+      [
+       "الأثر: بيانات ١٤٠٠ عميل تعرضت، وإبلاغ متأخر عن الحد النظامي",
+       "مخاطرة"
+      ],
+      [
+       "الإجراء: مراقبة ٢٤/٧، وربط التنبيهات بخطة استجابة موثقة",
+       "تصحيح"
+      ],
+      [
+       "المؤشر المستهدف: اكتشاف أقل من ساعة، واحتواء أقل من ٤ ساعات",
+       "هدف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الأمن يُقاس بزمن الاكتشاف والاحتواء، لا بعدد الأدوات المشتراة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Security is not a firewall but a cycle: identify assets and risks, protect, detect, respond, recover. Exams test the stage: which action belongs where? Confusing detection with response is the most common error."
+    },
+    {
+     "type": "table",
+     "title": "Stages and examples",
+     "head": [
+      "Stage",
+      "Examples",
+      "Output"
+     ],
+     "rows": [
+      [
+       "Identify",
+       "Asset inventory, data classification, risk assessment",
+       "A security risk register"
+      ],
+      [
+       "Protect",
+       "Encryption, access rights, training, network segmentation",
+       "Preventive controls"
+      ],
+      [
+       "Detect",
+       "Log monitoring, intrusion detection, alerts",
+       "Early warning"
+      ],
+      [
+       "Respond",
+       "Response plan, team, containment, notification",
+       "Containment"
+      ],
+      [
+       "Recover",
+       "Restoration, root cause analysis, improvement",
+       "Safe return plus lessons learned"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three concepts always tested"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Confidentiality: who may see the information? Privacy: was it collected and used on a lawful basis? The second is wider than the first.",
+      "Least privilege: each user gets only what the job needs, with periodic access reviews.",
+      "Encryption at rest and in transit: the first protects copies and media, the second protects data in motion.",
+      "Incident response is measured in time: time to detect, time to contain, time to notify.",
+      "Notification may be a legal requirement; concealing an incident adds a breach to the incident."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: measuring response",
+     "lines": [
+      [
+       "The incident began at 2am, was detected at 11am and contained at 4pm",
+       "Data"
+      ],
+      [
+       "Detection took 9 hours and containment 5 hours",
+       "Measurement"
+      ],
+      [
+       "Effect: data of 1,400 customers exposed, with notification later than the statutory limit",
+       "Risk"
+      ],
+      [
+       "Action: 24/7 monitoring and alerts wired to a documented response plan",
+       "Correction"
+      ],
+      [
+       "Target: detection under one hour and containment under four",
+       "Goal"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: security is measured by detection and containment time, not by the number of tools purchased."
+    }
+   ]
+  },
+  {
+   "h_ar": "الخصوصية والسرية: الأساس القانوني والحدود",
+   "h_en": "Privacy and confidentiality: lawful basis and limits",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السرية واجب مهني في المعايير، والخصوصية واجب قانوني في الأنظمة. الأولى تمنع الإفصاح عن معلومة العميل، والثانية تنظّم جمع المعلومة الشخصية واستخدامها والاحتفاظ بها."
+    },
+    {
+     "type": "table",
+     "title": "مبادئ الخصوصية العملية",
+     "head": [
+      "المبدأ",
+      "المعنى",
+      "الأثر على المراجع"
+     ],
+     "rows": [
+      [
+       "تحديد الغرض",
+       "تُجمع البيانات لغرض معلن",
+       "فحص الإفصاح والموافقة"
+      ],
+      [
+       "الحد الأدنى",
+       "لا تُجمع بيانات لا تلزم",
+       "فحص حقول الإدخال"
+      ],
+      [
+       "الدقة",
+       "البيانات صحيحة وقابلة للتصحيح",
+       "إجراءات تحديث"
+      ],
+      [
+       "تحديد الاحتفاظ",
+       "مدة الاحتفاظ ومتى تُحذف",
+       "سياسة حذف موثقة"
+      ],
+      [
+       "الأمن",
+       "حماية تقنية وتنظيمية",
+       "ضوابط وصول وتشفير"
+      ],
+      [
+       "المساءلة",
+       "من المسؤول وكيف يُثبت الالتزام",
+       "سجلات وإفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "حدود السرية في التدقيق"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الإفصاح مسموح بموافقة العميل، أو بموجب قانون، أو لأداء واجب مهني (مراجعة جودة، جهة تنظيمية).",
+      "استخدام معلومات العميل لغير غرض المهمة ممنوع، ولو لم يضر.",
+      "الفريق الذي يستخدم بيانات العميل في بيئة اختبار بلا تعميم (Masking) يعرّض العميل لمخالفة خصوصية.",
+      "حفظ أوراق العمل: مدة الحفظ تختلف نظاميًا، وتُحدد في سياسة المكتب لا بالعادة.",
+      "أي طلب إفصاح خارجي يُوجَّه للشريك المسؤول، لا يُجاب من الفريق مباشرة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: أثر الإخفاق",
+     "lines": [
+      [
+       "سجلات ١٠٠ ألف عميل في بيئة اختبار بلا تعميم",
+       "واقعة"
+      ],
+      [
+       "المخالفة: بيانات شخصية قابلة للتحديد بلا غرض ولا حماية",
+       "تقييم"
+      ],
+      [
+       "العقوبة المحتملة + تكلفة الإبلاغ + فقدان الثقة",
+       "أثر"
+      ],
+      [
+       "الإجراء: تعميم البيانات في بيئات الاختبار، وتقييد الوصول، وسجل استخدام",
+       "تصحيح"
+      ],
+      [
+       "المؤشر: صفر بيانات غير معمّمة خارج الإنتاج",
+       "هدف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: لا تنسخ بيانات إنتاج إلى بيئة اختبار. التعميم أرخص من حادث تسريب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Confidentiality is a professional duty in the standards; privacy is a legal duty in regulation. The first prevents disclosing client information, the second governs collecting, using and retaining personal data."
+    },
+    {
+     "type": "table",
+     "title": "Practical privacy principles",
+     "head": [
+      "Principle",
+      "Meaning",
+      "Effect on the auditor"
+     ],
+     "rows": [
+      [
+       "Purpose limitation",
+       "Data collected for a stated purpose",
+       "Test disclosure and consent"
+      ],
+      [
+       "Data minimisation",
+       "No data beyond what is needed",
+       "Test input fields"
+      ],
+      [
+       "Accuracy",
+       "Data correct and correctable",
+       "Update procedures"
+      ],
+      [
+       "Retention limits",
+       "How long and when deleted",
+       "A documented deletion policy"
+      ],
+      [
+       "Security",
+       "Technical and organisational protection",
+       "Access and encryption controls"
+      ],
+      [
+       "Accountability",
+       "Who is responsible and how compliance is evidenced",
+       "Records and disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Limits of confidentiality in audit"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Disclosure is permitted with client consent, by law, or for a professional duty (quality review, regulator).",
+      "Using client information beyond the engagement is prohibited, even without harm.",
+      "A team using client data in a test environment without masking exposes the client to a privacy breach.",
+      "Work paper retention periods vary by regulation and belong in firm policy, not in habit.",
+      "Any external disclosure request goes to the responsible partner, not to the team directly."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: the cost of failure",
+     "lines": [
+      [
+       "Records of 100,000 customers in an unmasked test environment",
+       "Event"
+      ],
+      [
+       "The breach: identifiable personal data with no purpose and no protection",
+       "Assessment"
+      ],
+      [
+       "Likely penalty plus notification cost plus loss of trust",
+       "Effect"
+      ],
+      [
+       "Action: mask data in test environments, restrict access, log usage",
+       "Correction"
+      ],
+      [
+       "Target: zero unmasked records outside production",
+       "Goal"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Practical rule: never copy production data into a test environment. Masking is cheaper than a leak."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس الأمن",
+     "lines": [
+      [
+       "زمن الاكتشاف = وقت الاكتشاف − وقت بدء الحادث",
+       "مؤشر"
+      ],
+      [
+       "زمن الاحتواء = وقت الاحتواء − وقت الاكتشاف",
+       "مؤشر"
+      ],
+      [
+       "نسبة الحوادث المكتشفة داخليًا = الداخلي ÷ الإجمالي",
+       "نضج"
+      ],
+      [
+       "تغطية الصلاحيات المراجَعة = الصلاحيات المراجَعة ÷ الإجمالي",
+       "رقابة"
+      ],
+      [
+       "نسبة البيانات المعمّمة في الاختبار = المعمّمة ÷ الإجمالي",
+       "خصوصية"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الحد الأدنى من الصلاحيات دائمًا",
+       "قاعدة"
+      ],
+      [
+       "كل صلاحية تُراجَع دوريًا",
+       "قاعدة"
+      ],
+      [
+       "التشفير في السكون والنقل",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح عن الحادث إلزامي عند وجود نص",
+       "قاعدة"
+      ],
+      [
+       "لا بيانات إنتاج غير معمّمة في الاختبار",
+       "قاعدة"
+      ],
+      [
+       "أي طلب إفصاح يمر بالشريك المسؤول",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام تحمي السمعة: زمن الاكتشاف، زمن الاحتواء، وعدد من يملك الوصول."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Security measurement",
+     "lines": [
+      [
+       "Detection time = time detected - incident start",
+       "Indicator"
+      ],
+      [
+       "Containment time = time contained - time detected",
+       "Indicator"
+      ],
+      [
+       "Internally detected share = internal detections / total",
+       "Maturity"
+      ],
+      [
+       "Access review coverage = rights reviewed / total",
+       "Control"
+      ],
+      [
+       "Masked test data share = masked / total",
+       "Privacy"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Least privilege always",
+       "Rule"
+      ],
+      [
+       "Every access right is reviewed periodically",
+       "Rule"
+      ],
+      [
+       "Encrypt at rest and in transit",
+       "Rule"
+      ],
+      [
+       "Incident notification is mandatory where the law says so",
+       "Rule"
+      ],
+      [
+       "No unmasked production data in test",
+       "Rule"
+      ],
+      [
+       "Any disclosure request goes through the responsible partner",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three numbers protect a reputation: time to detect, time to contain, and how many people hold access."
+    }
+   ]
+  }
+ ]
+}

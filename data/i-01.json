@@ -2,111 +2,1332 @@
  "slug": "i-01",
  "crumb_ar": "الجزء الخامس · القسم أ · الموضوع ٣٠",
  "crumb_en": "Part 5 · Section A · Topic 30",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "الضوابط العامة مقابل التطبيقية: من يحمي من",
+   "General versus application controls: who protects against what"
+  ],
+  [
+   "جودة البيانات ودورة حياة التطوير والاستمرارية",
+   "Data quality, the development life cycle and continuity"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"حوكمة تقنية المعلومات ليست إدارة أجهزة، بل جعل التقنية تخدم أهداف العمل بضوابط معلومة. السؤال الحاكم: أي خطر تقني يهدد هدفًا من أهداف المنشأة؟ ومن يقرر قبوله؟"},
-        {"type":"p","t":"الفكرة الثانية: البيانات أصل له مالك وله معنى. إدارة البيانات تحدد من يملك كل عنصر بيانات، ومن يعدّله، وكيف يُقاس جودته. بلا ملكية بيانات، لا توجد مسؤولية عن خطئها."},
-        {"type":"note","t":"قاعدة القرار: في أي سؤال تقني، صنّف أولًا: هل هذا ضابط عام على البيئة، أم ضابط تطبيقي على معاملة؟ ثم اسأل: من يملكه ومن يراقبه؟"}],
-   "en":[{"type":"p","t":"IT governance is not managing devices but making technology serve business objectives under known controls. The governing question is which technology risk threatens which business objective, and who decides to accept it."},
-        {"type":"p","t":"The second idea: data is an asset with an owner and a meaning. Data management sets who owns each data element, who may change it, and how its quality is measured. Without data ownership there is no accountability for error."},
-        {"type":"note","t":"Decision rule: for any technology question, first classify it as a general control over the environment or an application control over a transaction. Then ask who owns it and who monitors it."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حوكمة تقنية المعلومات ليست إدارة أجهزة، بل جعل التقنية تخدم أهداف العمل بضوابط معلومة. السؤال الحاكم: أي خطر تقني يهدد هدفًا من أهداف المنشأة؟ ومن يقرر قبوله؟"
+    },
+    {
+     "type": "p",
+     "t": "الفكرة الثانية: البيانات أصل له مالك وله معنى. إدارة البيانات تحدد من يملك كل عنصر بيانات، ومن يعدّله، وكيف يُقاس جودته. بلا ملكية بيانات، لا توجد مسؤولية عن خطئها."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: في أي سؤال تقني، صنّف أولًا: هل هذا ضابط عام على البيئة، أم ضابط تطبيقي على معاملة؟ ثم اسأل: من يملكه ومن يراقبه؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "IT governance is not managing devices but making technology serve business objectives under known controls. The governing question is which technology risk threatens which business objective, and who decides to accept it."
+    },
+    {
+     "type": "p",
+     "t": "The second idea: data is an asset with an owner and a meaning. Data management sets who owns each data element, who may change it, and how its quality is measured. Without data ownership there is no accountability for error."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: for any technology question, first classify it as a general control over the environment or an application control over a transaction. Then ask who owns it and who monitors it."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"الحوكمة والاستراتيجية"},
-        {"type":"ul","items":["مواءمة خطة التقنية مع خطة العمل: كل مشروع تقني له هدف عمل مكتوب.","لجنة توجيه تضم الإدارة التنفيذية والمخاطر والتدقيق، تعتمد الأولويات والميزانية.","تصنيف المخاطر التقنية بحسب الأثر والاحتمال، وقبول المخاطرة قرار موثّق.","مؤشرات أداء للتقنية: التوفر، زمن الاستجابة، نسبة الحوادث المفتوحة، الالتزام بالمواعيد.","الفصل بين من يبني ومن يشغّل ومن يراقب."]},
-        {"type":"h","t":"الضوابط العامة على تقنية المعلومات"},
-        {"type":"ul","items":["الوصول: منح الصلاحية بناءً على الدور، وأقل صلاحية لازمة، ومراجعة دورية.","التغيير: طلب موثّق، واختبار، وموافقة، وخطة تراجع قبل النشر.","التشغيل: جدولة المهام، ومراقبة الأخطاء، ونسخ احتياطي مُختبَر.","التطوير: فصل بيئات التطوير والاختبار والإنتاج.","النسخ الاحتياطي: نسخ متعددة، واختبار الاستعادة، وحفظ خارج الموقع."]},
-        {"type":"h","t":"الضوابط التطبيقية"},
-        {"type":"ul","items":["ضوابط الإدخال: تحقق من الصيغة والمدى والتكرار.","ضوابط المعالجة: مطابقة الإجماليات والتحقق من التسلسل.","ضوابط الإخراج: توزيع مقيد وتقارير استثناء.","ضوابط على مستوى السجل: تحقق قبل الحفظ ومنع التعديل بعد الاعتماد."]},
-        {"type":"h","t":"إدارة البيانات"},
-        {"type":"ul","items":["حوكمة البيانات: سياسات الملكية والجودة والاستخدام.","البيانات الرئيسية: بيانات العملاء والأصناف والموردين، وتحتاج مرجعًا واحدًا.","جودة البيانات: اكتمال، دقة، اتساق، توقيت، صلاحية.","مستودع البيانات: تجميع من مصادر متعددة لأغراض التحليل، مع تعريفات موحدة.","دورة حياة البيانات: إنشاء، تخزين، استخدام، أرشفة، إتلاف.","تصنيف البيانات: عام، داخلي، سري، مقيد، ويحدد الضوابط اللازمة."]},
-        {"type":"h","t":"دورة حياة تطوير النظام"},
-        {"type":"ul","items":["المراحل: تحليل المتطلبات، التصميم، البناء، الاختبار، النشر، الصيانة.","اختبار القبول من المستخدم شرط قبل التشغيل.","الترحيل إلى الإنتاج يحتاج خطة بيانات افتتاحية ومطابقة أرصدة.","التغيير الطارئ يُعالج بإجراء سريع مع توثيق لاحق ومراجعة.","الأنظمة القديمة تحتاج خطة استبدال ومخاطر دعم منتهٍ."]},
-        {"type":"h","t":"الاستمرارية والاستعانة بمصادر خارجية"},
-        {"type":"p","t":"خطة استمرارية العمل تحدد الأنظمة الحرجة وزمن التعافي المقبول وحجم البيانات المفقودة المقبول. والاستعانة بمزود خارجي تنقل التشغيل لا المسؤولية: تبقى المراجعة وحق الوصول وتقييم المزود على المنشأة."}],
-   "en":[{"type":"h","t":"Governance and strategy"},
-        {"type":"ul","items":["Aligning the technology plan with the business plan: every technology project has a written business objective.","A steering committee with executive management, risk and audit approves priorities and budget.","Technology risks are ranked by impact and likelihood, and accepting a risk is a documented decision.","Technology performance measures: availability, response time, open incidents, schedule adherence.","Separation between those who build, those who operate and those who monitor."]},
-        {"type":"h","t":"IT general controls"},
-        {"type":"ul","items":["Access: role-based provisioning, least privilege and periodic review.","Change: a documented request, testing, approval and a rollback plan before release.","Operations: job scheduling, error monitoring and tested backups.","Development: separation of development, test and production environments.","Backup: multiple copies, restore testing and off-site retention."]},
-        {"type":"h","t":"Application controls"},
-        {"type":"ul","items":["Input controls: format, range and duplicate checks.","Processing controls: control totals and sequence checks.","Output controls: restricted distribution and exception reports.","Record-level controls: validation before saving and locked records after approval."]},
-        {"type":"h","t":"Data management"},
-        {"type":"ul","items":["Data governance: policies on ownership, quality and use.","Master data: customer, item and supplier records requiring a single reference.","Data quality: completeness, accuracy, consistency, timeliness and validity.","Data warehouse: consolidation from multiple sources for analysis with common definitions.","Data lifecycle: create, store, use, archive and destroy.","Data classification: public, internal, confidential and restricted, each setting the required controls."]},
-        {"type":"h","t":"System development lifecycle"},
-        {"type":"ul","items":["Phases: requirements, design, build, test, deploy and maintain.","User acceptance testing is a condition before go-live.","Migration to production requires an opening balance plan and reconciliation.","Emergency changes follow an expedited route with later documentation and review.","Legacy systems need a replacement plan and the risk of unsupported software."]},
-        {"type":"h","t":"Continuity and outsourcing"},
-        {"type":"p","t":"A business continuity plan defines critical systems, the acceptable recovery time and the acceptable data loss. Outsourcing moves operations but not responsibility: oversight, access rights and vendor assessment remain with the entity."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "الحوكمة والاستراتيجية"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "مواءمة خطة التقنية مع خطة العمل: كل مشروع تقني له هدف عمل مكتوب.",
+      "لجنة توجيه تضم الإدارة التنفيذية والمخاطر والتدقيق، تعتمد الأولويات والميزانية.",
+      "تصنيف المخاطر التقنية بحسب الأثر والاحتمال، وقبول المخاطرة قرار موثّق.",
+      "مؤشرات أداء للتقنية: التوفر، زمن الاستجابة، نسبة الحوادث المفتوحة، الالتزام بالمواعيد.",
+      "الفصل بين من يبني ومن يشغّل ومن يراقب."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الضوابط العامة على تقنية المعلومات"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الوصول: منح الصلاحية بناءً على الدور، وأقل صلاحية لازمة، ومراجعة دورية.",
+      "التغيير: طلب موثّق، واختبار، وموافقة، وخطة تراجع قبل النشر.",
+      "التشغيل: جدولة المهام، ومراقبة الأخطاء، ونسخ احتياطي مُختبَر.",
+      "التطوير: فصل بيئات التطوير والاختبار والإنتاج.",
+      "النسخ الاحتياطي: نسخ متعددة، واختبار الاستعادة، وحفظ خارج الموقع."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الضوابط التطبيقية"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "ضوابط الإدخال: تحقق من الصيغة والمدى والتكرار.",
+      "ضوابط المعالجة: مطابقة الإجماليات والتحقق من التسلسل.",
+      "ضوابط الإخراج: توزيع مقيد وتقارير استثناء.",
+      "ضوابط على مستوى السجل: تحقق قبل الحفظ ومنع التعديل بعد الاعتماد."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "إدارة البيانات"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "حوكمة البيانات: سياسات الملكية والجودة والاستخدام.",
+      "البيانات الرئيسية: بيانات العملاء والأصناف والموردين، وتحتاج مرجعًا واحدًا.",
+      "جودة البيانات: اكتمال، دقة، اتساق، توقيت، صلاحية.",
+      "مستودع البيانات: تجميع من مصادر متعددة لأغراض التحليل، مع تعريفات موحدة.",
+      "دورة حياة البيانات: إنشاء، تخزين، استخدام، أرشفة، إتلاف.",
+      "تصنيف البيانات: عام، داخلي، سري، مقيد، ويحدد الضوابط اللازمة."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "دورة حياة تطوير النظام"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المراحل: تحليل المتطلبات، التصميم، البناء، الاختبار، النشر، الصيانة.",
+      "اختبار القبول من المستخدم شرط قبل التشغيل.",
+      "الترحيل إلى الإنتاج يحتاج خطة بيانات افتتاحية ومطابقة أرصدة.",
+      "التغيير الطارئ يُعالج بإجراء سريع مع توثيق لاحق ومراجعة.",
+      "الأنظمة القديمة تحتاج خطة استبدال ومخاطر دعم منتهٍ."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الاستمرارية والاستعانة بمصادر خارجية"
+    },
+    {
+     "type": "p",
+     "t": "خطة استمرارية العمل تحدد الأنظمة الحرجة وزمن التعافي المقبول وحجم البيانات المفقودة المقبول. والاستعانة بمزود خارجي تنقل التشغيل لا المسؤولية: تبقى المراجعة وحق الوصول وتقييم المزود على المنشأة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "Governance and strategy"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Aligning the technology plan with the business plan: every technology project has a written business objective.",
+      "A steering committee with executive management, risk and audit approves priorities and budget.",
+      "Technology risks are ranked by impact and likelihood, and accepting a risk is a documented decision.",
+      "Technology performance measures: availability, response time, open incidents, schedule adherence.",
+      "Separation between those who build, those who operate and those who monitor."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "IT general controls"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Access: role-based provisioning, least privilege and periodic review.",
+      "Change: a documented request, testing, approval and a rollback plan before release.",
+      "Operations: job scheduling, error monitoring and tested backups.",
+      "Development: separation of development, test and production environments.",
+      "Backup: multiple copies, restore testing and off-site retention."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Application controls"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Input controls: format, range and duplicate checks.",
+      "Processing controls: control totals and sequence checks.",
+      "Output controls: restricted distribution and exception reports.",
+      "Record-level controls: validation before saving and locked records after approval."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Data management"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Data governance: policies on ownership, quality and use.",
+      "Master data: customer, item and supplier records requiring a single reference.",
+      "Data quality: completeness, accuracy, consistency, timeliness and validity.",
+      "Data warehouse: consolidation from multiple sources for analysis with common definitions.",
+      "Data lifecycle: create, store, use, archive and destroy.",
+      "Data classification: public, internal, confidential and restricted, each setting the required controls."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "System development lifecycle"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Phases: requirements, design, build, test, deploy and maintain.",
+      "User acceptance testing is a condition before go-live.",
+      "Migration to production requires an opening balance plan and reconciliation.",
+      "Emergency changes follow an expedited route with later documentation and review.",
+      "Legacy systems need a replacement plan and the risk of unsupported software."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Continuity and outsourcing"
+    },
+    {
+     "type": "p",
+     "t": "A business continuity plan defines critical systems, the acceptable recovery time and the acceptable data loss. Outsourcing moves operations but not responsibility: oversight, access rights and vendor assessment remain with the entity."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"في التدقيق، لا يمكن الاعتماد على ضوابط تطبيقية إذا كانت الضوابط العامة ضعيفة. صلاحية وصول مفتوحة تعني أن أي رقم في التقرير قد يكون معدّلًا، فالاعتماد على التقرير نفسه غير ممكن."},
-        {"type":"p","t":"في تقييم المخاطر، أضعف حلقة عادةً هي التغيير غير الموثّق: تعديل مباشر في الإنتاج بلا اختبار ولا موافقة، ويُكتشف لاحقًا كفرق في الأرصدة."},
-        {"type":"p","t":"في إدارة البيانات، السؤال العملي: من يملك عنصر البيانات؟ إذا كانت الإجابة «الجميع»، فالملكية غير موجودة، وجودة البيانات غير مضمونة."},
-        {"type":"note","t":"قاعدة عملية: اختبر الاستعادة لا النسخ. نسخة احتياطية لم تُختبر ليست ضابطًا، بل أمل."}],
-   "en":[{"type":"p","t":"In audit, application controls cannot be relied on where general controls are weak. Open access rights mean any figure in a report may have been altered, so the report itself cannot be relied on."},
-        {"type":"p","t":"In risk assessment, the weakest link is usually an undocumented change: a direct production edit with no testing or approval, discovered later as a balance difference."},
-        {"type":"p","t":"In data management, the practical question is who owns the data element. If the answer is everyone, ownership does not exist and data quality is not assured."},
-        {"type":"note","t":"A workable rule: test restoration, not backup. An untested backup is not a control but a hope."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في التدقيق، لا يمكن الاعتماد على ضوابط تطبيقية إذا كانت الضوابط العامة ضعيفة. صلاحية وصول مفتوحة تعني أن أي رقم في التقرير قد يكون معدّلًا، فالاعتماد على التقرير نفسه غير ممكن."
+    },
+    {
+     "type": "p",
+     "t": "في تقييم المخاطر، أضعف حلقة عادةً هي التغيير غير الموثّق: تعديل مباشر في الإنتاج بلا اختبار ولا موافقة، ويُكتشف لاحقًا كفرق في الأرصدة."
+    },
+    {
+     "type": "p",
+     "t": "في إدارة البيانات، السؤال العملي: من يملك عنصر البيانات؟ إذا كانت الإجابة «الجميع»، فالملكية غير موجودة، وجودة البيانات غير مضمونة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: اختبر الاستعادة لا النسخ. نسخة احتياطية لم تُختبر ليست ضابطًا، بل أمل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In audit, application controls cannot be relied on where general controls are weak. Open access rights mean any figure in a report may have been altered, so the report itself cannot be relied on."
+    },
+    {
+     "type": "p",
+     "t": "In risk assessment, the weakest link is usually an undocumented change: a direct production edit with no testing or approval, discovered later as a balance difference."
+    },
+    {
+     "type": "p",
+     "t": "In data management, the practical question is who owns the data element. If the answer is everyone, ownership does not exist and data quality is not assured."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: test restoration, not backup. An untested backup is not a control but a hope."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"شركة لديها نظام محاسبي. اكتشف المدقق: ٤ مستخدمين بصلاحية مدير النظام، و١٢ مستخدمًا سابقًا ما زالت حساباتهم نشطة، و٣٧ تعديلًا مباشرًا على الإنتاج في السنة بلا تذكرة، ونسخ احتياطي يومي لم يُختبر استعادته أبدًا، وزمن التعافي المقبول المعلن ٨ ساعات."},
-        {"type":"calc","title":"تقييم أثر الضعف","lines":[["حسابات نشطة لمستخدمين سابقين","١٢ من إجمالي ٩٠ حسابًا = ١٣٪"],["تعديلات بلا تذكرة","٣٧ من ١٢٠ تغييرًا = ٣١٪"],["صلاحية مدير النظام","٤ مستخدمين، والممارسة الجيدة ٢ أو أقل"],["اختبار الاستعادة","صفر اختبارات في السنة"],["فجوة الاستمرارية","زمن تعافٍ معلن ٨ ساعات بلا دليل على القدرة"]]},
-        {"type":"ol","items":["الحسابات النشطة لموظفين سابقين خطر وصول مباشر، وهي مخالفة لضابط إلغاء الصلاحية عند إنهاء الخدمة.","٣١٪ من التغييرات بلا تذكرة تعني أن ضابط إدارة التغيير غير فعّال، ولا يمكن الاعتماد على استقرار النظام.","تعدد مديري النظام يقوّض الفصل بين الواجبات، ويجعل أي تعديل ممكنًا بلا موافقة.","غياب اختبار الاستعادة يعني أن خطة الاستمرارية غير مثبتة، وزمن التعافي ٨ ساعات غير مؤكد.","التوصية: إلغاء الحسابات، وتقليص صلاحيات المدير، وإلزام التذاكر، واختبار استعادة ربع سنوي موثّق."]},
-        {"type":"p","t":"الدرس: الضوابط العامة لا تُقاس بوجودها في السياسة، بل بأثرها على عدد الحالات الشاذة."}],
-   "en":[{"type":"p","t":"A company runs an accounting system. The auditor finds four users with administrator rights, twelve former employees whose accounts are still active, 37 direct production changes in the year with no ticket, daily backups whose restore has never been tested, and a stated recovery time of eight hours."},
-        {"type":"calc","title":"Assessing the impact of the weakness","lines":[["Active accounts of former users","12 of 90 total accounts = 13%"],["Changes without a ticket","37 of 120 changes = 31%"],["Administrator rights","Four users against good practice of two or fewer"],["Restore testing","Zero tests in the year"],["Continuity gap","An eight-hour recovery claim with no evidence of capability"]]},
-        {"type":"ol","items":["Active accounts for former employees are direct access risk and breach the control of revoking access on termination.","Thirty-one percent of changes without a ticket means change management is ineffective and system stability cannot be relied on.","Multiple administrators undermine segregation of duties and make any change possible without approval.","No restore test means the continuity plan is unproven and the eight-hour recovery claim is unsupported.","Recommend terminating accounts, reducing administrator rights, requiring tickets and a documented quarterly restore test."]},
-        {"type":"p","t":"The lesson: general controls are measured not by their existence in policy but by their effect on the number of exceptions."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة لديها نظام محاسبي. اكتشف المدقق: ٤ مستخدمين بصلاحية مدير النظام، و١٢ مستخدمًا سابقًا ما زالت حساباتهم نشطة، و٣٧ تعديلًا مباشرًا على الإنتاج في السنة بلا تذكرة، ونسخ احتياطي يومي لم يُختبر استعادته أبدًا، وزمن التعافي المقبول المعلن ٨ ساعات."
+    },
+    {
+     "type": "calc",
+     "title": "تقييم أثر الضعف",
+     "lines": [
+      [
+       "حسابات نشطة لمستخدمين سابقين",
+       "١٢ من إجمالي ٩٠ حسابًا = ١٣٪"
+      ],
+      [
+       "تعديلات بلا تذكرة",
+       "٣٧ من ١٢٠ تغييرًا = ٣١٪"
+      ],
+      [
+       "صلاحية مدير النظام",
+       "٤ مستخدمين، والممارسة الجيدة ٢ أو أقل"
+      ],
+      [
+       "اختبار الاستعادة",
+       "صفر اختبارات في السنة"
+      ],
+      [
+       "فجوة الاستمرارية",
+       "زمن تعافٍ معلن ٨ ساعات بلا دليل على القدرة"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "الحسابات النشطة لموظفين سابقين خطر وصول مباشر، وهي مخالفة لضابط إلغاء الصلاحية عند إنهاء الخدمة.",
+      "٣١٪ من التغييرات بلا تذكرة تعني أن ضابط إدارة التغيير غير فعّال، ولا يمكن الاعتماد على استقرار النظام.",
+      "تعدد مديري النظام يقوّض الفصل بين الواجبات، ويجعل أي تعديل ممكنًا بلا موافقة.",
+      "غياب اختبار الاستعادة يعني أن خطة الاستمرارية غير مثبتة، وزمن التعافي ٨ ساعات غير مؤكد.",
+      "التوصية: إلغاء الحسابات، وتقليص صلاحيات المدير، وإلزام التذاكر، واختبار استعادة ربع سنوي موثّق."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: الضوابط العامة لا تُقاس بوجودها في السياسة، بل بأثرها على عدد الحالات الشاذة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company runs an accounting system. The auditor finds four users with administrator rights, twelve former employees whose accounts are still active, 37 direct production changes in the year with no ticket, daily backups whose restore has never been tested, and a stated recovery time of eight hours."
+    },
+    {
+     "type": "calc",
+     "title": "Assessing the impact of the weakness",
+     "lines": [
+      [
+       "Active accounts of former users",
+       "12 of 90 total accounts = 13%"
+      ],
+      [
+       "Changes without a ticket",
+       "37 of 120 changes = 31%"
+      ],
+      [
+       "Administrator rights",
+       "Four users against good practice of two or fewer"
+      ],
+      [
+       "Restore testing",
+       "Zero tests in the year"
+      ],
+      [
+       "Continuity gap",
+       "An eight-hour recovery claim with no evidence of capability"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Active accounts for former employees are direct access risk and breach the control of revoking access on termination.",
+      "Thirty-one percent of changes without a ticket means change management is ineffective and system stability cannot be relied on.",
+      "Multiple administrators undermine segregation of duties and make any change possible without approval.",
+      "No restore test means the continuity plan is unproven and the eight-hour recovery claim is unsupported.",
+      "Recommend terminating accounts, reducing administrator rights, requiring tickets and a documented quarterly restore test."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: general controls are measured not by their existence in policy but by their effect on the number of exceptions."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["ضوابط عامة: وصول، تغيير، تشغيل، تطوير، نسخ احتياطي.","ضوابط تطبيقية: إدخال، معالجة، إخراج، سجل.","أقل صلاحية، وفصل الواجبات، ومراجعة دورية.","فصل بيئات التطوير والاختبار والإنتاج.","جودة البيانات: اكتمال، دقة، اتساق، توقيت، صلاحية.","الاستعانة بمصادر خارجية تنقل التشغيل لا المسؤولية.","الاستعادة تُختبر، والنسخ وحده لا يكفي."]},
-        {"type":"ul","items":["خطأ شائع: الاعتماد على تقرير نظام بضوابط عامة ضعيفة.","خطأ شائع: اعتبار النسخ الاحتياطي ضابطًا كاملًا بلا اختبار استعادة.","خطأ شائع: منح صلاحية مدير النظام لعدة أشخاص للراحة التشغيلية.","خطأ شائع: السماح بتعديل الإنتاج بلا تذكرة ولا موافقة.","خطأ شائع: الظن أن المزود الخارجي يتحمل مسؤولية البيانات.","خطأ شائع: تعريف بيانات رئيسية بأكثر من مرجع."]},
-        {"type":"note","t":"سؤال متكرر: «هل يمكن الاعتماد على ضوابط تطبيقية مع ضعف الضوابط العامة؟» لا، الضوابط العامة شرط للاعتماد."}],
-   "en":[{"type":"ul","items":["General controls: access, change, operations, development, backup.","Application controls: input, processing, output, record level.","Least privilege, segregation of duties and periodic review.","Separate development, test and production environments.","Data quality: completeness, accuracy, consistency, timeliness, validity.","Outsourcing moves operations, not responsibility.","Restoration is tested; backup alone is insufficient."]},
-        {"type":"ul","items":["Common mistake: relying on a system report where general controls are weak.","Common mistake: treating backup as a complete control without restore testing.","Common mistake: granting administrator rights to several people for convenience.","Common mistake: allowing production changes with no ticket or approval.","Common mistake: assuming the external provider carries responsibility for the data.","Common mistake: defining master data in more than one reference."]},
-        {"type":"note","t":"A recurring question asks whether application controls can be relied on where general controls are weak: they cannot, as general controls are the precondition."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "ضوابط عامة: وصول، تغيير، تشغيل، تطوير، نسخ احتياطي.",
+      "ضوابط تطبيقية: إدخال، معالجة، إخراج، سجل.",
+      "أقل صلاحية، وفصل الواجبات، ومراجعة دورية.",
+      "فصل بيئات التطوير والاختبار والإنتاج.",
+      "جودة البيانات: اكتمال، دقة، اتساق، توقيت، صلاحية.",
+      "الاستعانة بمصادر خارجية تنقل التشغيل لا المسؤولية.",
+      "الاستعادة تُختبر، والنسخ وحده لا يكفي."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: الاعتماد على تقرير نظام بضوابط عامة ضعيفة.",
+      "خطأ شائع: اعتبار النسخ الاحتياطي ضابطًا كاملًا بلا اختبار استعادة.",
+      "خطأ شائع: منح صلاحية مدير النظام لعدة أشخاص للراحة التشغيلية.",
+      "خطأ شائع: السماح بتعديل الإنتاج بلا تذكرة ولا موافقة.",
+      "خطأ شائع: الظن أن المزود الخارجي يتحمل مسؤولية البيانات.",
+      "خطأ شائع: تعريف بيانات رئيسية بأكثر من مرجع."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «هل يمكن الاعتماد على ضوابط تطبيقية مع ضعف الضوابط العامة؟» لا، الضوابط العامة شرط للاعتماد."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "General controls: access, change, operations, development, backup.",
+      "Application controls: input, processing, output, record level.",
+      "Least privilege, segregation of duties and periodic review.",
+      "Separate development, test and production environments.",
+      "Data quality: completeness, accuracy, consistency, timeliness, validity.",
+      "Outsourcing moves operations, not responsibility.",
+      "Restoration is tested; backup alone is insufficient."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: relying on a system report where general controls are weak.",
+      "Common mistake: treating backup as a complete control without restore testing.",
+      "Common mistake: granting administrator rights to several people for convenience.",
+      "Common mistake: allowing production changes with no ticket or approval.",
+      "Common mistake: assuming the external provider carries responsibility for the data.",
+      "Common mistake: defining master data in more than one reference."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks whether application controls can be relied on where general controls are weak: they cannot, as general controls are the precondition."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"حوكمة التقنية تربط الخطر التقني بهدف العمل وتضع قرار قبول المخاطرة في يد موثّقة. الضوابط العامة تحمي البيئة كلها (وصول، تغيير، تشغيل، تطوير، نسخ)، والضوابط التطبيقية تحمي المعاملة (إدخال، معالجة، إخراج). إدارة البيانات تحدد الملكية والجودة ودورة الحياة والتصنيف. دورة حياة التطوير تفصل البيئات وتختبر قبل النشر، والاستمرارية تُثبت باختبار استعادة لا بنسخة."},
-        {"type":"p","t":"القاعدة الجامعة: الضابط العام يحمي الكل، والضابط التطبيقي يحمي السجل، والملكية تحمي الجودة."}],
-   "en":[{"type":"p","t":"Technology governance links technology risk to business objectives and places the risk acceptance decision in a documented hand. General controls protect the whole environment (access, change, operations, development, backup), while application controls protect the transaction (input, processing, output). Data management sets ownership, quality, lifecycle and classification. The development lifecycle separates environments and tests before release, and continuity is proven by a restore test rather than a copy."},
-        {"type":"p","t":"The unifying rule: a general control protects everything, an application control protects the record, and ownership protects quality."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حوكمة التقنية تربط الخطر التقني بهدف العمل وتضع قرار قبول المخاطرة في يد موثّقة. الضوابط العامة تحمي البيئة كلها (وصول، تغيير، تشغيل، تطوير، نسخ)، والضوابط التطبيقية تحمي المعاملة (إدخال، معالجة، إخراج). إدارة البيانات تحدد الملكية والجودة ودورة الحياة والتصنيف. دورة حياة التطوير تفصل البيئات وتختبر قبل النشر، والاستمرارية تُثبت باختبار استعادة لا بنسخة."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: الضابط العام يحمي الكل، والضابط التطبيقي يحمي السجل، والملكية تحمي الجودة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Technology governance links technology risk to business objectives and places the risk acceptance decision in a documented hand. General controls protect the whole environment (access, change, operations, development, backup), while application controls protect the transaction (input, processing, output). Data management sets ownership, quality, lifecycle and classification. The development lifecycle separates environments and tests before release, and continuity is proven by a restore test rather than a copy."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: a general control protects everything, an application control protects the record, and ownership protects quality."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"calc","title":"مؤشرات متكررة","lines":[["نسبة الحسابات غير المستخدمة","الحسابات غير النشطة ÷ إجمالي الحسابات"],["نسبة التغييرات بلا تذكرة","التغييرات غير الموثقة ÷ إجمالي التغييرات"],["التوفر","(الوقت المتاح − وقت التوقف) ÷ الوقت المتاح"],["معدل فشل الاستعادة","الاختبارات الفاشلة ÷ إجمالي الاختبارات"],["معدل الأخطاء في البيانات","السجلات المرفوضة ÷ إجمالي السجلات"]]},
-        {"type":"table","title":"نوع الضابط وأثره","head":["الضابط","النطاق","مثال"],"rows":[["عام","البيئة كلها","مراجعة صلاحيات دورية"],["تطبيقي","معاملة واحدة","تحقق من صحة التاريخ"],["بيانات","الجودة والملكية","مرجع واحد للبيانات الرئيسية"],["استمرارية","التعافي","اختبار استعادة ربع سنوي"]]}],
-   "en":[{"type":"calc","title":"Recurring measures","lines":[["Dormant account ratio","inactive accounts ÷ total accounts"],["Unticketed change ratio","undocumented changes ÷ total changes"],["Availability","(available time − downtime) ÷ available time"],["Restore failure rate","failed tests ÷ total tests"],["Data error rate","rejected records ÷ total records"]]},
-        {"type":"table","title":"Control type and effect","head":["Control","Scope","Example"],"rows":[["General","Whole environment","Periodic access review"],["Application","Single transaction","Date validity check"],["Data","Quality and ownership","One master data reference"],["Continuity","Recovery","Quarterly restore test"]]}]
+  {
+   "h_ar": "الضوابط العامة مقابل التطبيقية: من يحمي من",
+   "h_en": "General versus application controls: who protects against what",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضوابط العامة تحمي البيئة كلها: الوصول، التغيير، التشغيل، النسخ الاحتياطي. والضوابط التطبيقية تحمي معاملة بعينها داخل تطبيق: إدخال صحيح، مطابقة، موافقة، تسلسل. والضعف في العامة يُسقط التطبيقية، وليس العكس."
+    },
+    {
+     "type": "table",
+     "title": "الفرق العملي",
+     "head": [
+      "البند",
+      "ضابط عام",
+      "ضابط تطبيقي"
+     ],
+     "rows": [
+      [
+       "من يستطيع تعديل حد الموافقة",
+       "صلاحيات الوصول",
+       "—"
+      ],
+      [
+       "رفض فاتورة بلا أمر شراء",
+       "—",
+       "تحقق إدخال ومنطق"
+      ],
+      [
+       "اختبار التعديل قبل النقل للإنتاج",
+       "إدارة التغيير",
+       "—"
+      ],
+      [
+       "منع ترحيل قيد غير متوازن",
+       "—",
+       "ضابط معالجة"
+      ],
+      [
+       "استرجاع نسخة احتياطية",
+       "الاستمرارية",
+       "—"
+      ],
+      [
+       "تسلسل أرقام الفواتير",
+       "—",
+       "ضابط اكتمال"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاثة أسئلة لتقييم أي ضابط تقني"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "هل يعمل تلقائيًا أم يعتمد على شخص؟ الضابط اليدوي يحتاج اختبارًا متكررًا.",
+      "من يستطيع تجاوزه أو إيقافه؟ إن كان هناك مسار تجاوز بلا رقابة، فالضابط ضعيف.",
+      "هل يُسجَّل التجاوز ويُراجَع؟ السجل بلا مراجعة ليس ضابطًا.",
+      "الضوابط الآلية تُختبر بإعادة التنفيذ مرة واحدة، لكنها تحتاج تأكيدًا أن الإعداد لم يتغيّر خلال الفترة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: ضعف عام يُسقط الاعتماد",
+     "lines": [
+      [
+       "ضابط تطبيقي يمنع ترحيل قيد بلا موافقة ثانية",
+       "تصميم"
+      ],
+      [
+       "اختبار الوصول: ٤ مستخدمين يستطيعون تعطيل الضابط دون اعتماد",
+       "ضعف عام"
+      ],
+      [
+       "النتيجة: لا اعتماد على الضابط التطبيقي طوال الفترة",
+       "قرار"
+      ],
+      [
+       "البديل: اختبار القيود اليدوية بعينة موسّعة + مراجعة سجل التجاوزات",
+       "إجراء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الضابط العام أرضية. من اختبر التطبيقي وحده بنى استنتاجًا على أرضية لم يفحصها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "General controls protect the whole environment: access, change, operations, backup. Application controls protect a specific transaction inside an application: valid input, matching, approval, sequence. A weakness in general controls brings down the application ones, not the reverse."
+    },
+    {
+     "type": "table",
+     "title": "The practical difference",
+     "head": [
+      "Item",
+      "General control",
+      "Application control"
+     ],
+     "rows": [
+      [
+       "Who can change the approval threshold",
+       "Access rights",
+       "-"
+      ],
+      [
+       "Rejecting an invoice with no purchase order",
+       "-",
+       "Input and logic validation"
+      ],
+      [
+       "Testing a change before production",
+       "Change management",
+       "-"
+      ],
+      [
+       "Blocking an unbalanced journal",
+       "-",
+       "Processing control"
+      ],
+      [
+       "Restoring a backup",
+       "Continuity",
+       "-"
+      ],
+      [
+       "Invoice number sequence",
+       "-",
+       "Completeness control"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three questions to assess any IT control"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Does it operate automatically or depend on a person? A manual control needs repeated testing.",
+      "Who can override or disable it? If there is an unsupervised override path, the control is weak.",
+      "Is the override logged and reviewed? A log without review is not a control.",
+      "Automated controls are tested by reperformance once, but still need confirmation that configuration did not change during the period."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a general weakness defeating reliance",
+     "lines": [
+      [
+       "An application control blocks posting a journal without second approval",
+       "Design"
+      ],
+      [
+       "Access testing: 4 users can disable the control without approval",
+       "General weakness"
+      ],
+      [
+       "Result: no reliance on the application control for the whole period",
+       "Decision"
+      ],
+      [
+       "Alternative: test manual journals with an extended sample plus a review of the override log",
+       "Procedure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the general control is the floor. Testing only the application control builds a conclusion on a floor nobody examined."
+    }
+   ]
+  },
+  {
+   "h_ar": "جودة البيانات ودورة حياة التطوير والاستمرارية",
+   "h_en": "Data quality, the development life cycle and continuity",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البيانات تُقاس بأربع خصائص: الاكتمال، والدقة، والتوقيت، والاتساق. وأي تقرير إداري مبني على بيانات ناقصة أو غير متسقة لا يُصحح بتحسين التقرير، بل بإصلاح المصدر."
+    },
+    {
+     "type": "table",
+     "title": "خصائص الجودة وأثر الفشل",
+     "head": [
+      "الخصيصة",
+      "الفشل يعني",
+      "الأثر على القرار"
+     ],
+     "rows": [
+      [
+       "الاكتمال",
+       "سجلات مفقودة",
+       "تقرير يخفي بنودًا"
+      ],
+      [
+       "الدقة",
+       "قيم خاطئة",
+       "قرار مبني على رقم غير صحيح"
+      ],
+      [
+       "التوقيت",
+       "بيانات متأخرة",
+       "قرار بالبيانات القديمة"
+      ],
+      [
+       "الاتساق",
+       "تعريفات مختلفة بين الأنظمة",
+       "أرقام لا تتطابق بين تقريرين"
+      ],
+      [
+       "الأصالة (Lineage)",
+       "لا نعرف مصدر الرقم",
+       "لا يمكن تتبع الخطأ"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "دورة حياة التطوير: البوابات الأربع"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الطلب والاعتماد: من طلب التغيير، ومن وافق، وبأي مبرر.",
+      "التطوير في بيئة منفصلة: لا تطوير على الإنتاج مباشرة.",
+      "الاختبار: اختبار المستخدم واختبار التكامل، بنتائج موثقة.",
+      "النقل والمراجعة بعد النقل: من نفّذ النقل، وماذا تغيّر، وهل تم التحقق.",
+      "فصل المهام: من يطوّر لا ينقل، ومن ينقل لا يعتمد.",
+      "استمرارية الأعمال: خطة استرجاع مُختبَرة، ونسخ احتياطية بعيدة عن الموقع، واختبار استرجاع دوري موثق."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: اختبار الاستمرارية",
+     "lines": [
+      [
+       "هدف زمن الاسترجاع (RTO) ٤ ساعات، وهدف نقطة الاسترجاع (RPO) ساعة",
+       "هدف"
+      ],
+      [
+       "اختبار فعلي: الاسترجاع استغرق ٩ ساعات والبيانات المفقودة ٣ ساعات",
+       "نتيجة"
+      ],
+      [
+       "الفجوة: +٥ ساعات في الزمن، وساعتان إضافيتان في البيانات",
+       "تحليل"
+      ],
+      [
+       "الأثر: تعطّل تشغيلي محتمل يمس الإيراد والالتزامات التعاقدية",
+       "مخاطرة"
+      ],
+      [
+       "الإجراء: ترقية البنية وخطة اختبار ربع سنوية موثقة",
+       "تصحيح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: خطة استمرارية لم تُختبر ليست خطة، بل وثيقة. والاختبار هو الدليل الوحيد على أنها تعمل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Data is measured on four characteristics: completeness, accuracy, timeliness and consistency. Any management report built on incomplete or inconsistent data is not fixed by improving the report but by fixing the source."
+    },
+    {
+     "type": "table",
+     "title": "Quality characteristics and the cost of failure",
+     "head": [
+      "Characteristic",
+      "Failure means",
+      "Effect on decisions"
+     ],
+     "rows": [
+      [
+       "Completeness",
+       "Missing records",
+       "A report that hides items"
+      ],
+      [
+       "Accuracy",
+       "Wrong values",
+       "A decision on a wrong number"
+      ],
+      [
+       "Timeliness",
+       "Late data",
+       "A decision on stale data"
+      ],
+      [
+       "Consistency",
+       "Different definitions across systems",
+       "Figures that do not agree"
+      ],
+      [
+       "Lineage",
+       "We cannot trace the number",
+       "The error cannot be traced"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "The development life cycle: four gates"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Request and approval: who asked for the change, who approved it, on what basis.",
+      "Development in a separate environment: never develop directly on production.",
+      "Testing: user and integration testing with documented results.",
+      "Promotion and post-implementation review: who promoted, what changed, and whether it was verified.",
+      "Segregation of duties: the developer does not promote, and the promoter does not approve.",
+      "Business continuity: a tested recovery plan, off-site backups, and documented periodic restore testing."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: continuity testing",
+     "lines": [
+      [
+       "Recovery time objective 4 hours and recovery point objective 1 hour",
+       "Target"
+      ],
+      [
+       "Actual test: recovery took 9 hours with 3 hours of data lost",
+       "Result"
+      ],
+      [
+       "Gap: 5 hours over on time and 2 hours more data lost",
+       "Analysis"
+      ],
+      [
+       "Effect: potential operational outage affecting revenue and contractual obligations",
+       "Risk"
+      ],
+      [
+       "Action: infrastructure upgrade and a documented quarterly test plan",
+       "Correction"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: an untested continuity plan is a document, not a plan. The test is the only evidence it works."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قياس",
+     "lines": [
+      [
+       "نسبة اكتمال البيانات = السجلات الموجودة ÷ السجلات المتوقعة",
+       "جودة"
+      ],
+      [
+       "نسبة دقة العينة = السجلات الصحيحة ÷ العينة",
+       "جودة"
+      ],
+      [
+       "فجوة الاستمرارية = الزمن الفعلي للاسترجاع − RTO",
+       "استمرارية"
+      ],
+      [
+       "فجوة البيانات = البيانات المفقودة − RPO",
+       "استمرارية"
+      ],
+      [
+       "نسبة التغييرات المعتمدة = التغييرات المعتمدة ÷ إجمالي التغييرات",
+       "رقابة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا اعتماد على ضابط تطبيقي فوق ضابط عام ضعيف",
+       "قاعدة"
+      ],
+      [
+       "لا تطوير على بيئة الإنتاج",
+       "قاعدة"
+      ],
+      [
+       "من يطوّر لا ينقل",
+       "قاعدة"
+      ],
+      [
+       "كل تجاوز يُسجّل ويُراجَع",
+       "قاعدة"
+      ],
+      [
+       "النسخ الاحتياطي يُختبر لا يُفترض",
+       "قاعدة"
+      ],
+      [
+       "كل رقم في تقرير له مصدر قابل للتتبع",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة لتقنية المعلومات: من يستطيع الدخول؟ من يستطيع التغيير؟ وهل نستطيع الاسترجاع؟ الإجابة بالأدلة لا بالوعود."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Measurement",
+     "lines": [
+      [
+       "Data completeness = records present / records expected",
+       "Quality"
+      ],
+      [
+       "Sample accuracy = correct records / sample",
+       "Quality"
+      ],
+      [
+       "Continuity gap = actual recovery time - RTO",
+       "Continuity"
+      ],
+      [
+       "Data gap = data lost - RPO",
+       "Continuity"
+      ],
+      [
+       "Approved change rate = approved changes / total changes",
+       "Control"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No reliance on an application control above a weak general control",
+       "Rule"
+      ],
+      [
+       "No development on production",
+       "Rule"
+      ],
+      [
+       "The developer does not promote",
+       "Rule"
+      ],
+      [
+       "Every override is logged and reviewed",
+       "Rule"
+      ],
+      [
+       "Backups are tested, not assumed",
+       "Rule"
+      ],
+      [
+       "Every figure in a report has a traceable source",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three questions for IT: who can get in, who can change it, and can we recover? Answers come from evidence, not promises."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "مؤشرات متكررة",
+     "lines": [
+      [
+       "نسبة الحسابات غير المستخدمة",
+       "الحسابات غير النشطة ÷ إجمالي الحسابات"
+      ],
+      [
+       "نسبة التغييرات بلا تذكرة",
+       "التغييرات غير الموثقة ÷ إجمالي التغييرات"
+      ],
+      [
+       "التوفر",
+       "(الوقت المتاح − وقت التوقف) ÷ الوقت المتاح"
+      ],
+      [
+       "معدل فشل الاستعادة",
+       "الاختبارات الفاشلة ÷ إجمالي الاختبارات"
+      ],
+      [
+       "معدل الأخطاء في البيانات",
+       "السجلات المرفوضة ÷ إجمالي السجلات"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "نوع الضابط وأثره",
+     "head": [
+      "الضابط",
+      "النطاق",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "عام",
+       "البيئة كلها",
+       "مراجعة صلاحيات دورية"
+      ],
+      [
+       "تطبيقي",
+       "معاملة واحدة",
+       "تحقق من صحة التاريخ"
+      ],
+      [
+       "بيانات",
+       "الجودة والملكية",
+       "مرجع واحد للبيانات الرئيسية"
+      ],
+      [
+       "استمرارية",
+       "التعافي",
+       "اختبار استعادة ربع سنوي"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Recurring measures",
+     "lines": [
+      [
+       "Dormant account ratio",
+       "inactive accounts ÷ total accounts"
+      ],
+      [
+       "Unticketed change ratio",
+       "undocumented changes ÷ total changes"
+      ],
+      [
+       "Availability",
+       "(available time − downtime) ÷ available time"
+      ],
+      [
+       "Restore failure rate",
+       "failed tests ÷ total tests"
+      ],
+      [
+       "Data error rate",
+       "rejected records ÷ total records"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Control type and effect",
+     "head": [
+      "Control",
+      "Scope",
+      "Example"
+     ],
+     "rows": [
+      [
+       "General",
+       "Whole environment",
+       "Periodic access review"
+      ],
+      [
+       "Application",
+       "Single transaction",
+       "Date validity check"
+      ],
+      [
+       "Data",
+       "Quality and ownership",
+       "One master data reference"
+      ],
+      [
+       "Continuity",
+       "Recovery",
+       "Quarterly restore test"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"حوكمة تقنية المعلومات وإدارة البيانات","sub":"الجزء الخامس · القسم أ — الضوابط العامة والتطبيقية، جودة البيانات، ودورة حياة التطوير والاستمرارية",
-   "tree":[{"t":"الحوكمة","kids":["المواءمة","لجنة التوجيه","المخاطر"]},
-           {"t":"الضوابط","kids":["عامة","تطبيقية","فصل الواجبات"]},
-           {"t":"البيانات","kids":["الملكية","الجودة","التصنيف","دورة الحياة"]},
-           {"t":"التطوير والاستمرارية","kids":["دورة الحياة","الترحيل","الاستعادة"]}],
-   "mcq":[
-    {"q":"أي ضابط يُصنّف عامًا؟","opts":["تحقق من صحة التاريخ","مراجعة صلاحيات الوصول","مطابقة إجماليات","تقرير استثناء"],"a":1,"why":"مراجعة الصلاحيات ضابط عام على البيئة، والباقي ضوابط تطبيقية."},
-    {"q":"٤ مستخدمين بصلاحية مدير نظام و٩٠ حسابًا. الممارسة الجيدة:","opts":["زيادة العدد","تقليص العدد إلى الحد الأدنى","إلغاء الصلاحية كليًا","تركه بلا مراجعة"],"a":1,"why":"أقل صلاحية لازمة وتقليص مديري النظام يحمي فصل الواجبات."},
-    {"q":"٣٧ تعديلًا بلا تذكرة من ١٢٠ تغييرًا يعني نسبة:","opts":["١٣٪","٣١٪","٣٧٪","٤٧٪"],"a":1,"why":"٣٧ ÷ ١٢٠ ≈ ٣١٪."},
-    {"q":"النسخ الاحتياطي يصبح ضابطًا فعّالًا عند:","opts":["زيادة عدد النسخ","اختبار الاستعادة","تخزينها محليًا","تشفيرها فقط"],"a":1,"why":"النسخة غير المختبرة لا تثبت القدرة على الاستعادة."},
-    {"q":"فصل بيئات التطوير والاختبار والإنتاج يحمي:","opts":["سرعة التطوير","استقرار الإنتاج","تكلفة الترخيص","حجم البيانات"],"a":1,"why":"الفصل يمنع أن يصل كود غير مختبر إلى الإنتاج."},
-    {"q":"الاستعانة بمزود خارجي:","opts":["تنقل المسؤولية","تنقل التشغيل فقط","تلغي الحاجة للمراجعة","تنقل الملكية"],"a":1,"why":"المسؤولية والرقابة تبقى على المنشأة، وتنتقل العمليات فقط."},
-    {"q":"أي خصائص جودة البيانات تشير إلى مطابقة البيانات للواقع؟","opts":["الاكتمال","الدقة","التوقيت","الصلاحية"],"a":1,"why":"الدقة تعني مطابقة القيمة للواقع، والاكتمال يعني عدم نقص الحقول."},
-    {"q":"البيانات الرئيسية تحتاج:","opts":["مرجعًا واحدًا","نسخًا متعددة","تشفيرًا فقط","أرشفة سنوية"],"a":0,"why":"مرجع واحد يمنع التعريفات المتضاربة ويحمي جودة البيانات."}
-   ]},
- "en": {"title":"IT governance and data management","sub":"Part 5 · Section A — general and application controls, data quality, and the development lifecycle and continuity",
-   "tree":[{"t":"Governance","kids":["Alignment","Steering committee","Risk"]},
-           {"t":"Controls","kids":["General","Application","Segregation"]},
-           {"t":"Data","kids":["Ownership","Quality","Classification","Lifecycle"]},
-           {"t":"Development and continuity","kids":["Lifecycle","Migration","Restoration"]}],
-   "mcq":[
-    {"q":"Which control is a general control?","opts":["Date validity check","Access rights review","Control total matching","Exception report"],"a":1,"why":"Access review is a general control over the environment; the others are application controls."},
-    {"q":"Four administrators across 90 accounts. Good practice is to:","opts":["Increase the number","Reduce to the minimum","Remove the rights entirely","Leave unreviewed"],"a":1,"why":"Least privilege and fewer administrators protect segregation of duties."},
-    {"q":"37 changes without a ticket out of 120 is a ratio of:","opts":["13%","31%","37%","47%"],"a":1,"why":"37 ÷ 120 ≈ 31%."},
-    {"q":"A backup becomes an effective control when:","opts":["More copies are kept","Restoration is tested","It is stored locally","It is encrypted only"],"a":1,"why":"An untested copy does not prove recovery capability."},
-    {"q":"Separating development, test and production protects:","opts":["Development speed","Production stability","Licence cost","Data volume"],"a":1,"why":"Separation prevents untested code reaching production."},
-    {"q":"Outsourcing to a provider:","opts":["Transfers responsibility","Transfers operations only","Removes the need for oversight","Transfers ownership"],"a":1,"why":"Responsibility and oversight stay with the entity; only operations move."},
-    {"q":"Which data quality characteristic means values match reality?","opts":["Completeness","Accuracy","Timeliness","Validity"],"a":1,"why":"Accuracy means the value matches reality, while completeness means no missing fields."},
-    {"q":"Master data needs:","opts":["A single reference","Multiple copies","Encryption only","Annual archiving"],"a":0,"why":"A single reference prevents conflicting definitions and protects quality."}
-   ]}
+ "ar": {
+  "title": "حوكمة تقنية المعلومات وإدارة البيانات",
+  "sub": "الجزء الخامس · القسم أ — الضوابط العامة والتطبيقية، جودة البيانات، ودورة حياة التطوير والاستمرارية",
+  "tree": [
+   {
+    "t": "الحوكمة",
+    "kids": [
+     "المواءمة",
+     "لجنة التوجيه",
+     "المخاطر"
+    ]
+   },
+   {
+    "t": "الضوابط",
+    "kids": [
+     "عامة",
+     "تطبيقية",
+     "فصل الواجبات"
+    ]
+   },
+   {
+    "t": "البيانات",
+    "kids": [
+     "الملكية",
+     "الجودة",
+     "التصنيف",
+     "دورة الحياة"
+    ]
+   },
+   {
+    "t": "التطوير والاستمرارية",
+    "kids": [
+     "دورة الحياة",
+     "الترحيل",
+     "الاستعادة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أي ضابط يُصنّف عامًا؟",
+    "opts": [
+     "تحقق من صحة التاريخ",
+     "مراجعة صلاحيات الوصول",
+     "مطابقة إجماليات",
+     "تقرير استثناء"
+    ],
+    "a": 1,
+    "why": "مراجعة الصلاحيات ضابط عام على البيئة، والباقي ضوابط تطبيقية."
+   },
+   {
+    "q": "٤ مستخدمين بصلاحية مدير نظام و٩٠ حسابًا. الممارسة الجيدة:",
+    "opts": [
+     "زيادة العدد",
+     "تقليص العدد إلى الحد الأدنى",
+     "إلغاء الصلاحية كليًا",
+     "تركه بلا مراجعة"
+    ],
+    "a": 1,
+    "why": "أقل صلاحية لازمة وتقليص مديري النظام يحمي فصل الواجبات."
+   },
+   {
+    "q": "٣٧ تعديلًا بلا تذكرة من ١٢٠ تغييرًا يعني نسبة:",
+    "opts": [
+     "١٣٪",
+     "٣١٪",
+     "٣٧٪",
+     "٤٧٪"
+    ],
+    "a": 1,
+    "why": "٣٧ ÷ ١٢٠ ≈ ٣١٪."
+   },
+   {
+    "q": "النسخ الاحتياطي يصبح ضابطًا فعّالًا عند:",
+    "opts": [
+     "زيادة عدد النسخ",
+     "اختبار الاستعادة",
+     "تخزينها محليًا",
+     "تشفيرها فقط"
+    ],
+    "a": 1,
+    "why": "النسخة غير المختبرة لا تثبت القدرة على الاستعادة."
+   },
+   {
+    "q": "فصل بيئات التطوير والاختبار والإنتاج يحمي:",
+    "opts": [
+     "سرعة التطوير",
+     "استقرار الإنتاج",
+     "تكلفة الترخيص",
+     "حجم البيانات"
+    ],
+    "a": 1,
+    "why": "الفصل يمنع أن يصل كود غير مختبر إلى الإنتاج."
+   },
+   {
+    "q": "الاستعانة بمزود خارجي:",
+    "opts": [
+     "تنقل المسؤولية",
+     "تنقل التشغيل فقط",
+     "تلغي الحاجة للمراجعة",
+     "تنقل الملكية"
+    ],
+    "a": 1,
+    "why": "المسؤولية والرقابة تبقى على المنشأة، وتنتقل العمليات فقط."
+   },
+   {
+    "q": "أي خصائص جودة البيانات تشير إلى مطابقة البيانات للواقع؟",
+    "opts": [
+     "الاكتمال",
+     "الدقة",
+     "التوقيت",
+     "الصلاحية"
+    ],
+    "a": 1,
+    "why": "الدقة تعني مطابقة القيمة للواقع، والاكتمال يعني عدم نقص الحقول."
+   },
+   {
+    "q": "البيانات الرئيسية تحتاج:",
+    "opts": [
+     "مرجعًا واحدًا",
+     "نسخًا متعددة",
+     "تشفيرًا فقط",
+     "أرشفة سنوية"
+    ],
+    "a": 0,
+    "why": "مرجع واحد يمنع التعريفات المتضاربة ويحمي جودة البيانات."
+   }
+  ]
+ },
+ "en": {
+  "title": "IT governance and data management",
+  "sub": "Part 5 · Section A — general and application controls, data quality, and the development lifecycle and continuity",
+  "tree": [
+   {
+    "t": "Governance",
+    "kids": [
+     "Alignment",
+     "Steering committee",
+     "Risk"
+    ]
+   },
+   {
+    "t": "Controls",
+    "kids": [
+     "General",
+     "Application",
+     "Segregation"
+    ]
+   },
+   {
+    "t": "Data",
+    "kids": [
+     "Ownership",
+     "Quality",
+     "Classification",
+     "Lifecycle"
+    ]
+   },
+   {
+    "t": "Development and continuity",
+    "kids": [
+     "Lifecycle",
+     "Migration",
+     "Restoration"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Which control is a general control?",
+    "opts": [
+     "Date validity check",
+     "Access rights review",
+     "Control total matching",
+     "Exception report"
+    ],
+    "a": 1,
+    "why": "Access review is a general control over the environment; the others are application controls."
+   },
+   {
+    "q": "Four administrators across 90 accounts. Good practice is to:",
+    "opts": [
+     "Increase the number",
+     "Reduce to the minimum",
+     "Remove the rights entirely",
+     "Leave unreviewed"
+    ],
+    "a": 1,
+    "why": "Least privilege and fewer administrators protect segregation of duties."
+   },
+   {
+    "q": "37 changes without a ticket out of 120 is a ratio of:",
+    "opts": [
+     "13%",
+     "31%",
+     "37%",
+     "47%"
+    ],
+    "a": 1,
+    "why": "37 ÷ 120 ≈ 31%."
+   },
+   {
+    "q": "A backup becomes an effective control when:",
+    "opts": [
+     "More copies are kept",
+     "Restoration is tested",
+     "It is stored locally",
+     "It is encrypted only"
+    ],
+    "a": 1,
+    "why": "An untested copy does not prove recovery capability."
+   },
+   {
+    "q": "Separating development, test and production protects:",
+    "opts": [
+     "Development speed",
+     "Production stability",
+     "Licence cost",
+     "Data volume"
+    ],
+    "a": 1,
+    "why": "Separation prevents untested code reaching production."
+   },
+   {
+    "q": "Outsourcing to a provider:",
+    "opts": [
+     "Transfers responsibility",
+     "Transfers operations only",
+     "Removes the need for oversight",
+     "Transfers ownership"
+    ],
+    "a": 1,
+    "why": "Responsibility and oversight stay with the entity; only operations move."
+   },
+   {
+    "q": "Which data quality characteristic means values match reality?",
+    "opts": [
+     "Completeness",
+     "Accuracy",
+     "Timeliness",
+     "Validity"
+    ],
+    "a": 1,
+    "why": "Accuracy means the value matches reality, while completeness means no missing fields."
+   },
+   {
+    "q": "Master data needs:",
+    "opts": [
+     "A single reference",
+     "Multiple copies",
+     "Encryption only",
+     "Annual archiving"
+    ],
+    "a": 0,
+    "why": "A single reference prevents conflicting definitions and protects quality."
+   }
+  ]
+ }
 }
