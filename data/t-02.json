@@ -2,107 +2,1422 @@
  "slug": "t-02",
  "crumb_ar": "الجزء السادس · القسم ب · الموضوع ٣٤",
  "crumb_en": "Part 6 · Section B · Topic 34",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "تسوية الدخل المحاسبي إلى الدخل الخاضع",
+   "Reconciling book income to taxable income"
+  ],
+  [
+   "الشراكة في الامتثال: التوزيع والأساس والإقرار",
+   "Partnership compliance: allocation, basis and the return"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"الامتثال الضريبي للكيانات يبدأ من تحديد من هو المكلف: الشركة المساهمة تُقدّم إقرارًا وتدفع، والشراكة وشركة S تُقدّمان إقرارًا معلوماتيًا ويمرّران النتيجة. ثم يأتي السؤال الثاني: كيف تُسوّى النتيجة المحاسبية مع الضريبة؟"},
-        {"type":"p","t":"الفكرة الثانية: في الكيان الشفاف، المهم ليس رقم الكيان بل رقم كل مالك. لذلك جدول الأساس وتوزيع البنود على الشركاء والمساهمين هو جوهر الامتثال، وأي خطأ فيه ينتقل إلى إقرارات الأفراد."},
-        {"type":"note","t":"قاعدة القرار: من يدفع؟ ما البنود التي تُمرّر منفصلة؟ ما ترتيب التعديلات على الأساس؟ والإجابات الثلاث تحدد الإقرار كله."}],
-   "en":[{"type":"p","t":"Entity tax compliance starts by identifying the taxpayer: a corporation files a return and pays, while a partnership and an S corporation file information returns and pass the result through. The second question is how accounting income reconciles to taxable income."},
-        {"type":"p","t":"The second idea: in a transparent entity, what matters is not the entity’s figure but each owner’s figure. The basis schedule and the allocation of items to partners and shareholders are the heart of compliance, and an error there flows into individuals’ returns."},
-        {"type":"note","t":"Decision rule: who pays, which items pass through separately, and what is the order of basis adjustments. Those three answers determine the whole return."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الامتثال الضريبي للكيانات يبدأ من تحديد من هو المكلف: الشركة المساهمة تُقدّم إقرارًا وتدفع، والشراكة وشركة S تُقدّمان إقرارًا معلوماتيًا ويمرّران النتيجة. ثم يأتي السؤال الثاني: كيف تُسوّى النتيجة المحاسبية مع الضريبة؟"
+    },
+    {
+     "type": "p",
+     "t": "الفكرة الثانية: في الكيان الشفاف، المهم ليس رقم الكيان بل رقم كل مالك. لذلك جدول الأساس وتوزيع البنود على الشركاء والمساهمين هو جوهر الامتثال، وأي خطأ فيه ينتقل إلى إقرارات الأفراد."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: من يدفع؟ ما البنود التي تُمرّر منفصلة؟ ما ترتيب التعديلات على الأساس؟ والإجابات الثلاث تحدد الإقرار كله."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Entity tax compliance starts by identifying the taxpayer: a corporation files a return and pays, while a partnership and an S corporation file information returns and pass the result through. The second question is how accounting income reconciles to taxable income."
+    },
+    {
+     "type": "p",
+     "t": "The second idea: in a transparent entity, what matters is not the entity’s figure but each owner’s figure. The basis schedule and the allocation of items to partners and shareholders are the heart of compliance, and an error there flows into individuals’ returns."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: who pays, which items pass through separately, and what is the order of basis adjustments. Those three answers determine the whole return."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"الشركة المساهمة"},
-        {"type":"ul","items":["إقرار سنوي مع جدول تسوية بين الربح المحاسبي والدخل الخاضع.","البنود الدائمة: ما لا يُخصم أبدًا أو لا يُدخل أبدًا.","البنود المؤقتة: ما يُؤجل ويُعكس في سنوات لاحقة.","خصم التوزيعات المستلمة بنسب متفاوتة بحسب نسبة الملكية.","التبرعات الخيرية بحد نسبة من الدخل الخاضع قبل الخصم، والزائد يُرحّل.","خسارة السنة تُرحّل وتُخصم بحد نسبة من الدخل الخاضع لاحقًا.","الدفعات التقديرية ربع سنوية، والنقص يُنتج عقوبة.","ضريبة الأرباح المحتجزة غير المبررة عند تجاوز احتياجات العمل."]},
-        {"type":"h","t":"شركة S"},
-        {"type":"ul","items":["إقرار معلوماتي وتوزيع البنود على المساهمين بنسبة الملكية.","الأجر المعقول للمساهم العامل شرط، والباقي توزيع.","ترتيب تعديل الأساس: مساهمة، دخل، توزيعات، خسائر، ثم التوزيع الزائد ربحًا.","الخسارة الزائدة عن الأساس تُؤجل ولا تُلغى.","التوزيعات التراكمية السابقة تُعالج بحسب حساب التوزيعات المتراكمة.","ضريبة الأرباح المدمجة عند وجود أصول مدمجة سابقًا.","دخل استثماري سلبي قد ينهي الانتخاب إذا تجاوز الحد.","فقدان الأهلية يُبطل الانتخاب بأثر رجعي."]},
-        {"type":"h","t":"الشراكة"},
-        {"type":"ul","items":["إقرار معلوماتي وكشوف لكل شريك.","توزيع البنود بحسب اتفاق الشراكة وبشرط الأثر الاقتصادي الجوهري.","الأصل المساهم به: لا ربح عند المساهمة، ويُرحّل الأساس، ويُعالج الفرق بالاستهلاك.","المدفوعات المضمونة دخل عادي للشريك وخصم للشراكة.","الأساس الخارجي يزيد بالدخل وحصة الدين، ويقل بالتوزيعات والخسائر.","التوزيع التصفوي يُقارن بالأساس، والزائد ربح.","ضريبة العمل الحر تُحسب على حصة الشريك العامل.","قواعد المراجعة المركزية للشراكة تجعل الشراكة مسؤولة عن التعديل في بعض الأنظمة."]},
-        {"type":"h","t":"الاختيار والتوقيت"},
-        {"type":"ul","items":["انتخاب شركة S له موعد محدد، والانتخاب المتأخر يحتاج موافقة.","الشراكة تُنشأ بالاتفاق، والشكل يحدد الالتزامات لا الأسماء.","تغيير الشكل قد يُنشئ حدثًا ضريبيًا إذا لم يُنظّم.","الالتزامات الشهرية والسنوية تُدار بتقويم ضريبي لا بالتذكير."]},
-        {"type":"h","t":"الجودة والمراجعة"},
-        {"type":"p","t":"الإقرار يُراجع قبل التقديم بثلاث خطوات: مطابقة الأرصدة مع الدفاتر، ومراجعة التعديلات الدائمة والمؤقتة، ومطابقة توزيع البنود على جدول الملكية."}],
-   "en":[{"type":"h","t":"C corporation"},
-        {"type":"ul","items":["An annual return with a reconciliation of book income to taxable income.","Permanent items: amounts never deductible or never included.","Temporary items: amounts deferred and reversed in later years.","Dividends received deduction at percentages based on ownership.","Charitable contributions limited to a percentage of taxable income before the deduction, with the excess carried forward.","A current loss carried and deducted within a percentage of later taxable income.","Quarterly estimated payments, with a penalty for underpayment.","Accumulated earnings tax where retention exceeds business needs."]},
-        {"type":"h","t":"S corporation"},
-        {"type":"ul","items":["An information return with items allocated to shareholders by ownership.","Reasonable compensation for a working shareholder is required, with the remainder a distribution.","Order of basis adjustments: contributions, income, distributions, losses, then an excess distribution as gain.","A loss above basis is suspended rather than lost.","Accumulated distribution accounts are tracked.","Built-in gains tax applies where appreciated assets were held before the election.","Excess passive investment income can terminate the election.","Losing eligibility voids the election retroactively."]},
-        {"type":"h","t":"Partnership"},
-        {"type":"ul","items":["An information return with a schedule for each partner.","Allocations follow the agreement and require substantial economic effect.","Contributed property: no gain on contribution, basis carries over and the difference is handled through depreciation.","Guaranteed payments are ordinary income to the partner and a deduction to the partnership.","Outside basis rises with income and debt share and falls with distributions and losses.","A liquidating distribution is compared with basis and the excess is gain.","Self-employment tax applies to a working partner’s share.","Centralised partnership audit rules can make the partnership liable for adjustments."]},
-        {"type":"h","t":"Election and timing"},
-        {"type":"ul","items":["The S election has a fixed deadline, and a late election needs consent.","A partnership is created by agreement, and form sets the obligations rather than labels.","Converting form can create a taxable event if it is not structured.","Monthly and annual obligations are managed with a tax calendar, not reminders."]},
-        {"type":"h","t":"Quality and review"},
-        {"type":"p","t":"A return is reviewed before filing in three steps: reconciling balances to the ledger, reviewing permanent and temporary adjustments, and matching the allocation of items to the ownership schedule."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "الشركة المساهمة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إقرار سنوي مع جدول تسوية بين الربح المحاسبي والدخل الخاضع.",
+      "البنود الدائمة: ما لا يُخصم أبدًا أو لا يُدخل أبدًا.",
+      "البنود المؤقتة: ما يُؤجل ويُعكس في سنوات لاحقة.",
+      "خصم التوزيعات المستلمة بنسب متفاوتة بحسب نسبة الملكية.",
+      "التبرعات الخيرية بحد نسبة من الدخل الخاضع قبل الخصم، والزائد يُرحّل.",
+      "خسارة السنة تُرحّل وتُخصم بحد نسبة من الدخل الخاضع لاحقًا.",
+      "الدفعات التقديرية ربع سنوية، والنقص يُنتج عقوبة.",
+      "ضريبة الأرباح المحتجزة غير المبررة عند تجاوز احتياجات العمل."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "شركة S"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إقرار معلوماتي وتوزيع البنود على المساهمين بنسبة الملكية.",
+      "الأجر المعقول للمساهم العامل شرط، والباقي توزيع.",
+      "ترتيب تعديل الأساس: مساهمة، دخل، توزيعات، خسائر، ثم التوزيع الزائد ربحًا.",
+      "الخسارة الزائدة عن الأساس تُؤجل ولا تُلغى.",
+      "التوزيعات التراكمية السابقة تُعالج بحسب حساب التوزيعات المتراكمة.",
+      "ضريبة الأرباح المدمجة عند وجود أصول مدمجة سابقًا.",
+      "دخل استثماري سلبي قد ينهي الانتخاب إذا تجاوز الحد.",
+      "فقدان الأهلية يُبطل الانتخاب بأثر رجعي."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الشراكة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إقرار معلوماتي وكشوف لكل شريك.",
+      "توزيع البنود بحسب اتفاق الشراكة وبشرط الأثر الاقتصادي الجوهري.",
+      "الأصل المساهم به: لا ربح عند المساهمة، ويُرحّل الأساس، ويُعالج الفرق بالاستهلاك.",
+      "المدفوعات المضمونة دخل عادي للشريك وخصم للشراكة.",
+      "الأساس الخارجي يزيد بالدخل وحصة الدين، ويقل بالتوزيعات والخسائر.",
+      "التوزيع التصفوي يُقارن بالأساس، والزائد ربح.",
+      "ضريبة العمل الحر تُحسب على حصة الشريك العامل.",
+      "قواعد المراجعة المركزية للشراكة تجعل الشراكة مسؤولة عن التعديل في بعض الأنظمة."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الاختيار والتوقيت"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "انتخاب شركة S له موعد محدد، والانتخاب المتأخر يحتاج موافقة.",
+      "الشراكة تُنشأ بالاتفاق، والشكل يحدد الالتزامات لا الأسماء.",
+      "تغيير الشكل قد يُنشئ حدثًا ضريبيًا إذا لم يُنظّم.",
+      "الالتزامات الشهرية والسنوية تُدار بتقويم ضريبي لا بالتذكير."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الجودة والمراجعة"
+    },
+    {
+     "type": "p",
+     "t": "الإقرار يُراجع قبل التقديم بثلاث خطوات: مطابقة الأرصدة مع الدفاتر، ومراجعة التعديلات الدائمة والمؤقتة، ومطابقة توزيع البنود على جدول الملكية."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "C corporation"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "An annual return with a reconciliation of book income to taxable income.",
+      "Permanent items: amounts never deductible or never included.",
+      "Temporary items: amounts deferred and reversed in later years.",
+      "Dividends received deduction at percentages based on ownership.",
+      "Charitable contributions limited to a percentage of taxable income before the deduction, with the excess carried forward.",
+      "A current loss carried and deducted within a percentage of later taxable income.",
+      "Quarterly estimated payments, with a penalty for underpayment.",
+      "Accumulated earnings tax where retention exceeds business needs."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "S corporation"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "An information return with items allocated to shareholders by ownership.",
+      "Reasonable compensation for a working shareholder is required, with the remainder a distribution.",
+      "Order of basis adjustments: contributions, income, distributions, losses, then an excess distribution as gain.",
+      "A loss above basis is suspended rather than lost.",
+      "Accumulated distribution accounts are tracked.",
+      "Built-in gains tax applies where appreciated assets were held before the election.",
+      "Excess passive investment income can terminate the election.",
+      "Losing eligibility voids the election retroactively."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Partnership"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "An information return with a schedule for each partner.",
+      "Allocations follow the agreement and require substantial economic effect.",
+      "Contributed property: no gain on contribution, basis carries over and the difference is handled through depreciation.",
+      "Guaranteed payments are ordinary income to the partner and a deduction to the partnership.",
+      "Outside basis rises with income and debt share and falls with distributions and losses.",
+      "A liquidating distribution is compared with basis and the excess is gain.",
+      "Self-employment tax applies to a working partner’s share.",
+      "Centralised partnership audit rules can make the partnership liable for adjustments."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Election and timing"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The S election has a fixed deadline, and a late election needs consent.",
+      "A partnership is created by agreement, and form sets the obligations rather than labels.",
+      "Converting form can create a taxable event if it is not structured.",
+      "Monthly and annual obligations are managed with a tax calendar, not reminders."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Quality and review"
+    },
+    {
+     "type": "p",
+     "t": "A return is reviewed before filing in three steps: reconciling balances to the ledger, reviewing permanent and temporary adjustments, and matching the allocation of items to the ownership schedule."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"في الممارسة، أكثر خطأ في شركة S هو الأجر غير المعقول للمساهم العامل. تحويل الأجر إلى توزيع يوفّر ضريبة العمل، ويُعاد تكييفه عند الفحص بأثر رجعي مع فوائد."},
-        {"type":"p","t":"في الشراكة، الخطأ الأشهر هو توزيع غير متناسب بلا سند في الاتفاق. التوزيع الخاص يحتاج أثرًا اقتصاديًا جوهريًا، وإلا أُعيد تكييفه."},
-        {"type":"p","t":"في الشركة المساهمة، الخطأ المتكرر هو نسيان خصم التوزيعات المستلمة أو تطبيق نسبة خاطئة. النسبة تعتمد على نسبة الملكية، وخطؤها يغيّر الدخل الخاضع مباشرة."},
-        {"type":"note","t":"قاعدة عملية: قبل توقيع أي إقرار شفاف، طابق مجموع حصص الملاك مع رقم الكيان. أي فرق يعني خطأً في التوزيع."}],
-   "en":[{"type":"p","t":"In practice, the commonest S corporation error is unreasonable compensation to a working shareholder. Converting salary into distributions saves payroll tax and is recharacterised on examination with interest."},
-        {"type":"p","t":"In a partnership, the commonest error is a disproportionate allocation with no support in the agreement. A special allocation needs substantial economic effect, otherwise it is recharacterised."},
-        {"type":"p","t":"In a corporation, a recurring error is forgetting the dividends received deduction or applying the wrong percentage. The percentage depends on ownership, and an error changes taxable income directly."},
-        {"type":"note","t":"A workable rule: before signing any transparent return, match the sum of owner shares to the entity figure. Any difference means an allocation error."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الممارسة، أكثر خطأ في شركة S هو الأجر غير المعقول للمساهم العامل. تحويل الأجر إلى توزيع يوفّر ضريبة العمل، ويُعاد تكييفه عند الفحص بأثر رجعي مع فوائد."
+    },
+    {
+     "type": "p",
+     "t": "في الشراكة، الخطأ الأشهر هو توزيع غير متناسب بلا سند في الاتفاق. التوزيع الخاص يحتاج أثرًا اقتصاديًا جوهريًا، وإلا أُعيد تكييفه."
+    },
+    {
+     "type": "p",
+     "t": "في الشركة المساهمة، الخطأ المتكرر هو نسيان خصم التوزيعات المستلمة أو تطبيق نسبة خاطئة. النسبة تعتمد على نسبة الملكية، وخطؤها يغيّر الدخل الخاضع مباشرة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: قبل توقيع أي إقرار شفاف، طابق مجموع حصص الملاك مع رقم الكيان. أي فرق يعني خطأً في التوزيع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice, the commonest S corporation error is unreasonable compensation to a working shareholder. Converting salary into distributions saves payroll tax and is recharacterised on examination with interest."
+    },
+    {
+     "type": "p",
+     "t": "In a partnership, the commonest error is a disproportionate allocation with no support in the agreement. A special allocation needs substantial economic effect, otherwise it is recharacterised."
+    },
+    {
+     "type": "p",
+     "t": "In a corporation, a recurring error is forgetting the dividends received deduction or applying the wrong percentage. The percentage depends on ownership, and an error changes taxable income directly."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: before signing any transparent return, match the sum of owner shares to the entity figure. Any difference means an allocation error."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"شركة S: ربح محاسبي ٤٠٠٫٠٠٠، مصروف غير قابل للخصم ٢٠٫٠٠٠، إيراد بلدي معفى ١٠٫٠٠٠، أتعاب تبرعات ٨٫٠٠٠، مساهم واحد بدأ بأساس ٥٠٫٠٠٠ ووزّع ٤٠٠٫٠٠٠. وفي الشركة المساهمة: دخل خاضع ٥٠٠٫٠٠٠ وتوزيعات مستلمة من شركة تملك فيها ١٥٪ بمبلغ ١٠٠٫٠٠٠ وتبرعات ٦٠٫٠٠٠."},
-        {"type":"calc","title":"تسوية النتيجة وتعديل الأساس","lines":[["دخل شركة S الخاضع","٤٠٠٫٠٠٠ + ٢٠٫٠٠٠ − ١٠٫٠٠٠ = ٤١٠٫٠٠٠ ريال"],["التبرعات تُمرّر منفصلة","٨٫٠٠٠ دخل خاضع على المساهم لا خصمًا للشركة"],["أساس المساهم قبل التوزيع","٥٠٫٠٠٠ + ٤١٠٫٠٠٠ − ٨٫٠٠٠ = ٤٥٢٫٠٠٠ ريال"],["التوزيع ٤٠٠٫٠٠٠","أقل من الأساس، فلا ربح"],["الأساس بعد التوزيع","٤٥٢٫٠٠٠ − ٤٠٠٫٠٠٠ = ٥٢٫٠٠٠ ريال"],["خصم التوزيعات المستلمة (ملكية أقل من ٢٠٪)","١٠٠٫٠٠٠ × ٧٠٪ = ٧٠٫٠٠٠ ريال"],["الدخل الخاضع للشركة المساهمة","٥٠٠٫٠٠٠ − ٧٠٫٠٠٠ = ٤٣٠٫٠٠٠ ريال"],["حد التبرعات ١٠٪ من الدخل قبل الخصم","٤٣٠٫٠٠٠ × ١٠٪ = ٤٣٫٠٠٠ ريال، والزائد ١٧٫٠٠٠ يُرحّل"]]},
-        {"type":"ol","items":["في شركة S، البنود الدائمة تُعدّل الدخل الخاضع، والبلدي المعفى يُستبعد، والتبرعات تُمرّر منفصلة لتُخصم على مستوى المساهم.","أساس المساهم ٤٥٢٫٠٠٠ قبل التوزيع، والتوزيع ٤٠٠٫٠٠٠ أقل من الأساس فلا ربح، والأساس المتبقي ٥٢٫٠٠٠.","في الشركة المساهمة، خصم التوزيعات المستلمة ٧٠٪ يُطبّق لأن الملكية أقل من ٢٠٪.","حد التبرعات ١٠٪ من الدخل الخاضع بعد الخصم، والزائد ١٧٫٠٠٠ يُرحّل إلى السنة التالية.","الإفصاح: جدول التسوية، وطبيعة كل بند (دائم أو مؤقت)، وجدول الأساس، وتفاصيل الخصومات المؤجلة."]},
-        {"type":"p","t":"الدرس: في الشكل الشفاف، رقم الكيان لا يكفي؛ رقم كل مالك هو المطلوب."}],
-   "en":[{"type":"p","t":"An S corporation has book profit of 400,000, a 20,000 non-deductible expense, 10,000 of exempt municipal income, 8,000 of charitable gifts, one shareholder starting with basis of 50,000, and distributions of 400,000. Separately, a C corporation has taxable income of 500,000, 100,000 of dividends received from a company in which it owns 15%, and 60,000 of charitable gifts."},
-        {"type":"calc","title":"Reconciling the result and adjusting basis","lines":[["S corporation taxable income","400,000 + 20,000 − 10,000 = SAR 410,000"],["Gifts pass through separately","8,000 deductible by the shareholder, not by the entity"],["Shareholder basis before distributions","50,000 + 410,000 − 8,000 = SAR 452,000"],["The 400,000 distribution","Below basis, so no gain"],["Basis after the distribution","452,000 − 400,000 = SAR 52,000"],["Dividends received deduction (ownership under 20%)","100,000 × 70% = SAR 70,000"],["C corporation taxable income","500,000 − 70,000 = SAR 430,000"],["Charitable limit at 10% of income before the deduction","430,000 × 10% = SAR 43,000, with 17,000 carried forward"]]},
-        {"type":"ol","items":["In the S corporation, permanent items adjust taxable income, exempt municipal income is excluded, and gifts pass through separately for the shareholder to deduct.","Shareholder basis is 452,000 before distributions, the 400,000 distribution is below basis so no gain arises, and 52,000 remains.","In the corporation, the 70% dividends received deduction applies because ownership is below 20%.","The charitable limit is 10% of taxable income after the deduction, and the 17,000 excess carries forward.","Disclose the reconciliation schedule, the nature of each item (permanent or temporary), the basis schedule and the details of deferred deductions."]},
-        {"type":"p","t":"The lesson: in a transparent form the entity figure is not enough; each owner’s figure is the requirement."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة S: ربح محاسبي ٤٠٠٫٠٠٠، مصروف غير قابل للخصم ٢٠٫٠٠٠، إيراد بلدي معفى ١٠٫٠٠٠، أتعاب تبرعات ٨٫٠٠٠، مساهم واحد بدأ بأساس ٥٠٫٠٠٠ ووزّع ٤٠٠٫٠٠٠. وفي الشركة المساهمة: دخل خاضع ٥٠٠٫٠٠٠ وتوزيعات مستلمة من شركة تملك فيها ١٥٪ بمبلغ ١٠٠٫٠٠٠ وتبرعات ٦٠٫٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "تسوية النتيجة وتعديل الأساس",
+     "lines": [
+      [
+       "دخل شركة S الخاضع",
+       "٤٠٠٫٠٠٠ + ٢٠٫٠٠٠ − ١٠٫٠٠٠ = ٤١٠٫٠٠٠ ريال"
+      ],
+      [
+       "التبرعات تُمرّر منفصلة",
+       "٨٫٠٠٠ دخل خاضع على المساهم لا خصمًا للشركة"
+      ],
+      [
+       "أساس المساهم قبل التوزيع",
+       "٥٠٫٠٠٠ + ٤١٠٫٠٠٠ − ٨٫٠٠٠ = ٤٥٢٫٠٠٠ ريال"
+      ],
+      [
+       "التوزيع ٤٠٠٫٠٠٠",
+       "أقل من الأساس، فلا ربح"
+      ],
+      [
+       "الأساس بعد التوزيع",
+       "٤٥٢٫٠٠٠ − ٤٠٠٫٠٠٠ = ٥٢٫٠٠٠ ريال"
+      ],
+      [
+       "خصم التوزيعات المستلمة (ملكية أقل من ٢٠٪)",
+       "١٠٠٫٠٠٠ × ٧٠٪ = ٧٠٫٠٠٠ ريال"
+      ],
+      [
+       "الدخل الخاضع للشركة المساهمة",
+       "٥٠٠٫٠٠٠ − ٧٠٫٠٠٠ = ٤٣٠٫٠٠٠ ريال"
+      ],
+      [
+       "حد التبرعات ١٠٪ من الدخل قبل الخصم",
+       "٤٣٠٫٠٠٠ × ١٠٪ = ٤٣٫٠٠٠ ريال، والزائد ١٧٫٠٠٠ يُرحّل"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "في شركة S، البنود الدائمة تُعدّل الدخل الخاضع، والبلدي المعفى يُستبعد، والتبرعات تُمرّر منفصلة لتُخصم على مستوى المساهم.",
+      "أساس المساهم ٤٥٢٫٠٠٠ قبل التوزيع، والتوزيع ٤٠٠٫٠٠٠ أقل من الأساس فلا ربح، والأساس المتبقي ٥٢٫٠٠٠.",
+      "في الشركة المساهمة، خصم التوزيعات المستلمة ٧٠٪ يُطبّق لأن الملكية أقل من ٢٠٪.",
+      "حد التبرعات ١٠٪ من الدخل الخاضع بعد الخصم، والزائد ١٧٫٠٠٠ يُرحّل إلى السنة التالية.",
+      "الإفصاح: جدول التسوية، وطبيعة كل بند (دائم أو مؤقت)، وجدول الأساس، وتفاصيل الخصومات المؤجلة."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: في الشكل الشفاف، رقم الكيان لا يكفي؛ رقم كل مالك هو المطلوب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An S corporation has book profit of 400,000, a 20,000 non-deductible expense, 10,000 of exempt municipal income, 8,000 of charitable gifts, one shareholder starting with basis of 50,000, and distributions of 400,000. Separately, a C corporation has taxable income of 500,000, 100,000 of dividends received from a company in which it owns 15%, and 60,000 of charitable gifts."
+    },
+    {
+     "type": "calc",
+     "title": "Reconciling the result and adjusting basis",
+     "lines": [
+      [
+       "S corporation taxable income",
+       "400,000 + 20,000 − 10,000 = SAR 410,000"
+      ],
+      [
+       "Gifts pass through separately",
+       "8,000 deductible by the shareholder, not by the entity"
+      ],
+      [
+       "Shareholder basis before distributions",
+       "50,000 + 410,000 − 8,000 = SAR 452,000"
+      ],
+      [
+       "The 400,000 distribution",
+       "Below basis, so no gain"
+      ],
+      [
+       "Basis after the distribution",
+       "452,000 − 400,000 = SAR 52,000"
+      ],
+      [
+       "Dividends received deduction (ownership under 20%)",
+       "100,000 × 70% = SAR 70,000"
+      ],
+      [
+       "C corporation taxable income",
+       "500,000 − 70,000 = SAR 430,000"
+      ],
+      [
+       "Charitable limit at 10% of income before the deduction",
+       "430,000 × 10% = SAR 43,000, with 17,000 carried forward"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "In the S corporation, permanent items adjust taxable income, exempt municipal income is excluded, and gifts pass through separately for the shareholder to deduct.",
+      "Shareholder basis is 452,000 before distributions, the 400,000 distribution is below basis so no gain arises, and 52,000 remains.",
+      "In the corporation, the 70% dividends received deduction applies because ownership is below 20%.",
+      "The charitable limit is 10% of taxable income after the deduction, and the 17,000 excess carries forward.",
+      "Disclose the reconciliation schedule, the nature of each item (permanent or temporary), the basis schedule and the details of deferred deductions."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: in a transparent form the entity figure is not enough; each owner’s figure is the requirement."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["الشركة المساهمة تدفع، والشراكة وشركة S تُمرّران.","البنود الدائمة لا تُعكس، والمؤقتة تُعكس.","خصم التوزيعات المستلمة بنسب بحسب الملكية.","التبرعات بحد نسبة، والزائد يُرحّل.","ترتيب الأساس: مساهمة، دخل، توزيع، خسارة، زائد ربحًا.","الأجر المعقول لمساهم S العامل شرط.","توزيع الشراكة يحتاج أثرًا اقتصاديًا جوهريًا.","مجموع الحصص = رقم الكيان."]},
-        {"type":"ul","items":["خطأ شائع: تحويل كل ربح شركة S إلى توزيع بلا أجر معقول.","خطأ شائع: تطبيق نسبة خصم توزيعات خاطئة.","خطأ شائع: خصم التبرعات على مستوى الشركة في شركة S بدل تمريرها.","خطأ شائع: توزيع غير متناسب بلا سند في اتفاق الشراكة.","خطأ شائع: خصم خسارة تتجاوز الأساس.","خطأ شائع: إغفال أثر فقدان الأهلية بأثر رجعي."]},
-        {"type":"note","t":"سؤال متكرر: «من يدفع الضريبة في شركة S؟» المساهمون، والشركة تُقدّم إقرارًا معلوماتيًا."}],
-   "en":[{"type":"ul","items":["A corporation pays, while a partnership and an S corporation pass through.","Permanent items do not reverse, temporary items do.","The dividends received deduction is applied at percentages based on ownership.","Charitable gifts are limited to a percentage, with the excess carried forward.","Basis order: contribution, income, distribution, loss, then excess as gain.","Reasonable compensation for a working S shareholder is required.","A partnership allocation needs substantial economic effect.","The sum of owner shares equals the entity figure."]},
-        {"type":"ul","items":["Common mistake: turning all S corporation profit into distributions with no reasonable salary.","Common mistake: applying the wrong dividends received percentage.","Common mistake: deducting gifts at the entity level in an S corporation instead of passing them through.","Common mistake: a disproportionate allocation with no support in the partnership agreement.","Common mistake: deducting a loss above basis.","Common mistake: ignoring the retroactive effect of losing eligibility."]},
-        {"type":"note","t":"A recurring question asks who pays tax in an S corporation: the shareholders do, and the entity files an information return."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الشركة المساهمة تدفع، والشراكة وشركة S تُمرّران.",
+      "البنود الدائمة لا تُعكس، والمؤقتة تُعكس.",
+      "خصم التوزيعات المستلمة بنسب بحسب الملكية.",
+      "التبرعات بحد نسبة، والزائد يُرحّل.",
+      "ترتيب الأساس: مساهمة، دخل، توزيع، خسارة، زائد ربحًا.",
+      "الأجر المعقول لمساهم S العامل شرط.",
+      "توزيع الشراكة يحتاج أثرًا اقتصاديًا جوهريًا.",
+      "مجموع الحصص = رقم الكيان."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: تحويل كل ربح شركة S إلى توزيع بلا أجر معقول.",
+      "خطأ شائع: تطبيق نسبة خصم توزيعات خاطئة.",
+      "خطأ شائع: خصم التبرعات على مستوى الشركة في شركة S بدل تمريرها.",
+      "خطأ شائع: توزيع غير متناسب بلا سند في اتفاق الشراكة.",
+      "خطأ شائع: خصم خسارة تتجاوز الأساس.",
+      "خطأ شائع: إغفال أثر فقدان الأهلية بأثر رجعي."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «من يدفع الضريبة في شركة S؟» المساهمون، والشركة تُقدّم إقرارًا معلوماتيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "A corporation pays, while a partnership and an S corporation pass through.",
+      "Permanent items do not reverse, temporary items do.",
+      "The dividends received deduction is applied at percentages based on ownership.",
+      "Charitable gifts are limited to a percentage, with the excess carried forward.",
+      "Basis order: contribution, income, distribution, loss, then excess as gain.",
+      "Reasonable compensation for a working S shareholder is required.",
+      "A partnership allocation needs substantial economic effect.",
+      "The sum of owner shares equals the entity figure."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: turning all S corporation profit into distributions with no reasonable salary.",
+      "Common mistake: applying the wrong dividends received percentage.",
+      "Common mistake: deducting gifts at the entity level in an S corporation instead of passing them through.",
+      "Common mistake: a disproportionate allocation with no support in the partnership agreement.",
+      "Common mistake: deducting a loss above basis.",
+      "Common mistake: ignoring the retroactive effect of losing eligibility."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks who pays tax in an S corporation: the shareholders do, and the entity files an information return."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"الامتثال الضريبي للكيانات يبدأ بتحديد المكلف، ثم بتسوية الربح المحاسبي إلى الدخل الخاضع عبر بنود دائمة ومؤقتة، ثم بتوزيع البنود على الملاك في الشكل الشفاف. الشركة المساهمة تُطبّق خصم التوزيعات وحدود التبرعات وترحيل الخسائر، وشركة S تُلزم بالأجر المعقول وترتيب الأساس، والشراكة تُلزم بالأثر الاقتصادي الجوهري وبتتبع الأساس الخارجي."},
-        {"type":"p","t":"القاعدة الجامعة: التسوية تحدد الرقم، والتوزيع يحدد من يحمله، والأساس يحدد ما يمكن خصمه أو توزيعه."}],
-   "en":[{"type":"p","t":"Entity tax compliance starts with identifying the taxpayer, then reconciling book profit to taxable income through permanent and temporary items, then allocating items to owners in a transparent form. A corporation applies the dividends received deduction, charitable limits and loss carryforwards, an S corporation requires reasonable compensation and a basis order, and a partnership requires substantial economic effect and outside basis tracking."},
-        {"type":"p","t":"The unifying rule: reconciliation sets the figure, allocation sets who carries it, and basis sets what may be deducted or distributed."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الامتثال الضريبي للكيانات يبدأ بتحديد المكلف، ثم بتسوية الربح المحاسبي إلى الدخل الخاضع عبر بنود دائمة ومؤقتة، ثم بتوزيع البنود على الملاك في الشكل الشفاف. الشركة المساهمة تُطبّق خصم التوزيعات وحدود التبرعات وترحيل الخسائر، وشركة S تُلزم بالأجر المعقول وترتيب الأساس، والشراكة تُلزم بالأثر الاقتصادي الجوهري وبتتبع الأساس الخارجي."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: التسوية تحدد الرقم، والتوزيع يحدد من يحمله، والأساس يحدد ما يمكن خصمه أو توزيعه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Entity tax compliance starts with identifying the taxpayer, then reconciling book profit to taxable income through permanent and temporary items, then allocating items to owners in a transparent form. A corporation applies the dividends received deduction, charitable limits and loss carryforwards, an S corporation requires reasonable compensation and a basis order, and a partnership requires substantial economic effect and outside basis tracking."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: reconciliation sets the figure, allocation sets who carries it, and basis sets what may be deducted or distributed."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"calc","title":"صيغ متكررة","lines":[["الدخل الخاضع","الربح المحاسبي + البنود الدائمة + المؤقتة الموجبة − السالبة"],["خصم التوزيعات المستلمة","التوزيعات × النسبة بحسب الملكية"],["حد التبرعات","نسبة × الدخل الخاضع قبل الخصم"],["أساس المساهم","البداية + الدخل − التوزيعات − الخسائر"],["التوزيع الخاضع","التوزيع − الأساس المتاح"],["حصة الشريك","الدخل × نسبة الاتفاق"],["الخسارة المؤجلة","حصة الخسارة − الأساس"]]},
-        {"type":"table","title":"من يُقدّم ماذا","head":["الكيان","الإقرار","من يدفع"],"rows":[["شركة مساهمة","سنوي مع تسوية","الشركة"],["شركة S","معلوماتي","المساهمون"],["شراكة","معلوماتي","الشركاء"]]}],
-   "en":[{"type":"calc","title":"Recurring formulas","lines":[["Taxable income","book profit + permanent items + positive temporary − negative"],["Dividends received deduction","dividends × the percentage for the ownership level"],["Charitable limit","percentage × taxable income before the deduction"],["Shareholder basis","opening + income − distributions − losses"],["Taxable distribution","distribution − available basis"],["Partner’s share","income × the agreed percentage"],["Suspended loss","loss share − basis"]]},
-        {"type":"table","title":"Who files what","head":["Entity","Return","Who pays"],"rows":[["Corporation","Annual with reconciliation","The corporation"],["S corporation","Information return","The shareholders"],["Partnership","Information return","The partners"]]}]
+  {
+   "h_ar": "تسوية الدخل المحاسبي إلى الدخل الخاضع",
+   "h_en": "Reconciling book income to taxable income",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإقرار الضريبي للشركة لا يُبنى من الصفر، بل من الربح المحاسبي بعد سلسلة تسويات: بنود تُضاف (مصروفات غير مقبولة)، وبنود تُخصم (إيراد معفى)، وبنود تُؤجل (فروق مؤقتة). والنتيجة دخل خاضع لا ربح محاسبي."
+    },
+    {
+     "type": "calc",
+     "title": "تسوية كاملة",
+     "lines": [
+      [
+       "الربح المحاسبي قبل الضريبة ١٫٢ مليون",
+       "بداية"
+      ],
+      [
+       "يُضاف: غرامات ٣٠ ألفًا، مصروف ترفيه ٢٠ ألفًا، زيادة إهلاك محاسبي على الضريبي ٩٠ ألفًا",
+       "إضافات"
+      ],
+      [
+       "يُخصم: إيراد معفى ٤٠ ألفًا، إهلاك ضريبي زائد ٥٠ ألفًا",
+       "خصومات"
+      ],
+      [
+       "الدخل الخاضع = ١٢٠٠ + (٣٠ + ٢٠ + ٩٠) − (٤٠ + ٥٠) = ١٢٥٠ ألفًا",
+       "نتيجة"
+      ],
+      [
+       "الفرق المؤقت الصافي ٤٠ ألفًا (٩٠ − ٥٠) يُنتج ضريبة مؤجلة لا ضريبة حالية",
+       "تصنيف"
+      ],
+      [
+       "الضريبة الحالية = ١٢٥٠ × ٢١٪ = ٢٦٢٫٥ ألفًا",
+       "حساب"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "تصنيف البنود: ثلاثة أنواع لا اثنان"
+    },
+    {
+     "type": "table",
+     "title": "التصنيف والأثر",
+     "head": [
+      "النوع",
+      "مثال",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "دائم — غير مقبول",
+       "غرامة، جزء من الترفيه",
+       "يرفع الضريبة الفعلية دائمًا"
+      ],
+      [
+       "دائم — معفى",
+       "فوائد سندات بلدية",
+       "يخفض الضريبة الفعلية دائمًا"
+      ],
+      [
+       "مؤقت خاضع",
+       "إهلاك متسارع ضريبيًا",
+       "التزام ضريبي مؤجل"
+      ],
+      [
+       "مؤقت قابل للخصم",
+       "مخصص غير مقبول حتى الدفع",
+       "أصل ضريبي مؤجل"
+      ],
+      [
+       "تسوية رأس مال",
+       "خسارة بيع أصل",
+       "تُعالج خارج الدخل التشغيلي"
+      ],
+      [
+       "ائتمان ضريبي",
+       "حافز بحث وتطوير",
+       "يخفض الضريبة مباشرة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: المعدل الفعلي مقابل النظامي",
+     "lines": [
+      [
+       "الضريبة الحالية ٢٦٢٫٥ ألفًا على ربح محاسبي ١٢٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "المعدل الفعلي = ٢١٫٩٪ مقابل نظامي ٢١٪",
+       "حساب"
+      ],
+      [
+       "سبب الفرق: بنود دائمة غير مقبولة ٥٠ ألفًا بلا مقابل معفى كافٍ",
+       "تحليل"
+      ],
+      [
+       "الإفصاح: جدول تسوية المعدل الفعلي في الحواشي",
+       "إفصاح"
+      ],
+      [
+       "المؤشر: ارتفاع المعدل الفعلي سنة بعد سنة إشارة تُفحص",
+       "دلالة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل بند في التسوية له نوع. من لم يصنّف لم يعرف هل الأثر دائم أم مؤقت، فأخطأ في الضريبة المؤجلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A corporate return is not built from zero but from accounting profit through a series of adjustments: items added (non-deductible expenses), items deducted (exempt income), and items deferred (temporary differences). The result is taxable income, not accounting profit."
+    },
+    {
+     "type": "calc",
+     "title": "A full reconciliation",
+     "lines": [
+      [
+       "Accounting profit before tax 1.2m",
+       "Start"
+      ],
+      [
+       "Add: penalties 30k, entertainment 20k, book depreciation above tax 90k",
+       "Additions"
+      ],
+      [
+       "Deduct: exempt income 40k, tax depreciation above book 50k",
+       "Deductions"
+      ],
+      [
+       "Taxable income = 1200 + (30 + 20 + 90) - (40 + 50) = 1,250k",
+       "Result"
+      ],
+      [
+       "The net temporary difference of 40k (90 - 50) creates deferred tax, not current tax",
+       "Classification"
+      ],
+      [
+       "Current tax = 1,250 x 21% = 262.5k",
+       "Computation"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Classifying items: three types, not two"
+    },
+    {
+     "type": "table",
+     "title": "Classification and effect",
+     "head": [
+      "Type",
+      "Example",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Permanent - non-deductible",
+       "Penalty, part of entertainment",
+       "Raises the effective rate permanently"
+      ],
+      [
+       "Permanent - exempt",
+       "Municipal bond interest",
+       "Lowers the effective rate permanently"
+      ],
+      [
+       "Temporary - taxable",
+       "Accelerated tax depreciation",
+       "Deferred tax liability"
+      ],
+      [
+       "Temporary - deductible",
+       "Provision not deductible until paid",
+       "Deferred tax asset"
+      ],
+      [
+       "Capital adjustment",
+       "Loss on asset sale",
+       "Handled outside operating income"
+      ],
+      [
+       "Tax credit",
+       "Research incentive",
+       "Reduces tax directly"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: effective versus statutory rate",
+     "lines": [
+      [
+       "Current tax 262.5k on accounting profit of 1,200k",
+       "Data"
+      ],
+      [
+       "Effective rate 21.9% against a statutory 21%",
+       "Computation"
+      ],
+      [
+       "Cause: 50k of permanent non-deductible items with no offsetting exemption",
+       "Analysis"
+      ],
+      [
+       "Disclosure: an effective rate reconciliation table in the notes",
+       "Disclosure"
+      ],
+      [
+       "Signal: a rising effective rate year after year is examined",
+       "Indication"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: every reconciliation item has a type. Without classification you cannot tell a permanent from a temporary effect, and the deferred tax is wrong."
+    }
+   ]
+  },
+  {
+   "h_ar": "الشراكة في الامتثال: التوزيع والأساس والإقرار",
+   "h_en": "Partnership compliance: allocation, basis and the return",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الشراكة يُقدَّم إقرار معلوماتي، ويُدرج كل شريك نصيبه. والامتثال هنا ليس حساب الضريبة فقط، بل تتبع الأساس لكل شريك، وتوزيع البنود الخاصة، وتحديث الحصص عند أي تغيير في الملكية."
+    },
+    {
+     "type": "table",
+     "title": "ما يجب أن يطابق",
+     "head": [
+      "البند",
+      "في إقرار الشراكة",
+      "في إقرار الشريك"
+     ],
+     "rows": [
+      [
+       "نصيب الدخل العادي",
+       "مُوزَّع بحسب الاتفاق",
+       "يُدرج كما ورد"
+      ],
+      [
+       "البنود الخاصة (تبرعات، فوائد استثمار)",
+       "تُوزَّع بحسب النص لا الاتفاق",
+       "تُدرج في بندها الصحيح"
+      ],
+      [
+       "التوزيعات",
+       "لا تُخصم في الإقرار",
+       "تُخفّض الأساس لا الدخل"
+      ],
+      [
+       "الأساس الافتتاحي والختامي",
+       "يُحسب لكل شريك",
+       "يُستخدم عند البيع"
+      ],
+      [
+       "تغيّر الملكية",
+       "يُعاد توزيع الدخل بحسب الفترات",
+       "يُستخدم أساس الفترة"
+      ],
+      [
+       "الالتزامات المشتركة",
+       "تُخصم في مستوى الشراكة",
+       "لا تُدرج فرديًا"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "تغيّر الملكية أثناء السنة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "يُوزَّع الدخل بحسب طريقة معتمدة (يومي، أو أشهر، أو شرط في الاتفاقية) على الفترات قبل وبعد التغيير.",
+      "الأساس يُنقل مع الحصة: من يبيع حصته يعترف بربح أو خسارة = الثمن − أساسه المعدّل.",
+      "البيع لا يغيّر أساس الشراكة في أصولها، لأن البيع بين الشركاء لا للشراكة.",
+      "الخسائر المعلّقة لا تنتقل إلى المشتري عادة، بل تبقى مع البائع.",
+      "أي اتفاق على توزيع مختلف عن حصة الملكية يجب أن يكون له أثر جوهري واضح."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: بيع حصة",
+     "lines": [
+      [
+       "أساس حصة البائع ١٥٠ ألفًا، وباعها بـ٢٤٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "ربح رأسمالي ٩٠ ألفًا يُعترف به للبائع",
+       "حساب"
+      ],
+      [
+       "المشتري يبدأ بأساس ٢٤٠ ألفًا (الثمن)",
+       "أساس"
+      ],
+      [
+       "الشراكة تُحدّث الحصص في إقرارها، ولا تعترف بربح على البيع",
+       "مستوى الشراكة"
+      ],
+      [
+       "التوثيق: اتفاق البيع، حساب الأساس، وتاريخ النقل",
+       "ملف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل شريك له حساب أساس مستقل. ومن استخدم حساب الشراكة بدلًا من حسابه ضاع في الأرقام."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A partnership files an information return and each partner includes their share. Compliance is not only the tax computation but tracking each partner's basis, allocating special items, and updating shares on any ownership change."
+    },
+    {
+     "type": "table",
+     "title": "What must agree",
+     "head": [
+      "Item",
+      "In the partnership return",
+      "In the partner's return"
+     ],
+     "rows": [
+      [
+       "Share of ordinary income",
+       "Allocated per the agreement",
+       "Included as reported"
+      ],
+      [
+       "Special items (charitable, investment income)",
+       "Allocated by statute, not agreement",
+       "Included on its proper line"
+      ],
+      [
+       "Distributions",
+       "Not deducted in the return",
+       "Reduce basis, not income"
+      ],
+      [
+       "Opening and closing basis",
+       "Computed per partner",
+       "Used on sale"
+      ],
+      [
+       "Ownership change",
+       "Income reallocated by period",
+       "Period basis is used"
+      ],
+      [
+       "Partnership-level liabilities",
+       "Deducted at partnership level",
+       "Not included individually"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "An ownership change during the year"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Income is allocated on an approved method (daily, monthly, or as the agreement states) across the periods before and after the change.",
+      "Basis travels with the interest: a seller recognises gain or loss = price - adjusted basis.",
+      "The sale does not change the partnership's basis in its assets, because the sale is between partners, not to the partnership.",
+      "Suspended losses generally do not transfer to the buyer and stay with the seller.",
+      "Any allocation different from ownership share must have a clear substantial effect."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: selling an interest",
+     "lines": [
+      [
+       "The seller's basis 150k, sold for 240k",
+       "Data"
+      ],
+      [
+       "Capital gain of 90k recognised by the seller",
+       "Computation"
+      ],
+      [
+       "The buyer starts with a 240k basis (the price)",
+       "Basis"
+      ],
+      [
+       "The partnership updates the shares in its return and recognises no gain on the sale",
+       "Partnership level"
+      ],
+      [
+       "Documentation: the sale agreement, the basis computation and the transfer date",
+       "File"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: every partner has an independent basis account. Using the partnership's account instead of your own loses the numbers."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات الامتثال",
+     "lines": [
+      [
+       "الدخل الخاضع = الربح المحاسبي + الإضافات − الخصومات",
+       "تسوية"
+      ],
+      [
+       "الضريبة الحالية = الدخل الخاضع × المعدل",
+       "حساب"
+      ],
+      [
+       "المعدل الفعلي = الضريبة الحالية ÷ الربح المحاسبي",
+       "تحليل"
+      ],
+      [
+       "الفرق المؤقت = القيمة الدفترية − الأساس الضريبي",
+       "تأجيل"
+      ],
+      [
+       "ربح بيع الحصة = الثمن − أساس الشريك المعدّل",
+       "تصرف"
+      ],
+      [
+       "نصيب الفترة = الدخل السنوي × (أيام الفترة ÷ ٣٦٥)",
+       "توزيع"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "كل بند في التسوية له نوع",
+       "قاعدة"
+      ],
+      [
+       "الغرامات لا تُخصم",
+       "قاعدة"
+      ],
+      [
+       "التوزيعات تُخفّض الأساس لا الدخل",
+       "قاعدة"
+      ],
+      [
+       "تغيّر الملكية يعيد توزيع الدخل",
+       "قاعدة"
+      ],
+      [
+       "الخسائر المعلّقة تبقى مع صاحبها",
+       "قاعدة"
+      ],
+      [
+       "الإقرار المعلوماتي إلزامي في موعده",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام في الامتثال: الربح المحاسبي، الدخل الخاضع، والأساس. من ربطها صحيحًا لم يخطئ في الإقرار."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Compliance computations",
+     "lines": [
+      [
+       "Taxable income = accounting profit + additions - deductions",
+       "Reconciliation"
+      ],
+      [
+       "Current tax = taxable income x rate",
+       "Computation"
+      ],
+      [
+       "Effective rate = current tax / accounting profit",
+       "Analysis"
+      ],
+      [
+       "Temporary difference = carrying value - tax base",
+       "Deferral"
+      ],
+      [
+       "Gain on sale of an interest = price - partner's adjusted basis",
+       "Disposal"
+      ],
+      [
+       "Period share = annual income x (days in period / 365)",
+       "Allocation"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Every reconciliation item has a type",
+       "Rule"
+      ],
+      [
+       "Penalties are not deductible",
+       "Rule"
+      ],
+      [
+       "Distributions reduce basis, not income",
+       "Rule"
+      ],
+      [
+       "An ownership change reallocates income",
+       "Rule"
+      ],
+      [
+       "Suspended losses stay with their owner",
+       "Rule"
+      ],
+      [
+       "The information return is filed on time",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three numbers in compliance: accounting profit, taxable income, and basis. Linking them correctly keeps the return right."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "صيغ متكررة",
+     "lines": [
+      [
+       "الدخل الخاضع",
+       "الربح المحاسبي + البنود الدائمة + المؤقتة الموجبة − السالبة"
+      ],
+      [
+       "خصم التوزيعات المستلمة",
+       "التوزيعات × النسبة بحسب الملكية"
+      ],
+      [
+       "حد التبرعات",
+       "نسبة × الدخل الخاضع قبل الخصم"
+      ],
+      [
+       "أساس المساهم",
+       "البداية + الدخل − التوزيعات − الخسائر"
+      ],
+      [
+       "التوزيع الخاضع",
+       "التوزيع − الأساس المتاح"
+      ],
+      [
+       "حصة الشريك",
+       "الدخل × نسبة الاتفاق"
+      ],
+      [
+       "الخسارة المؤجلة",
+       "حصة الخسارة − الأساس"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "من يُقدّم ماذا",
+     "head": [
+      "الكيان",
+      "الإقرار",
+      "من يدفع"
+     ],
+     "rows": [
+      [
+       "شركة مساهمة",
+       "سنوي مع تسوية",
+       "الشركة"
+      ],
+      [
+       "شركة S",
+       "معلوماتي",
+       "المساهمون"
+      ],
+      [
+       "شراكة",
+       "معلوماتي",
+       "الشركاء"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Recurring formulas",
+     "lines": [
+      [
+       "Taxable income",
+       "book profit + permanent items + positive temporary − negative"
+      ],
+      [
+       "Dividends received deduction",
+       "dividends × the percentage for the ownership level"
+      ],
+      [
+       "Charitable limit",
+       "percentage × taxable income before the deduction"
+      ],
+      [
+       "Shareholder basis",
+       "opening + income − distributions − losses"
+      ],
+      [
+       "Taxable distribution",
+       "distribution − available basis"
+      ],
+      [
+       "Partner’s share",
+       "income × the agreed percentage"
+      ],
+      [
+       "Suspended loss",
+       "loss share − basis"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Who files what",
+     "head": [
+      "Entity",
+      "Return",
+      "Who pays"
+     ],
+     "rows": [
+      [
+       "Corporation",
+       "Annual with reconciliation",
+       "The corporation"
+      ],
+      [
+       "S corporation",
+       "Information return",
+       "The shareholders"
+      ],
+      [
+       "Partnership",
+       "Information return",
+       "The partners"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"امتثال ضريبة الشركات والشراكات","sub":"الجزء السادس · القسم ب — تسوية الدخل، البنود الدائمة والمؤقتة، توزيع البنود على الملاك، والأساس",
-   "tree":[{"t":"الشركة المساهمة","kids":["تسوية الدخل","خصم التوزيعات","التبرعات","الخسائر"]},
-           {"t":"شركة S","kids":["أجر معقول","ترتيب الأساس","توزيعات متراكمة","أهلية"]},
-           {"t":"الشراكة","kids":["اتفاق التوزيع","أثر اقتصادي","أساس خارجي","مدفوعات مضمونة"]},
-           {"t":"الجودة","kids":["مطابقة الأرصدة","التعديلات","توزيع الحصص"]}],
-   "mcq":[
-    {"q":"ربح محاسبي ٤٠٠٫٠٠٠ ومصروف غير قابل للخصم ٢٠٫٠٠٠ وإيراد بلدي معفى ١٠٫٠٠٠. الدخل الخاضع:","opts":["٣٩٠٫٠٠٠","٤١٠٫٠٠٠","٤٢٠٫٠٠٠","٤٠٠٫٠٠٠"],"a":1,"why":"٤٠٠٫٠٠٠ + ٢٠٫٠٠٠ − ١٠٫٠٠٠ = ٤١٠٫٠٠٠ ريال."},
-    {"q":"توزيعات مستلمة ١٠٠٫٠٠٠ وملكية ١٥٪. خصم التوزيعات:","opts":["٥٠٫٠٠٠","٧٠٫٠٠٠","٨٠٫٠٠٠","١٠٠٫٠٠٠"],"a":1,"why":"ملكية أقل من ٢٠٪ تعطي خصمًا ٧٠٪، أي ٧٠٫٠٠٠ ريال."},
-    {"q":"أساس مساهم ٥٠٫٠٠٠ ودخل ٤١٠٫٠٠٠ وتبرعات ممرّرة ٨٫٠٠٠. الأساس قبل التوزيع:","opts":["٤٥٢٫٠٠٠","٤٦٠٫٠٠٠","٤١٠٫٠٠٠","٥٠٫٠٠٠"],"a":0,"why":"٥٠٫٠٠٠ + ٤١٠٫٠٠٠ − ٨٫٠٠٠ = ٤٥٢٫٠٠٠ ريال."},
-    {"q":"التبرعات في شركة S:","opts":["تُخصم على مستوى الشركة","تُمرّر منفصلة للمساهم","تُهمل","تُرحّل للشركة"],"a":1,"why":"التبرعات بند يُمرّر منفصلًا ويُخصم على مستوى المساهم بحدوده."},
-    {"q":"الأجر غير المعقول لمساهم S العامل:","opts":["لا يُراجع","يُعاد تكييفه عند الفحص","يُعفى","يُحوّل إلى تبرع"],"a":1,"why":"تحويل الأجر إلى توزيع يُعاد تكييفه مع فوائد عند الفحص."},
-    {"q":"توزيع الشراكة الخاص يحتاج:","opts":["موافقة المصلحة","أثرًا اقتصاديًا جوهريًا","إشهارًا","تأمينًا"],"a":1,"why":"التوزيع الخاص بلا أثر اقتصادي جوهري يُعاد تكييفه."},
-    {"q":"ترتيب تعديل الأساس في شركة S:","opts":["توزيعات ثم دخل","دخل ثم توزيعات ثم خسائر","خسائر ثم مساهمة","لا ترتيب"],"a":1,"why":"الدخل يرفع الأساس أولًا، ثم التوزيعات تخفضه، ثم تُخصم الخسائر بحدود الأساس."},
-    {"q":"خسارة تتجاوز أساس الشريك:","opts":["تُهمل","تُؤجل حتى يتوفر أساس","تُضاعف","تُحوّل رأسمالية"],"a":1,"why":"الخسارة الزائدة تُؤجل لا تُلغى، وتُخصم عند توفر أساس."}
-   ]},
- "en": {"title":"Entity tax compliance for corporations and partnerships","sub":"Part 6 · Section B — income reconciliation, permanent and temporary items, allocating items to owners, and basis",
-   "tree":[{"t":"Corporation","kids":["Reconciliation","Dividends received deduction","Charitable limit","Losses"]},
-           {"t":"S corporation","kids":["Reasonable compensation","Basis order","Distribution accounts","Eligibility"]},
-           {"t":"Partnership","kids":["Allocation agreement","Economic effect","Outside basis","Guaranteed payments"]},
-           {"t":"Quality","kids":["Balance reconciliation","Adjustments","Owner shares"]}],
-   "mcq":[
-    {"q":"Book profit 400,000, non-deductible expense 20,000, exempt municipal income 10,000. Taxable income is:","opts":["390,000","410,000","420,000","400,000"],"a":1,"why":"400,000 + 20,000 − 10,000 = SAR 410,000."},
-    {"q":"Dividends received of 100,000 with 15% ownership give a deduction of:","opts":["50,000","70,000","80,000","100,000"],"a":1,"why":"Ownership below 20% gives a 70% deduction, or SAR 70,000."},
-    {"q":"Basis 50,000, income 410,000, passed-through gifts 8,000. Basis before distributions is:","opts":["452,000","460,000","410,000","50,000"],"a":0,"why":"50,000 + 410,000 − 8,000 = SAR 452,000."},
-    {"q":"Charitable gifts in an S corporation are:","opts":["Deducted by the entity","Passed through separately to the shareholder","Ignored","Carried forward by the entity"],"a":1,"why":"Gifts are a separately stated item deducted by the shareholder within limits."},
-    {"q":"Unreasonable compensation to a working S shareholder is:","opts":["Not reviewed","Recharacterised on examination","Exempt","Converted to a gift"],"a":1,"why":"Converting salary into distributions is recharacterised with interest on examination."},
-    {"q":"A special partnership allocation requires:","opts":["Authority approval","Substantial economic effect","Publication","Insurance"],"a":1,"why":"A special allocation without substantial economic effect is recharacterised."},
-    {"q":"The order of basis adjustments in an S corporation is:","opts":["Distributions then income","Income, then distributions, then losses","Losses then contributions","No order"],"a":1,"why":"Income raises basis first, distributions reduce it, and losses are then deducted within basis."},
-    {"q":"A loss above a partner’s basis is:","opts":["Ignored","Suspended until basis exists","Doubled","Converted to capital"],"a":1,"why":"The excess is suspended rather than lost and deducted once basis is available."}
-   ]}
+ "ar": {
+  "title": "امتثال ضريبة الشركات والشراكات",
+  "sub": "الجزء السادس · القسم ب — تسوية الدخل، البنود الدائمة والمؤقتة، توزيع البنود على الملاك، والأساس",
+  "tree": [
+   {
+    "t": "الشركة المساهمة",
+    "kids": [
+     "تسوية الدخل",
+     "خصم التوزيعات",
+     "التبرعات",
+     "الخسائر"
+    ]
+   },
+   {
+    "t": "شركة S",
+    "kids": [
+     "أجر معقول",
+     "ترتيب الأساس",
+     "توزيعات متراكمة",
+     "أهلية"
+    ]
+   },
+   {
+    "t": "الشراكة",
+    "kids": [
+     "اتفاق التوزيع",
+     "أثر اقتصادي",
+     "أساس خارجي",
+     "مدفوعات مضمونة"
+    ]
+   },
+   {
+    "t": "الجودة",
+    "kids": [
+     "مطابقة الأرصدة",
+     "التعديلات",
+     "توزيع الحصص"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "ربح محاسبي ٤٠٠٫٠٠٠ ومصروف غير قابل للخصم ٢٠٫٠٠٠ وإيراد بلدي معفى ١٠٫٠٠٠. الدخل الخاضع:",
+    "opts": [
+     "٣٩٠٫٠٠٠",
+     "٤١٠٫٠٠٠",
+     "٤٢٠٫٠٠٠",
+     "٤٠٠٫٠٠٠"
+    ],
+    "a": 1,
+    "why": "٤٠٠٫٠٠٠ + ٢٠٫٠٠٠ − ١٠٫٠٠٠ = ٤١٠٫٠٠٠ ريال."
+   },
+   {
+    "q": "توزيعات مستلمة ١٠٠٫٠٠٠ وملكية ١٥٪. خصم التوزيعات:",
+    "opts": [
+     "٥٠٫٠٠٠",
+     "٧٠٫٠٠٠",
+     "٨٠٫٠٠٠",
+     "١٠٠٫٠٠٠"
+    ],
+    "a": 1,
+    "why": "ملكية أقل من ٢٠٪ تعطي خصمًا ٧٠٪، أي ٧٠٫٠٠٠ ريال."
+   },
+   {
+    "q": "أساس مساهم ٥٠٫٠٠٠ ودخل ٤١٠٫٠٠٠ وتبرعات ممرّرة ٨٫٠٠٠. الأساس قبل التوزيع:",
+    "opts": [
+     "٤٥٢٫٠٠٠",
+     "٤٦٠٫٠٠٠",
+     "٤١٠٫٠٠٠",
+     "٥٠٫٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٠٫٠٠٠ + ٤١٠٫٠٠٠ − ٨٫٠٠٠ = ٤٥٢٫٠٠٠ ريال."
+   },
+   {
+    "q": "التبرعات في شركة S:",
+    "opts": [
+     "تُخصم على مستوى الشركة",
+     "تُمرّر منفصلة للمساهم",
+     "تُهمل",
+     "تُرحّل للشركة"
+    ],
+    "a": 1,
+    "why": "التبرعات بند يُمرّر منفصلًا ويُخصم على مستوى المساهم بحدوده."
+   },
+   {
+    "q": "الأجر غير المعقول لمساهم S العامل:",
+    "opts": [
+     "لا يُراجع",
+     "يُعاد تكييفه عند الفحص",
+     "يُعفى",
+     "يُحوّل إلى تبرع"
+    ],
+    "a": 1,
+    "why": "تحويل الأجر إلى توزيع يُعاد تكييفه مع فوائد عند الفحص."
+   },
+   {
+    "q": "توزيع الشراكة الخاص يحتاج:",
+    "opts": [
+     "موافقة المصلحة",
+     "أثرًا اقتصاديًا جوهريًا",
+     "إشهارًا",
+     "تأمينًا"
+    ],
+    "a": 1,
+    "why": "التوزيع الخاص بلا أثر اقتصادي جوهري يُعاد تكييفه."
+   },
+   {
+    "q": "ترتيب تعديل الأساس في شركة S:",
+    "opts": [
+     "توزيعات ثم دخل",
+     "دخل ثم توزيعات ثم خسائر",
+     "خسائر ثم مساهمة",
+     "لا ترتيب"
+    ],
+    "a": 1,
+    "why": "الدخل يرفع الأساس أولًا، ثم التوزيعات تخفضه، ثم تُخصم الخسائر بحدود الأساس."
+   },
+   {
+    "q": "خسارة تتجاوز أساس الشريك:",
+    "opts": [
+     "تُهمل",
+     "تُؤجل حتى يتوفر أساس",
+     "تُضاعف",
+     "تُحوّل رأسمالية"
+    ],
+    "a": 1,
+    "why": "الخسارة الزائدة تُؤجل لا تُلغى، وتُخصم عند توفر أساس."
+   }
+  ]
+ },
+ "en": {
+  "title": "Entity tax compliance for corporations and partnerships",
+  "sub": "Part 6 · Section B — income reconciliation, permanent and temporary items, allocating items to owners, and basis",
+  "tree": [
+   {
+    "t": "Corporation",
+    "kids": [
+     "Reconciliation",
+     "Dividends received deduction",
+     "Charitable limit",
+     "Losses"
+    ]
+   },
+   {
+    "t": "S corporation",
+    "kids": [
+     "Reasonable compensation",
+     "Basis order",
+     "Distribution accounts",
+     "Eligibility"
+    ]
+   },
+   {
+    "t": "Partnership",
+    "kids": [
+     "Allocation agreement",
+     "Economic effect",
+     "Outside basis",
+     "Guaranteed payments"
+    ]
+   },
+   {
+    "t": "Quality",
+    "kids": [
+     "Balance reconciliation",
+     "Adjustments",
+     "Owner shares"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Book profit 400,000, non-deductible expense 20,000, exempt municipal income 10,000. Taxable income is:",
+    "opts": [
+     "390,000",
+     "410,000",
+     "420,000",
+     "400,000"
+    ],
+    "a": 1,
+    "why": "400,000 + 20,000 − 10,000 = SAR 410,000."
+   },
+   {
+    "q": "Dividends received of 100,000 with 15% ownership give a deduction of:",
+    "opts": [
+     "50,000",
+     "70,000",
+     "80,000",
+     "100,000"
+    ],
+    "a": 1,
+    "why": "Ownership below 20% gives a 70% deduction, or SAR 70,000."
+   },
+   {
+    "q": "Basis 50,000, income 410,000, passed-through gifts 8,000. Basis before distributions is:",
+    "opts": [
+     "452,000",
+     "460,000",
+     "410,000",
+     "50,000"
+    ],
+    "a": 0,
+    "why": "50,000 + 410,000 − 8,000 = SAR 452,000."
+   },
+   {
+    "q": "Charitable gifts in an S corporation are:",
+    "opts": [
+     "Deducted by the entity",
+     "Passed through separately to the shareholder",
+     "Ignored",
+     "Carried forward by the entity"
+    ],
+    "a": 1,
+    "why": "Gifts are a separately stated item deducted by the shareholder within limits."
+   },
+   {
+    "q": "Unreasonable compensation to a working S shareholder is:",
+    "opts": [
+     "Not reviewed",
+     "Recharacterised on examination",
+     "Exempt",
+     "Converted to a gift"
+    ],
+    "a": 1,
+    "why": "Converting salary into distributions is recharacterised with interest on examination."
+   },
+   {
+    "q": "A special partnership allocation requires:",
+    "opts": [
+     "Authority approval",
+     "Substantial economic effect",
+     "Publication",
+     "Insurance"
+    ],
+    "a": 1,
+    "why": "A special allocation without substantial economic effect is recharacterised."
+   },
+   {
+    "q": "The order of basis adjustments in an S corporation is:",
+    "opts": [
+     "Distributions then income",
+     "Income, then distributions, then losses",
+     "Losses then contributions",
+     "No order"
+    ],
+    "a": 1,
+    "why": "Income raises basis first, distributions reduce it, and losses are then deducted within basis."
+   },
+   {
+    "q": "A loss above a partner’s basis is:",
+    "opts": [
+     "Ignored",
+     "Suspended until basis exists",
+     "Doubled",
+     "Converted to capital"
+    ],
+    "a": 1,
+    "why": "The excess is suspended rather than lost and deducted once basis is available."
+   }
+  ]
+ }
 }

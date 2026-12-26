@@ -1,0 +1,502 @@
+{
+ "sections": [
+  {
+   "h_ar": "استخراج القيمة: بيع أصول مقابل بيع أسهم",
+   "h_en": "Extracting value: asset sale versus share sale",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عند بيع نشاط تجاري هناك طريقتان: بيع الأصول أو بيع الأسهم. والفرق الضريبي ليس تفصيلًا: في بيع الأصول تُفرض الضريبة على الكيان (وقد تُفرض مرة أخرى عند التوزيع)، وفي بيع الأسهم تُفرض على المالك مرة واحدة عادة."
+    },
+    {
+     "type": "table",
+     "title": "المقارنة",
+     "head": [
+      "البند",
+      "بيع أصول",
+      "بيع أسهم"
+     ],
+     "rows": [
+      [
+       "من يبيع",
+       "الكيان",
+       "المالك"
+      ],
+      [
+       "عدد مستويات الضريبة",
+       "مستوى الكيان + التوزيع",
+       "مستوى المالك"
+      ],
+      [
+       "تصنيف الربح",
+       "عادي واسترداد إهلاك ورأسمالي",
+       "رأسمالي عادة"
+      ],
+      [
+       "الالتزامات",
+       "تبقى مع الكيان إلا ما نُقل",
+       "تنتقل مع الأسهم"
+      ],
+      [
+       "الأساس للمشتري",
+       "قيمة عادلة لكل أصل (إهلاك جديد)",
+       "أساس الأسهم فقط"
+      ],
+      [
+       "المرونة",
+       "يمكن انتقاء أصول",
+       "لا انتقاء"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "لماذا يفضّل المشتري الأصول والبائع الأسهم"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المشتري يفضّل الأصول: أساس أعلى وإهلاك جديد، وبلا التزامات قديمة.",
+      "البائع يفضّل الأسهم: مستوى ضريبة واحد ومعدل رأسمالي.",
+      "الحل الوسط قد يكون بيع أسهم مع معاملة انتخابية تُعامل كبيع أصول (إن سمح النظام).",
+      "الشهرة في بيع الأصول تُستهلك ضريبيًا بحسب النظام، وفي بيع الأسهم تُدمج في الثمن.",
+      "التوزيع بعد بيع الأصول يُفرض عليه مرة أخرى، وهذا هو الفرق الذي يُغفَل."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: مقارنة رقمية",
+     "lines": [
+      [
+       "أساس الأصول ٤٠٠ ألف، وبيعها بـ١ مليون → ربح ٦٠٠ ألف على الكيان بمعدل ٢١٪ = ١٢٦ ألفًا",
+       "بيع أصول"
+      ],
+      [
+       "توزيع الصافي على المالك بمعدل ٢٠٪ = نحو ١٧٥ ألفًا إضافية",
+       "مستوى ثانٍ"
+      ],
+      [
+       "بيع الأسهم بـ١ مليون وأساس المالك ٤٠٠ ألف → ربح ٦٠٠ ألف بمعدل رأسمالي ٢٠٪ = ١٢٠ ألفًا",
+       "بيع أسهم"
+      ],
+      [
+       "الفرق نحو ١٨١ ألفًا لصالح بيع الأسهم في هذا المثال",
+       "مقارنة"
+      ],
+      [
+       "لكن المشتري قد يدفع أكثر للأصول بسبب الإهلاك الجديد",
+       "مقايضة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: احسب مستويات الضريبة لا المعدل فقط. الفرق بين المستويين أكبر من الفرق بين المعدلين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Selling a business can be done two ways: an asset sale or a share sale. The tax difference is not a detail: an asset sale taxes the entity (and possibly again on distribution), while a share sale taxes the owner once."
+    },
+    {
+     "type": "table",
+     "title": "Comparison",
+     "head": [
+      "Item",
+      "Asset sale",
+      "Share sale"
+     ],
+     "rows": [
+      [
+       "Seller",
+       "The entity",
+       "The owner"
+      ],
+      [
+       "Tax levels",
+       "Entity level plus distribution",
+       "Owner level"
+      ],
+      [
+       "Gain character",
+       "Ordinary, recapture and capital",
+       "Usually capital"
+      ],
+      [
+       "Liabilities",
+       "Stay with the entity unless transferred",
+       "Travel with the shares"
+      ],
+      [
+       "Buyer's basis",
+       "Fair value per asset (new depreciation)",
+       "Basis in the shares only"
+      ],
+      [
+       "Flexibility",
+       "Assets can be selected",
+       "No selection"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Why buyers prefer assets and sellers prefer shares"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The buyer prefers assets: a higher basis and new depreciation, with no historic liabilities.",
+      "The seller prefers shares: a single tax level and a capital rate.",
+      "The middle path may be a share sale with an elective treatment as an asset sale where the statute allows.",
+      "Goodwill is amortisable for tax in an asset sale, while in a share sale it is embedded in the price.",
+      "A distribution after an asset sale is taxed again, and that is the step most often missed."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a numeric comparison",
+     "lines": [
+      [
+       "Asset basis 400k, sold for 1m = 600k gain at the entity at 21% = 126k",
+       "Asset sale"
+      ],
+      [
+       "Distributing the net to the owner at 20% = about 175k more",
+       "Second level"
+      ],
+      [
+       "Shares sold for 1m with owner basis 400k = 600k gain at a 20% capital rate = 120k",
+       "Share sale"
+      ],
+      [
+       "The difference is about 181k in favour of the share sale in this example",
+       "Comparison"
+      ],
+      [
+       "But the buyer may pay more for assets because of the new depreciation",
+       "Trade-off"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: count tax levels, not just rates. The gap between the two levels is bigger than the gap between the rates."
+    }
+   ]
+  },
+  {
+   "h_ar": "التقسيط والتبادل وأثر الميراث",
+   "h_en": "Instalment sales, exchanges and the estate effect",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بيع بالتقسيط لا يعني تأجيل كل الضريبة، بل توزيعها على سنوات التحصيل بنسبة ما قُبض. والتبادل المؤجل ينقل الضريبة مع الأصل الجديد. والميراث يعيد تأسيس الأساس عند تاريخ الوفاة في بعض الأنظمة، وهو ما يجعله أداة تخطيط قوية."
+    },
+    {
+     "type": "table",
+     "title": "الأدوات وأثرها",
+     "head": [
+      "الأداة",
+      "الأثر",
+      "الحد"
+     ],
+     "rows": [
+      [
+       "بيع بالتقسيط",
+       "الربح يُعترف بنسبة التحصيل",
+       "لا يُستخدم مع المخزون"
+      ],
+      [
+       "تبادل مؤجل",
+       "تأجيل الربح مع الأصل الجديد",
+       "نفس النوع + مدد محددة"
+      ],
+      [
+       "ميراث",
+       "أساس جديد بالقيمة العادلة",
+       "بحسب نص النظام"
+      ],
+      [
+       "هدية",
+       "أساس المُهدي عادة",
+       "قواعد خاصة للزوج"
+      ],
+      [
+       "توزيع أسهم مجانية",
+       "لا ربح، وتُقسَّم الحيازة",
+       "بحسب النص"
+      ],
+      [
+       "بيع بخسارة للأقارب",
+       "قد تُهمل الخسارة",
+       "قواعد الصلة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "حساب البيع بالتقسيط"
+    },
+    {
+     "type": "calc",
+     "title": "مثال",
+     "lines": [
+      [
+       "أساس ٣٠٠ ألف، بيع بـ٩٠٠ ألف، دفعة أولى ٢٠٠ ألف وأقساط ٧٠٠ ألف على ٥ سنوات",
+       "بيانات"
+      ],
+      [
+       "نسبة الربح = (٩٠٠ − ٣٠٠) ÷ ٩٠٠ = ٦٦٫٧٪",
+       "حساب"
+      ],
+      [
+       "الربح المعترف به في سنة البيع = ٢٠٠ × ٦٦٫٧٪ = ١٣٣٫٣ ألف",
+       "سنة أولى"
+      ],
+      [
+       "كل قسط لاحق: ١٤٠ × ٦٦٫٧٪ = ٩٣٫٣ ألف ربح سنويًا",
+       "سنوات لاحقة"
+      ],
+      [
+       "الفوائد على الأقساط دخل عادي منفصل لا ربح رأسمالي",
+       "تصنيف"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إذا بيع الدين برقم مخفض، يُعترف بالفرق كخسارة أو ربح بحسب الحالة.",
+      "الرهن على الأصل مقابل الأقساط لا يلغي التقسيط ما لم يُعد البيع بيعًا.",
+      "الميراث يعيد تأسيس الأساس، ولذلك يُفضّل كثير من المالكين الاحتفاظ بالأصل حتى الوفاة.",
+      "التخطيط بالميراث يحتاج مراجعة نظامية لأن القواعد تتغير، والأرقام الرسمية تُراجع من الجهة المختصة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل أداة تنقل الضريبة إلى وقت آخر، لا تُلغيها. والسؤال دائمًا: هل الوقت الذي نُقلت إليه أفضل؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An instalment sale does not defer all the tax but spreads it over the collection years in proportion to what is received. A deferred exchange carries the tax with the new asset. Inheritance resets basis to value at death in some regimes, which makes it a powerful planning tool."
+    },
+    {
+     "type": "table",
+     "title": "Tools and effects",
+     "head": [
+      "Tool",
+      "Effect",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Instalment sale",
+       "Gain recognised in proportion to collections",
+       "Not for inventory"
+      ],
+      [
+       "Deferred exchange",
+       "Gain deferred into the new asset",
+       "Same nature plus statutory periods"
+      ],
+      [
+       "Inheritance",
+       "New basis at fair value",
+       "As the statute provides"
+      ],
+      [
+       "Gift",
+       "Usually the donor's basis",
+       "Special rules for spouses"
+      ],
+      [
+       "Stock dividend",
+       "No gain, and holding period is split",
+       "As the statute provides"
+      ],
+      [
+       "Loss sale to relatives",
+       "The loss may be disallowed",
+       "Relationship rules"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Computing an instalment sale"
+    },
+    {
+     "type": "calc",
+     "title": "Example",
+     "lines": [
+      [
+       "Basis 300k, sold for 900k, 200k down and 700k over five years",
+       "Data"
+      ],
+      [
+       "Gross profit ratio = (900 - 300) / 900 = 66.7%",
+       "Computation"
+      ],
+      [
+       "Gain recognised in the year of sale = 200 x 66.7% = 133.3k",
+       "Year one"
+      ],
+      [
+       "Each later instalment of 140 recognises 93.3k of gain",
+       "Later years"
+      ],
+      [
+       "Interest on the instalments is ordinary income, separate from capital gain",
+       "Classification"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "If the receivable is sold at a discount, the difference is a loss or gain as the case requires.",
+      "Pledging the asset against the instalments does not undo the treatment unless the sale is effectively undone.",
+      "Inheritance resets basis, which is why many owners hold the asset until death.",
+      "Estate planning requires a current statutory check because the rules change, and official figures are verified with the authority."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: every tool moves the tax to another time, it does not erase it. The question is always whether the later time is better."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات",
+     "lines": [
+      [
+       "نسبة الربح الإجمالي = (ثمن البيع − الأساس) ÷ ثمن البيع",
+       "تقسيط"
+      ],
+      [
+       "الربح المعترف به = المبلغ المحصل × نسبة الربح",
+       "تقسيط"
+      ],
+      [
+       "الأساس بعد التوزيع العيني = القيمة العادلة",
+       "أساس"
+      ],
+      [
+       "أثر الميراث = القيمة العادلة عند الوفاة − الأساس القديم (يُلغى)",
+       "تخطيط"
+      ],
+      [
+       "مستويات الضريبة = عدد المرات التي يُفرض فيها الضريبة على نفس الربح",
+       "مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "احسب مستويات الضريبة لا المعدل",
+       "قاعدة"
+      ],
+      [
+       "التقسيط توزيع لا إلغاء",
+       "قاعدة"
+      ],
+      [
+       "التبادل ينقل الضريبة مع الأصل",
+       "قاعدة"
+      ],
+      [
+       "الأساس الجديد يحتاج نصًا لا افتراضًا",
+       "قاعدة"
+      ],
+      [
+       "الخسارة بين الأقارب تُفحص",
+       "قاعدة"
+      ],
+      [
+       "كل رقم رسمي يُراجع من الجهة المختصة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة لأي معاملة ملكية: من يبيع؟ كم مستوى ضريبة؟ وما أساس المشتري؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Computations",
+     "lines": [
+      [
+       "Gross profit ratio = (sale price - basis) / sale price",
+       "Instalment"
+      ],
+      [
+       "Recognised gain = amount collected x gross profit ratio",
+       "Instalment"
+      ],
+      [
+       "Basis after a distribution in kind = fair value",
+       "Basis"
+      ],
+      [
+       "Estate effect = fair value at death - old basis (eliminated)",
+       "Planning"
+      ],
+      [
+       "Tax levels = the number of times the same gain is taxed",
+       "Comparison"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Count tax levels, not the rate",
+       "Rule"
+      ],
+      [
+       "Instalment spreads, it does not cancel",
+       "Rule"
+      ],
+      [
+       "An exchange moves the tax with the asset",
+       "Rule"
+      ],
+      [
+       "A new basis needs a statute, not an assumption",
+       "Rule"
+      ],
+      [
+       "Losses between relatives are examined",
+       "Rule"
+      ],
+      [
+       "Every official figure is verified with the authority",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three questions for any ownership transaction: who sells, how many tax levels, and what is the buyer's basis?"
+    }
+   ]
+  }
+ ]
+}

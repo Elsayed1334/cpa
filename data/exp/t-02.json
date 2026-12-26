@@ -1,0 +1,552 @@
+{
+ "sections": [
+  {
+   "h_ar": "تسوية الدخل المحاسبي إلى الدخل الخاضع",
+   "h_en": "Reconciling book income to taxable income",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإقرار الضريبي للشركة لا يُبنى من الصفر، بل من الربح المحاسبي بعد سلسلة تسويات: بنود تُضاف (مصروفات غير مقبولة)، وبنود تُخصم (إيراد معفى)، وبنود تُؤجل (فروق مؤقتة). والنتيجة دخل خاضع لا ربح محاسبي."
+    },
+    {
+     "type": "calc",
+     "title": "تسوية كاملة",
+     "lines": [
+      [
+       "الربح المحاسبي قبل الضريبة ١٫٢ مليون",
+       "بداية"
+      ],
+      [
+       "يُضاف: غرامات ٣٠ ألفًا، مصروف ترفيه ٢٠ ألفًا، زيادة إهلاك محاسبي على الضريبي ٩٠ ألفًا",
+       "إضافات"
+      ],
+      [
+       "يُخصم: إيراد معفى ٤٠ ألفًا، إهلاك ضريبي زائد ٥٠ ألفًا",
+       "خصومات"
+      ],
+      [
+       "الدخل الخاضع = ١٢٠٠ + (٣٠ + ٢٠ + ٩٠) − (٤٠ + ٥٠) = ١٢٥٠ ألفًا",
+       "نتيجة"
+      ],
+      [
+       "الفرق المؤقت الصافي ٤٠ ألفًا (٩٠ − ٥٠) يُنتج ضريبة مؤجلة لا ضريبة حالية",
+       "تصنيف"
+      ],
+      [
+       "الضريبة الحالية = ١٢٥٠ × ٢١٪ = ٢٦٢٫٥ ألفًا",
+       "حساب"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "تصنيف البنود: ثلاثة أنواع لا اثنان"
+    },
+    {
+     "type": "table",
+     "title": "التصنيف والأثر",
+     "head": [
+      "النوع",
+      "مثال",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "دائم — غير مقبول",
+       "غرامة، جزء من الترفيه",
+       "يرفع الضريبة الفعلية دائمًا"
+      ],
+      [
+       "دائم — معفى",
+       "فوائد سندات بلدية",
+       "يخفض الضريبة الفعلية دائمًا"
+      ],
+      [
+       "مؤقت خاضع",
+       "إهلاك متسارع ضريبيًا",
+       "التزام ضريبي مؤجل"
+      ],
+      [
+       "مؤقت قابل للخصم",
+       "مخصص غير مقبول حتى الدفع",
+       "أصل ضريبي مؤجل"
+      ],
+      [
+       "تسوية رأس مال",
+       "خسارة بيع أصل",
+       "تُعالج خارج الدخل التشغيلي"
+      ],
+      [
+       "ائتمان ضريبي",
+       "حافز بحث وتطوير",
+       "يخفض الضريبة مباشرة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: المعدل الفعلي مقابل النظامي",
+     "lines": [
+      [
+       "الضريبة الحالية ٢٦٢٫٥ ألفًا على ربح محاسبي ١٢٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "المعدل الفعلي = ٢١٫٩٪ مقابل نظامي ٢١٪",
+       "حساب"
+      ],
+      [
+       "سبب الفرق: بنود دائمة غير مقبولة ٥٠ ألفًا بلا مقابل معفى كافٍ",
+       "تحليل"
+      ],
+      [
+       "الإفصاح: جدول تسوية المعدل الفعلي في الحواشي",
+       "إفصاح"
+      ],
+      [
+       "المؤشر: ارتفاع المعدل الفعلي سنة بعد سنة إشارة تُفحص",
+       "دلالة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل بند في التسوية له نوع. من لم يصنّف لم يعرف هل الأثر دائم أم مؤقت، فأخطأ في الضريبة المؤجلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A corporate return is not built from zero but from accounting profit through a series of adjustments: items added (non-deductible expenses), items deducted (exempt income), and items deferred (temporary differences). The result is taxable income, not accounting profit."
+    },
+    {
+     "type": "calc",
+     "title": "A full reconciliation",
+     "lines": [
+      [
+       "Accounting profit before tax 1.2m",
+       "Start"
+      ],
+      [
+       "Add: penalties 30k, entertainment 20k, book depreciation above tax 90k",
+       "Additions"
+      ],
+      [
+       "Deduct: exempt income 40k, tax depreciation above book 50k",
+       "Deductions"
+      ],
+      [
+       "Taxable income = 1200 + (30 + 20 + 90) - (40 + 50) = 1,250k",
+       "Result"
+      ],
+      [
+       "The net temporary difference of 40k (90 - 50) creates deferred tax, not current tax",
+       "Classification"
+      ],
+      [
+       "Current tax = 1,250 x 21% = 262.5k",
+       "Computation"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Classifying items: three types, not two"
+    },
+    {
+     "type": "table",
+     "title": "Classification and effect",
+     "head": [
+      "Type",
+      "Example",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Permanent - non-deductible",
+       "Penalty, part of entertainment",
+       "Raises the effective rate permanently"
+      ],
+      [
+       "Permanent - exempt",
+       "Municipal bond interest",
+       "Lowers the effective rate permanently"
+      ],
+      [
+       "Temporary - taxable",
+       "Accelerated tax depreciation",
+       "Deferred tax liability"
+      ],
+      [
+       "Temporary - deductible",
+       "Provision not deductible until paid",
+       "Deferred tax asset"
+      ],
+      [
+       "Capital adjustment",
+       "Loss on asset sale",
+       "Handled outside operating income"
+      ],
+      [
+       "Tax credit",
+       "Research incentive",
+       "Reduces tax directly"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: effective versus statutory rate",
+     "lines": [
+      [
+       "Current tax 262.5k on accounting profit of 1,200k",
+       "Data"
+      ],
+      [
+       "Effective rate 21.9% against a statutory 21%",
+       "Computation"
+      ],
+      [
+       "Cause: 50k of permanent non-deductible items with no offsetting exemption",
+       "Analysis"
+      ],
+      [
+       "Disclosure: an effective rate reconciliation table in the notes",
+       "Disclosure"
+      ],
+      [
+       "Signal: a rising effective rate year after year is examined",
+       "Indication"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: every reconciliation item has a type. Without classification you cannot tell a permanent from a temporary effect, and the deferred tax is wrong."
+    }
+   ]
+  },
+  {
+   "h_ar": "الشراكة في الامتثال: التوزيع والأساس والإقرار",
+   "h_en": "Partnership compliance: allocation, basis and the return",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الشراكة يُقدَّم إقرار معلوماتي، ويُدرج كل شريك نصيبه. والامتثال هنا ليس حساب الضريبة فقط، بل تتبع الأساس لكل شريك، وتوزيع البنود الخاصة، وتحديث الحصص عند أي تغيير في الملكية."
+    },
+    {
+     "type": "table",
+     "title": "ما يجب أن يطابق",
+     "head": [
+      "البند",
+      "في إقرار الشراكة",
+      "في إقرار الشريك"
+     ],
+     "rows": [
+      [
+       "نصيب الدخل العادي",
+       "مُوزَّع بحسب الاتفاق",
+       "يُدرج كما ورد"
+      ],
+      [
+       "البنود الخاصة (تبرعات، فوائد استثمار)",
+       "تُوزَّع بحسب النص لا الاتفاق",
+       "تُدرج في بندها الصحيح"
+      ],
+      [
+       "التوزيعات",
+       "لا تُخصم في الإقرار",
+       "تُخفّض الأساس لا الدخل"
+      ],
+      [
+       "الأساس الافتتاحي والختامي",
+       "يُحسب لكل شريك",
+       "يُستخدم عند البيع"
+      ],
+      [
+       "تغيّر الملكية",
+       "يُعاد توزيع الدخل بحسب الفترات",
+       "يُستخدم أساس الفترة"
+      ],
+      [
+       "الالتزامات المشتركة",
+       "تُخصم في مستوى الشراكة",
+       "لا تُدرج فرديًا"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "تغيّر الملكية أثناء السنة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "يُوزَّع الدخل بحسب طريقة معتمدة (يومي، أو أشهر، أو شرط في الاتفاقية) على الفترات قبل وبعد التغيير.",
+      "الأساس يُنقل مع الحصة: من يبيع حصته يعترف بربح أو خسارة = الثمن − أساسه المعدّل.",
+      "البيع لا يغيّر أساس الشراكة في أصولها، لأن البيع بين الشركاء لا للشراكة.",
+      "الخسائر المعلّقة لا تنتقل إلى المشتري عادة، بل تبقى مع البائع.",
+      "أي اتفاق على توزيع مختلف عن حصة الملكية يجب أن يكون له أثر جوهري واضح."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: بيع حصة",
+     "lines": [
+      [
+       "أساس حصة البائع ١٥٠ ألفًا، وباعها بـ٢٤٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "ربح رأسمالي ٩٠ ألفًا يُعترف به للبائع",
+       "حساب"
+      ],
+      [
+       "المشتري يبدأ بأساس ٢٤٠ ألفًا (الثمن)",
+       "أساس"
+      ],
+      [
+       "الشراكة تُحدّث الحصص في إقرارها، ولا تعترف بربح على البيع",
+       "مستوى الشراكة"
+      ],
+      [
+       "التوثيق: اتفاق البيع، حساب الأساس، وتاريخ النقل",
+       "ملف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل شريك له حساب أساس مستقل. ومن استخدم حساب الشراكة بدلًا من حسابه ضاع في الأرقام."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A partnership files an information return and each partner includes their share. Compliance is not only the tax computation but tracking each partner's basis, allocating special items, and updating shares on any ownership change."
+    },
+    {
+     "type": "table",
+     "title": "What must agree",
+     "head": [
+      "Item",
+      "In the partnership return",
+      "In the partner's return"
+     ],
+     "rows": [
+      [
+       "Share of ordinary income",
+       "Allocated per the agreement",
+       "Included as reported"
+      ],
+      [
+       "Special items (charitable, investment income)",
+       "Allocated by statute, not agreement",
+       "Included on its proper line"
+      ],
+      [
+       "Distributions",
+       "Not deducted in the return",
+       "Reduce basis, not income"
+      ],
+      [
+       "Opening and closing basis",
+       "Computed per partner",
+       "Used on sale"
+      ],
+      [
+       "Ownership change",
+       "Income reallocated by period",
+       "Period basis is used"
+      ],
+      [
+       "Partnership-level liabilities",
+       "Deducted at partnership level",
+       "Not included individually"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "An ownership change during the year"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Income is allocated on an approved method (daily, monthly, or as the agreement states) across the periods before and after the change.",
+      "Basis travels with the interest: a seller recognises gain or loss = price - adjusted basis.",
+      "The sale does not change the partnership's basis in its assets, because the sale is between partners, not to the partnership.",
+      "Suspended losses generally do not transfer to the buyer and stay with the seller.",
+      "Any allocation different from ownership share must have a clear substantial effect."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: selling an interest",
+     "lines": [
+      [
+       "The seller's basis 150k, sold for 240k",
+       "Data"
+      ],
+      [
+       "Capital gain of 90k recognised by the seller",
+       "Computation"
+      ],
+      [
+       "The buyer starts with a 240k basis (the price)",
+       "Basis"
+      ],
+      [
+       "The partnership updates the shares in its return and recognises no gain on the sale",
+       "Partnership level"
+      ],
+      [
+       "Documentation: the sale agreement, the basis computation and the transfer date",
+       "File"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: every partner has an independent basis account. Using the partnership's account instead of your own loses the numbers."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات الامتثال",
+     "lines": [
+      [
+       "الدخل الخاضع = الربح المحاسبي + الإضافات − الخصومات",
+       "تسوية"
+      ],
+      [
+       "الضريبة الحالية = الدخل الخاضع × المعدل",
+       "حساب"
+      ],
+      [
+       "المعدل الفعلي = الضريبة الحالية ÷ الربح المحاسبي",
+       "تحليل"
+      ],
+      [
+       "الفرق المؤقت = القيمة الدفترية − الأساس الضريبي",
+       "تأجيل"
+      ],
+      [
+       "ربح بيع الحصة = الثمن − أساس الشريك المعدّل",
+       "تصرف"
+      ],
+      [
+       "نصيب الفترة = الدخل السنوي × (أيام الفترة ÷ ٣٦٥)",
+       "توزيع"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "كل بند في التسوية له نوع",
+       "قاعدة"
+      ],
+      [
+       "الغرامات لا تُخصم",
+       "قاعدة"
+      ],
+      [
+       "التوزيعات تُخفّض الأساس لا الدخل",
+       "قاعدة"
+      ],
+      [
+       "تغيّر الملكية يعيد توزيع الدخل",
+       "قاعدة"
+      ],
+      [
+       "الخسائر المعلّقة تبقى مع صاحبها",
+       "قاعدة"
+      ],
+      [
+       "الإقرار المعلوماتي إلزامي في موعده",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام في الامتثال: الربح المحاسبي، الدخل الخاضع، والأساس. من ربطها صحيحًا لم يخطئ في الإقرار."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Compliance computations",
+     "lines": [
+      [
+       "Taxable income = accounting profit + additions - deductions",
+       "Reconciliation"
+      ],
+      [
+       "Current tax = taxable income x rate",
+       "Computation"
+      ],
+      [
+       "Effective rate = current tax / accounting profit",
+       "Analysis"
+      ],
+      [
+       "Temporary difference = carrying value - tax base",
+       "Deferral"
+      ],
+      [
+       "Gain on sale of an interest = price - partner's adjusted basis",
+       "Disposal"
+      ],
+      [
+       "Period share = annual income x (days in period / 365)",
+       "Allocation"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Every reconciliation item has a type",
+       "Rule"
+      ],
+      [
+       "Penalties are not deductible",
+       "Rule"
+      ],
+      [
+       "Distributions reduce basis, not income",
+       "Rule"
+      ],
+      [
+       "An ownership change reallocates income",
+       "Rule"
+      ],
+      [
+       "Suspended losses stay with their owner",
+       "Rule"
+      ],
+      [
+       "The information return is filed on time",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three numbers in compliance: accounting profit, taxable income, and basis. Linking them correctly keeps the return right."
+    }
+   ]
+  }
+ ]
+}
