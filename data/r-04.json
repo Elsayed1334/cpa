@@ -4,32 +4,44 @@
  "crumb_en": "Part 3 · Section C · Topic 22",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "1) The idea"
   ],
   [
-   "التفاصيل",
-   "Detail"
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
   ],
   [
-   "التطبيق المهني",
-   "Application"
+   "٣) التطبيق المهني",
+   "3) Application"
   ],
   [
-   "حالة عملية",
-   "Practice case"
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
   ],
   [
-   "حفظ وأخطاء",
-   "Memory"
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
   ],
   [
-   "ملخص",
-   "Summary"
+   "٦) ملخص الفصل",
+   "6) Summary"
   ],
   [
-   "القواعد",
-   "Rules"
+   "الأساس المعدّل: خطوات الحساب",
+   "Adjusted basis: the steps"
+  ],
+  [
+   "استرداد الإهلاك والتبادل المؤجل",
+   "Depreciation recapture and deferred exchanges"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -452,6 +464,504 @@
     {
      "type": "p",
      "t": "The unifying rule: basis governs the arithmetic, holding period governs the character, and recapture restores the ordinary income balance."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأساس المعدّل: خطوات الحساب",
+   "h_en": "Adjusted basis: the steps",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأساس هو الرقم الذي يُقاس به الربح عند البيع. ويبدأ بالأساس الأصلي (التكلفة أو القيمة عند الاستلام)، ثم يُزاد بما رسمل من تحسينات، ويُخصم منه الإهلاك المسموح به ضريبيًا لا المحاسبي."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: من التكلفة إلى الأساس",
+     "lines": [
+      [
+       "تكلفة أصل ٥٠٠ ألف، تحسينات رسملت ٨٠ ألفًا، إهلاك مسموح ١٩٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "الأساس المعدّل = ٥٠٠ + ٨٠ − ١٩٠ = ٣٩٠ ألفًا",
+       "حساب"
+      ],
+      [
+       "البيع بـ٦٥٠ ألفًا: ربح ٢٦٠ ألفًا",
+       "نتيجة"
+      ],
+      [
+       "من الربح: ١٩٠ ألفًا استرداد إهلاك + ٧٠ ألفًا ربح رأسمالي",
+       "تصنيف"
+      ],
+      [
+       "الإهلاك المسموح لا الإهلاك المحاسبي هو ما يُخصم، ولو لم يُطالب به",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ما يُضاف وما يُخصم"
+    },
+    {
+     "type": "table",
+     "title": "بنود الأساس",
+     "head": [
+      "البند",
+      "الأثر على الأساس",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "تكلفة الشراء",
+       "أساس",
+       "يشمل التكاليف اللازمة"
+      ],
+      [
+       "تحسينات تزيد العمر أو القدرة",
+       "تُضاف",
+       "لا الصيانة"
+      ],
+      [
+       "إهلاك مسموح",
+       "يُخصم",
+       "ولو لم يُطالب به"
+      ],
+      [
+       "خسائر مسموحة",
+       "تُخصم",
+       "بحدود"
+      ],
+      [
+       "تعويضات واستردادات",
+       "تُخصم",
+       "كإعادة مبلغ"
+      ],
+      [
+       "رسوم نقل ملكية",
+       "تُضاف",
+       "تكلفة اقتناء"
+      ],
+      [
+       "منح حكومية للإصلاح",
+       "تُخصم أو تُؤجل",
+       "بحسب النص"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والقيمة عند الاستلام (مثل هدية أو ميراث) تختلف عن التكلفة: الميراث يأخذ قيمة تاريخ الوفاة عادة، والهدية تأخذ أساس المهدي مع قواعد خاصة، وتُحسب الهدية من زوج إلى زوج بلا ربح."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الأساس رقم يتحرك، لا رقم يُحفظ. ومن نسي خصم الإهلاك المسموح دفع ضريبة على ربح لم يحققه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Basis is the figure against which gain is measured on sale. It starts from original basis (cost or value at receipt), increases for capitalised improvements, and decreases by tax depreciation allowed rather than accounting depreciation."
+    },
+    {
+     "type": "calc",
+     "title": "Example: from cost to basis",
+     "lines": [
+      [
+       "Asset cost 500k, capitalised improvements 80k, allowed depreciation 190k",
+       "Data"
+      ],
+      [
+       "Adjusted basis = 500 + 80 - 190 = 390k",
+       "Computation"
+      ],
+      [
+       "Sold for 650k, so the gain is 260k",
+       "Result"
+      ],
+      [
+       "Of that gain, 190k is depreciation recapture and 70k is capital gain",
+       "Classification"
+      ],
+      [
+       "Allowed depreciation is deducted, not accounting depreciation, even if no deduction was claimed",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "What is added and what is deducted"
+    },
+    {
+     "type": "table",
+     "title": "Basis items",
+     "head": [
+      "Item",
+      "Effect on basis",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Purchase cost",
+       "Basis",
+       "Includes necessary costs"
+      ],
+      [
+       "Improvements extending life or capacity",
+       "Added",
+       "Not repairs"
+      ],
+      [
+       "Allowed depreciation",
+       "Deducted",
+       "Even if unclaimed"
+      ],
+      [
+       "Allowed losses",
+       "Deducted",
+       "Within limits"
+      ],
+      [
+       "Rebates and recoveries",
+       "Deducted",
+       "As a return of amount"
+      ],
+      [
+       "Transfer taxes",
+       "Added",
+       "Cost of acquisition"
+      ],
+      [
+       "Government grants for improvements",
+       "Deducted or deferred",
+       "As the statute provides"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Value at receipt (a gift or inheritance) differs from cost: an inheritance usually takes the date-of-death value, a gift takes the donor's basis with special rules, and a spousal gift carries over without gain."
+    },
+    {
+     "type": "note",
+     "t": "Rule: basis is a moving number, not a stored one. Forgetting the allowed depreciation means paying tax on a gain never realised."
+    }
+   ]
+  },
+  {
+   "h_ar": "استرداد الإهلاك والتبادل المؤجل",
+   "h_en": "Depreciation recapture and deferred exchanges",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الربح على أصل مُستهلك ليس كله رأسماليًا: الجزء الذي يعكس إهلاكًا سابقًا يُصنَّف استردادًا ويُفرض عليه بمعدل أعلى. والتبادل المؤجل يسمح بتأجيل الربح إذا استوفى شروطًا، لا بإلغائه."
+    },
+    {
+     "type": "table",
+     "title": "التصنيف والأثر",
+     "head": [
+      "الحالة",
+      "التصنيف",
+      "المعدل"
+     ],
+     "rows": [
+      [
+       "بيع أصل بمكسب حتى حد الإهلاك المتراكم",
+       "استرداد إهلاك",
+       "أعلى من الرأسمالي"
+      ],
+      [
+       "الزيادة فوق الأساس الأصلي",
+       "ربح رأسمالي",
+       "بحسب مدة الحيازة"
+      ],
+      [
+       "بيع مخزون أو أصل للبيع",
+       "دخل عادي",
+       "ليس رأسماليًا"
+      ],
+      [
+       "عقار مُستهلك (على سبيل المثال)",
+       "استرداد ثم رأسمالي",
+       "يُقسَّم الربح"
+      ],
+      [
+       "خسارة رأسمالية",
+       "تُخصم بحدود",
+       "لا تُخصم من الدخل العادي"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "شروط التبادل المؤجل"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "مبادلة أصل إنتاجي أو استثماري بأصل من نفس الطبيعة (مثل عقار بعقار).",
+      "تحديد الأصل البديل خلال المدة النظامية، واستلامه خلال المدة النظامية.",
+      "الربح المؤجل = القيمة العادلة المستقبلة − الأساس المستبدل.",
+      "أساس الأصل الجديد = أساس القديم + الربح المؤجل − النقد المستلم.",
+      "أي نقد مستلم يُعترف بربح بمقداره (Boot)، ولا يُؤجل كله.",
+      "الخسارة لا تُؤجل: تُعترف فورًا إذا كان التبادل يحقق خسارة فعلية."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: تبادل مع نقد",
+     "lines": [
+      [
+       "أصل أساسه ٢٠٠ ألف، قيمته العادلة ٣٥٠ ألفًا، ومقابل عقار ٣٠٠ ألف + نقد ٥٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "الربح الكلي = ٣٥٠ − ٢٠٠ = ١٥٠ ألفًا",
+       "حساب"
+      ],
+      [
+       "الربح المعترف به = الأقل بين النقد المستلم ٥٠ والربح ١٥٠ = ٥٠ ألفًا",
+       "قاعدة"
+      ],
+      [
+       "الأساس الجديد = ٢٠٠ + (١٥٠ − ٥٠) = ٣٠٠ ألف",
+       "حساب"
+      ],
+      [
+       "المؤجل ١٠٠ ألف ينتقل مع الأصل الجديد",
+       "تأجيل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التأجيل نقل للضريبة لا إلغاء لها. من استلم نقدًا اعترف بربح بقدره."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Gain on a depreciated asset is not all capital: the portion reflecting prior depreciation is recaptured and taxed at a higher rate. A deferred exchange allows the gain to be postponed when conditions are met, not eliminated."
+    },
+    {
+     "type": "table",
+     "title": "Classification and effect",
+     "head": [
+      "Case",
+      "Classification",
+      "Rate"
+     ],
+     "rows": [
+      [
+       "Sale with a gain up to accumulated depreciation",
+       "Depreciation recapture",
+       "Higher than capital"
+      ],
+      [
+       "Increase above original basis",
+       "Capital gain",
+       "By holding period"
+      ],
+      [
+       "Sale of inventory or property held for sale",
+       "Ordinary income",
+       "Not capital"
+      ],
+      [
+       "Depreciated real property (for example)",
+       "Recapture then capital",
+       "Gain is split"
+      ],
+      [
+       "Capital loss",
+       "Deductible within limits",
+       "Not against ordinary income"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Deferred exchange conditions"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Exchange of productive or investment property for property of the same nature (realty for realty).",
+      "Identify the replacement within the statutory period, and receive it within the statutory period.",
+      "Deferred gain = fair value received - basis surrendered.",
+      "New basis = old basis + deferred gain - cash received.",
+      "Any cash received is recognised as gain to that extent (boot) and is not fully deferred.",
+      "A loss is never deferred: it is recognised immediately where the exchange realises an actual loss."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: exchange with cash",
+     "lines": [
+      [
+       "Asset basis 200k, fair value 350k, exchanged for property worth 300k plus 50k cash",
+       "Data"
+      ],
+      [
+       "Total gain = 350 - 200 = 150k",
+       "Computation"
+      ],
+      [
+       "Recognised gain = the lower of cash received 50 and gain 150 = 50k",
+       "Rule"
+      ],
+      [
+       "New basis = 200 + (150 - 50) = 300k",
+       "Computation"
+      ],
+      [
+       "The 100k deferred moves with the new asset",
+       "Deferral"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: deferral moves the tax, it does not cancel it. Whoever takes cash recognises gain to that extent."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الحسابات",
+     "lines": [
+      [
+       "الأساس المعدّل = التكلفة + التحسينات − الإهلاك المسموح − الخسائر المسموحة",
+       "أساس"
+      ],
+      [
+       "الربح = ثمن البيع − الأساس المعدّل − تكاليف البيع",
+       "ربح"
+      ],
+      [
+       "استرداد الإهلاك = الأقل بين الربح والإهلاك المتراكم",
+       "تصنيف"
+      ],
+      [
+       "الربح المؤجل = القيمة العادلة المستلمة − الأساس المستبدل",
+       "تأجيل"
+      ],
+      [
+       "الأساس الجديد = الأساس القديم + الربح المؤجل − النقد المستلم",
+       "حساب"
+      ],
+      [
+       "الربح المعترف به = الأقل بين النقد المستلم والربح الكلي",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الإهلاك المسموح يُخصم ولو لم يُطالب به",
+       "قاعدة"
+      ],
+      [
+       "الصيانة لا تُضاف للأساس",
+       "قاعدة"
+      ],
+      [
+       "الخسارة لا تُؤجل في التبادل",
+       "قاعدة"
+      ],
+      [
+       "النقد المستلم يُعترف بربح بمقداره",
+       "قاعدة"
+      ],
+      [
+       "المخزون ليس أصلًا رأسماليًا",
+       "قاعدة"
+      ],
+      [
+       "الخسارة الرأسمالية تُخصم بحدود",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات تُغلق الموضوع: أساس، تصنيف، تأجيل. والتصنيف هو ما يحدد المعدل."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Computations",
+     "lines": [
+      [
+       "Adjusted basis = cost + improvements - allowed depreciation - allowed losses",
+       "Basis"
+      ],
+      [
+       "Gain = sale price - adjusted basis - selling costs",
+       "Gain"
+      ],
+      [
+       "Recapture = the lower of the gain and accumulated depreciation",
+       "Classification"
+      ],
+      [
+       "Deferred gain = fair value received - basis surrendered",
+       "Deferral"
+      ],
+      [
+       "New basis = old basis + deferred gain - cash received",
+       "Computation"
+      ],
+      [
+       "Recognised gain = the lower of cash received and total gain",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Allowed depreciation is deducted even if unclaimed",
+       "Rule"
+      ],
+      [
+       "Repairs are not added to basis",
+       "Rule"
+      ],
+      [
+       "A loss is never deferred in an exchange",
+       "Rule"
+      ],
+      [
+       "Cash received produces gain to that extent",
+       "Rule"
+      ],
+      [
+       "Inventory is not a capital asset",
+       "Rule"
+      ],
+      [
+       "A capital loss is deductible within limits",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words close the topic: basis, classification, deferral. Classification sets the rate."
     }
    ]
   },

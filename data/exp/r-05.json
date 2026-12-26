@@ -1,0 +1,500 @@
+{
+ "sections": [
+  {
+   "h_ar": "من الدخل الشامل إلى الدخل الخاضع: سلسلة الحساب",
+   "h_en": "From gross income to taxable income: the chain",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حساب ضريبة الفرد سلسلة لا خطوة: دخل شامل، ثم استثناءات، ثم تعديلات، ثم خصومات، ثم صافي الدخل، ثم خصم قياسي أو مفصّل، ثم الدخل الخاضع، ثم الضريبة، ثم الخصومات الضريبية."
+    },
+    {
+     "type": "calc",
+     "title": "سلسلة كاملة بالأرقام",
+     "lines": [
+      [
+       "الدخل الشامل: راتب ٤٠٠ ألف + إيراد استثمار ٢٠ ألفًا + نشاط تجاري ٦٠ ألفًا = ٤٨٠ ألفًا",
+       "١"
+      ],
+      [
+       "استثناءات: ٣٠ ألفًا (بند معفى) → ٤٥٠ ألفًا",
+       "٢"
+      ],
+      [
+       "تعديلات: خسارة بيع أصل ١٠ آلاف تُضاف للدخل العادي ضمن الحدود → ٤٤٠ ألفًا",
+       "٣"
+      ],
+      [
+       "خصومات تجارية: ٤٠ ألفًا → صافي الدخل من النشاط ٤٠٠ ألف",
+       "٤"
+      ],
+      [
+       "خصم قياسي أو مفصّل: ٣٠ ألفًا → الدخل الخاضع ٣٧٠ ألفًا",
+       "٥"
+      ],
+      [
+       "الضريبة ثم خصم ضريبي ٥ آلاف = الصافي المستحق",
+       "٦"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاث نقاط تُخطأ دائمًا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الاستثناء يُخرج البند من الدخل، والخصم يُنقص الدخل الخاضع، والخصم الضريبي يُنقص الضريبة نفسها. الخلط بينها يغيّر النتيجة جوهريًا.",
+      "الخسارة الرأسمالية لا تُخصم من الدخل العادي إلا بحدود نظامية.",
+      "الإيراد البلدي والولائي قد يكون معفيًا من ضريبة الدخل الاتحادية دون أن يكون معفيًا من كل شيء.",
+      "ترتيب الخصومات مهم: الخصومات التجارية قبل الخصم القياسي، وبعض الخصومات لها سقوف نسبية من الدخل المعدّل."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: أثر نوع الخصم",
+     "lines": [
+      [
+       "دخل خاضع ٣٧٠ ألفًا، معدل ٢٥٪ = ضريبة ٩٢٫٥ ألف",
+       "حساب"
+      ],
+      [
+       "خصم من الدخل ١٠ آلاف: الدخل ٣٦٠ → ضريبة ٩٠ ألفًا (توفير ٢٫٥ ألف)",
+       "خصم"
+      ],
+      [
+       "خصم ضريبي ١٠ آلاف: الضريبة ٨٢٫٥ ألفًا (توفير ١٠ آلاف)",
+       "خصم ضريبي"
+      ],
+      [
+       "الفرق: الخصم الضريبي يساوي قيمته، وخصم الدخل يساوي قيمته × المعدل",
+       "خلاصة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: اعرف أين يقف البند في السلسلة قبل أن تحسب. كل خطوة تغيّر ما بعدها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An individual's tax computation is a chain, not a step: gross income, then exclusions, then adjustments, then deductions, then net income, then the standard or itemised deduction, then taxable income, then tax, then credits."
+    },
+    {
+     "type": "calc",
+     "title": "A full chain with numbers",
+     "lines": [
+      [
+       "Gross income: salary 400k + investment income 20k + business 60k = 480k",
+       "1"
+      ],
+      [
+       "Exclusions: 30k of an exempt item, leaving 450k",
+       "2"
+      ],
+      [
+       "Adjustments: a 10k capital loss added back to ordinary income within limits, leaving 440k",
+       "3"
+      ],
+      [
+       "Trade deductions: 40k, giving 400k of net business income",
+       "4"
+      ],
+      [
+       "Standard or itemised deduction: 30k, giving taxable income of 370k",
+       "5"
+      ],
+      [
+       "Tax, then a 5k credit, gives the net due",
+       "6"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three points always missed"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "An exclusion removes the item from income, a deduction reduces taxable income, and a credit reduces the tax itself. Confusing them changes the result materially.",
+      "A capital loss is not deducted against ordinary income except within statutory limits.",
+      "Municipal and state income may be exempt from federal income tax without being exempt from everything.",
+      "Order matters: trade deductions come before the standard deduction, and some deductions are capped as a percentage of adjusted income."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: the effect of the type of relief",
+     "lines": [
+      [
+       "Taxable income 370k at 25% = 92.5k of tax",
+       "Computation"
+      ],
+      [
+       "A 10k income deduction: income 360 gives 90k of tax (a 2.5k saving)",
+       "Deduction"
+      ],
+      [
+       "A 10k tax credit: tax 82.5k (a 10k saving)",
+       "Credit"
+      ],
+      [
+       "The difference: a credit is worth its face value, a deduction is worth its value times the rate",
+       "Conclusion"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: know where an item sits in the chain before computing. Every step changes what follows."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاستثناءات والخصومات: الترتيب والسقوف",
+   "h_en": "Exclusions and deductions: order and caps",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بعض البنود لا تدخل الدخل أصلًا (استثناء)، وبعضها يدخل ثم يُخصم (خصم). والفرق ليس شكليًا: الاستثناء لا يرفع الدخل المعدّل، والخصم قد يرفعه ثم يُخفّض، وهذا يؤثر في سقوف الخصومات الأخرى."
+    },
+    {
+     "type": "table",
+     "title": "بنود وحدودها",
+     "head": [
+      "البند",
+      "النوع",
+      "الحد"
+     ],
+     "rows": [
+      [
+       "فوائد سندات بلدية",
+       "استثناء",
+       "معفاة من الضريبة الاتحادية"
+      ],
+      [
+       "تعويض تأمين على إصابة",
+       "استثناء",
+       "بحدود"
+      ],
+      [
+       "مساهمة تقاعدية",
+       "خصم من الدخل",
+       "بسقوف نظامية"
+      ],
+      [
+       "فائدة قرض سكن",
+       "خصم مفصّل",
+       "بسقف على أصل القرض"
+      ],
+      [
+       "ضرائب ممتلكات",
+       "خصم مفصّل",
+       "بحسب النص"
+      ],
+      [
+       "تبرع خيري",
+       "خصم مفصّل",
+       "بنسبة من الدخل المعدّل"
+      ],
+      [
+       "مصروفات عمل غير معوّضة",
+       "خصم",
+       "بنسبة من الدخل المعدّل"
+      ],
+      [
+       "أقساط تأمين صحي شخصي",
+       "خصم",
+       "بحدود"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الخصم القياسي مقابل المفصّل"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "يُختار الأعلى عادة، إلا إذا كان هناك سبب نظامي لاختيار المفصّل.",
+      "المفصّل يتطلب مستندات لكل بند، والقياسي لا يتطلب.",
+      "بعض البنود تُخصم حتى لو اختير القياسي (كخصومات الدخل لا الخصومات المفصّلة).",
+      "سقف التبرع يُحسب من الدخل المعدّل، لا من الدخل الشامل، والفرق يغيّر المبلغ.",
+      "الترتيب: خصومات الدخل أولًا، ثم القياسي أو المفصّل، ثم الخصومات الضريبية."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: سقف التبرع",
+     "lines": [
+      [
+       "الدخل الشامل ٤٠٠ ألف، خصومات الدخل ٤٠ ألفًا، فالدخل المعدّل ٣٦٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "تبرع ٩٠ ألفًا، والسقف ٦٠٪ من الدخل المعدّل = ٢١٦ ألفًا",
+       "سقف"
+      ],
+      [
+       "التبرع كله داخل السقف = يُخصم كاملًا",
+       "نتيجة"
+      ],
+      [
+       "لو كان التبرع ٢٥٠ ألفًا: يُخصم ٢١٦ ويُرحَّل الباقي بحسب النص",
+       "فائض"
+      ],
+      [
+       "ملاحظة: الحساب من الدخل المعدّل لا من الشامل يقلل السقف ٢٤ ألفًا",
+       "أثر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل خصم له سقف يُحسب من رقم محدد، وليس من «الدخل» عمومًا. اقرأ الأساس قبل النسبة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Some items never enter income (an exclusion) and others enter then are deducted (a deduction). The difference is not cosmetic: an exclusion does not raise adjusted income while a deduction may raise it and then reduce it, which changes the caps on other deductions."
+    },
+    {
+     "type": "table",
+     "title": "Items and their limits",
+     "head": [
+      "Item",
+      "Type",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Municipal bond interest",
+       "Exclusion",
+       "Exempt from federal income tax"
+      ],
+      [
+       "Injury insurance compensation",
+       "Exclusion",
+       "Within limits"
+      ],
+      [
+       "Retirement contribution",
+       "Above-the-line deduction",
+       "Statutory caps"
+      ],
+      [
+       "Mortgage interest",
+       "Itemised deduction",
+       "Capped on the loan principal"
+      ],
+      [
+       "Property taxes",
+       "Itemised deduction",
+       "As the statute provides"
+      ],
+      [
+       "Charitable contribution",
+       "Itemised deduction",
+       "A percentage of adjusted income"
+      ],
+      [
+       "Unreimbursed employee expenses",
+       "Deduction",
+       "A percentage of adjusted income"
+      ],
+      [
+       "Personal health insurance premiums",
+       "Deduction",
+       "Within limits"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Standard versus itemised"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The higher is usually taken unless a statutory reason favours itemising.",
+      "Itemising requires documentation for each item; the standard deduction does not.",
+      "Some items are deducted even when the standard deduction is taken (above-the-line deductions).",
+      "The charitable cap is computed from adjusted income, not gross income, and the difference changes the amount.",
+      "Order: above-the-line deductions first, then standard or itemised, then credits."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: the charitable cap",
+     "lines": [
+      [
+       "Gross income 400k, above-the-line deductions 40k, so adjusted income is 360k",
+       "Data"
+      ],
+      [
+       "A 90k contribution with a 60% cap of adjusted income = 216k",
+       "Cap"
+      ],
+      [
+       "The whole contribution sits inside the cap and is fully deducted",
+       "Result"
+      ],
+      [
+       "At 250k: 216 is deducted and the excess carries forward as the statute provides",
+       "Excess"
+      ],
+      [
+       "Note: computing from adjusted rather than gross income lowers the cap by 24k",
+       "Effect"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: every capped deduction is measured from a defined figure, not from 'income' in general. Read the base before the percentage."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "السلسلة",
+     "lines": [
+      [
+       "الدخل الشامل = Σ بنود الدخل الخاضعة",
+       "خطوة ١"
+      ],
+      [
+       "الدخل المعدّل = الدخل الشامل − الاستثناءات + التعديلات",
+       "خطوة ٢"
+      ],
+      [
+       "الدخل الخاضع = الدخل المعدّل − (خصومات الدخل + الخصم القياسي أو المفصّل)",
+       "خطوة ٣"
+      ],
+      [
+       "الضريبة = الدخل الخاضع × المعدل (تصاعديًا)",
+       "خطوة ٤"
+      ],
+      [
+       "الصافي المستحق = الضريبة − الخصومات الضريبية − المدفوعات المقدمة",
+       "خطوة ٥"
+      ],
+      [
+       "قيمة الخصم من الدخل = المبلغ × المعدل الحدّي؛ وقيمة الخصم الضريبي = المبلغ",
+       "مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الاستثناء يخرج من الدخل، والخصم يُنقص الدخل الخاضع، والخصم الضريبي يُنقص الضريبة",
+       "قاعدة"
+      ],
+      [
+       "الخسارة الرأسمالية تُخصم بحدود",
+       "قاعدة"
+      ],
+      [
+       "كل سقف يُحسب من أساسه المحدد",
+       "قاعدة"
+      ],
+      [
+       "ترتيب الخصومات يُغيَّر به الناتج",
+       "قاعدة"
+      ],
+      [
+       "القياسي أو المفصّل، لا الاثنان",
+       "قاعدة"
+      ],
+      [
+       "الخصومات الضريبية تُطبَّق بعد الضريبة لا قبلها",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس خطوات بالترتيب: شامل، معدّل، خاضع، ضريبة، صافي. من قفز خطوة دفع أكثر أو أقل."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The chain",
+     "lines": [
+      [
+       "Gross income = sum of includible items",
+       "Step 1"
+      ],
+      [
+       "Adjusted income = gross income - exclusions + adjustments",
+       "Step 2"
+      ],
+      [
+       "Taxable income = adjusted income - (above-the-line deductions + standard or itemised)",
+       "Step 3"
+      ],
+      [
+       "Tax = taxable income x the (graduated) rate",
+       "Step 4"
+      ],
+      [
+       "Net due = tax - credits - prepayments",
+       "Step 5"
+      ],
+      [
+       "Value of an income deduction = amount x marginal rate; of a credit = the amount",
+       "Comparison"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "An exclusion removes income, a deduction reduces taxable income, a credit reduces tax",
+       "Rule"
+      ],
+      [
+       "Capital losses are deducted within limits",
+       "Rule"
+      ],
+      [
+       "Every cap is computed from its defined base",
+       "Rule"
+      ],
+      [
+       "The order of deductions changes the result",
+       "Rule"
+      ],
+      [
+       "Standard or itemised, never both",
+       "Rule"
+      ],
+      [
+       "Credits are applied after tax, not before",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five steps in order: gross, adjusted, taxable, tax, net. Skipping a step overpays or underpays."
+    }
+   ]
+  }
+ ]
+}
