@@ -2,107 +2,1340 @@
  "slug": "r-06",
  "crumb_ar": "الجزء الثالث · القسم هـ · الموضوع ٢٥",
  "crumb_en": "Part 3 · Section E · Topic 25",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "الشراكة: توزيع الدخل والأساس",
+   "Partnerships: allocating income and tracking basis"
+  ],
+  [
+   "الكيانات الشفافة وشروط الأهلية",
+   "Flow-through entities and eligibility conditions"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"السؤال الحاسم في ضريبة الكيانات: هل يُفرض الضريبة على الكيان أم على أصحابه؟ الشركة المساهمة كيان خاضع بذاته، والشركة الشفافة (S) والشراكة تمرّران النتيجة إلى المالك."},
-        {"type":"p","t":"الفكرة الثانية: ما دام الكيان شفافًا، فإن أساس حصة المالك هو العمود الفقري. كل ربح يرفع الأساس، وكل توزيع يخفضه، والخسارة لا تُخصم أكثر من الأساس. لذلك يبدأ كل تحليل بجدول الأساس."},
-        {"type":"note","t":"قاعدة القرار: حدد الكيان ← هل هو خاضع أم شفاف؟ ← هل البنود تُمرّر منفصلة؟ ← ما أساس حصة المالك؟ ← ما المبلغ الخاضع للتوزيع؟"}],
-   "en":[{"type":"p","t":"The decisive question in entity tax is whether the entity or its owners are taxed. A corporation is a taxable entity, while an S corporation and a partnership pass the result through to the owner."},
-        {"type":"p","t":"The second idea: once an entity is transparent, the owner’s basis is the backbone. Profit raises basis, distributions reduce it, and a loss is not deductible beyond basis. Every analysis therefore starts with the basis schedule."},
-        {"type":"note","t":"Decision rule: identify the entity, whether it is taxable or transparent, which items pass through separately, the owner’s basis, and what is taxable on distribution."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السؤال الحاسم في ضريبة الكيانات: هل يُفرض الضريبة على الكيان أم على أصحابه؟ الشركة المساهمة كيان خاضع بذاته، والشركة الشفافة (S) والشراكة تمرّران النتيجة إلى المالك."
+    },
+    {
+     "type": "p",
+     "t": "الفكرة الثانية: ما دام الكيان شفافًا، فإن أساس حصة المالك هو العمود الفقري. كل ربح يرفع الأساس، وكل توزيع يخفضه، والخسارة لا تُخصم أكثر من الأساس. لذلك يبدأ كل تحليل بجدول الأساس."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: حدد الكيان ← هل هو خاضع أم شفاف؟ ← هل البنود تُمرّر منفصلة؟ ← ما أساس حصة المالك؟ ← ما المبلغ الخاضع للتوزيع؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The decisive question in entity tax is whether the entity or its owners are taxed. A corporation is a taxable entity, while an S corporation and a partnership pass the result through to the owner."
+    },
+    {
+     "type": "p",
+     "t": "The second idea: once an entity is transparent, the owner’s basis is the backbone. Profit raises basis, distributions reduce it, and a loss is not deductible beyond basis. Every analysis therefore starts with the basis schedule."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: identify the entity, whether it is taxable or transparent, which items pass through separately, the owner’s basis, and what is taxable on distribution."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"الشركة المساهمة"},
-        {"type":"ul","items":["كيان خاضع للضريبة على دخله، والتوزيعات تُفرض على المساهم مرة أخرى.","خصم التوزيعات المستلمة من شركات أخرى بنسب متفاوتة بحسب نسبة الملكية.","التبرعات الخيرية بحد نسبة من الدخل الخاضع قبل الخصم.","خسارة السنة تُرحّل وتُخصم بحد نسبة من الدخل الخاضع في السنوات التالية.","ضريبة الحد الأدنى البديلة على الدخل المعدّل عند تجاوز الحد.","ضريبة الأرباح المحتجزة غير المبررة تُفرض عند تجاوز احتياجات العمل.","التوزيعات قد تُعاد لرأس المال المدفوع قبل أن تُعامل توزيعًا خاضعًا."]},
-        {"type":"h","t":"شركة S"},
-        {"type":"ul","items":["الشفافية: الدخل والخسارة ينتقلان إلى المساهمين بنسبة ملكيتهم.","الشروط: عدد محدود من المساهمين، ومساهمون مؤهلون فقط، ونوع واحد من الأسهم.","البنود تُمرّر منفصلة: أرباح رأسمالية، وتبرعات، ودخل استثماري، ودخل نشاط.","الأساس يزيد بالدخل ويقل بالتوزيعات، ولا يقل عن صفر.","الخسارة الزائدة عن الأساس تُؤجل وتُخصم عند توفر أساس كافٍ.","التوزيع الزائد عن الأساس يُعامل ربحًا رأسماليًا عادةً.","الشركة تُصبح شركة C إذا فقدت شرطًا من شروط الأهلية."]},
-        {"type":"h","t":"الشراكة"},
-        {"type":"ul","items":["لا تُفرض ضريبة على الشراكة نفسها، بل تُقدّم إقرارًا معلوماتيًا فقط.","كل شريك يضيف حصته من الدخل إلى إقراره الشخصي.","الأساس الخارجي: المساهمة زائد حصة الدخل ناقص التوزيعات ناقص حصة الخسارة.","الأساس الداخلي: أساس أصول الشراكة.","التوزيع النقدي الزائد عن الأساس الخارجي يُعترف به ربحًا.","المدفوعات المضمونة للشريك تُخصم للشراكة وتُعترف دخلًا عاديًا للشريك.","مساهمة أصل في الشراكة لا تُحقّق ربحًا عند المساهمة، ويُرحّل الأساس.","الأصول الساخنة (مخزون ومدينون) تُمنع من المعالجة الرأسمالية عند البيع."]},
-        {"type":"h","t":"الفروق بين الشكلين الشفافين"},
-        {"type":"ul","items":["الشركة S: مساهمون محدودون، أسهم نوع واحد، وقيود على من يملكها.","الشراكة: مرونة في التوزيعات الخاصة، ويمكن أن يكون فيها مستثمرون وكيانات.","الشركة S: التوزيعات لا تُخفض الأساس بالديون، بينما في الشراكة يزيد الأساس بحصة الدين.","الشراكة: التوزيع غير النقدي قد يُحقّق ربحًا إذا تجاوز الأساس."]},
-        {"type":"h","t":"التخطيط الأساسي"},
-        {"type":"p","t":"قرار الشكل يعتمد على: عدد الملاك، وجود مستثمرين أجانب، الرغبة في توزيعات غير متناسبة، الحاجة إلى رفع رأس المال، والرغبة في تجنب الازدواج الضريبي."}],
-   "en":[{"type":"h","t":"C corporation"},
-        {"type":"ul","items":["A taxable entity on its own income, with distributions taxed again to the shareholder.","Dividends received deduction at varying percentages depending on ownership.","Charitable contributions limited to a percentage of taxable income before the deduction.","A current loss is carried and deducted within a percentage limit in later years.","Alternative minimum tax on adjusted income once the exemption is exceeded.","Accumulated earnings tax where retention goes beyond business needs.","Distributions may first be a return of paid-in capital before being taxed as a dividend."]},
-        {"type":"h","t":"S corporation"},
-        {"type":"ul","items":["Transparency: income and loss flow to shareholders in proportion to ownership.","Requirements: a limited number of shareholders, eligible shareholders only, and one class of stock.","Separately stated items: capital gains, charitable gifts, investment income and business income.","Basis rises with income and falls with distributions, and never goes below zero.","A loss above basis is suspended and deducted once basis is available.","A distribution above basis is generally treated as capital gain.","The corporation becomes a C corporation if it loses an eligibility condition."]},
-        {"type":"h","t":"Partnership"},
-        {"type":"ul","items":["No tax at the partnership level; it files an information return only.","Each partner includes its share of income on its own return.","Outside basis: contributions plus share of income minus distributions minus share of losses.","Inside basis: the basis of the partnership’s assets.","A cash distribution above outside basis is recognised as gain.","Guaranteed payments to a partner are deducted by the partnership and ordinary income to the partner.","Contributing property to a partnership realises no gain, and basis carries over.","Hot assets (inventory and receivables) are protected from capital treatment on sale."]},
-        {"type":"h","t":"Differences between the two transparent forms"},
-        {"type":"ul","items":["S corporation: limited shareholders, one class of stock and ownership restrictions.","Partnership: flexible special allocations, and investors may be entities.","In an S corporation, distributions do not reduce basis for debt, while a partner’s basis includes a share of partnership debt.","A partnership’s non-cash distribution can realise gain where it exceeds basis."]},
-        {"type":"h","t":"Core planning"},
-        {"type":"p","t":"The choice of form depends on the number of owners, whether foreign investors exist, whether disproportionate distributions are wanted, the need to raise capital, and the wish to avoid double taxation."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "الشركة المساهمة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "كيان خاضع للضريبة على دخله، والتوزيعات تُفرض على المساهم مرة أخرى.",
+      "خصم التوزيعات المستلمة من شركات أخرى بنسب متفاوتة بحسب نسبة الملكية.",
+      "التبرعات الخيرية بحد نسبة من الدخل الخاضع قبل الخصم.",
+      "خسارة السنة تُرحّل وتُخصم بحد نسبة من الدخل الخاضع في السنوات التالية.",
+      "ضريبة الحد الأدنى البديلة على الدخل المعدّل عند تجاوز الحد.",
+      "ضريبة الأرباح المحتجزة غير المبررة تُفرض عند تجاوز احتياجات العمل.",
+      "التوزيعات قد تُعاد لرأس المال المدفوع قبل أن تُعامل توزيعًا خاضعًا."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "شركة S"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الشفافية: الدخل والخسارة ينتقلان إلى المساهمين بنسبة ملكيتهم.",
+      "الشروط: عدد محدود من المساهمين، ومساهمون مؤهلون فقط، ونوع واحد من الأسهم.",
+      "البنود تُمرّر منفصلة: أرباح رأسمالية، وتبرعات، ودخل استثماري، ودخل نشاط.",
+      "الأساس يزيد بالدخل ويقل بالتوزيعات، ولا يقل عن صفر.",
+      "الخسارة الزائدة عن الأساس تُؤجل وتُخصم عند توفر أساس كافٍ.",
+      "التوزيع الزائد عن الأساس يُعامل ربحًا رأسماليًا عادةً.",
+      "الشركة تُصبح شركة C إذا فقدت شرطًا من شروط الأهلية."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الشراكة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "لا تُفرض ضريبة على الشراكة نفسها، بل تُقدّم إقرارًا معلوماتيًا فقط.",
+      "كل شريك يضيف حصته من الدخل إلى إقراره الشخصي.",
+      "الأساس الخارجي: المساهمة زائد حصة الدخل ناقص التوزيعات ناقص حصة الخسارة.",
+      "الأساس الداخلي: أساس أصول الشراكة.",
+      "التوزيع النقدي الزائد عن الأساس الخارجي يُعترف به ربحًا.",
+      "المدفوعات المضمونة للشريك تُخصم للشراكة وتُعترف دخلًا عاديًا للشريك.",
+      "مساهمة أصل في الشراكة لا تُحقّق ربحًا عند المساهمة، ويُرحّل الأساس.",
+      "الأصول الساخنة (مخزون ومدينون) تُمنع من المعالجة الرأسمالية عند البيع."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الفروق بين الشكلين الشفافين"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الشركة S: مساهمون محدودون، أسهم نوع واحد، وقيود على من يملكها.",
+      "الشراكة: مرونة في التوزيعات الخاصة، ويمكن أن يكون فيها مستثمرون وكيانات.",
+      "الشركة S: التوزيعات لا تُخفض الأساس بالديون، بينما في الشراكة يزيد الأساس بحصة الدين.",
+      "الشراكة: التوزيع غير النقدي قد يُحقّق ربحًا إذا تجاوز الأساس."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التخطيط الأساسي"
+    },
+    {
+     "type": "p",
+     "t": "قرار الشكل يعتمد على: عدد الملاك، وجود مستثمرين أجانب، الرغبة في توزيعات غير متناسبة، الحاجة إلى رفع رأس المال، والرغبة في تجنب الازدواج الضريبي."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "C corporation"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A taxable entity on its own income, with distributions taxed again to the shareholder.",
+      "Dividends received deduction at varying percentages depending on ownership.",
+      "Charitable contributions limited to a percentage of taxable income before the deduction.",
+      "A current loss is carried and deducted within a percentage limit in later years.",
+      "Alternative minimum tax on adjusted income once the exemption is exceeded.",
+      "Accumulated earnings tax where retention goes beyond business needs.",
+      "Distributions may first be a return of paid-in capital before being taxed as a dividend."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "S corporation"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Transparency: income and loss flow to shareholders in proportion to ownership.",
+      "Requirements: a limited number of shareholders, eligible shareholders only, and one class of stock.",
+      "Separately stated items: capital gains, charitable gifts, investment income and business income.",
+      "Basis rises with income and falls with distributions, and never goes below zero.",
+      "A loss above basis is suspended and deducted once basis is available.",
+      "A distribution above basis is generally treated as capital gain.",
+      "The corporation becomes a C corporation if it loses an eligibility condition."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Partnership"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "No tax at the partnership level; it files an information return only.",
+      "Each partner includes its share of income on its own return.",
+      "Outside basis: contributions plus share of income minus distributions minus share of losses.",
+      "Inside basis: the basis of the partnership’s assets.",
+      "A cash distribution above outside basis is recognised as gain.",
+      "Guaranteed payments to a partner are deducted by the partnership and ordinary income to the partner.",
+      "Contributing property to a partnership realises no gain, and basis carries over.",
+      "Hot assets (inventory and receivables) are protected from capital treatment on sale."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Differences between the two transparent forms"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "S corporation: limited shareholders, one class of stock and ownership restrictions.",
+      "Partnership: flexible special allocations, and investors may be entities.",
+      "In an S corporation, distributions do not reduce basis for debt, while a partner’s basis includes a share of partnership debt.",
+      "A partnership’s non-cash distribution can realise gain where it exceeds basis."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Core planning"
+    },
+    {
+     "type": "p",
+     "t": "The choice of form depends on the number of owners, whether foreign investors exist, whether disproportionate distributions are wanted, the need to raise capital, and the wish to avoid double taxation."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"في الممارسة، أهم اختبار في الشركة S هو استمرار الأهلية: مساهم غير مؤهل أو نوع ثانٍ من الأسهم يبطل الانتخاب بأثر رجعي، ويتحول الكيان إلى شركة خاضعة."},
-        {"type":"p","t":"في الشراكة، الخطأ الشائع هو توزيع نقدي يتجاوز الأساس بلا الاعتراف بالربح. جدول الأساس هو ما يمنع هذا الخطأ."},
-        {"type":"p","t":"في الشركة المساهمة، يجب مراجعة خصم التوزيعات المستلمة وحد التبرعات وخسارة السنة المرحّلة، لأنها البنود التي تُغيّر الدخل الخاضع بسرعة."},
-        {"type":"note","t":"قاعدة عملية: لا تُقرّر شكل الكيان قبل حساب أثر التوزيعات على المالك؛ الشكل الذي يبدو أرخص قد يكون الأغلى عند التوزيع."}],
-   "en":[{"type":"p","t":"In practice, the key S corporation test is continuing eligibility: an ineligible shareholder or a second class of stock invalidates the election retroactively and the entity becomes taxable."},
-        {"type":"p","t":"In a partnership, the common error is a cash distribution above basis without recognising gain. The basis schedule is what prevents it."},
-        {"type":"p","t":"In a corporation, review the dividends received deduction, the charitable limit and the loss carryforward, because these change taxable income quickly."},
-        {"type":"note","t":"A workable rule: never choose the entity form before computing the effect of distributions on the owner; the cheaper-looking form can be the more expensive one when it distributes."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الممارسة، أهم اختبار في الشركة S هو استمرار الأهلية: مساهم غير مؤهل أو نوع ثانٍ من الأسهم يبطل الانتخاب بأثر رجعي، ويتحول الكيان إلى شركة خاضعة."
+    },
+    {
+     "type": "p",
+     "t": "في الشراكة، الخطأ الشائع هو توزيع نقدي يتجاوز الأساس بلا الاعتراف بالربح. جدول الأساس هو ما يمنع هذا الخطأ."
+    },
+    {
+     "type": "p",
+     "t": "في الشركة المساهمة، يجب مراجعة خصم التوزيعات المستلمة وحد التبرعات وخسارة السنة المرحّلة، لأنها البنود التي تُغيّر الدخل الخاضع بسرعة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: لا تُقرّر شكل الكيان قبل حساب أثر التوزيعات على المالك؛ الشكل الذي يبدو أرخص قد يكون الأغلى عند التوزيع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice, the key S corporation test is continuing eligibility: an ineligible shareholder or a second class of stock invalidates the election retroactively and the entity becomes taxable."
+    },
+    {
+     "type": "p",
+     "t": "In a partnership, the common error is a cash distribution above basis without recognising gain. The basis schedule is what prevents it."
+    },
+    {
+     "type": "p",
+     "t": "In a corporation, review the dividends received deduction, the charitable limit and the loss carryforward, because these change taxable income quickly."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: never choose the entity form before computing the effect of distributions on the owner; the cheaper-looking form can be the more expensive one when it distributes."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"شركة S مساهمها الوحيد بدأ بأساس ٨٠٫٠٠٠. حققت السنة دخلًا عاديًا ١٢٠٫٠٠٠، وأرباحًا رأسمالية طويلة الأجل ٣٠٫٠٠٠، وتبرعات خيرية ١٠٫٠٠٠، ووزّعت ١٥٠٫٠٠٠ نقدًا. وفي الشركة الشريكة، شريك أساسه ٥٠٫٠٠٠ وحصته من الخسارة ٧٠٫٠٠٠ ووزّع عليه ٢٠٫٠٠٠ نقدًا."},
-        {"type":"calc","title":"الأساس والتوزيع في الشكلين","lines":[["أساس مساهم S بعد الدخل","٨٠٫٠٠٠ + ١٢٠٫٠٠٠ + ٣٠٫٠٠٠ − ١٠٫٠٠٠ = ٢٢٠٫٠٠٠ ريال"],["التوزيع ١٥٠٫٠٠٠","أقل من الأساس، فلا ربح من التوزيع"],["الأساس بعد التوزيع","٢٢٠٫٠٠٠ − ١٥٠٫٠٠٠ = ٧٠٫٠٠٠ ريال"],["الخسارة المتاحة للشريك","الأساس ٥٠٫٠٠٠ فقط من أصل ٧٠٫٠٠٠"],["الخسارة المؤجلة","٧٠٫٠٠٠ − ٥٠٫٠٠٠ = ٢٠٫٠٠٠ ريال"],["التوزيع ٢٠٫٠٠٠ بعد استنفاد الأساس","٢٠٫٠٠٠ ربحًا معترفًا به"]]},
-        {"type":"ol","items":["في شركة S، الأساس يزيد بالدخل العادي والرأسمالي، وينقص بالتوزيعات والتبرعات الممرّرة، فيصبح ٢٢٠٫٠٠٠ قبل التوزيع.","التوزيع ١٥٠٫٠٠٠ أقل من الأساس، فلا يُعترف بربح، والأساس المتبقي ٧٠٫٠٠٠.","في الشراكة، الخسارة ٧٠٫٠٠٠ محدودة بالأساس ٥٠٫٠٠٠، فيُخصم ٥٠٫٠٠٠ ويُؤجل ٢٠٫٠٠٠.","التوزيع ٢٠٫٠٠٠ بعد استنفاد الأساس يُعترف به ربحًا، لأن التوزيع لا يخفض الأساس تحت الصفر.","الإفصاح: جدول الأساس، والبنود الممرّرة منفصلة، والخسائر المؤجلة، وترتيب التوزيعات."]},
-        {"type":"p","t":"الدرس: في الشكل الشفاف، الأساس سقف للخسارة وسقف للتوزيع المعفى. من لا يحسبه يخطئ في الاتجاهين."}],
-   "en":[{"type":"p","t":"A single-shareholder S corporation starts with basis of 80,000. For the year it has ordinary income of 120,000, long-term capital gain of 30,000, charitable gifts of 10,000 and distributes 150,000 cash. Separately, a partner with basis of 50,000 has a 70,000 loss share and receives a 20,000 cash distribution."},
-        {"type":"calc","title":"Basis and distribution in both forms","lines":[["S shareholder basis after income","80,000 + 120,000 + 30,000 − 10,000 = SAR 220,000"],["The 150,000 distribution","Below basis, so no gain on distribution"],["Basis after the distribution","220,000 − 150,000 = SAR 70,000"],["Loss usable by the partner","Basis of 50,000 out of the 70,000 share"],["Suspended loss","70,000 − 50,000 = SAR 20,000"],["The 20,000 distribution after basis is exhausted","Recognised as SAR 20,000 of gain"]]},
-        {"type":"ol","items":["In the S corporation, basis rises with ordinary and capital income and falls with distributions and passed-through charitable gifts, reaching 220,000 before the distribution.","The 150,000 distribution is below basis, so no gain arises, and basis remaining is 70,000.","In the partnership, the 70,000 loss is limited to basis of 50,000, so 50,000 is deducted and 20,000 suspended.","The 20,000 distribution after basis is exhausted is recognised as gain, because a distribution cannot reduce basis below zero.","Disclose the basis schedule, separately stated items, suspended losses and the order of distributions."]},
-        {"type":"p","t":"The lesson: in a transparent entity, basis is both the loss ceiling and the ceiling for tax-free distribution. Failing to compute it errs in both directions."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة S مساهمها الوحيد بدأ بأساس ٨٠٫٠٠٠. حققت السنة دخلًا عاديًا ١٢٠٫٠٠٠، وأرباحًا رأسمالية طويلة الأجل ٣٠٫٠٠٠، وتبرعات خيرية ١٠٫٠٠٠، ووزّعت ١٥٠٫٠٠٠ نقدًا. وفي الشركة الشريكة، شريك أساسه ٥٠٫٠٠٠ وحصته من الخسارة ٧٠٫٠٠٠ ووزّع عليه ٢٠٫٠٠٠ نقدًا."
+    },
+    {
+     "type": "calc",
+     "title": "الأساس والتوزيع في الشكلين",
+     "lines": [
+      [
+       "أساس مساهم S بعد الدخل",
+       "٨٠٫٠٠٠ + ١٢٠٫٠٠٠ + ٣٠٫٠٠٠ − ١٠٫٠٠٠ = ٢٢٠٫٠٠٠ ريال"
+      ],
+      [
+       "التوزيع ١٥٠٫٠٠٠",
+       "أقل من الأساس، فلا ربح من التوزيع"
+      ],
+      [
+       "الأساس بعد التوزيع",
+       "٢٢٠٫٠٠٠ − ١٥٠٫٠٠٠ = ٧٠٫٠٠٠ ريال"
+      ],
+      [
+       "الخسارة المتاحة للشريك",
+       "الأساس ٥٠٫٠٠٠ فقط من أصل ٧٠٫٠٠٠"
+      ],
+      [
+       "الخسارة المؤجلة",
+       "٧٠٫٠٠٠ − ٥٠٫٠٠٠ = ٢٠٫٠٠٠ ريال"
+      ],
+      [
+       "التوزيع ٢٠٫٠٠٠ بعد استنفاد الأساس",
+       "٢٠٫٠٠٠ ربحًا معترفًا به"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "في شركة S، الأساس يزيد بالدخل العادي والرأسمالي، وينقص بالتوزيعات والتبرعات الممرّرة، فيصبح ٢٢٠٫٠٠٠ قبل التوزيع.",
+      "التوزيع ١٥٠٫٠٠٠ أقل من الأساس، فلا يُعترف بربح، والأساس المتبقي ٧٠٫٠٠٠.",
+      "في الشراكة، الخسارة ٧٠٫٠٠٠ محدودة بالأساس ٥٠٫٠٠٠، فيُخصم ٥٠٫٠٠٠ ويُؤجل ٢٠٫٠٠٠.",
+      "التوزيع ٢٠٫٠٠٠ بعد استنفاد الأساس يُعترف به ربحًا، لأن التوزيع لا يخفض الأساس تحت الصفر.",
+      "الإفصاح: جدول الأساس، والبنود الممرّرة منفصلة، والخسائر المؤجلة، وترتيب التوزيعات."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: في الشكل الشفاف، الأساس سقف للخسارة وسقف للتوزيع المعفى. من لا يحسبه يخطئ في الاتجاهين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A single-shareholder S corporation starts with basis of 80,000. For the year it has ordinary income of 120,000, long-term capital gain of 30,000, charitable gifts of 10,000 and distributes 150,000 cash. Separately, a partner with basis of 50,000 has a 70,000 loss share and receives a 20,000 cash distribution."
+    },
+    {
+     "type": "calc",
+     "title": "Basis and distribution in both forms",
+     "lines": [
+      [
+       "S shareholder basis after income",
+       "80,000 + 120,000 + 30,000 − 10,000 = SAR 220,000"
+      ],
+      [
+       "The 150,000 distribution",
+       "Below basis, so no gain on distribution"
+      ],
+      [
+       "Basis after the distribution",
+       "220,000 − 150,000 = SAR 70,000"
+      ],
+      [
+       "Loss usable by the partner",
+       "Basis of 50,000 out of the 70,000 share"
+      ],
+      [
+       "Suspended loss",
+       "70,000 − 50,000 = SAR 20,000"
+      ],
+      [
+       "The 20,000 distribution after basis is exhausted",
+       "Recognised as SAR 20,000 of gain"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "In the S corporation, basis rises with ordinary and capital income and falls with distributions and passed-through charitable gifts, reaching 220,000 before the distribution.",
+      "The 150,000 distribution is below basis, so no gain arises, and basis remaining is 70,000.",
+      "In the partnership, the 70,000 loss is limited to basis of 50,000, so 50,000 is deducted and 20,000 suspended.",
+      "The 20,000 distribution after basis is exhausted is recognised as gain, because a distribution cannot reduce basis below zero.",
+      "Disclose the basis schedule, separately stated items, suspended losses and the order of distributions."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: in a transparent entity, basis is both the loss ceiling and the ceiling for tax-free distribution. Failing to compute it errs in both directions."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["C: ضريبة على الكيان وعلى التوزيعات.","S: شفافية مع شروط أهلية ونوع سهم واحد.","الشراكة: لا ضريبة على الكيان، وإقرار معلوماتي فقط.","الأساس يزيد بالدخل وبحصة الدين في الشراكة، ويقل بالتوزيعات.","الخسارة محدودة بالأساس، والزائد يُؤجل.","التوزيع الزائد عن الأساس ربح.","المدفوعات المضمونة دخل عادي للشريك وخصم للشراكة."]},
-        {"type":"ul","items":["خطأ شائع: خصم خسارة شراكة تتجاوز الأساس.","خطأ شائع: معالجة توزيع زائد عن الأساس كتوزيع معفى.","خطأ شائع: إغفال زيادة الأساس بحصة الدين في الشراكة فقط.","خطأ شائع: نسيان أن فقدان شرط الأهلية يُبطل انتخاب S بأثر رجعي.","خطأ شائع: جمع البنود الممرّرة في رقم واحد بدل تمريرها منفصلة."]},
-        {"type":"note","t":"سؤال متكرر: «هل تُفرض ضريبة على الشراكة؟» لا، تُقدّم إقرارًا معلوماتيًا ويُفرض الضريبة على الشركاء."}],
-   "en":[{"type":"ul","items":["C corporation: tax at the entity and on distributions.","S corporation: transparency with eligibility rules and one class of stock.","Partnership: no entity-level tax, only an information return.","Basis rises with income and, in a partnership, with a share of debt, and falls with distributions.","A loss is limited to basis and the excess is suspended.","A distribution above basis is gain.","Guaranteed payments are ordinary income to the partner and a deduction to the partnership."]},
-        {"type":"ul","items":["Common mistake: deducting a partnership loss above basis.","Common mistake: treating a distribution above basis as tax-free.","Common mistake: missing the debt-inclusive basis rule that applies only to partnerships.","Common mistake: forgetting that losing an eligibility condition voids an S election retroactively.","Common mistake: combining separately stated items into one figure."]},
-        {"type":"note","t":"A recurring question asks whether a partnership pays tax: it does not; it files an information return and the partners are taxed."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "C: ضريبة على الكيان وعلى التوزيعات.",
+      "S: شفافية مع شروط أهلية ونوع سهم واحد.",
+      "الشراكة: لا ضريبة على الكيان، وإقرار معلوماتي فقط.",
+      "الأساس يزيد بالدخل وبحصة الدين في الشراكة، ويقل بالتوزيعات.",
+      "الخسارة محدودة بالأساس، والزائد يُؤجل.",
+      "التوزيع الزائد عن الأساس ربح.",
+      "المدفوعات المضمونة دخل عادي للشريك وخصم للشراكة."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: خصم خسارة شراكة تتجاوز الأساس.",
+      "خطأ شائع: معالجة توزيع زائد عن الأساس كتوزيع معفى.",
+      "خطأ شائع: إغفال زيادة الأساس بحصة الدين في الشراكة فقط.",
+      "خطأ شائع: نسيان أن فقدان شرط الأهلية يُبطل انتخاب S بأثر رجعي.",
+      "خطأ شائع: جمع البنود الممرّرة في رقم واحد بدل تمريرها منفصلة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «هل تُفرض ضريبة على الشراكة؟» لا، تُقدّم إقرارًا معلوماتيًا ويُفرض الضريبة على الشركاء."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "C corporation: tax at the entity and on distributions.",
+      "S corporation: transparency with eligibility rules and one class of stock.",
+      "Partnership: no entity-level tax, only an information return.",
+      "Basis rises with income and, in a partnership, with a share of debt, and falls with distributions.",
+      "A loss is limited to basis and the excess is suspended.",
+      "A distribution above basis is gain.",
+      "Guaranteed payments are ordinary income to the partner and a deduction to the partnership."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: deducting a partnership loss above basis.",
+      "Common mistake: treating a distribution above basis as tax-free.",
+      "Common mistake: missing the debt-inclusive basis rule that applies only to partnerships.",
+      "Common mistake: forgetting that losing an eligibility condition voids an S election retroactively.",
+      "Common mistake: combining separately stated items into one figure."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question asks whether a partnership pays tax: it does not; it files an information return and the partners are taxed."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"ضريبة الكيانات تدور حول سؤال الخضوع: الشركة المساهمة كيان خاضع مع ازدواج على التوزيعات وخصومات محدودة، وشركة S شفافة بشروط أهلية صارمة، والشراكة شفافة بمرونة أكبر وحصة في الدين ترفع الأساس. الأساس هو الحد الذي يحكم الخسارة والتوزيع، والبنود تُمرّر منفصلة في الشكلين الشفافين."},
-        {"type":"p","t":"القاعدة الجامعة: الكيان الخاضع يدفع، والكيان الشفاف يمرّر، والأساس يحكم ما يمكن خصمه أو توزيعه."}],
-   "en":[{"type":"p","t":"Entity tax turns on the question of who is taxed: a corporation is a taxable entity with double taxation on distributions and limited deductions, an S corporation is transparent with strict eligibility rules, and a partnership is transparent with more flexibility and a debt share that increases basis. Basis is the ceiling that governs both loss and distribution, and items pass through separately in both transparent forms."},
-        {"type":"p","t":"The unifying rule: a taxable entity pays, a transparent entity passes through, and basis governs what may be deducted or distributed."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ضريبة الكيانات تدور حول سؤال الخضوع: الشركة المساهمة كيان خاضع مع ازدواج على التوزيعات وخصومات محدودة، وشركة S شفافة بشروط أهلية صارمة، والشراكة شفافة بمرونة أكبر وحصة في الدين ترفع الأساس. الأساس هو الحد الذي يحكم الخسارة والتوزيع، والبنود تُمرّر منفصلة في الشكلين الشفافين."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: الكيان الخاضع يدفع، والكيان الشفاف يمرّر، والأساس يحكم ما يمكن خصمه أو توزيعه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Entity tax turns on the question of who is taxed: a corporation is a taxable entity with double taxation on distributions and limited deductions, an S corporation is transparent with strict eligibility rules, and a partnership is transparent with more flexibility and a debt share that increases basis. Basis is the ceiling that governs both loss and distribution, and items pass through separately in both transparent forms."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: a taxable entity pays, a transparent entity passes through, and basis governs what may be deducted or distributed."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"calc","title":"صيغ متكررة","lines":[["أساس الشريك","المساهمة + حصة الدخل + حصة الدين − التوزيعات − الخسائر"],["الخسارة المسموحة","الأقل بين حصة الخسارة والأساس"],["التوزيع المعفى","الأقل بين التوزيع والأساس"],["الدخل الخاضع للشركة","الدخل قبل خصم التوزيعات المستلمة − خصم التوزيعات − التبرعات المسموحة"],["خسارة الشركة المرحّلة","تُخصم بحد نسبة من الدخل الخاضع في السنة التالية"],["الازدواج الضريبي","ضريبة الشركة + ضريبة المساهم على التوزيع"]]},
-        {"type":"table","title":"مقارنة الشكلين الشفافين","head":["البند","شركة S","شراكة"],"rows":[["الضريبة على الكيان","لا","لا"],["عدد الملاك","محدود","غير محدود"],["حصة الدين في الأساس","لا","نعم"],["التوزيعات غير المتناسبة","ممنوعة عمليًا","مسموحة باتفاق"],["المدفوعات المضمونة","أجر معقول للمساهم","دخل عادي للشريك"]]}],
-   "en":[{"type":"calc","title":"Recurring formulas","lines":[["Partner basis","contributions + share of income + share of debt − distributions − losses"],["Allowed loss","the lower of the loss share and basis"],["Tax-free distribution","the lower of the distribution and basis"],["Corporate taxable income","income before the dividends received deduction − that deduction − allowed charitable gifts"],["Corporate loss carryforward","deducted within a percentage limit of taxable income in the following year"],["Double taxation","entity tax + shareholder tax on the distribution"]]},
-        {"type":"table","title":"Comparing the two transparent forms","head":["Item","S corporation","Partnership"],"rows":[["Entity-level tax","None","None"],["Number of owners","Limited","Unlimited"],["Debt included in basis","No","Yes"],["Disproportionate distributions","Practically prohibited","Allowed by agreement"],["Guaranteed payments","Reasonable compensation to a shareholder","Ordinary income to the partner"]]}]
+  {
+   "h_ar": "الشراكة: توزيع الدخل والأساس",
+   "h_en": "Partnerships: allocating income and tracking basis",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الشراكة لا تدفع ضريبة، بل توزّع الدخل على الشركاء بحسب اتفاقية الشراكة، ويُعترف به على الشريك ولو لم يُوزَّع نقدًا. والأساس في حصة الشريك يتحرك سنويًا: يزيد بنصيبه من الدخل، وينقص بالتوزيعات، ويزيد بمساهمات إضافية."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حركة الأساس",
+     "lines": [
+      [
+       "أساس حصة الشريك في بداية السنة ١٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "نصيبه من دخل الشراكة ٦٠ ألفًا (يُعترف به ولو لم يُقبض)",
+       "زيادة"
+      ],
+      [
+       "توزيعات نقدية ٢٥ ألفًا",
+       "نقص"
+      ],
+      [
+       "مساهمة إضافية ١٥ ألفًا",
+       "زيادة"
+      ],
+      [
+       "الأساس في نهاية السنة = ١٠٠ + ٦٠ − ٢٥ + ١٥ = ١٥٠ ألفًا",
+       "نتيجة"
+      ],
+      [
+       "أي خسائر تزيد فوق الأساس تُعلَّق ولا تُخصم في السنة نفسها",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "بنود خاصة وقواعد لا تُخترق"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "بعض البنود تُوزَّع بحسب حصة الملكية لا بحسب اتفاق التوزيع (مثل التبرعات والخصومات الخيرية في بعض الأنظمة).",
+      "توزيع الخسائر محدود بالأساس: لا خسارة تُخصم قبل تكوين أساس كافٍ.",
+      "الشريك لا يعترف بربح عند استلامه حصته من أصل الشراكة عند التصفية إلا بمقدار ما يزيد عن أساسه.",
+      "الشراكة تُقدّم إقرارًا معلوماتيًا، والشريك يُدرج نصيبه في إقراره.",
+      "التوزيع غير النقدي يُقاس بقيمته العادلة عند التوزيع، والفرق عن الأساس ربح."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: توزيع أصل عيني",
+     "lines": [
+      [
+       "أساس حصة الشريك ٨٠ ألفًا، ووزّعت الشراكة أصلًا قيمته العادلة ١٢٠ ألفًا وأساسه في الشراكة ٧٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "الشريك يعترف بربح ٤٠ ألفًا (١٢٠ − ٨٠)",
+       "حساب"
+      ],
+      [
+       "أساس الأصل في يد الشريك = القيمة العادلة ١٢٠ ألفًا",
+       "أساس جديد"
+      ],
+      [
+       "الشراكة تعترف بربح ٥٠ ألفًا (١٢٠ − ٧٠) في إقرارها المعلوماتي",
+       "مستوى الشراكة"
+      ],
+      [
+       "الخلاصة: التوزيع العيني ليس معاملة صامتة",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الشريك يدفع على نصيبه من الدخل لا على ما قبضه. والأساس هو الحساب الذي يحمي من الازدواج."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A partnership pays no tax but allocates income to partners per the agreement, and the partner recognises it even without a cash distribution. The partner's basis moves each year: up by the share of income, down by distributions, up by additional contributions."
+    },
+    {
+     "type": "calc",
+     "title": "Example: basis movement",
+     "lines": [
+      [
+       "The partner's basis at the start of the year is 100k",
+       "Data"
+      ],
+      [
+       "Share of partnership income 60k (recognised even if not received)",
+       "Increase"
+      ],
+      [
+       "Cash distributions 25k",
+       "Decrease"
+      ],
+      [
+       "Additional contribution 15k",
+       "Increase"
+      ],
+      [
+       "Closing basis = 100 + 60 - 25 + 15 = 150k",
+       "Result"
+      ],
+      [
+       "Losses beyond basis are suspended and not deducted in that year",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Special items and rules not broken"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Some items are allocated by ownership share rather than the allocation agreement (charitable contributions and certain credits in some regimes).",
+      "Loss allocation is limited to basis: no loss is deducted before sufficient basis exists.",
+      "A partner recognises no gain on receiving a distribution of partnership property on liquidation except to the extent it exceeds basis.",
+      "The partnership files an information return and each partner includes the allocated share.",
+      "A non-cash distribution is measured at fair value, and the excess over basis is gain."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a distribution in kind",
+     "lines": [
+      [
+       "Partner basis 80k, and the partnership distributed property with fair value 120k and partnership basis 70k",
+       "Data"
+      ],
+      [
+       "The partner recognises 40k of gain (120 - 80)",
+       "Computation"
+      ],
+      [
+       "The property's basis in the partner's hands = fair value 120k",
+       "New basis"
+      ],
+      [
+       "The partnership recognises 50k (120 - 70) on its information return",
+       "Partnership level"
+      ],
+      [
+       "Conclusion: a distribution in kind is not a silent transaction",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a partner pays on the share of income, not on what was received. Basis is the account that prevents double taxation."
+    }
+   ]
+  },
+  {
+   "h_ar": "الكيانات الشفافة وشروط الأهلية",
+   "h_en": "Flow-through entities and eligibility conditions",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الكيان الشفاف لا يدفع ضريبة على دخله، بل يمرّره إلى المالكين. والاختيار ليس حرًا تمامًا: هناك شروط عدد وأنواع مالكين، وشرط مصدر الدخل، وفقدان الأهلية يُحوّل الكيان إلى كيان خاضع."
+    },
+    {
+     "type": "table",
+     "title": "الشروط الشائعة",
+     "head": [
+      "الشرط",
+      "المعنى",
+      "أثر الإخلال"
+     ],
+     "rows": [
+      [
+       "عدد الملاك",
+       "حد أقصى نظامي",
+       "فقدان الأهلية"
+      ],
+      [
+       "نوع المالك",
+       "أفراد وtrusts معينة لا شركات",
+       "فقدان الأهلية"
+      ],
+      [
+       "مصدر الدخل",
+       "نسبة محددة من دخل سلبي",
+       "إعادة تصنيف الدخل"
+      ],
+      [
+       "كيان واحد من الفئة",
+       "لا كيانان",
+       "يُمنع الاختيار"
+      ],
+      [
+       "الإقرار المعلوماتي",
+       "يُقدَّم في موعده",
+       "غرامات وتأخير"
+      ],
+      [
+       "التوزيع المتساوي",
+       "لا يشترط للاعتراف الضريبي",
+       "يُوزَّع بحسب الاتفاق"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "متى تخرج التوزيعات من دائرة الضريبة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "التوزيع من كيان شفاف ليس حدثًا ضريبيًا في ذاته؛ الربح خُضع للضريبة عند المالك عند تحققه.",
+      "التوزيع من كيان خاضع يُعامل كتوزيع أرباح: قد يخضع لضريبة أو يُعفى جزئيًا بحسب النظام.",
+      "العائد على رأس المال (Return of capital) ليس دخلًا: يُخفّض الأساس، ويصبح ربحًا عند البيع.",
+      "تصنيف التوزيع يعتمد على الأرباح المحتجزة والأساس، لا على وصف الشركة له.",
+      "تجاوز التوزيع للأساس يُنتج ربحًا رأسماليًا، لا دخلًا عاديًا في العادة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: تصنيف التوزيع",
+     "lines": [
+      [
+       "أساس المالك ٤٠ ألفًا، وتلقى توزيعًا ٦٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "٤٠ ألفًا عائد رأس مال يخفّض الأساس إلى صفر",
+       "تصنيف"
+      ],
+      [
+       "٢٠ ألفًا ربح رأسمالي لزيادته عن الأساس",
+       "تصنيف"
+      ],
+      [
+       "لو كان هناك أرباح محتجزة كافية، قد يُعامل الجزء الأول كتوزيع أرباح بحسب النظام",
+       "استثناء"
+      ],
+      [
+       "التوثيق: مصدر التوزيع وحساب الأساس",
+       "ملف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تُصنَّف التوزيعة باسمها بل بحسابها: أرباح محتجزة، ثم أساس، ثم ربح رأسمالي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A flow-through entity pays no tax on its income but passes it to owners. The election is not entirely free: there are limits on the number and type of owners, conditions on income source, and loss of eligibility turns the entity into a taxable one."
+    },
+    {
+     "type": "table",
+     "title": "Common conditions",
+     "head": [
+      "Condition",
+      "Meaning",
+      "Effect of breach"
+     ],
+     "rows": [
+      [
+       "Number of owners",
+       "A statutory maximum",
+       "Loss of eligibility"
+      ],
+      [
+       "Type of owner",
+       "Individuals and certain trusts, not corporations",
+       "Loss of eligibility"
+      ],
+      [
+       "Income source",
+       "A specified share of passive income",
+       "Recharacterisation of income"
+      ],
+      [
+       "One entity of the class",
+       "Not two",
+       "The election is denied"
+      ],
+      [
+       "Information return",
+       "Filed on time",
+       "Penalties and delay"
+      ],
+      [
+       "Equal distributions",
+       "Not required for tax recognition",
+       "Allocated per the agreement"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "When distributions fall outside tax"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A distribution from a flow-through entity is not itself a taxable event; the profit was taxed at the owner level when earned.",
+      "A distribution from a taxable entity is a dividend: it may be taxed or partly exempt by statute.",
+      "A return of capital is not income: it reduces basis and becomes gain on sale.",
+      "Classification depends on retained earnings and basis, not on the company's description.",
+      "A distribution beyond basis produces capital gain, not ordinarily ordinary income."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: classifying a distribution",
+     "lines": [
+      [
+       "Owner basis 40k, receiving a 60k distribution",
+       "Data"
+      ],
+      [
+       "40k is a return of capital reducing basis to nil",
+       "Classification"
+      ],
+      [
+       "20k is capital gain because it exceeds basis",
+       "Classification"
+      ],
+      [
+       "With sufficient retained earnings, part may be a dividend under the statute",
+       "Exception"
+      ],
+      [
+       "Documentation: the source of the distribution and the basis computation",
+       "File"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a distribution is classified by computation, not by name: retained earnings, then basis, then capital gain."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات",
+     "lines": [
+      [
+       "أساس الشريك = أساس بداية + نصيب الدخل + مساهمات − توزيعات − نصيب الخسائر (بحد الأساس)",
+       "أساس"
+      ],
+      [
+       "نصيب الشريك = الدخل المعدّل للشراكة × نسبة التوزيع",
+       "توزيع"
+      ],
+      [
+       "الربح على توزيع عيني = القيمة العادلة − أساس الشريك",
+       "قياس"
+      ],
+      [
+       "عائد رأس المال = الأقل بين التوزيع والأساس",
+       "تصنيف"
+      ],
+      [
+       "الربح الرأسمالي = التوزيع − الأساس",
+       "تصنيف"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الشراكة لا تدفع ضريبة",
+       "قاعدة"
+      ],
+      [
+       "الخسارة محدودة بالأساس",
+       "قاعدة"
+      ],
+      [
+       "التوزيع العيني ليس صامتًا",
+       "قاعدة"
+      ],
+      [
+       "الأهلية شروط لا خيارات",
+       "قاعدة"
+      ],
+      [
+       "التصنيف بحساب لا بوصف",
+       "قاعدة"
+      ],
+      [
+       "الإقرار المعلوماتي إلزامي",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات: نصيب، أساس، أهلية. من حفظها ضبط الشراكة والكيان الشفاف معًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Computations",
+     "lines": [
+      [
+       "Partner basis = opening basis + income share + contributions - distributions - loss share (limited to basis)",
+       "Basis"
+      ],
+      [
+       "Partner share = partnership adjusted income x allocation percentage",
+       "Allocation"
+      ],
+      [
+       "Gain on a distribution in kind = fair value - partner basis",
+       "Measurement"
+      ],
+      [
+       "Return of capital = the lower of the distribution and basis",
+       "Classification"
+      ],
+      [
+       "Capital gain = distribution - basis",
+       "Classification"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A partnership pays no tax",
+       "Rule"
+      ],
+      [
+       "Losses are limited to basis",
+       "Rule"
+      ],
+      [
+       "A distribution in kind is not silent",
+       "Rule"
+      ],
+      [
+       "Eligibility is conditions, not choices",
+       "Rule"
+      ],
+      [
+       "Classification is by computation, not description",
+       "Rule"
+      ],
+      [
+       "The information return is mandatory",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words: share, basis, eligibility. Holding these covers partnerships and flow-through entities together."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "صيغ متكررة",
+     "lines": [
+      [
+       "أساس الشريك",
+       "المساهمة + حصة الدخل + حصة الدين − التوزيعات − الخسائر"
+      ],
+      [
+       "الخسارة المسموحة",
+       "الأقل بين حصة الخسارة والأساس"
+      ],
+      [
+       "التوزيع المعفى",
+       "الأقل بين التوزيع والأساس"
+      ],
+      [
+       "الدخل الخاضع للشركة",
+       "الدخل قبل خصم التوزيعات المستلمة − خصم التوزيعات − التبرعات المسموحة"
+      ],
+      [
+       "خسارة الشركة المرحّلة",
+       "تُخصم بحد نسبة من الدخل الخاضع في السنة التالية"
+      ],
+      [
+       "الازدواج الضريبي",
+       "ضريبة الشركة + ضريبة المساهم على التوزيع"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "مقارنة الشكلين الشفافين",
+     "head": [
+      "البند",
+      "شركة S",
+      "شراكة"
+     ],
+     "rows": [
+      [
+       "الضريبة على الكيان",
+       "لا",
+       "لا"
+      ],
+      [
+       "عدد الملاك",
+       "محدود",
+       "غير محدود"
+      ],
+      [
+       "حصة الدين في الأساس",
+       "لا",
+       "نعم"
+      ],
+      [
+       "التوزيعات غير المتناسبة",
+       "ممنوعة عمليًا",
+       "مسموحة باتفاق"
+      ],
+      [
+       "المدفوعات المضمونة",
+       "أجر معقول للمساهم",
+       "دخل عادي للشريك"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Recurring formulas",
+     "lines": [
+      [
+       "Partner basis",
+       "contributions + share of income + share of debt − distributions − losses"
+      ],
+      [
+       "Allowed loss",
+       "the lower of the loss share and basis"
+      ],
+      [
+       "Tax-free distribution",
+       "the lower of the distribution and basis"
+      ],
+      [
+       "Corporate taxable income",
+       "income before the dividends received deduction − that deduction − allowed charitable gifts"
+      ],
+      [
+       "Corporate loss carryforward",
+       "deducted within a percentage limit of taxable income in the following year"
+      ],
+      [
+       "Double taxation",
+       "entity tax + shareholder tax on the distribution"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Comparing the two transparent forms",
+     "head": [
+      "Item",
+      "S corporation",
+      "Partnership"
+     ],
+     "rows": [
+      [
+       "Entity-level tax",
+       "None",
+       "None"
+      ],
+      [
+       "Number of owners",
+       "Limited",
+       "Unlimited"
+      ],
+      [
+       "Debt included in basis",
+       "No",
+       "Yes"
+      ],
+      [
+       "Disproportionate distributions",
+       "Practically prohibited",
+       "Allowed by agreement"
+      ],
+      [
+       "Guaranteed payments",
+       "Reasonable compensation to a shareholder",
+       "Ordinary income to the partner"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"الشركات المساهمة والشركات الشفافة والشراكات","sub":"الجزء الثالث · القسم هـ — من يخضع للضريبة، شروط الأهلية، وأساس حصة المالك",
-   "tree":[{"t":"شركة C","kids":["كيان خاضع","خصم التوزيعات","خسارة مرحّلة","ضريبة حد أدنى"]},
-           {"t":"شركة S","kids":["شفافية","شروط أهلية","بنود منفصلة","أساس"]},
-           {"t":"الشراكة","kids":["إقرار معلوماتي","أساس داخلي وخارجي","مدفوعات مضمونة","أصول ساخنة"]},
-           {"t":"التخطيط","kids":["عدد الملاك","التوزيعات","رفع رأس المال"]}],
-   "mcq":[
-    {"q":"أي كيان يخضع للضريبة على مستوى الكيان؟","opts":["الشراكة","شركة S","شركة C","الكيان الشفاف"],"a":2,"why":"شركة C كيان خاضع، وتُفرض الضريبة مرة أخرى على التوزيعات."},
-    {"q":"أساس مساهم S ٨٠٫٠٠٠ ودخل ١٥٠٫٠٠٠ وتبرعات ١٠٫٠٠٠. الأساس قبل التوزيع:","opts":["٢٢٠٫٠٠٠","٢٣٠٫٠٠٠","٢٤٠٫٠٠٠","٨٠٫٠٠٠"],"a":0,"why":"٨٠٫٠٠٠ + ١٢٠٫٠٠٠ + ٣٠٫٠٠٠ − ١٠٫٠٠٠ = ٢٢٠٫٠٠٠ ريال."},
-    {"q":"شريك أساسه ٥٠٫٠٠٠ وخسارته ٧٠٫٠٠٠. الخسارة المؤجلة:","opts":["صفر","٢٠٫٠٠٠","٥٠٫٠٠٠","٧٠٫٠٠٠"],"a":1,"why":"يُخصم ٥٠٫٠٠٠ بحدود الأساس ويُؤجل ٢٠٫٠٠٠."},
-    {"q":"التوزيع النقدي الزائد عن أساس الشريك:","opts":["معفى","يُعترف به ربحًا","يُؤجل","يُعالج قرضًا"],"a":1,"why":"التوزيع لا يخفض الأساس تحت الصفر، والزائد ربح معترف به."},
-    {"q":"حصة الشريك من ديون الشراكة:","opts":["لا تؤثر على الأساس","تزيد الأساس","تخفض الأساس","تُعترف دخلًا"],"a":1,"why":"في الشراكة تزيد حصة الدين الأساس الخارجي، بخلاف شركة S."},
-    {"q":"المدفوعات المضمونة للشريك:","opts":["توزيع معفى","دخل عادي للشريك وخصم للشراكة","ربح رأسمالي","قرض"],"a":1,"why":"تُخصم للشراكة وتُعترف دخلًا عاديًا للشريك."},
-    {"q":"فقدان شرط من شروط أهلية شركة S:","opts":["لا أثر","يُبطل الانتخاب بأثر رجعي","يزيد الخصومات","يحوّل الشركة إلى شراكة"],"a":1,"why":"يُبطل الانتخاب بأثر رجعي ويتحول الكيان إلى شركة خاضعة."},
-    {"q":"خصم التوزيعات المستلمة في شركة C:","opts":["غير مسموح","مسموح بنسب بحسب نسبة الملكية","مسموح كاملًا دائمًا","يُعالج رصيدًا ضريبيًا"],"a":1,"why":"يُسمح بنسب متفاوتة بحسب نسبة ملكية الشركة الموزِّعة."}
-   ]},
- "en": {"title":"C corporations, S corporations and partnerships","sub":"Part 3 · Section E — who is taxed, eligibility rules, and the owner’s basis",
-   "tree":[{"t":"C corporation","kids":["Taxable entity","Dividends received deduction","Loss carryforward","Minimum tax"]},
-           {"t":"S corporation","kids":["Transparency","Eligibility","Separate items","Basis"]},
-           {"t":"Partnership","kids":["Information return","Inside and outside basis","Guaranteed payments","Hot assets"]},
-           {"t":"Planning","kids":["Number of owners","Distributions","Raising capital"]}],
-   "mcq":[
-    {"q":"Which entity is taxed at the entity level?","opts":["Partnership","S corporation","C corporation","Transparent entity"],"a":2,"why":"A C corporation is taxable, and its distributions are taxed again."},
-    {"q":"S shareholder basis 80,000, income 150,000, gifts 10,000. Basis before distribution:","opts":["220,000","230,000","240,000","80,000"],"a":0,"why":"80,000 + 120,000 + 30,000 − 10,000 = SAR 220,000."},
-    {"q":"A partner with basis of 50,000 and a 70,000 loss share has a suspended loss of:","opts":["Zero","20,000","50,000","70,000"],"a":1,"why":"50,000 is deducted within basis and 20,000 is suspended."},
-    {"q":"A cash distribution above a partner’s basis:","opts":["Is excluded","Is recognised as gain","Is deferred","Is treated as a loan"],"a":1,"why":"A distribution cannot reduce basis below zero, so the excess is recognised gain."},
-    {"q":"A partner’s share of partnership debt:","opts":["Does not affect basis","Increases basis","Reduces basis","Is recognised as income"],"a":1,"why":"In a partnership the debt share increases outside basis, unlike an S corporation."},
-    {"q":"Guaranteed payments to a partner are:","opts":["A tax-free distribution","Ordinary income to the partner and a deduction to the partnership","Capital gain","A loan"],"a":1,"why":"They are deducted by the partnership and ordinary income to the partner."},
-    {"q":"Losing an S corporation eligibility condition:","opts":["Has no effect","Voids the election retroactively","Increases deductions","Converts it to a partnership"],"a":1,"why":"The election is voided retroactively and the entity becomes taxable."},
-    {"q":"The dividends received deduction for a C corporation is:","opts":["Not allowed","Allowed at percentages based on ownership","Always allowed in full","Treated as a tax credit"],"a":1,"why":"It is allowed at varying percentages depending on the distributing company ownership."}
-   ]}
+ "ar": {
+  "title": "الشركات المساهمة والشركات الشفافة والشراكات",
+  "sub": "الجزء الثالث · القسم هـ — من يخضع للضريبة، شروط الأهلية، وأساس حصة المالك",
+  "tree": [
+   {
+    "t": "شركة C",
+    "kids": [
+     "كيان خاضع",
+     "خصم التوزيعات",
+     "خسارة مرحّلة",
+     "ضريبة حد أدنى"
+    ]
+   },
+   {
+    "t": "شركة S",
+    "kids": [
+     "شفافية",
+     "شروط أهلية",
+     "بنود منفصلة",
+     "أساس"
+    ]
+   },
+   {
+    "t": "الشراكة",
+    "kids": [
+     "إقرار معلوماتي",
+     "أساس داخلي وخارجي",
+     "مدفوعات مضمونة",
+     "أصول ساخنة"
+    ]
+   },
+   {
+    "t": "التخطيط",
+    "kids": [
+     "عدد الملاك",
+     "التوزيعات",
+     "رفع رأس المال"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أي كيان يخضع للضريبة على مستوى الكيان؟",
+    "opts": [
+     "الشراكة",
+     "شركة S",
+     "شركة C",
+     "الكيان الشفاف"
+    ],
+    "a": 2,
+    "why": "شركة C كيان خاضع، وتُفرض الضريبة مرة أخرى على التوزيعات."
+   },
+   {
+    "q": "أساس مساهم S ٨٠٫٠٠٠ ودخل ١٥٠٫٠٠٠ وتبرعات ١٠٫٠٠٠. الأساس قبل التوزيع:",
+    "opts": [
+     "٢٢٠٫٠٠٠",
+     "٢٣٠٫٠٠٠",
+     "٢٤٠٫٠٠٠",
+     "٨٠٫٠٠٠"
+    ],
+    "a": 0,
+    "why": "٨٠٫٠٠٠ + ١٢٠٫٠٠٠ + ٣٠٫٠٠٠ − ١٠٫٠٠٠ = ٢٢٠٫٠٠٠ ريال."
+   },
+   {
+    "q": "شريك أساسه ٥٠٫٠٠٠ وخسارته ٧٠٫٠٠٠. الخسارة المؤجلة:",
+    "opts": [
+     "صفر",
+     "٢٠٫٠٠٠",
+     "٥٠٫٠٠٠",
+     "٧٠٫٠٠٠"
+    ],
+    "a": 1,
+    "why": "يُخصم ٥٠٫٠٠٠ بحدود الأساس ويُؤجل ٢٠٫٠٠٠."
+   },
+   {
+    "q": "التوزيع النقدي الزائد عن أساس الشريك:",
+    "opts": [
+     "معفى",
+     "يُعترف به ربحًا",
+     "يُؤجل",
+     "يُعالج قرضًا"
+    ],
+    "a": 1,
+    "why": "التوزيع لا يخفض الأساس تحت الصفر، والزائد ربح معترف به."
+   },
+   {
+    "q": "حصة الشريك من ديون الشراكة:",
+    "opts": [
+     "لا تؤثر على الأساس",
+     "تزيد الأساس",
+     "تخفض الأساس",
+     "تُعترف دخلًا"
+    ],
+    "a": 1,
+    "why": "في الشراكة تزيد حصة الدين الأساس الخارجي، بخلاف شركة S."
+   },
+   {
+    "q": "المدفوعات المضمونة للشريك:",
+    "opts": [
+     "توزيع معفى",
+     "دخل عادي للشريك وخصم للشراكة",
+     "ربح رأسمالي",
+     "قرض"
+    ],
+    "a": 1,
+    "why": "تُخصم للشراكة وتُعترف دخلًا عاديًا للشريك."
+   },
+   {
+    "q": "فقدان شرط من شروط أهلية شركة S:",
+    "opts": [
+     "لا أثر",
+     "يُبطل الانتخاب بأثر رجعي",
+     "يزيد الخصومات",
+     "يحوّل الشركة إلى شراكة"
+    ],
+    "a": 1,
+    "why": "يُبطل الانتخاب بأثر رجعي ويتحول الكيان إلى شركة خاضعة."
+   },
+   {
+    "q": "خصم التوزيعات المستلمة في شركة C:",
+    "opts": [
+     "غير مسموح",
+     "مسموح بنسب بحسب نسبة الملكية",
+     "مسموح كاملًا دائمًا",
+     "يُعالج رصيدًا ضريبيًا"
+    ],
+    "a": 1,
+    "why": "يُسمح بنسب متفاوتة بحسب نسبة ملكية الشركة الموزِّعة."
+   }
+  ]
+ },
+ "en": {
+  "title": "C corporations, S corporations and partnerships",
+  "sub": "Part 3 · Section E — who is taxed, eligibility rules, and the owner’s basis",
+  "tree": [
+   {
+    "t": "C corporation",
+    "kids": [
+     "Taxable entity",
+     "Dividends received deduction",
+     "Loss carryforward",
+     "Minimum tax"
+    ]
+   },
+   {
+    "t": "S corporation",
+    "kids": [
+     "Transparency",
+     "Eligibility",
+     "Separate items",
+     "Basis"
+    ]
+   },
+   {
+    "t": "Partnership",
+    "kids": [
+     "Information return",
+     "Inside and outside basis",
+     "Guaranteed payments",
+     "Hot assets"
+    ]
+   },
+   {
+    "t": "Planning",
+    "kids": [
+     "Number of owners",
+     "Distributions",
+     "Raising capital"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Which entity is taxed at the entity level?",
+    "opts": [
+     "Partnership",
+     "S corporation",
+     "C corporation",
+     "Transparent entity"
+    ],
+    "a": 2,
+    "why": "A C corporation is taxable, and its distributions are taxed again."
+   },
+   {
+    "q": "S shareholder basis 80,000, income 150,000, gifts 10,000. Basis before distribution:",
+    "opts": [
+     "220,000",
+     "230,000",
+     "240,000",
+     "80,000"
+    ],
+    "a": 0,
+    "why": "80,000 + 120,000 + 30,000 − 10,000 = SAR 220,000."
+   },
+   {
+    "q": "A partner with basis of 50,000 and a 70,000 loss share has a suspended loss of:",
+    "opts": [
+     "Zero",
+     "20,000",
+     "50,000",
+     "70,000"
+    ],
+    "a": 1,
+    "why": "50,000 is deducted within basis and 20,000 is suspended."
+   },
+   {
+    "q": "A cash distribution above a partner’s basis:",
+    "opts": [
+     "Is excluded",
+     "Is recognised as gain",
+     "Is deferred",
+     "Is treated as a loan"
+    ],
+    "a": 1,
+    "why": "A distribution cannot reduce basis below zero, so the excess is recognised gain."
+   },
+   {
+    "q": "A partner’s share of partnership debt:",
+    "opts": [
+     "Does not affect basis",
+     "Increases basis",
+     "Reduces basis",
+     "Is recognised as income"
+    ],
+    "a": 1,
+    "why": "In a partnership the debt share increases outside basis, unlike an S corporation."
+   },
+   {
+    "q": "Guaranteed payments to a partner are:",
+    "opts": [
+     "A tax-free distribution",
+     "Ordinary income to the partner and a deduction to the partnership",
+     "Capital gain",
+     "A loan"
+    ],
+    "a": 1,
+    "why": "They are deducted by the partnership and ordinary income to the partner."
+   },
+   {
+    "q": "Losing an S corporation eligibility condition:",
+    "opts": [
+     "Has no effect",
+     "Voids the election retroactively",
+     "Increases deductions",
+     "Converts it to a partnership"
+    ],
+    "a": 1,
+    "why": "The election is voided retroactively and the entity becomes taxable."
+   },
+   {
+    "q": "The dividends received deduction for a C corporation is:",
+    "opts": [
+     "Not allowed",
+     "Allowed at percentages based on ownership",
+     "Always allowed in full",
+     "Treated as a tax credit"
+    ],
+    "a": 1,
+    "why": "It is allowed at varying percentages depending on the distributing company ownership."
+   }
+  ]
+ }
 }

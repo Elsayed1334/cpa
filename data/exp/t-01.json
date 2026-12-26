@@ -1,0 +1,494 @@
+{
+ "sections": [
+  {
+   "h_ar": "أدوات التخطيط: التوقيت والتحويل والتوصيف",
+   "h_en": "Planning tools: timing, shifting and character",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التخطيط الضريبي المشروع يستخدم أربع أدوات: تأجيل الدخل، تقديم الخصومات، تحويل الدخل إلى شخص بمعدل أقل، وتغيير توصيف الدخل (عادي إلى رأسمالي أو معفى). وكل أداة لها حدود قانونية، وتجاوزها يصبح تهربًا لا تخطيطًا."
+    },
+    {
+     "type": "table",
+     "title": "الأدوات وحدودها",
+     "head": [
+      "الأداة",
+      "الفكرة",
+      "الحد"
+     ],
+     "rows": [
+      [
+       "التوقيت",
+       "تأجيل الإيراد أو تقديم المصروف",
+       "قواعد الاستحقاق والاستحقاق الاقتصادي"
+      ],
+      [
+       "التحويل",
+       "نقل الدخل لشخص آخر بمعدل أقل",
+       "قواعد الهدايا والأطفال والكيانات"
+      ],
+      [
+       "التوصيف",
+       "تحويل دخل عادي إلى رأسمالي",
+       "شروط الأصل الرأسمالي ومدة الحيازة"
+      ],
+      [
+       "التأجيل",
+       "مساهمة تقاعدية أو تبادل مؤجل",
+       "سقوف وشروط نظامية"
+      ],
+      [
+       "الإعفاء",
+       "سندات بلدية أو حساب معفى",
+       "حدود الإعفاء ونوع الحساب"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاثة مبادئ تحكم كل قرار تخطيطي"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الجوهر قبل الشكل: المعاملة تُصنَّف بحقيقتها لا بمسمّاها، والترتيب بلا غرض تجاري يُهمل.",
+      "الأثر الصافي لا الأثر الجزئي: قرار يخفّض ضريبة السنة ويرفعها في السنوات التالية ليس تخطيطًا.",
+      "التكلفة غير الضريبية تُحسب: رسوم، سيولة، مخاطرة، وفقدان مرونة.",
+      "التخطيط العائلي يحتاج توثيقًا: من دفع، ومن ملك، ومن استفاد.",
+      "أي مركز يعتمد على تقدير يجب أن يكون له أساس معقول وتوثيق."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: تأجيل مقابل توصيف",
+     "lines": [
+      [
+       "دخل ١٠٠ ألف يمكن استلامه هذا العام أو العام القادم",
+       "بيانات"
+      ],
+      [
+       "المعدل هذا العام ٣٥٪، والقادم ٢٤٪ (متوقع)",
+       "بيانات"
+      ],
+      [
+       "التأجيل يوفّر ١١ ألفًا من الضريبة",
+       "حساب"
+      ],
+      [
+       "لكن التأجيل يخفض السيولة ويحمّل مخاطرة تغيّر المعدل",
+       "تكلفة"
+      ],
+      [
+       "القرار: التأجيل مجدٍ إن كان الأثر النقدي محتملًا ولم تكن السيولة حرجة",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التخطيط يحرّك التوقيت والتوصيف، ولا يخلق دخلًا غير موجود. ومن حاول أن يخلق، دفع غرامة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Legitimate tax planning uses four tools: defer income, accelerate deductions, shift income to a person at a lower rate, and change the character of income (ordinary to capital or exempt). Each tool has legal limits, and crossing them becomes evasion rather than planning."
+    },
+    {
+     "type": "table",
+     "title": "Tools and limits",
+     "head": [
+      "Tool",
+      "Idea",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Timing",
+       "Defer revenue or accelerate expense",
+       "Accrual and economic substance rules"
+      ],
+      [
+       "Shifting",
+       "Move income to someone at a lower rate",
+       "Gift, minor and entity rules"
+      ],
+      [
+       "Character",
+       "Turn ordinary income into capital",
+       "Capital asset conditions and holding period"
+      ],
+      [
+       "Deferral",
+       "Retirement contribution or deferred exchange",
+       "Statutory caps and conditions"
+      ],
+      [
+       "Exemption",
+       "Municipal bonds or an exempt account",
+       "Exemption limits and account type"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three principles behind every planning decision"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Substance over form: a transaction is classified by what it is, not what it is called, and a structure with no business purpose is disregarded.",
+      "Net effect, not partial effect: a move that cuts this year's tax and raises later years' is not planning.",
+      "Non-tax cost counts: fees, liquidity, risk, and lost flexibility.",
+      "Family planning needs documentation: who paid, who owns, who benefited.",
+      "Any position resting on judgement needs a reasonable basis and documentation."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: deferral versus character",
+     "lines": [
+      [
+       "100k of income receivable this year or next",
+       "Data"
+      ],
+      [
+       "This year's rate 35%, next year's expected 24%",
+       "Data"
+      ],
+      [
+       "Deferral saves 11k of tax",
+       "Computation"
+      ],
+      [
+       "But it costs liquidity and carries the risk of a rate change",
+       "Cost"
+      ],
+      [
+       "Decision: deferral pays if the cash effect is probable and liquidity is not critical",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: planning moves timing and character, it does not create income that does not exist. Whoever tries to create it pays a penalty."
+    }
+   ]
+  },
+  {
+   "h_ar": "التخطيط المالي الشخصي: ربط الضريبة بالهدف",
+   "h_en": "Personal financial planning: tying tax to the goal",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القرار المالي الشخصي لا يُبنى على أقل ضريبة، بل على أعلى صافي قيمة بعد الضريبة مع تحقيق الهدف. أحيانًا يكون الحل الأقل ضريبة هو الأسوأ، لأنه يقيد السيولة أو يخالف أفق الاستثمار."
+    },
+    {
+     "type": "table",
+     "title": "الأهداف والأداة الضريبية",
+     "head": [
+      "الهدف",
+      "الأداة",
+      "الحد"
+     ],
+     "rows": [
+      [
+       "تقاعد",
+       "مساهمات معفاة أو مؤجلة",
+       "سقوف سنوية"
+      ],
+      [
+       "تعليم",
+       "حساب تعليمي معفى",
+       "شروط استخدام"
+      ],
+      [
+       "شراء منزل",
+       "فائدة قرض سكن",
+       "سقف على أصل القرض"
+      ],
+      [
+       "تأمين",
+       "أقساط وبوليصة",
+       "شروط الإعفاء"
+      ],
+      [
+       "توزيع التركة",
+       "هدايا ووصايا",
+       "حدود سنوية ومدى الحياة"
+      ],
+      [
+       "سيولة طارئة",
+       "حساب عادي",
+       "لا ميزة ضريبية، لكن لا قيد"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاثة أخطاء متكررة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تجميد السيولة في أداة معفاة بلا احتياطي طارئ.",
+      "تجاهل الأثر الضريبي عند بيع أصل مملوك منذ سنوات (الأساس القديم ينتج ربحًا كبيرًا).",
+      "الاعتماد على إعفاء قد يتغير بنص جديد، بلا خطة بديلة.",
+      "تحويل أصول للأطفال بلا فهم لقواعد «ضريبة الأطفال» (Kiddie Tax) وأثرها.",
+      "استخدام قرض بفائدة لتمويل استثمار بلا مقارنة العائد بعد الضريبة بتكلفة القرض."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: عائد بعد الضريبة",
+     "lines": [
+      [
+       "سند بلدي معفى بعائد ٣٫٢٪، وسند خاضع بعائد ٤٫٦٪ ومعدل الفرد ٣٥٪",
+       "بيانات"
+      ],
+      [
+       "العائد بعد الضريبة للخاضع = ٤٫٦ × (١ − ٠٫٣٥) = ٢٫٩٩٪",
+       "حساب"
+      ],
+      [
+       "المقارنة: المعفى ٣٫٢٪ أعلى من الخاضع بعد الضريبة",
+       "نتيجة"
+      ],
+      [
+       "لكن إن كان الفرد في شريحة ٢٤٪: الخاضع = ٣٫٥٠٪ وهو أعلى",
+       "حالة أخرى"
+      ],
+      [
+       "الخلاصة: القرار يتغير بالمعدل الحدّي لا بالمعدل المعلن",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: قارن دائمًا العائد بعد الضريبة، لا العائد المعلن. الفرق يقرر القرار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A personal financial decision is not built on the lowest tax but on the highest after-tax net value while meeting the goal. Sometimes the lowest-tax route is the worst because it locks liquidity or mismatches the investment horizon."
+    },
+    {
+     "type": "table",
+     "title": "Goals and the tax tool",
+     "head": [
+      "Goal",
+      "Tool",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Retirement",
+       "Exempt or deferred contributions",
+       "Annual caps"
+      ],
+      [
+       "Education",
+       "A tax-advantaged education account",
+       "Conditions on use"
+      ],
+      [
+       "Buying a home",
+       "Mortgage interest",
+       "Capped on loan principal"
+      ],
+      [
+       "Insurance",
+       "Premiums and policy",
+       "Conditions for exemption"
+      ],
+      [
+       "Estate transfer",
+       "Gifts and bequests",
+       "Annual and lifetime limits"
+      ],
+      [
+       "Emergency liquidity",
+       "An ordinary account",
+       "No tax benefit, but no lock"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three recurring errors"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Locking liquidity into a tax-advantaged vehicle with no emergency reserve.",
+      "Ignoring the tax effect on sale of an asset held for years (an old basis produces a large gain).",
+      "Relying on an exemption that a new statute may change, with no fallback.",
+      "Transferring assets to children without understanding the kiddie tax rules and their effect.",
+      "Borrowing at interest to fund an investment without comparing after-tax return to the cost of borrowing."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: after-tax return",
+     "lines": [
+      [
+       "An exempt municipal bond yielding 3.2% and a taxable bond yielding 4.6% at a 35% rate",
+       "Data"
+      ],
+      [
+       "After-tax return on the taxable bond = 4.6 x (1 - 0.35) = 2.99%",
+       "Computation"
+      ],
+      [
+       "Comparison: the exempt 3.2% beats the taxable after tax",
+       "Result"
+      ],
+      [
+       "At a 24% bracket the taxable bond gives 3.50% and wins",
+       "Alternative"
+      ],
+      [
+       "Conclusion: the decision turns on the marginal rate, not the quoted one",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: always compare the after-tax return, not the quoted return. The difference decides."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات التخطيط",
+     "lines": [
+      [
+       "العائد بعد الضريبة = العائد قبل الضريبة × (١ − المعدل الحدّي)",
+       "مقارنة"
+      ],
+      [
+       "العائد المكافئ الخاضع = العائد المعفى ÷ (١ − المعدل الحدّي)",
+       "مقارنة"
+      ],
+      [
+       "التوفير من التأجيل = الضريبة الآن − الضريبة لاحقًا (بالقيمة الحالية)",
+       "توقيت"
+      ],
+      [
+       "التوفير من الخصم = المبلغ × المعدل الحدّي",
+       "خصم"
+      ],
+      [
+       "صافي القيمة بعد الضريبة = القيمة − الضريبة − التكاليف غير الضريبية",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الجوهر قبل الشكل",
+       "قاعدة"
+      ],
+      [
+       "قارن العائد بعد الضريبة",
+       "قاعدة"
+      ],
+      [
+       "لا تجميد سيولة بلا احتياطي",
+       "قاعدة"
+      ],
+      [
+       "كل مركز له أساس معقول وتوثيق",
+       "قاعدة"
+      ],
+      [
+       "التخطيط لا يخلق دخلًا",
+       "قاعدة"
+      ],
+      [
+       "راجع أثر التغيّر النظامي",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام تقرر التخطيط: المعدل الحدّي، العائد بعد الضريبة، والأثر النقدي. الباقي تفاصيل."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Planning computations",
+     "lines": [
+      [
+       "After-tax return = pre-tax return x (1 - marginal rate)",
+       "Comparison"
+      ],
+      [
+       "Equivalent taxable yield = exempt yield / (1 - marginal rate)",
+       "Comparison"
+      ],
+      [
+       "Saving from deferral = tax now - tax later (in present value)",
+       "Timing"
+      ],
+      [
+       "Saving from a deduction = amount x marginal rate",
+       "Deduction"
+      ],
+      [
+       "After-tax net value = value - tax - non-tax costs",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Substance over form",
+       "Rule"
+      ],
+      [
+       "Compare the after-tax return",
+       "Rule"
+      ],
+      [
+       "Never lock liquidity without a reserve",
+       "Rule"
+      ],
+      [
+       "Every position has a reasonable basis and documentation",
+       "Rule"
+      ],
+      [
+       "Planning does not create income",
+       "Rule"
+      ],
+      [
+       "Review the effect of statutory change",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three numbers decide planning: the marginal rate, the after-tax return, and the cash effect. The rest is detail."
+    }
+   ]
+  }
+ ]
+}
