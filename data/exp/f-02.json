@@ -1,0 +1,494 @@
+{
+ "sections": [
+  {
+   "h_ar": "النموذج الخماسي خطوة بخطوة بالأرقام",
+   "h_en": "The five-step model, step by step with numbers",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاعتراف بالإيراد ليس قرارًا واحدًا بل خمس خطوات: تحديد العقد، تحديد التزامات الأداء، تحديد سعر المعاملة، توزيعه على الالتزامات، ثم الاعتراف عند الوفاء بكل التزام. والخطأ في أي خطوة ينتقل إلى ما بعدها."
+    },
+    {
+     "type": "table",
+     "title": "الخطوات وما يُخطئ فيه الناس",
+     "head": [
+      "الخطوة",
+      "السؤال",
+      "الخطأ الشائع"
+     ],
+     "rows": [
+      [
+       "١) العقد",
+       "هل هناك حقوق قابلة للتنفيذ ودفع محتمل؟",
+       "الاعتراف بعقد غير ملزم"
+      ],
+      [
+       "٢) التزامات الأداء",
+       "ما الذي نسلّمه بشكل منفصل؟",
+       "تجميع خدمات لا تُسلَّم معًا"
+      ],
+      [
+       "٣) سعر المعاملة",
+       "كم نتوقع أن نحصل فعلًا؟",
+       "استخدام السعر المعلن مع خصومات"
+      ],
+      [
+       "٤) التوزيع",
+       "كيف نوزّع على الالتزامات؟",
+       "التوزيع بنسب عشوائية لا بأسعار قائمة بذاتها"
+      ],
+      [
+       "٥) الاعتراف",
+       "هل تحقق الالتزام؟",
+       "الاعتراف بالتسليم قبل انتقال السيطرة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال متكامل: بيع جهاز مع صيانة",
+     "lines": [
+      [
+       "العقد: جهاز ١٢٠ ألفًا + صيانة سنتين. سعر الجهاز منفردًا ١٠٠ ألف، والصيانة منفردة ٤٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "سعر المعاملة ١٢٠ ألفًا يُوزَّع بنسبة الأسعار المنفردة (١٠٠ : ٤٠ = ٧١٫٤٪ : ٢٨٫٦٪)",
+       "توزيع"
+      ],
+      [
+       "الجهاز = ١٢٠ × ٧١٫٤٪ = ٨٥٧١٤، والصيانة = ١٢٠ × ٢٨٫٦٪ = ٣٤٢٨٦",
+       "حساب"
+      ],
+      [
+       "عند التسليم: يُعترف ٨٥٧١٤ (السيطرة انتقلت)",
+       "خطوة ٥"
+      ],
+      [
+       "الصيانة: ٣٤٢٨٦ ÷ ٢٤ شهرًا = ١٤٢٩ شهريًا على مدى الخدمة",
+       "إيراد مؤجل"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "توقيت الاعتراف: لحظة أم على مدى الوقت"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "على مدى الوقت: إذا كان العميل يتلقى المنفعة أثناء الأداء، أو نُنشئ أصلًا لا يستخدمه غير العميل، أو لا نملك حق استخدام بديل.",
+      "في لحظة محددة: إذا انتقلت السيطرة دفعة واحدة (تسليم بضاعة جاهزة).",
+      "مؤشرات انتقال السيطرة: حق الدفع، الملكية القانونية، الحيازة، المخاطر والمنافع، القبول.",
+      "عقد بضاعة مع حق إرجاع: الإيراد يُعترف بمقدار ما نتوقع تحصيله، مع التزام استرداد.",
+      "الدفعة المقدمة ليست إيرادًا: التزام أداء لم يُنفَّذ بعد."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "السؤال الجوهري في كل عقد: ما الذي وعدنا به بالضبط، ومتى انتقلت السيطرة على كل وعد؟ الباقي تفاصيل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Revenue recognition is not one decision but five steps: identify the contract, identify performance obligations, determine the transaction price, allocate it, then recognise as each obligation is satisfied. An error in any step carries into the next."
+    },
+    {
+     "type": "table",
+     "title": "Steps and the usual mistakes",
+     "head": [
+      "Step",
+      "Question",
+      "Common error"
+     ],
+     "rows": [
+      [
+       "1) Contract",
+       "Are there enforceable rights and probable collection?",
+       "Recognising on a non-binding contract"
+      ],
+      [
+       "2) Performance obligations",
+       "What is delivered separately?",
+       "Grouping services not delivered together"
+      ],
+      [
+       "3) Transaction price",
+       "How much do we actually expect?",
+       "Using list price with discounts"
+      ],
+      [
+       "4) Allocation",
+       "How is it split across obligations?",
+       "Arbitrary split rather than stand-alone prices"
+      ],
+      [
+       "5) Recognition",
+       "Is the obligation satisfied?",
+       "Recognising before control transfers"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "A complete example: equipment with servicing",
+     "lines": [
+      [
+       "Contract: equipment 120k plus two years of servicing. Stand-alone: equipment 100k, servicing 40k",
+       "Data"
+      ],
+      [
+       "Allocate the 120k on stand-alone prices (100:40 = 71.4%:28.6%)",
+       "Allocation"
+      ],
+      [
+       "Equipment = 120 x 71.4% = 85,714; servicing = 120 x 28.6% = 34,286",
+       "Computation"
+      ],
+      [
+       "On delivery recognise 85,714 (control has passed)",
+       "Step 5"
+      ],
+      [
+       "Servicing: 34,286 / 24 months = 1,429 a month over the service period",
+       "Deferred revenue"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Timing: a point in time or over time"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Over time: where the customer receives benefit as we perform, or we create an asset with no alternative use to us, or we have no right to an alternative use.",
+      "At a point in time: where control passes at once (delivery of finished goods).",
+      "Control indicators: right to payment, legal title, physical possession, risks and rewards, acceptance.",
+      "Sales with a right of return: revenue is recognised for the amount expected to be collected, with a refund liability.",
+      "A prepayment is not revenue: it is a performance obligation not yet satisfied."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The core question in every contract: what exactly did we promise, and when did control of each promise pass? The rest is detail."
+    }
+   ]
+  },
+  {
+   "h_ar": "الحالات التي يخطئ فيها الجميع",
+   "h_en": "The cases everyone gets wrong",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بعض الحالات تبدو سهلة وتُخطأ فيها أكثر من المعقدة: الوكيل مقابل الأصيل، الترخيص، الضمان، تكاليف الحصول على العقد، وبيع بضاعة مع اتفاق إعادة شراء."
+    },
+    {
+     "type": "table",
+     "title": "الحالة والحكم",
+     "head": [
+      "الحالة",
+      "الاختبار",
+      "النتيجة"
+     ],
+     "rows": [
+      [
+       "وكيل أم أصيل؟",
+       "من يسيطر على البضاعة قبل نقلها؟",
+       "الوكيل يعترف بالعمولة صافيًا"
+      ],
+      [
+       "ترخيص حق استخدام",
+       "هل هو حق استخدام (زمن) أم حق وصول (متجدد)؟",
+       "حق الاستخدام يُعترف على مدى الوقت"
+      ],
+      [
+       "ضمان تأكيد أم خدمة",
+       "هل الضمان مطلوب قانونًا أم خدمة إضافية؟",
+       "الخدمة التزام أداء منفصل"
+      ],
+      [
+       "تكاليف الحصول على العقد",
+       "هل تُسترد لو انتهى العقد؟",
+       "تُرسمل إن كانت قابلة للاسترداد وتُستهلك"
+      ],
+      [
+       "بيع مع إعادة شراء",
+       "هل نحتفظ بالسيطرة؟",
+       "إن نعم فهو تمويل لا بيع"
+      ],
+      [
+       "عمولة بيع مع سقف",
+       "هل السقف يقيّد الإيراد؟",
+       "نعم، يُعترف بالحد الأدنى المضمون"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الإفصاح الذي يكشف الجودة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "تفصيل الإيراد بحسب نوع المنتج والسوق وتوقيت الاعتراف.",
+      "أرصدة العقود: أصول العقود (تكاليف/إيراد مستحق) والتزامات العقود (دفعات مقدمة).",
+      "سياسة الإيراد المتغير والتقديرات المستخدمة.",
+      "الالتزامات المتبقية للأداء (الإيراد المستقبلي المتعاقد عليه).",
+      "أي تغيّر في التقديرات وأثره الرقمي على الإيراد."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: وكيل أم أصيل",
+     "lines": [
+      [
+       "نبيع تذاكر لشركة طيران: السعر ١٠٠٠، وعمولتنا ٨٠",
+       "بيانات"
+      ],
+      [
+       "هل نسيطر على التذكرة قبل البيع؟ لا: الطيران يحدد السعر والشروط ويلتزم بالخدمة",
+       "اختبار"
+      ],
+      [
+       "النتيجة: نعترف بـ٨٠ إيرادًا لا ١٠٠٠، ولا نُظهر ٩٢٠ مصروفًا",
+       "حكم"
+      ],
+      [
+       "لو كنا نشتري التذاكر ونعيد بيعها بمخاطرنا: إيراد ١٠٠٠ وتكلفة ٩٢٠",
+       "مقارنة"
+      ],
+      [
+       "الأثر: الفرق يغيّر هامش الربح من ٨٪ إلى ١٠٠٪ على نفس المعاملة",
+       "دلالة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفرق بين الوكيل والأصيل لا يغيّر الربح، لكنه يغيّر الإيراد والهامش وحجم الشركة في نظر المستخدم. ولهذا يُسأل عنه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Some cases look easy and are missed more than the complex ones: agent versus principal, licensing, warranties, costs of obtaining a contract, and sales with a repurchase agreement."
+    },
+    {
+     "type": "table",
+     "title": "Case and conclusion",
+     "head": [
+      "Case",
+      "Test",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Agent or principal?",
+       "Who controls the goods before transfer?",
+       "An agent recognises the commission net"
+      ],
+      [
+       "Licence of a right to use",
+       "A right to use (time) or a right to access (renewing)?",
+       "A right to use is recognised over time"
+      ],
+      [
+       "Assurance or service warranty",
+       "Legally required, or an extra service?",
+       "A service is a separate performance obligation"
+      ],
+      [
+       "Costs of obtaining a contract",
+       "Recoverable if the contract ends early?",
+       "Capitalise if recoverable and amortise"
+      ],
+      [
+       "Sale with repurchase",
+       "Do we retain control?",
+       "If yes it is financing, not a sale"
+      ],
+      [
+       "Sales commission with a cap",
+       "Does the cap constrain revenue?",
+       "Yes, recognise the guaranteed minimum"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "The disclosure that reveals quality"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Revenue split by product type, market and timing of recognition.",
+      "Contract balances: contract assets (costs or unbilled revenue) and contract liabilities (prepayments).",
+      "The policy for variable consideration and the estimates used.",
+      "Remaining performance obligations (contracted future revenue).",
+      "Any change in estimates with its numeric effect on revenue."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: agent or principal",
+     "lines": [
+      [
+       "We sell airline tickets: price 1,000, our commission 80",
+       "Data"
+      ],
+      [
+       "Do we control the ticket before sale? No: the airline sets price and terms and delivers the service",
+       "Test"
+      ],
+      [
+       "Result: recognise 80 of revenue, not 1,000, and show no 920 of cost",
+       "Judgement"
+      ],
+      [
+       "If we bought and resold the tickets at our own risk: revenue 1,000 and cost 920",
+       "Comparison"
+      ],
+      [
+       "Effect: the difference moves the margin from 8% to 100% on the same transaction",
+       "Significance"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The agent-principal distinction does not change profit, but it changes revenue, margin and the apparent size of the company. That is why it gets asked."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الإيراد",
+     "lines": [
+      [
+       "نصيب الالتزام = سعر المعاملة × (السعر المنفرد ÷ مجموع الأسعار المنفردة)",
+       "توزيع"
+      ],
+      [
+       "الإيراد المعترف به = سعر المعاملة − الإيراد المؤجل",
+       "توقيت"
+      ],
+      [
+       "نسبة الإتمام = التكلفة المتكبدة ÷ التكلفة الإجمالية المقدرة",
+       "على مدى الوقت"
+      ],
+      [
+       "الإيراد المتغير المعترف به = التقدير − المبلغ المقيَّد",
+       "تقييد"
+      ],
+      [
+       "أصل العقد = التكلفة المتكبدة + الربح المعترف − المفوتر",
+       "رصيد"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا إيراد بلا التزام أداء محدد",
+       "قاعدة"
+      ],
+      [
+       "التوزيع بأسعار منفردة لا بنسب عشوائية",
+       "قاعدة"
+      ],
+      [
+       "الوكيل يعترف صافيًا",
+       "قاعدة"
+      ],
+      [
+       "الضمان الإضافي التزام منفصل",
+       "قاعدة"
+      ],
+      [
+       "الدفعة المقدمة التزام لا إيراد",
+       "قاعدة"
+      ],
+      [
+       "كل تقدير في الإيراد يُفصح عن أثره",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس خطوات وثلاث كلمات: عقد، التزام، سيطرة. من عرف متى انتقلت السيطرة عرف متى يعترف."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Revenue",
+     "lines": [
+      [
+       "Obligation share = transaction price x (stand-alone price / total stand-alone prices)",
+       "Allocation"
+      ],
+      [
+       "Recognised revenue = transaction price - deferred revenue",
+       "Timing"
+      ],
+      [
+       "Progress = cost incurred / total estimated cost",
+       "Over time"
+      ],
+      [
+       "Recognised variable consideration = estimate - constrained amount",
+       "Constraint"
+      ],
+      [
+       "Contract asset = cost incurred + profit recognised - billed",
+       "Balance"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No revenue without a defined performance obligation",
+       "Rule"
+      ],
+      [
+       "Allocation uses stand-alone prices, not arbitrary percentages",
+       "Rule"
+      ],
+      [
+       "An agent recognises net",
+       "Rule"
+      ],
+      [
+       "An extra warranty is a separate obligation",
+       "Rule"
+      ],
+      [
+       "A prepayment is a liability, not revenue",
+       "Rule"
+      ],
+      [
+       "Every revenue estimate discloses its effect",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five steps and three words: contract, obligation, control. Whoever knows when control passed knows when to recognise."
+    }
+   ]
+  }
+ ]
+}

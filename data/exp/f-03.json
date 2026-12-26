@@ -1,0 +1,516 @@
+{
+ "sections": [
+  {
+   "h_ar": "مخصص الذمم: طريقتان وحساب واحد",
+   "h_en": "The receivables allowance: two methods, one arithmetic",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مخصص الذمم ليس قرارًا اختياريًا، بل تقدير مبني على نموذج الخسائر المتوقعة. والطريقتان العمليتان: نسبة من الرصيد (أو من الإيراد) بحسب الخبرة، أو مصفوفة أعمار تُطبَّق فيها نسب متزايدة على الأعمار الأطول."
+    },
+    {
+     "type": "table",
+     "title": "مصفوفة أعمار نموذجية",
+     "head": [
+      "الفئة العمرية",
+      "نسبة الخسارة المتوقعة"
+     ],
+     "rows": [
+      [
+       "غير مستحقة",
+       "٠٫٥٪"
+      ],
+      [
+       "١–٣٠ يومًا",
+       "٢٪"
+      ],
+      [
+       "٣١–٦٠ يومًا",
+       "٥٪"
+      ],
+      [
+       "٦١–٩٠ يومًا",
+       "١٢٪"
+      ],
+      [
+       "أكثر من ٩٠ يومًا",
+       "٤٠٪"
+      ],
+      [
+       "قضايا وتحصيل قانوني",
+       "٧٠٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حساب المخصص",
+     "lines": [
+      [
+       "غير مستحقة ٤٠٠ ألف × ٠٫٥٪ = ٢٠٠٠",
+       "حساب"
+      ],
+      [
+       "١–٣٠ يومًا ٢٠٠ ألف × ٢٪ = ٤٠٠٠",
+       "حساب"
+      ],
+      [
+       "٣١–٦٠ يومًا ١٢٠ ألف × ٥٪ = ٦٠٠٠",
+       "حساب"
+      ],
+      [
+       "٦١–٩٠ يومًا ٨٠ ألف × ١٢٪ = ٩٦٠٠",
+       "حساب"
+      ],
+      [
+       "أكثر من ٩٠ يومًا ٦٠ ألف × ٤٠٪ = ٢٤٠٠٠",
+       "حساب"
+      ],
+      [
+       "إجمالي المخصص = ٤٥٦٠٠ من ذمم ٨٦٠ ألفًا (٥٫٣٪)",
+       "نتيجة"
+      ],
+      [
+       "الرصيد السابق ٣٠ ألفًا، فمصروف السنة = ١٥٦٠٠ فقط",
+       "قيود"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ما يُفحص في المخصص"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "هل الأعمار مبنية على تاريخ الفاتورة أم تاريخ الاستحقاق؟ الفرق يغيّر النتيجة.",
+      "هل هناك ذمم مرتبطة بأطراف ذات علاقة لا تُحصَّل ولا تُخصَّص؟",
+      "هل التحصيلات اللاحقة تدعم التقييم أم تناقضه؟",
+      "هل تغيّر المخصص بنسبة كبيرة بلا تغيّر في الأعمار أو الظروف؟",
+      "هل المخصص يُستخدم لاحقًا لإخفاء مصروفات أخرى (إدارة النتيجة)؟"
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المخصص تقدير، لكنه تقدير له اتجاه. من يخفض المخصص سنويًا مع ارتفاع الأعمار لا يُدير تقديرًا، بل يُدير النتيجة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The receivables allowance is not an optional choice but an estimate built on an expected loss model. Two practical methods: a percentage of the balance (or of revenue) from experience, or an ageing matrix applying rising rates to older buckets."
+    },
+    {
+     "type": "table",
+     "title": "A typical ageing matrix",
+     "head": [
+      "Ageing bucket",
+      "Expected loss rate"
+     ],
+     "rows": [
+      [
+       "Not yet due",
+       "0.5%"
+      ],
+      [
+       "1-30 days",
+       "2%"
+      ],
+      [
+       "31-60 days",
+       "5%"
+      ],
+      [
+       "61-90 days",
+       "12%"
+      ],
+      [
+       "Over 90 days",
+       "40%"
+      ],
+      [
+       "In legal collection",
+       "70%"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: computing the allowance",
+     "lines": [
+      [
+       "Not yet due 400k x 0.5% = 2,000",
+       "Computation"
+      ],
+      [
+       "1-30 days 200k x 2% = 4,000",
+       "Computation"
+      ],
+      [
+       "31-60 days 120k x 5% = 6,000",
+       "Computation"
+      ],
+      [
+       "61-90 days 80k x 12% = 9,600",
+       "Computation"
+      ],
+      [
+       "Over 90 days 60k x 40% = 24,000",
+       "Computation"
+      ],
+      [
+       "Total allowance 45,600 on 860k of receivables (5.3%)",
+       "Result"
+      ],
+      [
+       "Opening allowance 30,000, so the year's expense is only 15,600",
+       "Entry"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "What is tested in the allowance"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Is ageing based on invoice date or due date? The difference changes the answer.",
+      "Are there related party balances that are neither collected nor provided against?",
+      "Do subsequent collections support the assessment or contradict it?",
+      "Did the allowance change sharply with no change in ageing or conditions?",
+      "Is the allowance later used to absorb other expenses (earnings management)?"
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The allowance is an estimate, but it has a direction. Lowering it every year while ageing worsens is not managing an estimate, it is managing the result."
+    }
+   ]
+  },
+  {
+   "h_ar": "المخزون: التكلفة وصافي القيمة وطرق التدفق",
+   "h_en": "Inventory: cost, net realisable value and flow methods",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المخزون يُقاس بالتكلفة أو صافي القيمة القابلة للتحقق، أيهما أقل. والقاعدة ليست اختيارًا: الخسارة تُعترف فورًا، والزيادة لا تُعترف فوق التكلفة الأصلية إلا في حالات محددة."
+    },
+    {
+     "type": "table",
+     "title": "مكونات التكلفة",
+     "head": [
+      "البند",
+      "يدخل التكلفة؟",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "سعر الشراء بعد الخصم",
+       "نعم",
+       "صافي بعد الخصم التجاري"
+      ],
+      [
+       "رسوم الاستيراد والنقل",
+       "نعم",
+       "تكاليف تحويل الموقع"
+      ],
+      [
+       "تكاليف تحويل (عمل ومتغيرات)",
+       "نعم",
+       "تُخصص بمعدل طبيعي"
+      ],
+      [
+       "مصروفات إدارية",
+       "لا",
+       "ليست تكلفة مخزون"
+      ],
+      [
+       "تكاليف تخزين زائدة",
+       "لا",
+       "إلا إذا لزمت للعملية"
+      ],
+      [
+       "فقد طبيعي",
+       "يدخل ضمن التكلفة",
+       "الفقد غير الطبيعي مصروف"
+      ],
+      [
+       "خصم الدفع المبكر",
+       "يُخصم من التكلفة",
+       "أو يُعترف كإيراد بحسب السياسة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "طرق التدفق ومقارنتها"
+    },
+    {
+     "type": "calc",
+     "title": "مثال: نفس الحركة، ثلاث نتائج",
+     "lines": [
+      [
+       "مشتريات: ١٠٠ وحدة بـ١٠ ثم ١٠٠ وحدة بـ١٤، وبِيع ١٢٠ وحدة بـ٢٥",
+       "بيانات"
+      ],
+      [
+       "FIFO: تكلفة المبيعات = (١٠٠×١٠) + (٢٠×١٤) = ١٢٨٠، والمخزون = ٨٠×١٤ = ١١٢٠",
+       "نتيجة"
+      ],
+      [
+       "المتوسط المرجح: متوسط ١٢ = تكلفة ١٤٤٠، والمخزون ٩٦٠",
+       "نتيجة"
+      ],
+      [
+       "في تضخم الأسعار: FIFO يعطي ربحًا أعلى ومخزونًا أعلى",
+       "اتجاه"
+      ],
+      [
+       "اختبار صافي القيمة: لو كان سعر البيع ١١ فقط، يُخفَّض المخزون للقيمة الأقل",
+       "تقييم"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "FIFO يفترض بيع الأقدم أولًا، فتبقى التكلفة الأحدث في المخزون.",
+      "المتوسط المرجح يُنعّم التقلب ويُقلل الربح في التضخم.",
+      "LIFO ممنوع في كثير من الأطراف، ويُذكر للتمييز في الامتحان.",
+      "لا يُسمح بطريقة تعطي تكلفة أعلى من القيمة القابلة للتحقق.",
+      "تغيّر الطريقة تغيّر سياسة محاسبية يُعالج بأثر رجعي."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة التي لا تُخترق: التكلفة سقف، وصافي القيمة أرضية عند الخسارة. الخسارة تُعترف الآن، والربح ينتظر البيع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Inventory is measured at the lower of cost and net realisable value. The rule is not a choice: a loss is recognised at once, and an increase is not recognised above original cost except in specified cases."
+    },
+    {
+     "type": "table",
+     "title": "Cost components",
+     "head": [
+      "Item",
+      "In cost?",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Purchase price after discount",
+       "Yes",
+       "Net of trade discount"
+      ],
+      [
+       "Import duties and freight",
+       "Yes",
+       "Costs of bringing to location"
+      ],
+      [
+       "Conversion costs (labour and overhead)",
+       "Yes",
+       "Allocated at normal capacity"
+      ],
+      [
+       "Administrative expenses",
+       "No",
+       "Not inventory cost"
+      ],
+      [
+       "Abnormal storage costs",
+       "No",
+       "Unless required by the process"
+      ],
+      [
+       "Normal wastage",
+       "Included in cost",
+       "Abnormal wastage is expensed"
+      ],
+      [
+       "Early settlement discount",
+       "Deducted from cost",
+       "Or income depending on policy"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Flow methods compared"
+    },
+    {
+     "type": "calc",
+     "title": "Example: same movement, three answers",
+     "lines": [
+      [
+       "Purchases: 100 units at 10 then 100 at 14; 120 units sold at 25",
+       "Data"
+      ],
+      [
+       "FIFO: cost of sales = (100x10) + (20x14) = 1,280 and inventory = 80x14 = 1,120",
+       "Result"
+      ],
+      [
+       "Weighted average: average 12 means cost of sales 1,440 and inventory 960",
+       "Result"
+      ],
+      [
+       "In rising prices, FIFO gives higher profit and higher inventory",
+       "Direction"
+      ],
+      [
+       "NRV test: if selling price is only 11, inventory is written down to the lower amount",
+       "Valuation"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "FIFO assumes the oldest is sold first, leaving the newest cost in inventory.",
+      "Weighted average smooths volatility and reduces profit in inflation.",
+      "LIFO is prohibited in many frameworks and is named in exams for contrast.",
+      "No method may report cost above net realisable value.",
+      "Changing method is a change in policy, treated retrospectively."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule never broken: cost is the ceiling, and net realisable value is the floor when there is a loss. The loss is recognised now; the gain waits for the sale."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الحسابات",
+     "lines": [
+      [
+       "صافي القيمة القابلة للتحقق = سعر البيع المقدر − تكاليف الإتمام − تكاليف البيع",
+       "تقييم"
+      ],
+      [
+       "مخصص الذمم = Σ (رصيد الفئة × نسبة خسارتها)",
+       "تقدير"
+      ],
+      [
+       "مصروف المخصص = المخصص المطلوب − الرصيد السابق",
+       "قيد"
+      ],
+      [
+       "تكلفة المبيعات = مخزون أول + مشتريات − مخزون آخر",
+       "حساب"
+      ],
+      [
+       "دوران المخزون = تكلفة المبيعات ÷ متوسط المخزون",
+       "كفاءة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "المخزون بالأقل من التكلفة أو صافي القيمة",
+       "قاعدة"
+      ],
+      [
+       "الخسارة فورية والربح مؤجل",
+       "قاعدة"
+      ],
+      [
+       "المصروفات الإدارية ليست تكلفة مخزون",
+       "قاعدة"
+      ],
+      [
+       "تغيّر طريقة التدفق = تغيّر سياسة",
+       "قاعدة"
+      ],
+      [
+       "المخصص لا يُستخدم لتسوية مصروفات أخرى",
+       "قاعدة"
+      ],
+      [
+       "الذمم المرتبطة تُقيَّم كغيرها لا أفضل",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام تُغلق الموضوع: التكلفة، صافي القيمة، والفرق بينهما. والفرق إن كان خسارة يُعترف به الآن."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Computations",
+     "lines": [
+      [
+       "Net realisable value = estimated selling price - costs to complete - selling costs",
+       "Valuation"
+      ],
+      [
+       "Allowance = sum of (bucket balance x its loss rate)",
+       "Estimate"
+      ],
+      [
+       "Allowance expense = required allowance - opening allowance",
+       "Entry"
+      ],
+      [
+       "Cost of sales = opening inventory + purchases - closing inventory",
+       "Computation"
+      ],
+      [
+       "Inventory turnover = cost of sales / average inventory",
+       "Efficiency"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Inventory at the lower of cost and NRV",
+       "Rule"
+      ],
+      [
+       "Losses are immediate, gains are deferred",
+       "Rule"
+      ],
+      [
+       "Administrative expenses are not inventory cost",
+       "Rule"
+      ],
+      [
+       "A change in flow method is a change in policy",
+       "Rule"
+      ],
+      [
+       "The allowance is not used to settle other expenses",
+       "Rule"
+      ],
+      [
+       "Related party receivables are assessed like any other",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three numbers close the topic: cost, NRV, and the difference between them. If the difference is a loss, it is recognised now."
+    }
+   ]
+  }
+ ]
+}
