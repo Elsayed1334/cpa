@@ -2,113 +2,1356 @@
  "slug": "f-01",
  "crumb_ar": "الجزء الثاني · القسم أ · الموضوع ١١",
  "crumb_en": "Part 2 · Section A · Topic 11",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "خصائص المعلومات المحاسبية وأسس القياس",
+   "Qualitative characteristics and measurement bases"
+  ],
+  [
+   "تغيّر السياسات والأخطاء: متى تُعاد الأرقام ومتى تُعالج للأمام",
+   "Changes in policy and errors: retrospective or prospective"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"كل رقم في القوائم المالية هو جواب عن ثلاثة أسئلة: ما الذي يُقاس؟ ومتى يُعترف به؟ وبأي مبلغ؟ الإطار المفاهيمي هو مجموعة القواعد التي تجيب عن الأسئلة الثلاثة قبل أن يوجد معيار محدد، وهو المرجع عندما يكون المعيار غامضًا أو لا يوجد معيار."},
-        {"type":"p","t":"الهدف النهائي ليس دقة رياضية، بل معلومة مفيدة لمستخدم يقرر: مستثمر يقرر شراء سهم، ومقرض يقرر منح تمويل. لذلك تُقاس جودة المعلومة بخصائص: الملاءمة (تغيّر القرار) والتمثيل الصادق (تعكس الواقع)، ثم القابلية للمقارنة والتحقق والتوقيت والفهم."},
-        {"type":"note","t":"قاعدة القرار: عند الغموض اسأل: هل هذه المعلومة ستغيّر قرار مستخدم؟ وهل تمثل الواقع بصدق؟ إن تعارضت الخصائص، فالأصل هو الموازنة بما يحقق الفائدة الأعلى للمستخدم، لا اختيار الأسهل محاسبيًا."}],
-   "en":[{"type":"p","t":"Every number in the financial statements answers three questions: what is being measured, when is it recognised, and at what amount? The conceptual framework is the set of rules answering those questions before a specific standard exists, and it is the reference when a standard is ambiguous or silent."},
-        {"type":"p","t":"The goal is not mathematical precision but information useful to a decision maker: an investor deciding whether to buy, a lender deciding whether to lend. Quality is therefore judged by relevance (it changes a decision) and faithful representation (it reflects reality), then comparability, verifiability, timeliness and understandability."},
-        {"type":"note","t":"Decision rule: when in doubt, ask whether the information would change a user’s decision and whether it represents reality faithfully. When the characteristics conflict, the balance is struck in favour of the user’s decision usefulness, not the easier accounting answer."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كل رقم في القوائم المالية هو جواب عن ثلاثة أسئلة: ما الذي يُقاس؟ ومتى يُعترف به؟ وبأي مبلغ؟ الإطار المفاهيمي هو مجموعة القواعد التي تجيب عن الأسئلة الثلاثة قبل أن يوجد معيار محدد، وهو المرجع عندما يكون المعيار غامضًا أو لا يوجد معيار."
+    },
+    {
+     "type": "p",
+     "t": "الهدف النهائي ليس دقة رياضية، بل معلومة مفيدة لمستخدم يقرر: مستثمر يقرر شراء سهم، ومقرض يقرر منح تمويل. لذلك تُقاس جودة المعلومة بخصائص: الملاءمة (تغيّر القرار) والتمثيل الصادق (تعكس الواقع)، ثم القابلية للمقارنة والتحقق والتوقيت والفهم."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: عند الغموض اسأل: هل هذه المعلومة ستغيّر قرار مستخدم؟ وهل تمثل الواقع بصدق؟ إن تعارضت الخصائص، فالأصل هو الموازنة بما يحقق الفائدة الأعلى للمستخدم، لا اختيار الأسهل محاسبيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Every number in the financial statements answers three questions: what is being measured, when is it recognised, and at what amount? The conceptual framework is the set of rules answering those questions before a specific standard exists, and it is the reference when a standard is ambiguous or silent."
+    },
+    {
+     "type": "p",
+     "t": "The goal is not mathematical precision but information useful to a decision maker: an investor deciding whether to buy, a lender deciding whether to lend. Quality is therefore judged by relevance (it changes a decision) and faithful representation (it reflects reality), then comparability, verifiability, timeliness and understandability."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: when in doubt, ask whether the information would change a user’s decision and whether it represents reality faithfully. When the characteristics conflict, the balance is struck in favour of the user’s decision usefulness, not the easier accounting answer."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"عناصر الإطار"},
-        {"type":"ul","items":["الهدف: تقديم معلومة مالية مفيدة للقرارات وتقييم التدفقات النقدية.","الخصائص النوعية الأساسية: الملاءمة والتمثيل الصادق.","الخصائص المعززة: القابلية للمقارنة، والتحقق، والتوقيت، وقابلية الفهم.","عناصر القوائم: الأصول، الالتزامات، حقوق الملكية، الإيراد، المصروفات، الخسائر والأرباح، والتدفقات.","الاعتراف: عندما يحقق العنصر تعريفه ويُقاس بموثوقية.","القياس: التكلفة التاريخية، القيمة العادلة، القيمة الاستخدامية، القيمة الحالية."]},
-        {"type":"h","t":"بنية المعايير الأمريكية"},
-        {"type":"p","t":"المعايير في ASC (التدوين المعياري) مُنظّمة بموضوع: عرض القوائم، الأصول، الالتزامات، الإيراد، المصروفات، المعاملات الواسعة. المعيار يُقرأ مع تفسيراته وأي تحديثات (ASU). في الامتحان تُختبر القاعدة الجوهرية لا رقم ASC."},
-        {"type":"h","t":"القياس بالقيمة العادلة"},
-        {"type":"table","title":"تسلسل القيمة العادلة","head":["المستوى","المدخلات","مثال"],"rows":[["١","أسعار معلنة في سوق نشط لذات الأصل","سهم متداول في بورصة"],["٢","مدخلات قابلة للملاحظة غير الأسعار المعلنة","أسعار أصول مشابهة، منحنيات فائدة"],["٣","مدخلات غير قابلة للملاحظة","تقييم عقار بلا سوق نشط، نموذج داخلي"]]},
-        {"type":"h","t":"عرض القوائم"},
-        {"type":"ul","items":["الميزانية: تصنيف متداول وغير متداول، مع اختبار السيولة والاستحقاق.","قائمة الدخل: إيراد، تكلفة، مصروفات تشغيل، بنود غير تشغيلية، ضريبة، صافي الدخل.","الدخل الشامل: صافي الدخل + بنود الدخل الشامل الأخرى (ترجمة عملات، تعديلات معاشات، أرباح غير محققة على أوراق مالية متاحة للبيع، تحوطات تدفق نقدي).","قائمة التدفقات: تشغيلية، استثمارية، تمويلية، مع طريقة مباشرة أو غير مباشرة.","حقوق الملكية: إصدارات، أسهم خزينة، توزيعات، دخل شامل، تصحيحات فترة سابقة."]},
-        {"type":"h","t":"التغيرات في المحاسبة"},
-        {"type":"ol","items":["تغيير في المبدأ: تطبيق بأثر رجعي مع تعديل الأرصدة الافتتاحية، ما لم يكن غير عملي.","تغيير في التقدير: تطبيق مستقبلي بلا تعديل الفترات السابقة.","تصحيح خطأ: إعادة عرض بأثر رجعي، وهو ليس تغييرًا في المبدأ.","تغيير في الوحدة المحاسبية: بأثر رجعي في العادة."]},
-        {"type":"h","t":"الأحداث اللاحقة والأعمال المستمرة"},
-        {"type":"p","t":"تُعترف الأحداث التي تقدم دليلًا على ظروف كانت موجودة في تاريخ الميزانية (تسوية قضية قائمة)، وتُفصح عن الأحداث التي نشأت بعده (حريق، استحواذ). وفي كل قوائم يُقيَّم افتراض الاستمرارية، وإن وُجد شك جوهري وجب الإفصاح."}],
-   "en":[{"type":"h","t":"Framework elements"},
-        {"type":"ul","items":["Objective: financial information useful for decisions and for assessing cash flows.","Fundamental characteristics: relevance and faithful representation.","Enhancing characteristics: comparability, verifiability, timeliness, understandability.","Elements: assets, liabilities, equity, revenues, expenses, gains and losses, cash flows.","Recognition: when an element meets its definition and can be measured reliably.","Measurement: historical cost, fair value, value in use, present value."]},
-        {"type":"h","t":"Structure of US standards"},
-        {"type":"p","t":"Standards sit in the ASC codification by topic: presentation, assets, liabilities, revenue, expenses and broad transactions. A standard is read with its interpretations and any accounting standards updates. The exam tests the underlying rule, not an ASC number."},
-        {"type":"h","t":"Fair value measurement"},
-        {"type":"table","title":"The fair value hierarchy","head":["Level","Inputs","Example"],"rows":[["1","Quoted prices in an active market for the identical asset","A listed share"],["2","Observable inputs other than quoted prices","Prices of similar assets, yield curves"],["3","Unobservable inputs","A property with no active market, an internal model"]]},
-        {"type":"h","t":"Statement presentation"},
-        {"type":"ul","items":["Balance sheet: current and non-current classification, tested against liquidity and maturity.","Income statement: revenue, cost, operating expenses, non-operating items, tax, net income.","Comprehensive income: net income plus other comprehensive income (foreign currency translation, pension adjustments, unrealised gains on available-for-sale securities, cash flow hedges).","Cash flow statement: operating, investing, financing, under the direct or indirect method.","Equity: issuances, treasury shares, distributions, comprehensive income, prior-period corrections."]},
-        {"type":"h","t":"Accounting changes"},
-        {"type":"ol","items":["Change in principle: retrospective application with opening balances adjusted, unless impracticable.","Change in estimate: prospective application with no restatement.","Error correction: retrospective restatement, and it is not a change in principle.","Change in reporting entity: usually retrospective."]},
-        {"type":"h","t":"Subsequent events and going concern"},
-        {"type":"p","t":"Events providing evidence about conditions existing at the balance sheet date are recognised (settlement of an existing case), while events arising afterwards are disclosed (fire, acquisition). Every set of statements is assessed for going concern, and substantial doubt requires disclosure."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "عناصر الإطار"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الهدف: تقديم معلومة مالية مفيدة للقرارات وتقييم التدفقات النقدية.",
+      "الخصائص النوعية الأساسية: الملاءمة والتمثيل الصادق.",
+      "الخصائص المعززة: القابلية للمقارنة، والتحقق، والتوقيت، وقابلية الفهم.",
+      "عناصر القوائم: الأصول، الالتزامات، حقوق الملكية، الإيراد، المصروفات، الخسائر والأرباح، والتدفقات.",
+      "الاعتراف: عندما يحقق العنصر تعريفه ويُقاس بموثوقية.",
+      "القياس: التكلفة التاريخية، القيمة العادلة، القيمة الاستخدامية، القيمة الحالية."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "بنية المعايير الأمريكية"
+    },
+    {
+     "type": "p",
+     "t": "المعايير في ASC (التدوين المعياري) مُنظّمة بموضوع: عرض القوائم، الأصول، الالتزامات، الإيراد، المصروفات، المعاملات الواسعة. المعيار يُقرأ مع تفسيراته وأي تحديثات (ASU). في الامتحان تُختبر القاعدة الجوهرية لا رقم ASC."
+    },
+    {
+     "type": "h",
+     "t": "القياس بالقيمة العادلة"
+    },
+    {
+     "type": "table",
+     "title": "تسلسل القيمة العادلة",
+     "head": [
+      "المستوى",
+      "المدخلات",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "١",
+       "أسعار معلنة في سوق نشط لذات الأصل",
+       "سهم متداول في بورصة"
+      ],
+      [
+       "٢",
+       "مدخلات قابلة للملاحظة غير الأسعار المعلنة",
+       "أسعار أصول مشابهة، منحنيات فائدة"
+      ],
+      [
+       "٣",
+       "مدخلات غير قابلة للملاحظة",
+       "تقييم عقار بلا سوق نشط، نموذج داخلي"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "عرض القوائم"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الميزانية: تصنيف متداول وغير متداول، مع اختبار السيولة والاستحقاق.",
+      "قائمة الدخل: إيراد، تكلفة، مصروفات تشغيل، بنود غير تشغيلية، ضريبة، صافي الدخل.",
+      "الدخل الشامل: صافي الدخل + بنود الدخل الشامل الأخرى (ترجمة عملات، تعديلات معاشات، أرباح غير محققة على أوراق مالية متاحة للبيع، تحوطات تدفق نقدي).",
+      "قائمة التدفقات: تشغيلية، استثمارية، تمويلية، مع طريقة مباشرة أو غير مباشرة.",
+      "حقوق الملكية: إصدارات، أسهم خزينة، توزيعات، دخل شامل، تصحيحات فترة سابقة."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التغيرات في المحاسبة"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "تغيير في المبدأ: تطبيق بأثر رجعي مع تعديل الأرصدة الافتتاحية، ما لم يكن غير عملي.",
+      "تغيير في التقدير: تطبيق مستقبلي بلا تعديل الفترات السابقة.",
+      "تصحيح خطأ: إعادة عرض بأثر رجعي، وهو ليس تغييرًا في المبدأ.",
+      "تغيير في الوحدة المحاسبية: بأثر رجعي في العادة."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الأحداث اللاحقة والأعمال المستمرة"
+    },
+    {
+     "type": "p",
+     "t": "تُعترف الأحداث التي تقدم دليلًا على ظروف كانت موجودة في تاريخ الميزانية (تسوية قضية قائمة)، وتُفصح عن الأحداث التي نشأت بعده (حريق، استحواذ). وفي كل قوائم يُقيَّم افتراض الاستمرارية، وإن وُجد شك جوهري وجب الإفصاح."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "Framework elements"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Objective: financial information useful for decisions and for assessing cash flows.",
+      "Fundamental characteristics: relevance and faithful representation.",
+      "Enhancing characteristics: comparability, verifiability, timeliness, understandability.",
+      "Elements: assets, liabilities, equity, revenues, expenses, gains and losses, cash flows.",
+      "Recognition: when an element meets its definition and can be measured reliably.",
+      "Measurement: historical cost, fair value, value in use, present value."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Structure of US standards"
+    },
+    {
+     "type": "p",
+     "t": "Standards sit in the ASC codification by topic: presentation, assets, liabilities, revenue, expenses and broad transactions. A standard is read with its interpretations and any accounting standards updates. The exam tests the underlying rule, not an ASC number."
+    },
+    {
+     "type": "h",
+     "t": "Fair value measurement"
+    },
+    {
+     "type": "table",
+     "title": "The fair value hierarchy",
+     "head": [
+      "Level",
+      "Inputs",
+      "Example"
+     ],
+     "rows": [
+      [
+       "1",
+       "Quoted prices in an active market for the identical asset",
+       "A listed share"
+      ],
+      [
+       "2",
+       "Observable inputs other than quoted prices",
+       "Prices of similar assets, yield curves"
+      ],
+      [
+       "3",
+       "Unobservable inputs",
+       "A property with no active market, an internal model"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Statement presentation"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Balance sheet: current and non-current classification, tested against liquidity and maturity.",
+      "Income statement: revenue, cost, operating expenses, non-operating items, tax, net income.",
+      "Comprehensive income: net income plus other comprehensive income (foreign currency translation, pension adjustments, unrealised gains on available-for-sale securities, cash flow hedges).",
+      "Cash flow statement: operating, investing, financing, under the direct or indirect method.",
+      "Equity: issuances, treasury shares, distributions, comprehensive income, prior-period corrections."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Accounting changes"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Change in principle: retrospective application with opening balances adjusted, unless impracticable.",
+      "Change in estimate: prospective application with no restatement.",
+      "Error correction: retrospective restatement, and it is not a change in principle.",
+      "Change in reporting entity: usually retrospective."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Subsequent events and going concern"
+    },
+    {
+     "type": "p",
+     "t": "Events providing evidence about conditions existing at the balance sheet date are recognised (settlement of an existing case), while events arising afterwards are disclosed (fire, acquisition). Every set of statements is assessed for going concern, and substantial doubt requires disclosure."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"في العمل، الإطار يُستخدم في ثلاث لحظات: عند وجود معاملة لا معيار لها، وعند اختيار سياسة بين بديلين مسموحين، وعند تفسير معيار غامض. في الحالات الثلاث تُوثَّق الحجة: ما العنصر؟ هل يحقق التعريف؟ ما البديل؟ ولماذا اختير؟"},
-        {"type":"p","t":"الخطأ الشائع في العرض هو التصنيف: قرض طويل الأجل يخترق تعهدًا فيصبح مستحقًا عند الطلب ويُصنَّف متداولًا؛ وتأمين مدفوع مقدمًا لأكثر من سنة يُصنَّف غير متداول؛ والذمم المدينة التي تُحصّل بعد أكثر من سنة تُفصل."},
-        {"type":"p","t":"في التغيرات، السؤال الحاسم: هل التغير في طريقة القياس (مبدأ) أم في تقدير نتيجة؟ تغيير طريقة الإهلاك مبدأ، وتغيير العمر الإنتاجي تقدير. الأول بأثر رجعي والثاني مستقبلي."},
-        {"type":"note","t":"قاعدة عملية: قبل تصنيف أي بند، اسأل: متى سيُحوَّل إلى نقد أو يُسدَّد؟ الجواب يحدد متداول أم غير متداول أكثر من طبيعة البند."}],
-   "en":[{"type":"p","t":"In practice the framework is used at three moments: a transaction with no specific standard, a choice between two permitted policies, and the interpretation of an ambiguous standard. In all three the reasoning is documented: what is the element, does it meet the definition, what were the alternatives and why was this one chosen?"},
-        {"type":"p","t":"The usual presentation error is classification: a long-term loan that breaches a covenant becomes payable on demand and is current; insurance prepaid beyond a year is non-current; receivables collected beyond a year are separated out."},
-        {"type":"p","t":"On changes, the decisive question is whether the change is in the measurement method (a principle) or in an estimate of an outcome. Changing the depreciation method is a principle, changing the useful life is an estimate. The first is retrospective, the second prospective."},
-        {"type":"note","t":"A workable rule: before classifying any item, ask when it will convert into cash or be settled. That answer decides current versus non-current more reliably than the item’s nature."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، الإطار يُستخدم في ثلاث لحظات: عند وجود معاملة لا معيار لها، وعند اختيار سياسة بين بديلين مسموحين، وعند تفسير معيار غامض. في الحالات الثلاث تُوثَّق الحجة: ما العنصر؟ هل يحقق التعريف؟ ما البديل؟ ولماذا اختير؟"
+    },
+    {
+     "type": "p",
+     "t": "الخطأ الشائع في العرض هو التصنيف: قرض طويل الأجل يخترق تعهدًا فيصبح مستحقًا عند الطلب ويُصنَّف متداولًا؛ وتأمين مدفوع مقدمًا لأكثر من سنة يُصنَّف غير متداول؛ والذمم المدينة التي تُحصّل بعد أكثر من سنة تُفصل."
+    },
+    {
+     "type": "p",
+     "t": "في التغيرات، السؤال الحاسم: هل التغير في طريقة القياس (مبدأ) أم في تقدير نتيجة؟ تغيير طريقة الإهلاك مبدأ، وتغيير العمر الإنتاجي تقدير. الأول بأثر رجعي والثاني مستقبلي."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: قبل تصنيف أي بند، اسأل: متى سيُحوَّل إلى نقد أو يُسدَّد؟ الجواب يحدد متداول أم غير متداول أكثر من طبيعة البند."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice the framework is used at three moments: a transaction with no specific standard, a choice between two permitted policies, and the interpretation of an ambiguous standard. In all three the reasoning is documented: what is the element, does it meet the definition, what were the alternatives and why was this one chosen?"
+    },
+    {
+     "type": "p",
+     "t": "The usual presentation error is classification: a long-term loan that breaches a covenant becomes payable on demand and is current; insurance prepaid beyond a year is non-current; receivables collected beyond a year are separated out."
+    },
+    {
+     "type": "p",
+     "t": "On changes, the decisive question is whether the change is in the measurement method (a principle) or in an estimate of an outcome. Changing the depreciation method is a principle, changing the useful life is an estimate. The first is retrospective, the second prospective."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: before classifying any item, ask when it will convert into cash or be settled. That answer decides current versus non-current more reliably than the item’s nature."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"شركة أعلنت صافي دخل ٤٫٢٠٠٫٠٠٠ ريال، وتوزيعات أسهم ممتازة ٢٠٠٫٠٠٠ ريال، والمتوسط المرجح للأسهم العادية ١٫٠٠٠٫٠٠٠ سهم. لديها ١٠٠٫٠٠٠ خيار سهم بسعر تنفيذ ٢٠ ريالًا، ومتوسط سعر السوق للسنة ٢٥ ريالًا. واكتُشف في السنة الحالية أن إيرادًا بـ ٥٠٠٫٠٠٠ ريال من السنة السابقة سُجّل قبل استحقاقه، ومعدل الضريبة ٢٠٪."},
-        {"type":"calc","title":"ربحية السهم وأثر تصحيح الخطأ","lines":[["ربحية السهم الأساسية","(٤٫٢٠٠٫٠٠٠ − ٢٠٠٫٠٠٠) ÷ ١٫٠٠٠٫٠٠٠ = ٤٫٠٠ ريال"],["أسهم إضافية بطريقة أسهم الخزينة","١٠٠٫٠٠٠ × (١ − ٢٠÷٢٥) = ٢٠٫٠٠٠ سهم"],["ربحية السهم المخففة","٤٫٠٠٠٫٠٠٠ ÷ ١٫٠٢٠٫٠٠٠ = ٣٫٩٢ ريال"],["أثر الخطأ على صافي الدخل بعد الضريبة","٥٠٠٫٠٠٠ × (١ − ٢٠٪) = ٤٠٠٫٠٠٠ ريال"],["أثر الخطأ على ربحية السهم","٤٠٠٫٠٠٠ ÷ ١٫٠٠٠٫٠٠٠ = ٠٫٤٠ ريال للسهم"]]},
-        {"type":"ol","items":["ربحية السهم الأساسية ٤٫٠٠ ريال، والمخففة ٣٫٩٢ ريال لأن الخيارات في المال (سعر التنفيذ ٢٠ أقل من السوق ٢٥).","الخطأ ليس تغييرًا في المبدأ بل تصحيح خطأ: يُعاد العرض بأثر رجعي، وتُعدّل الأرصدة الافتتاحية والاحتياطي، ويُعاد حساب ربحية السهم المقارنة.","الأثر ٠٫٤٠ ريال للسهم جوهري في عرض ربحية السهم ويجب الإفصاح عن طبيعة الخطأ وأثره.","التوثيق: أساس إعادة العرض، وأثر الضريبة، وتعديل المقارنات، والإفصاح المطلوب."]},
-        {"type":"p","t":"الدرس: العرض ليس تنسيقًا. رقم مثل ربحية السهم يتأثر بثلاثة قرارات مختلفة: هيكل رأس المال، تصنيف الخيارات، وتصحيح الأخطاء."}],
-   "en":[{"type":"p","t":"A company reports net income of SAR 4,200,000, preferred dividends of SAR 200,000 and a weighted average of 1,000,000 ordinary shares. It has 100,000 share options with an exercise price of SAR 20 and an average market price for the year of SAR 25. In the current year it is discovered that SAR 500,000 of revenue was recognised last year before it was earned, with a 20% tax rate."},
-        {"type":"calc","title":"EPS and the effect of the error","lines":[["Basic EPS","(4,200,000 − 200,000) ÷ 1,000,000 = SAR 4.00"],["Incremental shares under the treasury stock method","100,000 × (1 − 20÷25) = 20,000 shares"],["Diluted EPS","4,000,000 ÷ 1,020,000 = SAR 3.92"],["After-tax effect of the error","500,000 × (1 − 20%) = SAR 400,000"],["Effect on EPS","400,000 ÷ 1,000,000 = SAR 0.40 a share"]]},
-        {"type":"ol","items":["Basic EPS is SAR 4.00 and diluted EPS is SAR 3.92 because the options are in the money (exercise price 20 against a market price of 25).","The revenue error is not a change in principle but an error correction: restate retrospectively, adjust opening balances and retained earnings, and restate comparative EPS.","The SAR 0.40 effect is material to EPS presentation and the nature and effect of the error must be disclosed.","Document the basis for restatement, the tax effect, the comparative adjustments and the required disclosure."]},
-        {"type":"p","t":"The lesson: presentation is not formatting. A figure such as EPS is shaped by three separate decisions: capital structure, option classification and error correction."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة أعلنت صافي دخل ٤٫٢٠٠٫٠٠٠ ريال، وتوزيعات أسهم ممتازة ٢٠٠٫٠٠٠ ريال، والمتوسط المرجح للأسهم العادية ١٫٠٠٠٫٠٠٠ سهم. لديها ١٠٠٫٠٠٠ خيار سهم بسعر تنفيذ ٢٠ ريالًا، ومتوسط سعر السوق للسنة ٢٥ ريالًا. واكتُشف في السنة الحالية أن إيرادًا بـ ٥٠٠٫٠٠٠ ريال من السنة السابقة سُجّل قبل استحقاقه، ومعدل الضريبة ٢٠٪."
+    },
+    {
+     "type": "calc",
+     "title": "ربحية السهم وأثر تصحيح الخطأ",
+     "lines": [
+      [
+       "ربحية السهم الأساسية",
+       "(٤٫٢٠٠٫٠٠٠ − ٢٠٠٫٠٠٠) ÷ ١٫٠٠٠٫٠٠٠ = ٤٫٠٠ ريال"
+      ],
+      [
+       "أسهم إضافية بطريقة أسهم الخزينة",
+       "١٠٠٫٠٠٠ × (١ − ٢٠÷٢٥) = ٢٠٫٠٠٠ سهم"
+      ],
+      [
+       "ربحية السهم المخففة",
+       "٤٫٠٠٠٫٠٠٠ ÷ ١٫٠٢٠٫٠٠٠ = ٣٫٩٢ ريال"
+      ],
+      [
+       "أثر الخطأ على صافي الدخل بعد الضريبة",
+       "٥٠٠٫٠٠٠ × (١ − ٢٠٪) = ٤٠٠٫٠٠٠ ريال"
+      ],
+      [
+       "أثر الخطأ على ربحية السهم",
+       "٤٠٠٫٠٠٠ ÷ ١٫٠٠٠٫٠٠٠ = ٠٫٤٠ ريال للسهم"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "ربحية السهم الأساسية ٤٫٠٠ ريال، والمخففة ٣٫٩٢ ريال لأن الخيارات في المال (سعر التنفيذ ٢٠ أقل من السوق ٢٥).",
+      "الخطأ ليس تغييرًا في المبدأ بل تصحيح خطأ: يُعاد العرض بأثر رجعي، وتُعدّل الأرصدة الافتتاحية والاحتياطي، ويُعاد حساب ربحية السهم المقارنة.",
+      "الأثر ٠٫٤٠ ريال للسهم جوهري في عرض ربحية السهم ويجب الإفصاح عن طبيعة الخطأ وأثره.",
+      "التوثيق: أساس إعادة العرض، وأثر الضريبة، وتعديل المقارنات، والإفصاح المطلوب."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: العرض ليس تنسيقًا. رقم مثل ربحية السهم يتأثر بثلاثة قرارات مختلفة: هيكل رأس المال، تصنيف الخيارات، وتصحيح الأخطاء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company reports net income of SAR 4,200,000, preferred dividends of SAR 200,000 and a weighted average of 1,000,000 ordinary shares. It has 100,000 share options with an exercise price of SAR 20 and an average market price for the year of SAR 25. In the current year it is discovered that SAR 500,000 of revenue was recognised last year before it was earned, with a 20% tax rate."
+    },
+    {
+     "type": "calc",
+     "title": "EPS and the effect of the error",
+     "lines": [
+      [
+       "Basic EPS",
+       "(4,200,000 − 200,000) ÷ 1,000,000 = SAR 4.00"
+      ],
+      [
+       "Incremental shares under the treasury stock method",
+       "100,000 × (1 − 20÷25) = 20,000 shares"
+      ],
+      [
+       "Diluted EPS",
+       "4,000,000 ÷ 1,020,000 = SAR 3.92"
+      ],
+      [
+       "After-tax effect of the error",
+       "500,000 × (1 − 20%) = SAR 400,000"
+      ],
+      [
+       "Effect on EPS",
+       "400,000 ÷ 1,000,000 = SAR 0.40 a share"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Basic EPS is SAR 4.00 and diluted EPS is SAR 3.92 because the options are in the money (exercise price 20 against a market price of 25).",
+      "The revenue error is not a change in principle but an error correction: restate retrospectively, adjust opening balances and retained earnings, and restate comparative EPS.",
+      "The SAR 0.40 effect is material to EPS presentation and the nature and effect of the error must be disclosed.",
+      "Document the basis for restatement, the tax effect, the comparative adjustments and the required disclosure."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: presentation is not formatting. A figure such as EPS is shaped by three separate decisions: capital structure, option classification and error correction."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["الخصائص الأساسية: الملاءمة والتمثيل الصادق؛ المعززة: مقارنة، تحقق، توقيت، فهم.","تسلسل القيمة العادلة: مستوى ١ سعر معلن، ٢ مدخلات قابلة للملاحظة، ٣ غير قابلة.","الدخل الشامل = صافي الدخل + بنود الدخل الشامل الأخرى.","تغيير المبدأ بأثر رجعي، والتقدير مستقبلي، والخطأ إعادة عرض.","ربحية السهم الأساسية = (صافي الدخل − توزيعات ممتازة) ÷ المتوسط المرجح للأسهم.","طريقة أسهم الخزينة: الأسهم الإضافية = الخيارات × (١ − سعر التنفيذ ÷ السوق)."]},
-        {"type":"ul","items":["خطأ شائع: معالجة الخطأ كتغيير في التقدير لتفادي إعادة العرض.","خطأ شائع: تصنيف قرض مخترق التعهد كغير متداول.","خطأ شائع: إدراج توزيعات الأسهم الممتازة في بسط ربحية السهم الأساسية.","خطأ شائع: استخدام طريقة أسهم الخزينة عندما يكون سعر التنفيذ أعلى من السوق (الخيارات خارج المال لا تُخفف).","خطأ شائع: الخلط بين الدخل الشامل وصافي الدخل."]},
-        {"type":"note","t":"سؤال متكرر: «خيارات بسعر تنفيذ أعلى من السوق» — لا أسهم إضافية، لأن الخيارات خارج المال."}],
-   "en":[{"type":"ul","items":["Fundamental characteristics: relevance and faithful representation; enhancing: comparability, verifiability, timeliness, understandability.","Fair value hierarchy: level 1 quoted price, level 2 observable inputs, level 3 unobservable.","Comprehensive income equals net income plus other comprehensive income.","A change in principle is retrospective, an estimate is prospective, an error is a restatement.","Basic EPS equals (net income − preferred dividends) ÷ weighted average shares.","Treasury stock method: incremental shares = options × (1 − exercise price ÷ market price)."]},
-        {"type":"ul","items":["Common mistake: treating an error as a change in estimate to avoid restatement.","Common mistake: classifying a covenant-breached loan as non-current.","Common mistake: including preferred dividends in the basic EPS numerator.","Common mistake: applying the treasury stock method when the exercise price exceeds the market price; out-of-the-money options do not dilute.","Common mistake: confusing comprehensive income with net income."]},
-        {"type":"note","t":"A recurring question gives options with an exercise price above the market price. There are no incremental shares because the options are out of the money."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الخصائص الأساسية: الملاءمة والتمثيل الصادق؛ المعززة: مقارنة، تحقق، توقيت، فهم.",
+      "تسلسل القيمة العادلة: مستوى ١ سعر معلن، ٢ مدخلات قابلة للملاحظة، ٣ غير قابلة.",
+      "الدخل الشامل = صافي الدخل + بنود الدخل الشامل الأخرى.",
+      "تغيير المبدأ بأثر رجعي، والتقدير مستقبلي، والخطأ إعادة عرض.",
+      "ربحية السهم الأساسية = (صافي الدخل − توزيعات ممتازة) ÷ المتوسط المرجح للأسهم.",
+      "طريقة أسهم الخزينة: الأسهم الإضافية = الخيارات × (١ − سعر التنفيذ ÷ السوق)."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: معالجة الخطأ كتغيير في التقدير لتفادي إعادة العرض.",
+      "خطأ شائع: تصنيف قرض مخترق التعهد كغير متداول.",
+      "خطأ شائع: إدراج توزيعات الأسهم الممتازة في بسط ربحية السهم الأساسية.",
+      "خطأ شائع: استخدام طريقة أسهم الخزينة عندما يكون سعر التنفيذ أعلى من السوق (الخيارات خارج المال لا تُخفف).",
+      "خطأ شائع: الخلط بين الدخل الشامل وصافي الدخل."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «خيارات بسعر تنفيذ أعلى من السوق» — لا أسهم إضافية، لأن الخيارات خارج المال."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Fundamental characteristics: relevance and faithful representation; enhancing: comparability, verifiability, timeliness, understandability.",
+      "Fair value hierarchy: level 1 quoted price, level 2 observable inputs, level 3 unobservable.",
+      "Comprehensive income equals net income plus other comprehensive income.",
+      "A change in principle is retrospective, an estimate is prospective, an error is a restatement.",
+      "Basic EPS equals (net income − preferred dividends) ÷ weighted average shares.",
+      "Treasury stock method: incremental shares = options × (1 − exercise price ÷ market price)."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: treating an error as a change in estimate to avoid restatement.",
+      "Common mistake: classifying a covenant-breached loan as non-current.",
+      "Common mistake: including preferred dividends in the basic EPS numerator.",
+      "Common mistake: applying the treasury stock method when the exercise price exceeds the market price; out-of-the-money options do not dilute.",
+      "Common mistake: confusing comprehensive income with net income."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question gives options with an exercise price above the market price. There are no incremental shares because the options are out of the money."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"الإطار المفاهيمي يحدد الهدف والخصائص والعناصر والاعتراف والقياس، وهو مرجع عند الغموض. العرض يتبع تصنيفًا متداولًا وغير متداول وقوائم مترابطة تشمل الدخل الشامل والتدفقات النقدية. القيمة العادلة تُقاس بتسلسل من ثلاث درجات. التغيرات المحاسبية تُصنَّف إلى مبدأ وتقدير وخطأ ولكل منها معالجة مختلفة، وربحية السهم تُحسب أساسية ومخففة بقواعد محددة."},
-        {"type":"p","t":"القاعدة الجامعة: التصنيف والمعالجة يتبعان الجوهر الاقتصادي وهدف المعلومة، لا الشكل القانوني ولا السهولة."}],
-   "en":[{"type":"p","t":"The conceptual framework sets the objective, characteristics, elements, recognition and measurement and is the reference when standards are silent. Presentation follows current and non-current classification and interlinked statements including comprehensive income and cash flows. Fair value is measured through a three-level hierarchy. Accounting changes split into principle, estimate and error with distinct treatments, and EPS is computed on both basic and diluted bases under defined rules."},
-        {"type":"p","t":"The unifying rule: classification and treatment follow economic substance and the information objective, not legal form or convenience."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإطار المفاهيمي يحدد الهدف والخصائص والعناصر والاعتراف والقياس، وهو مرجع عند الغموض. العرض يتبع تصنيفًا متداولًا وغير متداول وقوائم مترابطة تشمل الدخل الشامل والتدفقات النقدية. القيمة العادلة تُقاس بتسلسل من ثلاث درجات. التغيرات المحاسبية تُصنَّف إلى مبدأ وتقدير وخطأ ولكل منها معالجة مختلفة، وربحية السهم تُحسب أساسية ومخففة بقواعد محددة."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: التصنيف والمعالجة يتبعان الجوهر الاقتصادي وهدف المعلومة، لا الشكل القانوني ولا السهولة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The conceptual framework sets the objective, characteristics, elements, recognition and measurement and is the reference when standards are silent. Presentation follows current and non-current classification and interlinked statements including comprehensive income and cash flows. Fair value is measured through a three-level hierarchy. Accounting changes split into principle, estimate and error with distinct treatments, and EPS is computed on both basic and diluted bases under defined rules."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: classification and treatment follow economic substance and the information objective, not legal form or convenience."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"calc","title":"صيغ متكررة","lines":[["ربحية السهم الأساسية","(صافي الدخل − توزيعات الأسهم الممتازة) ÷ المتوسط المرجح للأسهم"],["الأسهم الإضافية (أسهم الخزينة)","الخيارات × (١ − سعر التنفيذ ÷ متوسط السوق)"],["ربحية السهم المخففة","(صافي الدخل − توزيعات ممتازة) ÷ (الأسهم + الإضافية)"],["أثر الخطأ بعد الضريبة","المبلغ × (١ − معدل الضريبة)"],["الدخل الشامل","صافي الدخل + بنود الدخل الشامل الأخرى"]]},
-        {"type":"table","title":"معالجة التغيرات","head":["النوع","المعالجة","أثر الأرصدة الافتتاحية"],"rows":[["تغيير مبدأ","بأثر رجعي","يُعدّل"],["تغيير تقدير","مستقبلي","لا يُعدّل"],["تصحيح خطأ","إعادة عرض","يُعدّل"],["تغيير وحدة محاسبية","بأثر رجعي","يُعدّل"]]}],
-   "en":[{"type":"calc","title":"Recurring formulas","lines":[["Basic EPS","(net income − preferred dividends) ÷ weighted average shares"],["Incremental shares (treasury stock)","options × (1 − exercise price ÷ average market price)"],["Diluted EPS","(net income − preferred dividends) ÷ (shares + incremental shares)"],["After-tax effect of an error","amount × (1 − tax rate)"],["Comprehensive income","net income + other comprehensive income"]]},
-        {"type":"table","title":"Treatment of changes","head":["Type","Treatment","Opening balances"],"rows":[["Change in principle","Retrospective","Adjusted"],["Change in estimate","Prospective","Not adjusted"],["Error correction","Restatement","Adjusted"],["Change in reporting entity","Retrospective","Adjusted"]]}]
+  {
+   "h_ar": "خصائص المعلومات المحاسبية وأسس القياس",
+   "h_en": "Qualitative characteristics and measurement bases",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعلومة المحاسبية تُقبل إن كانت ملائمة (تُحدث فرقًا في القرار) وصادقة التمثيل (كاملة ومحايدة وخالية من الخطأ الجوهري). والخصائص المعززة — القابلية للمقارنة والتحقق والفهم والتوقيت — تزيد الفائدة لكنها لا تُصلح معلومة غير ملائمة."
+    },
+    {
+     "type": "table",
+     "title": "أسس القياس ومتى تُستخدم",
+     "head": [
+      "الأساس",
+      "المعنى",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "التكلفة التاريخية",
+       "المبلغ المدفوع فعلًا",
+       "أصل ثابت مسجل بتكلفته"
+      ],
+      [
+       "القيمة العادلة",
+       "سعر الخروج الحالي",
+       "استثمار في أداة مالية"
+      ],
+      [
+       "القيمة الحالية",
+       "التدفقات المستقبلية مخصومة",
+       "التزام سندات"
+      ],
+      [
+       "القيمة القابلة للتحقق",
+       "سعر البيع المتوقع ناقص تكاليف الإتمام",
+       "مخزون تالف"
+      ],
+      [
+       "القيمة الاستبدالية",
+       "تكلفة استبدال الأصل",
+       "مخزون في حالات محددة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الترجيح بين الملاءمة والصدق"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الملاءمة بلا صدق = معلومة مضللة (تقدير متحيز بالقيمة العادلة).",
+      "الصدق بلا ملاءمة = معلومة صحيحة لا تفيد (تكلفة تاريخية لأصل تغيّرت قيمته جذريًا).",
+      "القياس بالقيمة العادلة يحتاج مدخلات موثقة وإفصاحًا عن مستواها، لا مجرد رقم.",
+      "الحيطة ليست خيارًا منفصلًا عن الصدق: هي تطبيق للحيطة في مواجهة عدم التأكد، لا تبرير لخفض الأرباح.",
+      "المقاصة بين بند إيراد وبند مصروف تُفقد التحليل ما لم يسمح معيار صريح بذلك."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: أي أساس يعطي معلومة أفضل",
+     "lines": [
+      [
+       "أصل ثابت اشتريناه بـ٢ مليون وقيمته السوقية الآن ٥ ملايين",
+       "بيانات"
+      ],
+      [
+       "نموذج التكلفة: ٢ مليون ناقص الإهلاك، والإفصاح عن القيمة العادلة",
+       "تكلفة"
+      ],
+      [
+       "نموذج إعادة التقييم: ٥ ملايين مع احتياطي إعادة تقييم",
+       "قيمة عادلة"
+      ],
+      [
+       "الاختبار: هل القيمة العادلة قابلة للقياس بموثوقية؟ إن لا، فالتكلفة مع الإفصاح أصدق",
+       "حكم"
+      ],
+      [
+       "الأثر: النسب المالية تختلف جوهريًا بين النموذجين",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: اختر الأساس الذي تستطيع إثباته بدليل، وأفصح عن البديل. القيمة العادلة بلا مدخلات موثقة ليست ملاءمة، بل تقدير."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Accounting information is accepted when it is relevant (capable of making a difference to a decision) and faithfully represented (complete, neutral and free from material error). Enhancing characteristics - comparability, verifiability, understandability and timeliness - add usefulness but cannot rescue irrelevant information."
+    },
+    {
+     "type": "table",
+     "title": "Measurement bases and when they apply",
+     "head": [
+      "Basis",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Historical cost",
+       "The amount actually paid",
+       "A fixed asset at its cost"
+      ],
+      [
+       "Fair value",
+       "Current exit price",
+       "An investment in a financial instrument"
+      ],
+      [
+       "Present value",
+       "Future flows discounted",
+       "A bond liability"
+      ],
+      [
+       "Net realisable value",
+       "Expected selling price less costs to complete",
+       "Damaged inventory"
+      ],
+      [
+       "Replacement cost",
+       "Cost to replace the asset",
+       "Inventory in limited cases"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Trading relevance against faithful representation"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Relevance without faithfulness is misleading (a biased fair value estimate).",
+      "Faithfulness without relevance is a true but useless number (historical cost for an asset whose value moved sharply).",
+      "Fair value needs documented inputs and disclosure of their level, not merely a figure.",
+      "Prudence is not a separate option from faithfulness: it is faithfulness applied under uncertainty, not a licence to suppress profit.",
+      "Offsetting a revenue against an expense destroys analysis unless a standard expressly permits it."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: which basis gives better information",
+     "lines": [
+      [
+       "An asset bought for 2m now worth 5m in the market",
+       "Data"
+      ],
+      [
+       "Cost model: 2m less depreciation, with fair value disclosed",
+       "Cost"
+      ],
+      [
+       "Revaluation model: 5m with a revaluation reserve",
+       "Fair value"
+      ],
+      [
+       "Test: can fair value be measured reliably? If not, cost plus disclosure is more faithful",
+       "Judgement"
+      ],
+      [
+       "Effect: the ratios differ materially between the two models",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Practical rule: choose the basis you can evidence, and disclose the alternative. Fair value without documented inputs is not relevance, it is an estimate."
+    }
+   ]
+  },
+  {
+   "h_ar": "تغيّر السياسات والأخطاء: متى تُعاد الأرقام ومتى تُعالج للأمام",
+   "h_en": "Changes in policy and errors: retrospective or prospective",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السؤال الحاكم: هل التغيّر يخص معلومات كانت متاحة سابقًا؟ إن كان نعم (تغيّر سياسة محاسبية أو تصحيح خطأ)، تُعالج بأثر رجعي: تُعدّل أرصدة بداية السنة المقارنة وكأن السياسة الجديدة طُبقت دائمًا. وإن كان يخص معلومات جديدة (تغيّر تقدير)، تُعالج للأمام فقط."
+    },
+    {
+     "type": "table",
+     "title": "ثلاثة أنواع وثلاث معالجات",
+     "head": [
+      "الحالة",
+      "المعالجة",
+      "أين تظهر"
+     ],
+     "rows": [
+      [
+       "تغيّر سياسة محاسبية",
+       "أثر رجعي: تعديل الأرصدة الافتتاحية والمقارنة",
+       "قائمة التغيرات في حقوق الملكية"
+      ],
+      [
+       "تصحيح خطأ جوهري",
+       "أثر رجعي: إعادة عرض المقارنة",
+       "إفصاح موسّع عن طبيعة الخطأ"
+      ],
+      [
+       "تغيّر تقدير محاسبي",
+       "أثر مستقبلي: من تاريخ التغيّر",
+       "قائمة الدخل والإفصاح"
+      ],
+      [
+       "إعادة تصنيف بند",
+       "إعادة عرض المقارنة",
+       "إفصاح عن إعادة التصنيف"
+      ],
+      [
+       "تغيّر في التصنيف بين قصير وطويل",
+       "إعادة عرض، لا تعديل نتيجة",
+       "ميزانية مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "متى يكون الأثر الرجعي غير عملي"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إذا استلزم جهدًا لا يمكن إنجازه بشكل معقول، أو إذا لم تكن البيانات متاحة.",
+      "في هذه الحالة تُطبق السياسة من أقرب تاريخ ممكن، مع إفصاح واضح عن سبب عدم التطبيق الكامل.",
+      "عدم العملية ليس خيارًا مريحًا: يجب أن يُبرَّر بدليل، لا بالوقت.",
+      "تصحيح الخطأ الجوهري لا يُعالج أبدًا «للأمام»: الخطأ يُصحح ويُعاد عرضه."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: أثر رجعي بالأرقام",
+     "lines": [
+      [
+       "سياسة جديدة تُحمّل ٣٠٠ ألفًا مصروفًا إضافيًا في سنة المقارنة",
+       "بيانات"
+      ],
+      [
+       "الربح المقارن ١٫٢ مليون → يُعاد عرضه ٩٠٠ ألف",
+       "تعديل"
+      ],
+      [
+       "الأرصدة الافتتاحية للأرباح المحتجزة تنخفض ٣٠٠ ألفًا",
+       "أثر تراكمي"
+      ],
+      [
+       "الضريبة ٢٥٪ = ٧٥ ألفًا تُخصم، فالأثر الصافي ٢٢٥ ألفًا",
+       "أثر صافٍ"
+      ],
+      [
+       "الإفصاح: طبيعة التغيّر، السبب، أثر كل سنة، والأثر التراكمي",
+       "إفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة: سياسة أو خطأ = للخلف؛ تقدير = للأمام. ومن خلط بينهما أنتج قوائم غير قابلة للمقارنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The governing question: does the change concern information that was available before? If yes (a change in accounting policy or the correction of an error), it is treated retrospectively: opening balances of the comparative year are adjusted as if the new policy had always applied. If it concerns new information (a change in estimate), it is treated prospectively."
+    },
+    {
+     "type": "table",
+     "title": "Three cases, three treatments",
+     "head": [
+      "Case",
+      "Treatment",
+      "Where it appears"
+     ],
+     "rows": [
+      [
+       "Change in accounting policy",
+       "Retrospective: adjust opening balances and comparatives",
+       "Statement of changes in equity"
+      ],
+      [
+       "Correction of a material error",
+       "Retrospective: restate comparatives",
+       "Extended disclosure of the error's nature"
+      ],
+      [
+       "Change in accounting estimate",
+       "Prospective: from the date of change",
+       "Income statement and disclosure"
+      ],
+      [
+       "Reclassification of an item",
+       "Restate comparatives",
+       "Disclosure of the reclassification"
+      ],
+      [
+       "Change between current and non-current",
+       "Restate, no profit adjustment",
+       "Comparative balance sheet"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "When retrospective application is impracticable"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "When it requires effort that cannot reasonably be completed, or the data is unavailable.",
+      "In that case the policy applies from the earliest practicable date, with clear disclosure of why full application was not possible.",
+      "Impracticability is not a convenient option: it must be evidenced, not explained by lack of time.",
+      "A material error is never corrected 'prospectively': it is corrected and restated."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: retrospective effect in numbers",
+     "lines": [
+      [
+       "A new policy adds 300k of expense in the comparative year",
+       "Data"
+      ],
+      [
+       "Comparative profit 1.2m is restated to 900k",
+       "Adjustment"
+      ],
+      [
+       "Opening retained earnings fall by 300k",
+       "Cumulative effect"
+      ],
+      [
+       "Tax at 25% = 75k deducted, so the net effect is 225k",
+       "Net effect"
+      ],
+      [
+       "Disclosure: nature of the change, reason, effect on each year, cumulative effect",
+       "Disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: policy or error goes backwards; estimate goes forwards. Confusing them produces statements that cannot be compared."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات العرض",
+     "lines": [
+      [
+       "الأثر التراكمي = مجموع فروق السنوات السابقة بعد الضريبة",
+       "رجعي"
+      ],
+      [
+       "الأثر الصافي = الأثر الإجمالي × (١ − نسبة الضريبة)",
+       "قياس"
+      ],
+      [
+       "الأثر المستقبلي = (القيمة الدفترية − القيمة الجديدة) ÷ العمر المتبقي",
+       "تقدير"
+      ],
+      [
+       "ربحية السهم المقارنة تُعاد عرضها بنفس منطق التعديل",
+       "اتساق"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "السياسة والخطأ للأثر الرجعي، والتقدير للأمام",
+       "قاعدة"
+      ],
+      [
+       "لا خطأ جوهري يُعالج مستقبلًا",
+       "قاعدة"
+      ],
+      [
+       "عدم العملية يُبرَّر بدليل",
+       "قاعدة"
+      ],
+      [
+       "كل تعديل يُفصح عن أثره الرقمي",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح جزء من القوائم لا ملحق اختياري",
+       "قاعدة"
+      ],
+      [
+       "المقارنة تُعاد عرضها عند أي تغيير جوهري",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "اسأل نفسك دائمًا: هل كان بإمكاننا معرفة هذا العام الماضي؟ إن نعم فالأثر رجعي، وإن لا فهو تقدير."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Presentation computations",
+     "lines": [
+      [
+       "Cumulative effect = total prior-year differences after tax",
+       "Retrospective"
+      ],
+      [
+       "Net effect = gross effect x (1 - tax rate)",
+       "Measurement"
+      ],
+      [
+       "Prospective effect = (carrying value - new value) / remaining life",
+       "Estimate"
+      ],
+      [
+       "Comparative earnings per share is restated on the same logic",
+       "Consistency"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Policies and errors are retrospective; estimates are prospective",
+       "Rule"
+      ],
+      [
+       "No material error is treated prospectively",
+       "Rule"
+      ],
+      [
+       "Impracticability is evidenced",
+       "Rule"
+      ],
+      [
+       "Every adjustment discloses its numeric effect",
+       "Rule"
+      ],
+      [
+       "Disclosure is part of the statements, not an optional annex",
+       "Rule"
+      ],
+      [
+       "Comparatives are restated on any material change",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Always ask: could we have known this last year? If yes the effect is retrospective; if not it is an estimate."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "صيغ متكررة",
+     "lines": [
+      [
+       "ربحية السهم الأساسية",
+       "(صافي الدخل − توزيعات الأسهم الممتازة) ÷ المتوسط المرجح للأسهم"
+      ],
+      [
+       "الأسهم الإضافية (أسهم الخزينة)",
+       "الخيارات × (١ − سعر التنفيذ ÷ متوسط السوق)"
+      ],
+      [
+       "ربحية السهم المخففة",
+       "(صافي الدخل − توزيعات ممتازة) ÷ (الأسهم + الإضافية)"
+      ],
+      [
+       "أثر الخطأ بعد الضريبة",
+       "المبلغ × (١ − معدل الضريبة)"
+      ],
+      [
+       "الدخل الشامل",
+       "صافي الدخل + بنود الدخل الشامل الأخرى"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "معالجة التغيرات",
+     "head": [
+      "النوع",
+      "المعالجة",
+      "أثر الأرصدة الافتتاحية"
+     ],
+     "rows": [
+      [
+       "تغيير مبدأ",
+       "بأثر رجعي",
+       "يُعدّل"
+      ],
+      [
+       "تغيير تقدير",
+       "مستقبلي",
+       "لا يُعدّل"
+      ],
+      [
+       "تصحيح خطأ",
+       "إعادة عرض",
+       "يُعدّل"
+      ],
+      [
+       "تغيير وحدة محاسبية",
+       "بأثر رجعي",
+       "يُعدّل"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Recurring formulas",
+     "lines": [
+      [
+       "Basic EPS",
+       "(net income − preferred dividends) ÷ weighted average shares"
+      ],
+      [
+       "Incremental shares (treasury stock)",
+       "options × (1 − exercise price ÷ average market price)"
+      ],
+      [
+       "Diluted EPS",
+       "(net income − preferred dividends) ÷ (shares + incremental shares)"
+      ],
+      [
+       "After-tax effect of an error",
+       "amount × (1 − tax rate)"
+      ],
+      [
+       "Comprehensive income",
+       "net income + other comprehensive income"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Treatment of changes",
+     "head": [
+      "Type",
+      "Treatment",
+      "Opening balances"
+     ],
+     "rows": [
+      [
+       "Change in principle",
+       "Retrospective",
+       "Adjusted"
+      ],
+      [
+       "Change in estimate",
+       "Prospective",
+       "Not adjusted"
+      ],
+      [
+       "Error correction",
+       "Restatement",
+       "Adjusted"
+      ],
+      [
+       "Change in reporting entity",
+       "Retrospective",
+       "Adjusted"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"الإطار المفاهيمي والمعايير وعرض القوائم","sub":"الجزء الثاني · القسم أ — كيف تُقاس الأرقام وتُعرض، وكيف تُصنَّف التغيرات والأخطاء",
-   "tree":[{"t":"الإطار","kids":["الهدف","الخصائص النوعية","العناصر","الاعتراف والقياس"]},
-           {"t":"العرض","kids":["الميزانية","قائمة الدخل","الدخل الشامل","التدفقات النقدية","حقوق الملكية"]},
-           {"t":"القيمة العادلة","kids":["مستوى ١","مستوى ٢","مستوى ٣"]},
-           {"t":"التغيرات","kids":["مبدأ","تقدير","خطأ","وحدة محاسبية"]},
-           {"t":"ربحية السهم","kids":["أساسية","مخففة","طريقة أسهم الخزينة"]}],
-   "mcq":[
-    {"q":"أي مما يلي ليس من الخصائص النوعية المعززة؟","opts":["القابلية للمقارنة","التحقق","الملاءمة","التوقيت"],"a":2,"why":"الملاءمة خاصية أساسية مع التمثيل الصادق، والمعززة هي المقارنة والتحقق والتوقيت والفهم."},
-    {"q":"صافي الدخل ٤٫٢٠٠٫٠٠٠، توزيعات ممتازة ٢٠٠٫٠٠٠، أسهم ١٫٠٠٠٫٠٠٠. ربحية السهم الأساسية:","opts":["٤٫٢٠","٤٫٠٠","٣٫٨٠","٤٫٤٠"],"a":1,"why":"(٤٫٢٠٠٫٠٠٠ − ٢٠٠٫٠٠٠) ÷ ١٫٠٠٠٫٠٠٠ = ٤٫٠٠ ريال."},
-    {"q":"خيارات ١٠٠٫٠٠٠ بسعر تنفيذ ٢٠ ومتوسط سوق ٢٥. الأسهم الإضافية:","opts":["١٠٠٫٠٠٠","٢٠٫٠٠٠","٨٠٫٠٠٠","صفر"],"a":1,"why":"١٠٠٫٠٠٠ × (١ − ٢٠÷٢٥) = ٢٠٫٠٠٠ سهم بطريقة أسهم الخزينة."},
-    {"q":"اكتشاف إيراد سُجّل في سنة سابقة قبل استحقاقه. المعالجة:","opts":["تغيير في التقدير مستقبلي","تصحيح خطأ بإعادة عرض بأثر رجعي","تغيير في المبدأ بأثر رجعي","إفصاح فقط"],"a":1,"why":"الخطأ يُصحح بإعادة عرض بأثر رجعي مع تعديل الأرصدة الافتتاحية."},
-    {"q":"تغيير العمر الإنتاجي للأصل يُعالج:","opts":["بأثر رجعي","مستقبليًا","كخطأ","كإفصاح فقط"],"a":1,"why":"العمر الإنتاجي تقدير، وتغييره يُطبَّق مستقبليًا بلا تعديل الفترات السابقة."},
-    {"q":"أي بند يُدرج في الدخل الشامل الآخر؟","opts":["إيراد المبيعات","أرباح غير محققة على أوراق مالية متاحة للبيع","مصروف الرواتب","ضريبة الدخل"],"a":1,"why":"الأرباح غير المحققة على الأوراق المتاحة للبيع من بنود الدخل الشامل الآخر."},
-    {"q":"قرض طويل الأجل اخترقت الشركة تعهده المالي ويصبح مستحقًا عند الطلب. التصنيف:","opts":["غير متداول","متداول","حقوق ملكية","بند خارج الميزانية"],"a":1,"why":"الاستحقاق عند الطلب يعني تصنيفه متداولًا لأن التحويل إلى نقد أو سداد خلال سنة."},
-    {"q":"في تسلسل القيمة العادلة، التقييم بنموذج داخلي لبيانات غير قابلة للملاحظة يُصنَّف:","opts":["مستوى ١","مستوى ٢","مستوى ٣","خارج التسلسل"],"a":2,"why":"المدخلات غير القابلة للملاحظة تضع القياس في المستوى الثالث."}
-   ]},
- "en": {"title":"Conceptual framework, standards and financial statement presentation","sub":"Part 2 · Section A — how figures are measured and presented, and how changes and errors are classified",
-   "tree":[{"t":"Framework","kids":["Objective","Qualitative characteristics","Elements","Recognition and measurement"]},
-           {"t":"Presentation","kids":["Balance sheet","Income statement","Comprehensive income","Cash flows","Equity"]},
-           {"t":"Fair value","kids":["Level 1","Level 2","Level 3"]},
-           {"t":"Changes","kids":["Principle","Estimate","Error","Reporting entity"]},
-           {"t":"EPS","kids":["Basic","Diluted","Treasury stock method"]}],
-   "mcq":[
-    {"q":"Which is not an enhancing qualitative characteristic?","opts":["Comparability","Verifiability","Relevance","Timeliness"],"a":2,"why":"Relevance is fundamental alongside faithful representation; enhancing characteristics are comparability, verifiability, timeliness and understandability."},
-    {"q":"Net income 4,200,000, preferred dividends 200,000, 1,000,000 shares. Basic EPS is:","opts":["4.20","4.00","3.80","4.40"],"a":1,"why":"(4,200,000 − 200,000) ÷ 1,000,000 = SAR 4.00."},
-    {"q":"Options of 100,000 at an exercise price of 20 with an average market price of 25. Incremental shares:","opts":["100,000","20,000","80,000","Zero"],"a":1,"why":"100,000 × (1 − 20÷25) = 20,000 shares under the treasury stock method."},
-    {"q":"Discovering revenue recognised last year before it was earned is treated as:","opts":["A change in estimate, prospective","An error, restated retrospectively","A change in principle, retrospective","Disclosure only"],"a":1,"why":"An error is corrected by retrospective restatement with opening balances adjusted."},
-    {"q":"A change in an asset’s useful life is treated:","opts":["Retrospectively","Prospectively","As an error","As disclosure only"],"a":1,"why":"Useful life is an estimate and its change is applied prospectively without restating prior periods."},
-    {"q":"Which item goes into other comprehensive income?","opts":["Sales revenue","Unrealised gains on available-for-sale securities","Salaries expense","Income tax"],"a":1,"why":"Unrealised gains on available-for-sale securities are an item of other comprehensive income."},
-    {"q":"A long-term loan whose covenant the company breached becomes payable on demand. Classification:","opts":["Non-current","Current","Equity","Off balance sheet"],"a":1,"why":"Payable on demand means it is current because settlement falls within a year."},
-    {"q":"In the fair value hierarchy, a valuation using an internal model with unobservable inputs is:","opts":["Level 1","Level 2","Level 3","Outside the hierarchy"],"a":2,"why":"Unobservable inputs place the measurement in level 3."}
-   ]}
+ "ar": {
+  "title": "الإطار المفاهيمي والمعايير وعرض القوائم",
+  "sub": "الجزء الثاني · القسم أ — كيف تُقاس الأرقام وتُعرض، وكيف تُصنَّف التغيرات والأخطاء",
+  "tree": [
+   {
+    "t": "الإطار",
+    "kids": [
+     "الهدف",
+     "الخصائص النوعية",
+     "العناصر",
+     "الاعتراف والقياس"
+    ]
+   },
+   {
+    "t": "العرض",
+    "kids": [
+     "الميزانية",
+     "قائمة الدخل",
+     "الدخل الشامل",
+     "التدفقات النقدية",
+     "حقوق الملكية"
+    ]
+   },
+   {
+    "t": "القيمة العادلة",
+    "kids": [
+     "مستوى ١",
+     "مستوى ٢",
+     "مستوى ٣"
+    ]
+   },
+   {
+    "t": "التغيرات",
+    "kids": [
+     "مبدأ",
+     "تقدير",
+     "خطأ",
+     "وحدة محاسبية"
+    ]
+   },
+   {
+    "t": "ربحية السهم",
+    "kids": [
+     "أساسية",
+     "مخففة",
+     "طريقة أسهم الخزينة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أي مما يلي ليس من الخصائص النوعية المعززة؟",
+    "opts": [
+     "القابلية للمقارنة",
+     "التحقق",
+     "الملاءمة",
+     "التوقيت"
+    ],
+    "a": 2,
+    "why": "الملاءمة خاصية أساسية مع التمثيل الصادق، والمعززة هي المقارنة والتحقق والتوقيت والفهم."
+   },
+   {
+    "q": "صافي الدخل ٤٫٢٠٠٫٠٠٠، توزيعات ممتازة ٢٠٠٫٠٠٠، أسهم ١٫٠٠٠٫٠٠٠. ربحية السهم الأساسية:",
+    "opts": [
+     "٤٫٢٠",
+     "٤٫٠٠",
+     "٣٫٨٠",
+     "٤٫٤٠"
+    ],
+    "a": 1,
+    "why": "(٤٫٢٠٠٫٠٠٠ − ٢٠٠٫٠٠٠) ÷ ١٫٠٠٠٫٠٠٠ = ٤٫٠٠ ريال."
+   },
+   {
+    "q": "خيارات ١٠٠٫٠٠٠ بسعر تنفيذ ٢٠ ومتوسط سوق ٢٥. الأسهم الإضافية:",
+    "opts": [
+     "١٠٠٫٠٠٠",
+     "٢٠٫٠٠٠",
+     "٨٠٫٠٠٠",
+     "صفر"
+    ],
+    "a": 1,
+    "why": "١٠٠٫٠٠٠ × (١ − ٢٠÷٢٥) = ٢٠٫٠٠٠ سهم بطريقة أسهم الخزينة."
+   },
+   {
+    "q": "اكتشاف إيراد سُجّل في سنة سابقة قبل استحقاقه. المعالجة:",
+    "opts": [
+     "تغيير في التقدير مستقبلي",
+     "تصحيح خطأ بإعادة عرض بأثر رجعي",
+     "تغيير في المبدأ بأثر رجعي",
+     "إفصاح فقط"
+    ],
+    "a": 1,
+    "why": "الخطأ يُصحح بإعادة عرض بأثر رجعي مع تعديل الأرصدة الافتتاحية."
+   },
+   {
+    "q": "تغيير العمر الإنتاجي للأصل يُعالج:",
+    "opts": [
+     "بأثر رجعي",
+     "مستقبليًا",
+     "كخطأ",
+     "كإفصاح فقط"
+    ],
+    "a": 1,
+    "why": "العمر الإنتاجي تقدير، وتغييره يُطبَّق مستقبليًا بلا تعديل الفترات السابقة."
+   },
+   {
+    "q": "أي بند يُدرج في الدخل الشامل الآخر؟",
+    "opts": [
+     "إيراد المبيعات",
+     "أرباح غير محققة على أوراق مالية متاحة للبيع",
+     "مصروف الرواتب",
+     "ضريبة الدخل"
+    ],
+    "a": 1,
+    "why": "الأرباح غير المحققة على الأوراق المتاحة للبيع من بنود الدخل الشامل الآخر."
+   },
+   {
+    "q": "قرض طويل الأجل اخترقت الشركة تعهده المالي ويصبح مستحقًا عند الطلب. التصنيف:",
+    "opts": [
+     "غير متداول",
+     "متداول",
+     "حقوق ملكية",
+     "بند خارج الميزانية"
+    ],
+    "a": 1,
+    "why": "الاستحقاق عند الطلب يعني تصنيفه متداولًا لأن التحويل إلى نقد أو سداد خلال سنة."
+   },
+   {
+    "q": "في تسلسل القيمة العادلة، التقييم بنموذج داخلي لبيانات غير قابلة للملاحظة يُصنَّف:",
+    "opts": [
+     "مستوى ١",
+     "مستوى ٢",
+     "مستوى ٣",
+     "خارج التسلسل"
+    ],
+    "a": 2,
+    "why": "المدخلات غير القابلة للملاحظة تضع القياس في المستوى الثالث."
+   }
+  ]
+ },
+ "en": {
+  "title": "Conceptual framework, standards and financial statement presentation",
+  "sub": "Part 2 · Section A — how figures are measured and presented, and how changes and errors are classified",
+  "tree": [
+   {
+    "t": "Framework",
+    "kids": [
+     "Objective",
+     "Qualitative characteristics",
+     "Elements",
+     "Recognition and measurement"
+    ]
+   },
+   {
+    "t": "Presentation",
+    "kids": [
+     "Balance sheet",
+     "Income statement",
+     "Comprehensive income",
+     "Cash flows",
+     "Equity"
+    ]
+   },
+   {
+    "t": "Fair value",
+    "kids": [
+     "Level 1",
+     "Level 2",
+     "Level 3"
+    ]
+   },
+   {
+    "t": "Changes",
+    "kids": [
+     "Principle",
+     "Estimate",
+     "Error",
+     "Reporting entity"
+    ]
+   },
+   {
+    "t": "EPS",
+    "kids": [
+     "Basic",
+     "Diluted",
+     "Treasury stock method"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Which is not an enhancing qualitative characteristic?",
+    "opts": [
+     "Comparability",
+     "Verifiability",
+     "Relevance",
+     "Timeliness"
+    ],
+    "a": 2,
+    "why": "Relevance is fundamental alongside faithful representation; enhancing characteristics are comparability, verifiability, timeliness and understandability."
+   },
+   {
+    "q": "Net income 4,200,000, preferred dividends 200,000, 1,000,000 shares. Basic EPS is:",
+    "opts": [
+     "4.20",
+     "4.00",
+     "3.80",
+     "4.40"
+    ],
+    "a": 1,
+    "why": "(4,200,000 − 200,000) ÷ 1,000,000 = SAR 4.00."
+   },
+   {
+    "q": "Options of 100,000 at an exercise price of 20 with an average market price of 25. Incremental shares:",
+    "opts": [
+     "100,000",
+     "20,000",
+     "80,000",
+     "Zero"
+    ],
+    "a": 1,
+    "why": "100,000 × (1 − 20÷25) = 20,000 shares under the treasury stock method."
+   },
+   {
+    "q": "Discovering revenue recognised last year before it was earned is treated as:",
+    "opts": [
+     "A change in estimate, prospective",
+     "An error, restated retrospectively",
+     "A change in principle, retrospective",
+     "Disclosure only"
+    ],
+    "a": 1,
+    "why": "An error is corrected by retrospective restatement with opening balances adjusted."
+   },
+   {
+    "q": "A change in an asset’s useful life is treated:",
+    "opts": [
+     "Retrospectively",
+     "Prospectively",
+     "As an error",
+     "As disclosure only"
+    ],
+    "a": 1,
+    "why": "Useful life is an estimate and its change is applied prospectively without restating prior periods."
+   },
+   {
+    "q": "Which item goes into other comprehensive income?",
+    "opts": [
+     "Sales revenue",
+     "Unrealised gains on available-for-sale securities",
+     "Salaries expense",
+     "Income tax"
+    ],
+    "a": 1,
+    "why": "Unrealised gains on available-for-sale securities are an item of other comprehensive income."
+   },
+   {
+    "q": "A long-term loan whose covenant the company breached becomes payable on demand. Classification:",
+    "opts": [
+     "Non-current",
+     "Current",
+     "Equity",
+     "Off balance sheet"
+    ],
+    "a": 1,
+    "why": "Payable on demand means it is current because settlement falls within a year."
+   },
+   {
+    "q": "In the fair value hierarchy, a valuation using an internal model with unobservable inputs is:",
+    "opts": [
+     "Level 1",
+     "Level 2",
+     "Level 3",
+     "Outside the hierarchy"
+    ],
+    "a": 2,
+    "why": "Unobservable inputs place the measurement in level 3."
+   }
+  ]
+ }
 }

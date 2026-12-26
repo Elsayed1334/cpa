@@ -1,0 +1,514 @@
+{
+ "sections": [
+  {
+   "h_ar": "الصناديق: لماذا تُقسَّم الحكومة إلى صناديق",
+   "h_en": "Funds: why a government is split into funds",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الحكومة لا تُدار كشركة واحدة لأن أموالها مقيّدة بأغراض. الصندوق وحدة محاسبية مستقلة تُنشأ للالتزام بقيد قانوني أو غرض محدد، وله موارده ومصروفاته ورصيده. ومن يفهم سبب وجود الصندوق يفهم أي أساس محاسبي يُستخدم فيه."
+    },
+    {
+     "type": "table",
+     "title": "أنواع الصناديق وأساس القياس",
+     "head": [
+      "النوع",
+      "أمثلة",
+      "أساس القياس"
+     ],
+     "rows": [
+      [
+       "حكومي — عام",
+       "الصندوق العام",
+       "الأساس المعدل للاستحقاق: التدفقات الحالية"
+      ],
+      [
+       "حكومي — إيرادات مخصصة",
+       "ضريبة وقود مخصصة للطرق",
+       "الأساس المعدل للاستحقاق"
+      ],
+      [
+       "حكومي — مشاريع رأسمالية",
+       "بناء مدرسة",
+       "الأساس المعدل للاستحقاق"
+      ],
+      [
+       "حكومي — خدمة دين",
+       "سداد سندات",
+       "الأساس المعدل للاستحقاق"
+      ],
+      [
+       "حكومي — دائم",
+       "أوقاف تُصرف فوائدها فقط",
+       "الأساس المعدل للاستحقاق"
+      ],
+      [
+       "أعمال — منشأة",
+       "مياه وكهرباء",
+       "الاستحقاق الكامل"
+      ],
+      [
+       "أعمال — خدمة داخلية",
+       "ورشة صيانة للإدارات",
+       "الاستحقاق الكامل"
+      ],
+      [
+       "أمانة وائتمانية",
+       "أموال محصّلة لحساب جهة أخرى",
+       "الاستحقاق الكامل"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "لماذا يهم الأساس المعدل"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الصناديق الحكومية تقيس التدفقات المالية الحالية: ما أصبح متاحًا للصرف، لا صافي القيمة الاقتصادية.",
+      "لذلك لا تظهر فيها الأصول الرأسمالية ولا الدين طويل الأجل — لا لأنها غير موجودة، بل لأنها ليست موارد قابلة للصرف.",
+      "الأصول الرأسمالية والدين طويل الأجل يظهران في قوائم الحكومة ككل (Government-wide) بالقيمة الكاملة.",
+      "الخلط بين الطبقتين هو أشهر خطأ: من يقرأ الصندوق العام وحده يظن أن الحكومة بلا أصول.",
+      "صناديق الأعمال والأمانة تستخدم الاستحقاق الكامل لأنها تقيس التكلفة والمركز المالي لا التدفق القابل للصرف."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: صندوق مقابل الحكومة ككل",
+     "lines": [
+      [
+       "الصندوق العام: إيرادات ٥٠ مليونًا، مصروفات ٤٨ مليونًا، صافي ٢ مليون",
+       "صندوق"
+      ],
+      [
+       "شراء مبنى ١٢ مليونًا نقدًا: يظهر كمصروف في الصندوق العام",
+       "أساس معدل"
+      ],
+      [
+       "في قوائم الحكومة ككل: المبنى أصل يُستهلك، والدين طويل الأجل يُظهر كالتزام",
+       "توحيد"
+      ],
+      [
+       "النتيجة: صافي مركز الحكومة يختلف جوهريًا عن صافي الصندوق",
+       "فرق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: ابدأ من قيد المال. إن كان المال مقيّدًا بغرض، فالصندوق حكومي؛ وإن كان يُدار كعمل تجاري، فصندوق أعمال."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A government is not run as one company because its money is restricted by purpose. A fund is a separate accounting unit created to meet a legal restriction or a specified purpose, with its own resources, outflows and balance. Whoever understands why the fund exists understands which basis it uses."
+    },
+    {
+     "type": "table",
+     "title": "Fund types and measurement basis",
+     "head": [
+      "Type",
+      "Examples",
+      "Basis"
+     ],
+     "rows": [
+      [
+       "Governmental - general",
+       "General fund",
+       "Modified accrual: current flows"
+      ],
+      [
+       "Governmental - special revenue",
+       "Fuel tax restricted to roads",
+       "Modified accrual"
+      ],
+      [
+       "Governmental - capital projects",
+       "Building a school",
+       "Modified accrual"
+      ],
+      [
+       "Governmental - debt service",
+       "Bond repayments",
+       "Modified accrual"
+      ],
+      [
+       "Governmental - permanent",
+       "Endowments spending only their income",
+       "Modified accrual"
+      ],
+      [
+       "Proprietary - enterprise",
+       "Water and electricity",
+       "Full accrual"
+      ],
+      [
+       "Proprietary - internal service",
+       "A workshop serving departments",
+       "Full accrual"
+      ],
+      [
+       "Fiduciary",
+       "Money collected for another party",
+       "Full accrual"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Why modified accrual matters"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Governmental funds measure current financial flows: what became available to spend, not net economic worth.",
+      "So capital assets and long-term debt do not appear in them, not because they do not exist but because they are not spendable resources.",
+      "Capital assets and long-term debt appear in the government-wide statements at full value.",
+      "Confusing the two layers is the most common error: reading the general fund alone suggests a government with no assets.",
+      "Proprietary and fiduciary funds use full accrual because they measure cost and financial position, not spendable flow."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a fund versus the government as a whole",
+     "lines": [
+      [
+       "General fund: revenue 50m, expenditure 48m, net 2m",
+       "Fund"
+      ],
+      [
+       "Buying a building for 12m cash appears as an expenditure in the general fund",
+       "Modified basis"
+      ],
+      [
+       "In government-wide statements the building is a depreciating asset and long-term debt is a liability",
+       "Consolidation"
+      ],
+      [
+       "Result: the government's net position differs materially from the fund's net",
+       "Difference"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: start from the restriction on the money. Restricted by purpose means a governmental fund; run like a business means a proprietary fund."
+    }
+   ]
+  },
+  {
+   "h_ar": "العرض الموحد والتصفية: من الصناديق إلى الحكومة ككل",
+   "h_en": "Government-wide reporting and reconciliation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قوائم الصناديق تجيب على سؤال الالتزام القانوني، وقوائم الحكومة ككل تجيب على سؤال المركز المالي. والانتقال بينهما ليس جمعًا، بل تصفية: تُضاف الأصول الرأسمالية، وتُضاف الالتزامات طويلة الأجل، وتُلغى المعاملات الداخلية، وتُحوَّل المصروفات إلى تكاليف."
+    },
+    {
+     "type": "table",
+     "title": "التسويات المطلوبة",
+     "head": [
+      "البند",
+      "في الصندوق",
+      "في الحكومة ككل"
+     ],
+     "rows": [
+      [
+       "شراء أصل رأسمالي",
+       "مصروف",
+       "أصل يُستهلك تدريجيًا"
+      ],
+      [
+       "سداد أصل الدين",
+       "مصروف",
+       "تخفيض التزام (والفائدة مصروف)"
+      ],
+      [
+       "استحقاق إجازة غير مدفوعة",
+       "غير مسجل",
+       "التزام مستحق"
+      ],
+      [
+       "تحويل بين صناديق",
+       "إيراد ومصروف داخلي",
+       "يُلغى"
+      ],
+      [
+       "الإيراد المستحق غير المتاح",
+       "غير معترف به",
+       "يُعترف به"
+      ],
+      [
+       "الفوائد المستحقة",
+       "غير مسجلة",
+       "تُستحق كمصروف"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "تصنيف صافي المركز"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "صافي الاستثمار في الأصول الرأسمالية: الأصول الرأسمالية ناقص الدين المرتبط بها.",
+      "المقيّد: موارد مقيّدة بغرض أو جهة خارجية.",
+      "غير المقيّد: ما تبقى بعد الاثنين.",
+      "المكوّنات الثلاثة تُعرض منفصلة، لأن قارئ القوائم يحتاج أن يعرف ما يمكن التصرف فيه بحرية."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: تصفية صندوق إلى الحكومة ككل",
+     "lines": [
+      [
+       "الصندوق العام صافي ٢ مليون، وفيه شراء مبنى ١٢ مليونًا كمصروف",
+       "بداية"
+      ],
+      [
+       "تُضاف ١٢ مليونًا كأصل رأسمالي، ويُخصم إهلاك السنة ٦٠٠ ألف",
+       "تسوية"
+      ],
+      [
+       "سداد دين ٣ ملايين كان مصروفًا: يُحوَّل إلى تخفيض التزام + فائدة ٢٤٠ ألفًا",
+       "تسوية"
+      ],
+      [
+       "تُلغى تحويلات داخلية ١٫٥ مليون بين الصندوق العام وصندوق المشاريع",
+       "تصفية"
+      ],
+      [
+       "صافي المركز الحكومي الناتج يختلف عن صافي الصناديق بفارق قابل للشرح",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "كل تسوية يجب أن تكون قابلة للشرح في سطر: ما الذي أُضيف، ولماذا، وبأي مبلغ. التصفية بلا شرح تُنتج قوائم لا تُصدَّق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Fund statements answer the legal compliance question; government-wide statements answer the financial position question. Moving between them is not addition but reconciliation: capital assets are added, long-term liabilities are added, internal transactions are eliminated, and expenditures become costs."
+    },
+    {
+     "type": "table",
+     "title": "Required reconciliations",
+     "head": [
+      "Item",
+      "In the fund",
+      "Government-wide"
+     ],
+     "rows": [
+      [
+       "Buying a capital asset",
+       "Expenditure",
+       "An asset, depreciated over time"
+      ],
+      [
+       "Repaying debt principal",
+       "Expenditure",
+       "A liability reduction (interest is expense)"
+      ],
+      [
+       "Unpaid leave accrual",
+       "Not recorded",
+       "An accrued liability"
+      ],
+      [
+       "Interfund transfer",
+       "Internal revenue and expenditure",
+       "Eliminated"
+      ],
+      [
+       "Revenue accrued but unavailable",
+       "Not recognised",
+       "Recognised"
+      ],
+      [
+       "Accrued interest",
+       "Not recorded",
+       "Accrued as expense"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Net position classification"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Net investment in capital assets: capital assets less the related debt.",
+      "Restricted: resources restricted by purpose or by an external party.",
+      "Unrestricted: what remains after the two.",
+      "The three components are shown separately, because a reader needs to know what can be deployed freely."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: reconciling a fund to government-wide",
+     "lines": [
+      [
+       "General fund net 2m, including a 12m building purchase as an expenditure",
+       "Start"
+      ],
+      [
+       "Add 12m as a capital asset and deduct 600k of the year's depreciation",
+       "Adjustment"
+      ],
+      [
+       "A 3m debt repayment recorded as expenditure becomes a liability reduction plus 240k interest",
+       "Adjustment"
+      ],
+      [
+       "Eliminate 1.5m of transfers between the general fund and the capital projects fund",
+       "Elimination"
+      ],
+      [
+       "The resulting government-wide net position differs from the funds by an explainable amount",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Every reconciliation must be explainable in one line: what was added, why, and by how much. Reconciliation without explanation produces statements nobody trusts."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات حكومية",
+     "lines": [
+      [
+       "صافي المركز = الأصول − الالتزامات (في الحكومة ككل)",
+       "مركز"
+      ],
+      [
+       "رصيد الصندوق = الأصول المتداولة − الالتزامات المتداولة",
+       "صندوق"
+      ],
+      [
+       "صافي الاستثمار في الأصول الرأسمالية = الأصول الرأسمالية − الدين المرتبط",
+       "تصنيف"
+      ],
+      [
+       "التسوية = صافي الصناديق + الأصول الرأسمالية − الإهلاك + الالتزامات طويلة الأجل − التحويلات",
+       "تصفية"
+      ],
+      [
+       "نسبة الإيراد المحصل = المحصل ÷ المستحق",
+       "تنفيذ موازنة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الصندوق الحكومي يقيس التدفق القابل للصرف",
+       "قاعدة"
+      ],
+      [
+       "الأصول الرأسمالية والدين طويل الأجل في قوائم الحكومة ككل",
+       "قاعدة"
+      ],
+      [
+       "المعاملات الداخلية تُلغى في العرض الموحد",
+       "قاعدة"
+      ],
+      [
+       "صافي المركز يُعرض في ثلاثة مكونات",
+       "قاعدة"
+      ],
+      [
+       "صناديق الأمانة لا تُدرج في قوائم الحكومة ككل",
+       "قاعدة"
+      ],
+      [
+       "كل تسوية تُشرح بمبلغها وسببها",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "السؤال الذي يحل معظم أسئلة الحكومة: هل المال قابل للصرف الآن، أم أنه استثمار طويل الأجل؟ الأول صندوق، والثاني قوائم موحدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Governmental computations",
+     "lines": [
+      [
+       "Net position = assets - liabilities (government-wide)",
+       "Position"
+      ],
+      [
+       "Fund balance = current assets - current liabilities",
+       "Fund"
+      ],
+      [
+       "Net investment in capital assets = capital assets - related debt",
+       "Classification"
+      ],
+      [
+       "Reconciliation = fund net + capital assets - depreciation + long-term liabilities - transfers",
+       "Reconciliation"
+      ],
+      [
+       "Revenue collection rate = collected / assessed",
+       "Budget execution"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A governmental fund measures spendable flow",
+       "Rule"
+      ],
+      [
+       "Capital assets and long-term debt sit in government-wide statements",
+       "Rule"
+      ],
+      [
+       "Internal transactions are eliminated in the government-wide view",
+       "Rule"
+      ],
+      [
+       "Net position is presented in three components",
+       "Rule"
+      ],
+      [
+       "Fiduciary funds are excluded from government-wide statements",
+       "Rule"
+      ],
+      [
+       "Every reconciliation states its amount and reason",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The question that solves most governmental items: is the money spendable now, or a long-term investment? The first is a fund, the second is government-wide."
+    }
+   ]
+  }
+ ]
+}

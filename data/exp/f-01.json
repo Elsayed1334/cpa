@@ -1,0 +1,474 @@
+{
+ "sections": [
+  {
+   "h_ar": "خصائص المعلومات المحاسبية وأسس القياس",
+   "h_en": "Qualitative characteristics and measurement bases",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعلومة المحاسبية تُقبل إن كانت ملائمة (تُحدث فرقًا في القرار) وصادقة التمثيل (كاملة ومحايدة وخالية من الخطأ الجوهري). والخصائص المعززة — القابلية للمقارنة والتحقق والفهم والتوقيت — تزيد الفائدة لكنها لا تُصلح معلومة غير ملائمة."
+    },
+    {
+     "type": "table",
+     "title": "أسس القياس ومتى تُستخدم",
+     "head": [
+      "الأساس",
+      "المعنى",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "التكلفة التاريخية",
+       "المبلغ المدفوع فعلًا",
+       "أصل ثابت مسجل بتكلفته"
+      ],
+      [
+       "القيمة العادلة",
+       "سعر الخروج الحالي",
+       "استثمار في أداة مالية"
+      ],
+      [
+       "القيمة الحالية",
+       "التدفقات المستقبلية مخصومة",
+       "التزام سندات"
+      ],
+      [
+       "القيمة القابلة للتحقق",
+       "سعر البيع المتوقع ناقص تكاليف الإتمام",
+       "مخزون تالف"
+      ],
+      [
+       "القيمة الاستبدالية",
+       "تكلفة استبدال الأصل",
+       "مخزون في حالات محددة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الترجيح بين الملاءمة والصدق"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الملاءمة بلا صدق = معلومة مضللة (تقدير متحيز بالقيمة العادلة).",
+      "الصدق بلا ملاءمة = معلومة صحيحة لا تفيد (تكلفة تاريخية لأصل تغيّرت قيمته جذريًا).",
+      "القياس بالقيمة العادلة يحتاج مدخلات موثقة وإفصاحًا عن مستواها، لا مجرد رقم.",
+      "الحيطة ليست خيارًا منفصلًا عن الصدق: هي تطبيق للحيطة في مواجهة عدم التأكد، لا تبرير لخفض الأرباح.",
+      "المقاصة بين بند إيراد وبند مصروف تُفقد التحليل ما لم يسمح معيار صريح بذلك."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: أي أساس يعطي معلومة أفضل",
+     "lines": [
+      [
+       "أصل ثابت اشتريناه بـ٢ مليون وقيمته السوقية الآن ٥ ملايين",
+       "بيانات"
+      ],
+      [
+       "نموذج التكلفة: ٢ مليون ناقص الإهلاك، والإفصاح عن القيمة العادلة",
+       "تكلفة"
+      ],
+      [
+       "نموذج إعادة التقييم: ٥ ملايين مع احتياطي إعادة تقييم",
+       "قيمة عادلة"
+      ],
+      [
+       "الاختبار: هل القيمة العادلة قابلة للقياس بموثوقية؟ إن لا، فالتكلفة مع الإفصاح أصدق",
+       "حكم"
+      ],
+      [
+       "الأثر: النسب المالية تختلف جوهريًا بين النموذجين",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: اختر الأساس الذي تستطيع إثباته بدليل، وأفصح عن البديل. القيمة العادلة بلا مدخلات موثقة ليست ملاءمة، بل تقدير."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Accounting information is accepted when it is relevant (capable of making a difference to a decision) and faithfully represented (complete, neutral and free from material error). Enhancing characteristics - comparability, verifiability, understandability and timeliness - add usefulness but cannot rescue irrelevant information."
+    },
+    {
+     "type": "table",
+     "title": "Measurement bases and when they apply",
+     "head": [
+      "Basis",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Historical cost",
+       "The amount actually paid",
+       "A fixed asset at its cost"
+      ],
+      [
+       "Fair value",
+       "Current exit price",
+       "An investment in a financial instrument"
+      ],
+      [
+       "Present value",
+       "Future flows discounted",
+       "A bond liability"
+      ],
+      [
+       "Net realisable value",
+       "Expected selling price less costs to complete",
+       "Damaged inventory"
+      ],
+      [
+       "Replacement cost",
+       "Cost to replace the asset",
+       "Inventory in limited cases"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Trading relevance against faithful representation"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Relevance without faithfulness is misleading (a biased fair value estimate).",
+      "Faithfulness without relevance is a true but useless number (historical cost for an asset whose value moved sharply).",
+      "Fair value needs documented inputs and disclosure of their level, not merely a figure.",
+      "Prudence is not a separate option from faithfulness: it is faithfulness applied under uncertainty, not a licence to suppress profit.",
+      "Offsetting a revenue against an expense destroys analysis unless a standard expressly permits it."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: which basis gives better information",
+     "lines": [
+      [
+       "An asset bought for 2m now worth 5m in the market",
+       "Data"
+      ],
+      [
+       "Cost model: 2m less depreciation, with fair value disclosed",
+       "Cost"
+      ],
+      [
+       "Revaluation model: 5m with a revaluation reserve",
+       "Fair value"
+      ],
+      [
+       "Test: can fair value be measured reliably? If not, cost plus disclosure is more faithful",
+       "Judgement"
+      ],
+      [
+       "Effect: the ratios differ materially between the two models",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Practical rule: choose the basis you can evidence, and disclose the alternative. Fair value without documented inputs is not relevance, it is an estimate."
+    }
+   ]
+  },
+  {
+   "h_ar": "تغيّر السياسات والأخطاء: متى تُعاد الأرقام ومتى تُعالج للأمام",
+   "h_en": "Changes in policy and errors: retrospective or prospective",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السؤال الحاكم: هل التغيّر يخص معلومات كانت متاحة سابقًا؟ إن كان نعم (تغيّر سياسة محاسبية أو تصحيح خطأ)، تُعالج بأثر رجعي: تُعدّل أرصدة بداية السنة المقارنة وكأن السياسة الجديدة طُبقت دائمًا. وإن كان يخص معلومات جديدة (تغيّر تقدير)، تُعالج للأمام فقط."
+    },
+    {
+     "type": "table",
+     "title": "ثلاثة أنواع وثلاث معالجات",
+     "head": [
+      "الحالة",
+      "المعالجة",
+      "أين تظهر"
+     ],
+     "rows": [
+      [
+       "تغيّر سياسة محاسبية",
+       "أثر رجعي: تعديل الأرصدة الافتتاحية والمقارنة",
+       "قائمة التغيرات في حقوق الملكية"
+      ],
+      [
+       "تصحيح خطأ جوهري",
+       "أثر رجعي: إعادة عرض المقارنة",
+       "إفصاح موسّع عن طبيعة الخطأ"
+      ],
+      [
+       "تغيّر تقدير محاسبي",
+       "أثر مستقبلي: من تاريخ التغيّر",
+       "قائمة الدخل والإفصاح"
+      ],
+      [
+       "إعادة تصنيف بند",
+       "إعادة عرض المقارنة",
+       "إفصاح عن إعادة التصنيف"
+      ],
+      [
+       "تغيّر في التصنيف بين قصير وطويل",
+       "إعادة عرض، لا تعديل نتيجة",
+       "ميزانية مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "متى يكون الأثر الرجعي غير عملي"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إذا استلزم جهدًا لا يمكن إنجازه بشكل معقول، أو إذا لم تكن البيانات متاحة.",
+      "في هذه الحالة تُطبق السياسة من أقرب تاريخ ممكن، مع إفصاح واضح عن سبب عدم التطبيق الكامل.",
+      "عدم العملية ليس خيارًا مريحًا: يجب أن يُبرَّر بدليل، لا بالوقت.",
+      "تصحيح الخطأ الجوهري لا يُعالج أبدًا «للأمام»: الخطأ يُصحح ويُعاد عرضه."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: أثر رجعي بالأرقام",
+     "lines": [
+      [
+       "سياسة جديدة تُحمّل ٣٠٠ ألفًا مصروفًا إضافيًا في سنة المقارنة",
+       "بيانات"
+      ],
+      [
+       "الربح المقارن ١٫٢ مليون → يُعاد عرضه ٩٠٠ ألف",
+       "تعديل"
+      ],
+      [
+       "الأرصدة الافتتاحية للأرباح المحتجزة تنخفض ٣٠٠ ألفًا",
+       "أثر تراكمي"
+      ],
+      [
+       "الضريبة ٢٥٪ = ٧٥ ألفًا تُخصم، فالأثر الصافي ٢٢٥ ألفًا",
+       "أثر صافٍ"
+      ],
+      [
+       "الإفصاح: طبيعة التغيّر، السبب، أثر كل سنة، والأثر التراكمي",
+       "إفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة: سياسة أو خطأ = للخلف؛ تقدير = للأمام. ومن خلط بينهما أنتج قوائم غير قابلة للمقارنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The governing question: does the change concern information that was available before? If yes (a change in accounting policy or the correction of an error), it is treated retrospectively: opening balances of the comparative year are adjusted as if the new policy had always applied. If it concerns new information (a change in estimate), it is treated prospectively."
+    },
+    {
+     "type": "table",
+     "title": "Three cases, three treatments",
+     "head": [
+      "Case",
+      "Treatment",
+      "Where it appears"
+     ],
+     "rows": [
+      [
+       "Change in accounting policy",
+       "Retrospective: adjust opening balances and comparatives",
+       "Statement of changes in equity"
+      ],
+      [
+       "Correction of a material error",
+       "Retrospective: restate comparatives",
+       "Extended disclosure of the error's nature"
+      ],
+      [
+       "Change in accounting estimate",
+       "Prospective: from the date of change",
+       "Income statement and disclosure"
+      ],
+      [
+       "Reclassification of an item",
+       "Restate comparatives",
+       "Disclosure of the reclassification"
+      ],
+      [
+       "Change between current and non-current",
+       "Restate, no profit adjustment",
+       "Comparative balance sheet"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "When retrospective application is impracticable"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "When it requires effort that cannot reasonably be completed, or the data is unavailable.",
+      "In that case the policy applies from the earliest practicable date, with clear disclosure of why full application was not possible.",
+      "Impracticability is not a convenient option: it must be evidenced, not explained by lack of time.",
+      "A material error is never corrected 'prospectively': it is corrected and restated."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: retrospective effect in numbers",
+     "lines": [
+      [
+       "A new policy adds 300k of expense in the comparative year",
+       "Data"
+      ],
+      [
+       "Comparative profit 1.2m is restated to 900k",
+       "Adjustment"
+      ],
+      [
+       "Opening retained earnings fall by 300k",
+       "Cumulative effect"
+      ],
+      [
+       "Tax at 25% = 75k deducted, so the net effect is 225k",
+       "Net effect"
+      ],
+      [
+       "Disclosure: nature of the change, reason, effect on each year, cumulative effect",
+       "Disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: policy or error goes backwards; estimate goes forwards. Confusing them produces statements that cannot be compared."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حسابات العرض",
+     "lines": [
+      [
+       "الأثر التراكمي = مجموع فروق السنوات السابقة بعد الضريبة",
+       "رجعي"
+      ],
+      [
+       "الأثر الصافي = الأثر الإجمالي × (١ − نسبة الضريبة)",
+       "قياس"
+      ],
+      [
+       "الأثر المستقبلي = (القيمة الدفترية − القيمة الجديدة) ÷ العمر المتبقي",
+       "تقدير"
+      ],
+      [
+       "ربحية السهم المقارنة تُعاد عرضها بنفس منطق التعديل",
+       "اتساق"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "السياسة والخطأ للأثر الرجعي، والتقدير للأمام",
+       "قاعدة"
+      ],
+      [
+       "لا خطأ جوهري يُعالج مستقبلًا",
+       "قاعدة"
+      ],
+      [
+       "عدم العملية يُبرَّر بدليل",
+       "قاعدة"
+      ],
+      [
+       "كل تعديل يُفصح عن أثره الرقمي",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح جزء من القوائم لا ملحق اختياري",
+       "قاعدة"
+      ],
+      [
+       "المقارنة تُعاد عرضها عند أي تغيير جوهري",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "اسأل نفسك دائمًا: هل كان بإمكاننا معرفة هذا العام الماضي؟ إن نعم فالأثر رجعي، وإن لا فهو تقدير."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Presentation computations",
+     "lines": [
+      [
+       "Cumulative effect = total prior-year differences after tax",
+       "Retrospective"
+      ],
+      [
+       "Net effect = gross effect x (1 - tax rate)",
+       "Measurement"
+      ],
+      [
+       "Prospective effect = (carrying value - new value) / remaining life",
+       "Estimate"
+      ],
+      [
+       "Comparative earnings per share is restated on the same logic",
+       "Consistency"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Policies and errors are retrospective; estimates are prospective",
+       "Rule"
+      ],
+      [
+       "No material error is treated prospectively",
+       "Rule"
+      ],
+      [
+       "Impracticability is evidenced",
+       "Rule"
+      ],
+      [
+       "Every adjustment discloses its numeric effect",
+       "Rule"
+      ],
+      [
+       "Disclosure is part of the statements, not an optional annex",
+       "Rule"
+      ],
+      [
+       "Comparatives are restated on any material change",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Always ask: could we have known this last year? If yes the effect is retrospective; if not it is an estimate."
+    }
+   ]
+  }
+ ]
+}
