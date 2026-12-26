@@ -1,0 +1,512 @@
+{
+ "sections": [
+  {
+   "h_ar": "جدول الآراء: من الحالة إلى التقرير",
+   "h_en": "The opinion matrix: from situation to report",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اختيار الرأي لا يقوم على «مدى سوء الحالة» بل على سؤالين: ما نوع المشكلة (تحريف في القوائم، أم عدم قدرتنا على الحصول على دليل)؟ وما مداها (جوهري فقط، أم جوهري وواسع الانتشار)؟ من هذين السؤالين تخرج أربعة آراء لا خامس لها."
+    },
+    {
+     "type": "table",
+     "title": "مصفوفة القرار",
+     "head": [
+      "طبيعة المشكلة",
+      "جوهري فقط",
+      "جوهري وواسع الانتشار"
+     ],
+     "rows": [
+      [
+       "تحريف في القوائم (مخالفة معيار)",
+       "رأي متحفظ (Qualified)",
+       "رأي معاكس (Adverse)"
+      ],
+      [
+       "عدم القدرة على الحصول على دليل (نطاق)",
+       "رأي متحفظ",
+       "الامتناع عن الرأي (Disclaimer)"
+      ],
+      [
+       "لا مشكلة",
+       "رأي غير معدل (Unmodified)",
+       "—"
+      ],
+      [
+       "شك جوهري في الاستمرارية مع إفصاح كافٍ",
+       "غير معدل + فقرة شك جوهري",
+       "—"
+      ],
+      [
+       "شك جوهري في الاستمرارية مع إفصاح غير كافٍ",
+       "متحفظ أو معاكس بحسب الأثر",
+       "معاكس"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الواسع الانتشار: ما معنى الكلمة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "واسع الانتشار: أثره ليس محصورًا في بند واحد، أو يمثل جزءًا جوهريًا من القوائم، أو يمسّ فهم القوائم ككل.",
+      "تحريف في المخزون وحده: جوهري غالبًا، وغير واسع → متحفظ.",
+      "تحريف في الإيراد يمس كل قطاع والذمم والتكلفة المرتبطة: واسع → معاكس.",
+      "عدم القدرة على حضور جرد يمثل ٤٠٪ من الأصول: واسع → امتناع عن الرأي.",
+      "الامتناع لا يُستخدم عند تحريف معروف: التحريف يُقال رأيًا معاكسًا، لا يُخفى بامتناع."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حالتان، رأيان",
+     "lines": [
+      [
+       "الحالة ١: مخزون مبالغ فيه ٧٠٠ ألف مقابل أهمية ٦٠٠ ألف، والإدارة رفضت التصحيح",
+       "حالة"
+      ],
+      [
+       "المخزون بند واحد، لا يمس بقية القوائم = جوهري غير واسع",
+       "مدى"
+      ],
+      [
+       "الرأي: متحفظ، مع أساس واضح يذكر الرقم والأثر",
+       "نتيجة"
+      ],
+      [
+       "الحالة ٢: الشركة لا تسمح بفحص سجلات فرع يمثل ٤٥٪ من الإيراد والأصول",
+       "حالة"
+      ],
+      [
+       "لا دليل على الجزء الأكبر من القوائم = جوهري وواسع",
+       "مدى"
+      ],
+      [
+       "الرأي: امتناع عن الرأي، مع بيان سبب عدم القدرة",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الترتيب الذي لا يُقلب: نوع المشكلة أولًا، ثم المدى. من يبدأ بالمدى يخلط بين الامتناع والرأي المعاكس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Choosing an opinion is not about how bad the situation feels but about two questions: what is the nature of the problem (a misstatement in the statements, or our inability to obtain evidence)? and how pervasive is it (material only, or material and pervasive)? From those two questions come four opinions and no fifth."
+    },
+    {
+     "type": "table",
+     "title": "Decision matrix",
+     "head": [
+      "Nature of the problem",
+      "Material only",
+      "Material and pervasive"
+     ],
+     "rows": [
+      [
+       "Misstatement (departure from the framework)",
+       "Qualified",
+       "Adverse"
+      ],
+      [
+       "Inability to obtain evidence (scope)",
+       "Qualified",
+       "Disclaimer"
+      ],
+      [
+       "No problem",
+       "Unmodified",
+       "-"
+      ],
+      [
+       "Material going concern doubt, adequate disclosure",
+       "Unmodified plus a material uncertainty paragraph",
+       "-"
+      ],
+      [
+       "Material going concern doubt, inadequate disclosure",
+       "Qualified or adverse by effect",
+       "Adverse"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Pervasive: what the word means"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Pervasive: the effect is not confined to one item, or represents a substantial proportion of the statements, or affects the understanding of the statements as a whole.",
+      "An inventory misstatement alone is usually material but not pervasive, so qualified.",
+      "A revenue misstatement affecting every segment, receivables and the related cost is pervasive, so adverse.",
+      "Inability to attend a count representing 40% of assets is pervasive, so a disclaimer.",
+      "A disclaimer is never used where a misstatement is known: the misstatement is reported as adverse, not hidden behind a disclaimer."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: two situations, two opinions",
+     "lines": [
+      [
+       "Case 1: inventory overstated by 700k against 600k materiality, management refuses correction",
+       "Situation"
+      ],
+      [
+       "Inventory is one item and does not affect the rest = material but not pervasive",
+       "Extent"
+      ],
+      [
+       "Opinion: qualified, with a basis stating the amount and effect",
+       "Result"
+      ],
+      [
+       "Case 2: the company denies access to a branch representing 45% of revenue and assets",
+       "Situation"
+      ],
+      [
+       "No evidence over the larger part of the statements = material and pervasive",
+       "Extent"
+      ],
+      [
+       "Opinion: disclaimer, stating why evidence could not be obtained",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The order is never reversed: nature of the problem first, then extent. Starting with extent confuses a disclaimer with an adverse opinion."
+    }
+   ]
+  },
+  {
+   "h_ar": "بنية التقرير: ترتيب الفقرات وما يدخل وما لا يدخل",
+   "h_en": "Report structure: section order, what goes in and what does not",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقرير يُقرأ من أوله: الرأي أولًا، ثم الأساس، ثم ما يخصّ العمل. والفقرة التي تُغيّر فهم القارئ للرقم تُوضع قريبة من الرأي، لا في ملحق في الآخر."
+    },
+    {
+     "type": "table",
+     "title": "الترتيب والوظيفة",
+     "head": [
+      "القسم",
+      "وظيفته",
+      "هل يغيّر الرأي؟"
+     ],
+     "rows": [
+      [
+       "الرأي",
+       "الحكم في جملة",
+       "هو الرأي"
+      ],
+      [
+       "أساس الرأي",
+       "ما الذي أدى إليه بالأدلة",
+       "لا، لكنه يفسّره"
+      ],
+      [
+       "الشك الجوهري في الاستمرارية",
+       "تنبيه القارئ لحالة قائمة",
+       "لا، يلفت الانتباه"
+      ],
+      [
+       "أمور التدقيق الرئيسية (KAM)",
+       "ما بذلنا فيه جهدًا أكبر وأثره",
+       "لا"
+      ],
+      [
+       "أمور أخرى",
+       "مسؤوليات أو التزامات نظامية",
+       "لا"
+      ],
+      [
+       "مسؤوليات الإدارة والمدقق",
+       "توزيع المسؤولية",
+       "لا"
+      ],
+      [
+       "التوقيع والتاريخ والمكان",
+       "إثبات المسؤولية الزمنية",
+       "لا"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاثة أخطاء في التقرير تُضعف الرأي"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "فقرة «تأكيد» تُستخدم لتليين رأي معاكس: لا يوجد رأي معاكس مع تأكيد.",
+      "ذكر الشك في الاستمرارية داخل فقرة «أمور أخرى» بدل فقرة مخصصة واضحة.",
+      "رأي معدل بلا ذكر الرقم والأثر: «مخالفة في المخزون» ليست أساسًا كافيًا؛ المطلوب الرقم وأثره على القوائم.",
+      "التاريخ يجب أن يكون تاريخ اكتمال الأدلة، لا تاريخ الطباعة.",
+      "التوقيع باسم المكتب والشريك، لا باسم المكتب فقط."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: صياغة أساس الرأي",
+     "lines": [
+      [
+       "الوضع: مخزون مسجل ٤٫٢ مليون، وقيمته القابلة للتحقق ٣٫٥ مليون",
+       "رقم"
+      ],
+      [
+       "الأثر: مبالغة ٧٠٠ ألف في الأصول وحقوق الملكية، والربح قبل الضريبة",
+       "أثر"
+      ],
+      [
+       "الأهمية النسبية ٦٠٠ ألف = التحريف جوهري",
+       "حكم"
+      ],
+      [
+       "الصياغة: نذكر الرقم والأثر والبند، ولا نصف النية",
+       "صياغة"
+      ],
+      [
+       "النتيجة: رأي متحفظ على القوائم ككل بسبب هذا البند",
+       "تقرير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الصياغة: الرقم، البند، الأثر، والمرجع. وإن غاب أحدها صار الأساس رأيًا لا دليلًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A report is read from the top: the opinion first, then the basis, then what relates to the work. Any paragraph that changes the reader's understanding of a number sits near the opinion, not in an appendix at the end."
+    },
+    {
+     "type": "table",
+     "title": "Order and function",
+     "head": [
+      "Section",
+      "Function",
+      "Changes the opinion?"
+     ],
+     "rows": [
+      [
+       "Opinion",
+       "The conclusion in one sentence",
+       "It is the opinion"
+      ],
+      [
+       "Basis for opinion",
+       "The evidence that led there",
+       "No, but it explains it"
+      ],
+      [
+       "Material uncertainty on going concern",
+       "Alerts the reader to an existing condition",
+       "No, it draws attention"
+      ],
+      [
+       "Key audit matters",
+       "Where the most effort went and its effect",
+       "No"
+      ],
+      [
+       "Other matters",
+       "Statutory or other responsibilities",
+       "No"
+      ],
+      [
+       "Responsibilities of management and auditor",
+       "Allocation of responsibility",
+       "No"
+      ],
+      [
+       "Signature, date, place",
+       "Time-bound accountability",
+       "No"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three report errors that weaken the opinion"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Using an 'emphasis' paragraph to soften an adverse opinion: there is no adverse opinion with an emphasis.",
+      "Placing a going concern doubt inside 'other matters' instead of its own clear paragraph.",
+      "A modified opinion without the amount and effect: 'an inventory departure' is not a sufficient basis; the figure and its effect are required.",
+      "The date must be the date evidence was complete, not the printing date.",
+      "Signed in the firm's name and the partner's, not the firm's alone."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: drafting the basis",
+     "lines": [
+      [
+       "Position: inventory recorded at 4.2m, realisable value 3.5m",
+       "Figure"
+      ],
+      [
+       "Effect: 700k overstatement of assets and equity, and of profit before tax",
+       "Effect"
+      ],
+      [
+       "Materiality 600k means the misstatement is material",
+       "Judgement"
+      ],
+      [
+       "Wording: state the figure, the effect and the item; do not describe intent",
+       "Drafting"
+      ],
+      [
+       "Result: a qualified opinion on the statements as a whole because of this item",
+       "Report"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Drafting rule: the figure, the item, the effect, the reference. Miss one and the basis becomes an opinion rather than evidence."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قرار الرأي",
+     "lines": [
+      [
+       "التحريف الجوهري = المبلغ > الأهمية النسبية",
+       "اختبار"
+      ],
+      [
+       "واسع الانتشار = يمس بنودًا متعددة أو جزءًا جوهريًا من القوائم",
+       "اختبار"
+      ],
+      [
+       "تحريف + جوهري = متحفظ | تحريف + واسع = معاكس",
+       "قرار"
+      ],
+      [
+       "نطاق + جوهري = متحفظ | نطاق + واسع = امتناع",
+       "قرار"
+      ],
+      [
+       "تاريخ التقرير = تاريخ اكتمال الأدلة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا رأي معاكس مع فقرة تأكيد",
+       "قاعدة"
+      ],
+      [
+       "الامتناع لا يُستخدم عند تحريف معروف",
+       "قاعدة"
+      ],
+      [
+       "كل رأي معدل يذكر الرقم والأثر",
+       "قاعدة"
+      ],
+      [
+       "الاستمرارية لها فقرة مخصصة عند الشك",
+       "قاعدة"
+      ],
+      [
+       "KAM لا تُستخدم بديلًا عن الرأي المعدل",
+       "قاعدة"
+      ],
+      [
+       "التوقيع باسم الشريك المسؤول",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أربعة آراء وأربع حالات: غير معدل، متحفظ، معاكس، امتناع. ومن أضاف خامسًا خلط بين الرأي والفقرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The opinion decision",
+     "lines": [
+      [
+       "Material misstatement = amount above materiality",
+       "Test"
+      ],
+      [
+       "Pervasive = affects several items or a substantial part of the statements",
+       "Test"
+      ],
+      [
+       "Misstatement + material = qualified | misstatement + pervasive = adverse",
+       "Decision"
+      ],
+      [
+       "Scope + material = qualified | scope + pervasive = disclaimer",
+       "Decision"
+      ],
+      [
+       "Report date = date evidence was complete",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No adverse opinion with an emphasis paragraph",
+       "Rule"
+      ],
+      [
+       "A disclaimer is not used where a misstatement is known",
+       "Rule"
+      ],
+      [
+       "Every modified opinion states the amount and effect",
+       "Rule"
+      ],
+      [
+       "Going concern doubt gets its own paragraph",
+       "Rule"
+      ],
+      [
+       "Key audit matters are not a substitute for a modified opinion",
+       "Rule"
+      ],
+      [
+       "Signed by the responsible partner",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Four opinions for four situations: unmodified, qualified, adverse, disclaimer. Anyone who adds a fifth has confused an opinion with a paragraph."
+    }
+   ]
+  }
+ ]
+}

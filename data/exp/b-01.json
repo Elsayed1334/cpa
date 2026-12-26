@@ -1,0 +1,526 @@
+{
+ "sections": [
+  {
+   "h_ar": "النسب: ما تقيسه فعلًا وما تخفيه",
+   "h_en": "Ratios: what they actually measure and what they hide",
+   "ar": [
+    {
+     "type": "p",
+     "t": "النسبة ليست حكمًا، بل سؤال. الرقم وحده لا يعني شيئًا حتى يُقارن: بالتاريخ، أو بالمنافس، أو بالمعيار القطاعي. والنسبة التي تُقرأ بلا مقارنة تُنتج رأيًا لا تحليلًا."
+    },
+    {
+     "type": "table",
+     "title": "النسب الأساسية ومعناها",
+     "head": [
+      "النسبة",
+      "الصيغة",
+      "ما تخفيه"
+     ],
+     "rows": [
+      [
+       "التداول",
+       "الأصول المتداولة ÷ الالتزامات المتداولة",
+       "مخزون بطيء يبدو سيولة"
+      ],
+      [
+       "السريعة",
+       "(المتداول − المخزون) ÷ الالتزامات المتداولة",
+       "ذمم قديمة تُعدّ سيولة"
+      ],
+      [
+       "النقدية",
+       "النقد ÷ الالتزامات المتداولة",
+       "الحد الأدنى الحقيقي للسيولة"
+      ],
+      [
+       "هامش الربح الإجمالي",
+       "(الإيراد − التكلفة) ÷ الإيراد",
+       "تغيّر مزيج المنتجات وتغيّر التكلفة"
+      ],
+      [
+       "هامش التشغيل",
+       "الربح التشغيلي ÷ الإيراد",
+       "بنود غير متكررة داخل التشغيل"
+      ],
+      [
+       "العائد على الأصول",
+       "صافي الربح ÷ إجمالي الأصول",
+       "أصول مبالغ في قيمتها"
+      ],
+      [
+       "العائد على حقوق الملكية",
+       "صافي الربح ÷ حقوق الملكية",
+       "رفع مالي مرتفع يرفع النسبة"
+      ],
+      [
+       "المديونية",
+       "إجمالي الالتزامات ÷ إجمالي الأصول",
+       "التزامات خارج الميزانية"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "دوبونت: من أين جاء العائد"
+    },
+    {
+     "type": "p",
+     "t": "تحليل دوبونت يفكّ العائد على حقوق الملكية إلى ثلاثة أسباب: هامش الربح، ودوران الأصول، والرفع المالي. ونسبتان متساويتان بين شركتين قد تكونان مختلفتين تمامًا في الأسباب، وهذا هو ما يهم."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: نفس العائد، سبب مختلف",
+     "lines": [
+      [
+       "شركة أ: هامش ٨٪ × دوران ١٫٢٥ × مضاعف ٢٫٠ = عائد ٢٠٪",
+       "حساب"
+      ],
+      [
+       "شركة ب: هامش ٢٠٪ × دوران ٠٫٥٠ × مضاعف ٢٫٠ = عائد ٢٠٪",
+       "حساب"
+      ],
+      [
+       "أ تعتمد على الدوران (تجارة)، وب على الهامش (منتج متخصص)",
+       "تشخيص"
+      ],
+      [
+       "لو ارتفع سعر التكلفة ٥٪: أ تفقد ٥ نقاط هامش، ب تفقد نقطة واحدة",
+       "حساسية"
+      ],
+      [
+       "الخلاصة: نفس الرقم، مخاطر مختلفة تمامًا",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لا تحكم من نسبة واحدة، ولا من نسبة بلا مقارنة. النسبة سؤال، والمقارنة هي الجواب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A ratio is not a conclusion but a question. A number means nothing until it is compared: with history, a competitor, or an industry benchmark. A ratio read without comparison produces an opinion, not analysis."
+    },
+    {
+     "type": "table",
+     "title": "Core ratios and meaning",
+     "head": [
+      "Ratio",
+      "Formula",
+      "What it hides"
+     ],
+     "rows": [
+      [
+       "Current",
+       "Current assets / current liabilities",
+       "Slow inventory looking like liquidity"
+      ],
+      [
+       "Quick",
+       "(Current assets - inventory) / current liabilities",
+       "Old receivables counted as liquidity"
+      ],
+      [
+       "Cash",
+       "Cash / current liabilities",
+       "The real minimum liquidity line"
+      ],
+      [
+       "Gross margin",
+       "(Revenue - cost) / revenue",
+       "Product mix and cost changes"
+      ],
+      [
+       "Operating margin",
+       "Operating profit / revenue",
+       "Non-recurring items sitting inside operations"
+      ],
+      [
+       "Return on assets",
+       "Net income / total assets",
+       "Assets carried above their value"
+      ],
+      [
+       "Return on equity",
+       "Net income / equity",
+       "High leverage lifting the ratio"
+      ],
+      [
+       "Leverage",
+       "Total liabilities / total assets",
+       "Off balance sheet obligations"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "DuPont: where the return came from"
+    },
+    {
+     "type": "p",
+     "t": "DuPont splits return on equity into three causes: profit margin, asset turnover, and financial leverage. Two companies with equal returns can be entirely different in cause, and that is what matters."
+    },
+    {
+     "type": "calc",
+     "title": "Example: same return, different cause",
+     "lines": [
+      [
+       "Company A: 8% margin x 1.25 turnover x 2.0 multiplier = 20% return",
+       "Computation"
+      ],
+      [
+       "Company B: 20% margin x 0.50 turnover x 2.0 multiplier = 20% return",
+       "Computation"
+      ],
+      [
+       "A runs on turnover (retail), B on margin (specialised producer)",
+       "Diagnosis"
+      ],
+      [
+       "If input cost rises 5%: A loses five margin points, B loses one",
+       "Sensitivity"
+      ],
+      [
+       "Conclusion: the same number with entirely different risk",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Never judge from one ratio, nor from a ratio without comparison. The ratio is the question; the comparison is the answer."
+    }
+   ]
+  },
+  {
+   "h_ar": "جودة الأرباح: هل الربح نقد أم رقم؟",
+   "h_en": "Quality of earnings: cash or a number?",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الربح المحاسبي يمكن أن يرتفع بينما ينخفض النقد. جودة الأرباح تُقاس بقدرة الربح على التحول إلى نقد، وبثبات مصدره، وبعدم اعتماده على تقديرات مرنة أو بنود غير متكررة."
+    },
+    {
+     "type": "table",
+     "title": "مؤشرات جودة منخفضة",
+     "head": [
+      "المؤشر",
+      "ما يعنيه",
+      "أين يُرى"
+     ],
+     "rows": [
+      [
+       "التدفق التشغيلي أقل من صافي الربح لثلاث سنوات",
+       "الربح ورقي",
+       "قائمة التدفق مقابل قائمة الدخل"
+      ],
+      [
+       "نمو الذمم أسرع من نمو الإيراد",
+       "تحصيل ضعيف أو إيراد مُقدَّم",
+       "مقارنة النسب"
+      ],
+      [
+       "نمو المخزون أسرع من نمو التكلفة",
+       "مخزون راكد أو تكلفة مرسملة",
+       "دوران المخزون"
+      ],
+      [
+       "ارتفاع مستمر في الاستحقاقات غير النقدية",
+       "تقديرات مرنة",
+       "بند الاستحقاقات"
+      ],
+      [
+       "بنود «غير متكررة» تتكرر كل سنة",
+       "تحويل مصروفات تشغيلية لاستثنائية",
+       "قائمة الدخل"
+      ],
+      [
+       "تغيّر في التقديرات يرفع الربح بلا سبب تشغيلي",
+       "إدارة النتيجة",
+       "الإفصاحات"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "نسبة تحويل النقد وحسابها"
+    },
+    {
+     "type": "calc",
+     "title": "مثال: ربح يرتفع ونقد ينخفض",
+     "lines": [
+      [
+       "صافي الربح ٥ ملايين، التدفق التشغيلي ٢٫٤ مليون = تحويل ٤٨٪",
+       "حساب"
+      ],
+      [
+       "الذمم ارتفعت من ٣ إلى ٤٫٦ مليون (+٥٣٪) والإيراد +١٢٪",
+       "مؤشر"
+      ],
+      [
+       "التفسير المحتمل: بيع بشروط أطول أو إيراد معترف به قبل التحصيل",
+       "تشخيص"
+      ],
+      [
+       "الاختبار: أعمار الذمم، والمبيعات اللاحقة، وشروط البيع",
+       "إجراء"
+      ],
+      [
+       "لو ثبت تمدد الأعمار: مخصص أعلى = ربح أقل، وجودة أرباح منخفضة",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التحليل الأفقي والرأسي"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الرأسي: كل بند كنسبة من الإيراد (لقائمة الدخل) أو من إجمالي الأصول (للميزانية). يكشف تغيّر الهيكل.",
+      "الأفقي: كل بند كنسبة من سنة الأساس. يكشف الاتجاه وأين يسبق النمو بقية البنود.",
+      "الاثنان معًا يكشفان ما تخفيه الأرقام المطلقة: إيراد نما ٢٠٪ وتكلفة نما ٣٥٪ يعني ضغط هامش.",
+      "أي بند ينمو أسرع من الإيراد بفارق كبير يستحق سؤالًا، لا تفسيرًا جاهزًا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة العملية: الربح الذي لا يتحول إلى نقد خلال دورة واحدة ليس ربحًا بعد، بل وعدًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Accounting profit can rise while cash falls. Earnings quality is measured by the ability of profit to convert into cash, the stability of its source, and its independence from flexible estimates or non-recurring items."
+    },
+    {
+     "type": "table",
+     "title": "Signals of low quality",
+     "head": [
+      "Signal",
+      "What it means",
+      "Where to see it"
+     ],
+     "rows": [
+      [
+       "Operating cash flow below net income for three years",
+       "Paper profit",
+       "Cash flow statement against income statement"
+      ],
+      [
+       "Receivables growing faster than revenue",
+       "Weak collection or early revenue",
+       "Ratio comparison"
+      ],
+      [
+       "Inventory growing faster than cost",
+       "Stale stock or capitalised cost",
+       "Inventory turnover"
+      ],
+      [
+       "A steady rise in non-cash accruals",
+       "Flexible estimates",
+       "The accruals line"
+      ],
+      [
+       "'Non-recurring' items recurring every year",
+       "Operating costs moved to exceptional",
+       "Income statement"
+      ],
+      [
+       "An estimate change lifting profit with no operating cause",
+       "Earnings management",
+       "The disclosures"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Cash conversion and how to compute it"
+    },
+    {
+     "type": "calc",
+     "title": "Example: profit up, cash down",
+     "lines": [
+      [
+       "Net income 5m, operating cash flow 2.4m = 48% conversion",
+       "Computation"
+      ],
+      [
+       "Receivables rose from 3m to 4.6m (+53%) while revenue rose 12%",
+       "Signal"
+      ],
+      [
+       "Likely explanation: longer terms, or revenue recognised before collection",
+       "Diagnosis"
+      ],
+      [
+       "Test: receivables ageing, subsequent sales, and terms",
+       "Procedure"
+      ],
+      [
+       "If ageing is confirmed: a higher provision means lower profit and low quality earnings",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Horizontal and vertical analysis"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Vertical: each line as a percentage of revenue (income statement) or total assets (balance sheet). It reveals structural change.",
+      "Horizontal: each line as a percentage of the base year. It reveals trend and which lines outrun the rest.",
+      "Together they reveal what absolute numbers hide: revenue up 20% with cost up 35% means margin pressure.",
+      "Any line growing much faster than revenue deserves a question, not a ready explanation."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Practical rule: profit that has not turned into cash within one cycle is not profit yet, it is a promise."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "النسب",
+     "lines": [
+      [
+       "العائد على حقوق الملكية = هامش الربح × دوران الأصول × مضاعف حقوق الملكية",
+       "دوبونت"
+      ],
+      [
+       "دوران الأصول = الإيراد ÷ متوسط إجمالي الأصول",
+       "كفاءة"
+      ],
+      [
+       "تحويل النقد = التدفق التشغيلي ÷ صافي الربح",
+       "جودة"
+      ],
+      [
+       "دوران المخزون = تكلفة المبيعات ÷ متوسط المخزون",
+       "كفاءة"
+      ],
+      [
+       "أيام التحصيل = (الذمم ÷ الإيراد) × ٣٦٥",
+       "سيولة"
+      ],
+      [
+       "تغطية الفائدة = الربح التشغيلي ÷ مصروف الفائدة",
+       "ملاءة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا نسبة بلا مقارنة",
+       "قاعدة"
+      ],
+      [
+       "لا حكم من نسبة واحدة",
+       "قاعدة"
+      ],
+      [
+       "الربح بلا نقد يُفحص لا يُصدَّق",
+       "قاعدة"
+      ],
+      [
+       "البند الذي ينمو أسرع من الإيراد يُسأل عنه",
+       "قاعدة"
+      ],
+      [
+       "«غير المتكرر» الذي يتكرر مصروف تشغيلي",
+       "قاعدة"
+      ],
+      [
+       "النسبة تُقرأ مع الإفصاح لا بدونه",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام تلخّص الشركة: الهامش يقول هل تبيع بربح، والدوران يقول هل تحرّك أصولها، والتحويل النقدي يقول هل الربح حقيقي."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Ratios",
+     "lines": [
+      [
+       "Return on equity = profit margin x asset turnover x equity multiplier",
+       "DuPont"
+      ],
+      [
+       "Asset turnover = revenue / average total assets",
+       "Efficiency"
+      ],
+      [
+       "Cash conversion = operating cash flow / net income",
+       "Quality"
+      ],
+      [
+       "Inventory turnover = cost of sales / average inventory",
+       "Efficiency"
+      ],
+      [
+       "Days sales outstanding = (receivables / revenue) x 365",
+       "Liquidity"
+      ],
+      [
+       "Interest cover = operating profit / interest expense",
+       "Solvency"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No ratio without a comparison",
+       "Rule"
+      ],
+      [
+       "No judgement from a single ratio",
+       "Rule"
+      ],
+      [
+       "Profit without cash is examined, not trusted",
+       "Rule"
+      ],
+      [
+       "A line growing faster than revenue is questioned",
+       "Rule"
+      ],
+      [
+       "A recurring 'non-recurring' item is an operating cost",
+       "Rule"
+      ],
+      [
+       "A ratio is read with the disclosure, not without it",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three numbers summarise a company: margin says whether it sells at a profit, turnover says whether assets move, cash conversion says whether the profit is real."
+    }
+   ]
+  }
+ ]
+}

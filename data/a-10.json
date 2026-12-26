@@ -2,113 +2,1392 @@
  "slug": "a-10",
  "crumb_ar": "الجزء الأول · القسم د · الموضوع ١٠",
  "crumb_en": "Part 1 · Section D · Topic 10",
- "chips": [["الفكرة ببساطة","The idea"],["التفاصيل","Detail"],["التطبيق المهني","Application"],["حالة عملية","Practice case"],["حفظ وأخطاء","Memory"],["ملخص","Summary"],["القواعد","Rules"],["أسئلة","Questions"]],
+ "chips": [
+  [
+   "١) الفكرة ببساطة",
+   "1) The idea"
+  ],
+  [
+   "٢) التفاصيل بند بند",
+   "2) Detail by detail"
+  ],
+  [
+   "٣) التطبيق المهني",
+   "3) Application"
+  ],
+  [
+   "٤) حالة عملية موسّعة",
+   "4) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "5) Memory and common mistakes"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "6) Summary"
+  ],
+  [
+   "جدول الآراء: من الحالة إلى التقرير",
+   "The opinion matrix: from situation to report"
+  ],
+  [
+   "بنية التقرير: ترتيب الفقرات وما يدخل وما لا يدخل",
+   "Report structure: section order, what goes in and what does not"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "7) Rules and formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
  "sections": [
-  {"h_ar":"١) الفكرة ببساطة","h_en":"1) The idea",
-   "ar":[{"type":"p","t":"التقرير هو المنتج الوحيد الذي يراه العالم من كل العمل. وهو يجيب عن ثلاثة أسئلة بترتيب ثابت: ما رأيك؟ على أي أساس بنيته؟ ومن المسؤول عن ماذا؟ أي تغيير في أي جزء يجب أن يكون مقصودًا ومبررًا، لا نتيجة صياغة."},
-        {"type":"p","t":"الرأي المعدَّل ليس عقوبة، بل تصنيف لمشكلتين: نوع المشكلة (تحريف أم نقص دليل) ومداها (جوهري لكن غير منتشر، أم جوهري ومنتشر). من يحدد النوع والمدى يصل إلى الرأي الصحيح مباشرة."},
-        {"type":"note","t":"قاعدة القرار: أولًا حدد المشكلة (تحريف في القوائم أو قيد على نطاق العمل)، ثم حدد المدى (جوهري فقط، أم جوهري ومنتشر)، ثم اختر الرأي من الجدول."}],
-   "en":[{"type":"p","t":"The report is the only part of the work the world sees. It answers three questions in a fixed order: what is your opinion, on what basis did you form it, and who is responsible for what? Any change in any part must be deliberate and justified, never a drafting accident."},
-        {"type":"p","t":"A modified opinion is not a punishment but a classification of two things: the type of problem (misstatement or insufficient evidence) and its extent (material but not pervasive, or material and pervasive). Fix the type and the extent and the opinion follows from the table."},
-        {"type":"note","t":"Decision rule: first identify the problem (a misstatement in the statements or a scope limitation), then the extent (material only, or material and pervasive), then read the opinion off the table."}]
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقرير هو المنتج الوحيد الذي يراه العالم من كل العمل. وهو يجيب عن ثلاثة أسئلة بترتيب ثابت: ما رأيك؟ على أي أساس بنيته؟ ومن المسؤول عن ماذا؟ أي تغيير في أي جزء يجب أن يكون مقصودًا ومبررًا، لا نتيجة صياغة."
+    },
+    {
+     "type": "p",
+     "t": "الرأي المعدَّل ليس عقوبة، بل تصنيف لمشكلتين: نوع المشكلة (تحريف أم نقص دليل) ومداها (جوهري لكن غير منتشر، أم جوهري ومنتشر). من يحدد النوع والمدى يصل إلى الرأي الصحيح مباشرة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: أولًا حدد المشكلة (تحريف في القوائم أو قيد على نطاق العمل)، ثم حدد المدى (جوهري فقط، أم جوهري ومنتشر)، ثم اختر الرأي من الجدول."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The report is the only part of the work the world sees. It answers three questions in a fixed order: what is your opinion, on what basis did you form it, and who is responsible for what? Any change in any part must be deliberate and justified, never a drafting accident."
+    },
+    {
+     "type": "p",
+     "t": "A modified opinion is not a punishment but a classification of two things: the type of problem (misstatement or insufficient evidence) and its extent (material but not pervasive, or material and pervasive). Fix the type and the extent and the opinion follows from the table."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: first identify the problem (a misstatement in the statements or a scope limitation), then the extent (material only, or material and pervasive), then read the opinion off the table."
+    }
+   ]
   },
-  {"h_ar":"٢) التفاصيل بند بند","h_en":"2) Detail by detail",
-   "ar":[{"type":"h","t":"عناصر التقرير"},
-        {"type":"ol","items":["العنوان: تقرير المدقق المستقل.","المرسل إليه: من تُعد القوائم لمصلحتهم (المساهمون أو المجلس).","الرأي: فقرة مستقلة في البداية تحدد القوائم والفترة والإطار.","أساس الرأي: ملخص الإجراءات والاستنتاج، وإشارة إلى المعايير المطبقة والاستقلالية.","الاستمرارية: فقرة عند وجود شك جوهري مع إفصاح كافٍ.","مسؤوليات الإدارة: إعداد القوائم والرقابة الداخلية وتقدير الاستمرارية.","مسؤوليات المدقق: التأكيد المعقول والاستقلال والشك المهني.","التوقيع واسم المكتب والمكان وتاريخ التقرير."]},
-        {"type":"h","t":"الرأي غير المعدَّل"},
-        {"type":"p","t":"يُصدر عندما تعطي القوائم صورة عادلة وفق الإطار المطبق في كل الجوانب الجوهرية. لا يعني «لا توجد أخطاء» بل «لا توجد تحريفات جوهرية»."},
-        {"type":"h","t":"جدول الآراء المعدَّلة"},
-        {"type":"table","title":"اختيار الرأي بحسب نوع المشكلة ومداها","head":["طبيعة المشكلة","جوهري لكن غير منتشر","جوهري ومنتشر"],"rows":[["تحريف في القوائم","رأي متحفظ (باستثناء)","رأي معارض"],["عدم كفاية الأدلة (قيد على النطاق)","رأي متحفظ (باستثناء)","منع إبداء الرأي"]]},
-        {"type":"p","t":"«منتشر» يعني أن الأثر لا يقتصر على بند واحد، بل يمتد إلى القوائم ككل أو إلى جزء جوهري منها، أو أن الإفصاحات الأساسية مضللة كليًا."},
-        {"type":"h","t":"فقرات لا تغيّر الرأي"},
-        {"type":"ul","items":["فقرة توضيحية (emphasis of matter): تُلفت النظر إلى أمر مُفصح عنه في القوائم بشكل صحيح وجوهري (شك في الاستمرارية، تغيير في السياسة، حدث لاحق جوهري).","فقرة أمر آخر (other matter): تُستخدم لأمر لا يُفصح عنه في القوائم لكنه ملائم لفهم التدقيق (مهمة سابقة، قيد قانوني).","لا تُستخدم أي منهما لتصحيح إفصاح ناقص: النقص يعني رأيًا معدَّلًا."]},
-        {"type":"h","t":"التحفظات الإضافية"},
-        {"type":"ul","items":["الإفصاح غير الكافي: رأي متحفظ أو معارض بحسب المدى.","عدم وجود سجلات محاسبية كافية: قيد على النطاق.","قيود يفرضها العميل على الوصول: قيد على النطاق، ويُقيَّم أثره.","تغيير في الإطار المحاسبي أو عدم اتساق التطبيق: قد يستدعي فقرة توضيحية أو تعديلًا."]},
-        {"type":"h","t":"التاريخ وإعادة الإصدار"},
-        {"type":"p","t":"تاريخ التقرير هو تاريخ اكتمال الأدلة، ولا يكون قبل تاريخ إقرار الإدارة للقوائم. عند حدوث أمر لاحق جوهري بعد التاريخ، يمكن «التاريخ المزدوج»: يبقى تاريخ الأدلة الأصلي مع إضافة تاريخ الأمر الجديد، مع الإفصاح عن الأثر."}],
-   "en":[{"type":"h","t":"Report elements"},
-        {"type":"ol","items":["Title: independent auditor’s report.","Addressee: those for whom the statements are prepared, such as shareholders or the board.","Opinion: a separate opening paragraph naming the statements, the period and the framework.","Basis for opinion: summary of procedures and conclusion, referencing the standards applied and independence.","Going concern: a paragraph where substantial doubt exists and disclosure is adequate.","Management’s responsibilities: preparing the statements, internal control and the going concern assessment.","Auditor’s responsibilities: reasonable assurance, independence and professional scepticism.","Signature, firm name, location and report date."]},
-        {"type":"h","t":"The unmodified opinion"},
-        {"type":"p","t":"Issued when the statements give a true and fair view under the applicable framework in all material respects. It does not mean “no errors” but “no material misstatements”."},
-        {"type":"h","t":"The modified opinion table"},
-        {"type":"table","title":"Choosing the opinion by type and extent","head":["Nature of the problem","Material but not pervasive","Material and pervasive"],"rows":[["Misstatement in the statements","Qualified (“except for”)","Adverse"],["Insufficient evidence (scope limitation)","Qualified (“except for”)","Disclaimer"]]},
-        {"type":"p","t":"Pervasive means the effect is not confined to one item but extends to the statements as a whole or to a substantial part of them, or the disclosures are fundamentally misleading."},
-        {"type":"h","t":"Paragraphs that do not change the opinion"},
-        {"type":"ul","items":["Emphasis of matter: draws attention to a matter appropriately disclosed in the statements and material to users, such as going concern doubt, a change in policy or a material subsequent event.","Other matter: used for a matter not disclosed in the statements but relevant to understanding the audit, such as a prior engagement or a legal restriction.","Neither is used to patch inadequate disclosure: a disclosure gap means a modified opinion."]},
-        {"type":"h","t":"Additional qualifications"},
-        {"type":"ul","items":["Inadequate disclosure: qualified or adverse depending on extent.","Inadequate accounting records: a scope limitation.","Client-imposed access restrictions: a scope limitation whose effect is assessed.","A change in framework or inconsistent application: may require an emphasis paragraph or a modification."]},
-        {"type":"h","t":"Dating and reissuance"},
-        {"type":"p","t":"The report date is the date sufficient evidence is obtained and is not earlier than management’s approval of the statements. Where a material event occurs after that date, dual dating is possible: the original evidence date is kept and the new event date added, with its effect disclosed."}]
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail by detail",
+   "ar": [
+    {
+     "type": "h",
+     "t": "عناصر التقرير"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "العنوان: تقرير المدقق المستقل.",
+      "المرسل إليه: من تُعد القوائم لمصلحتهم (المساهمون أو المجلس).",
+      "الرأي: فقرة مستقلة في البداية تحدد القوائم والفترة والإطار.",
+      "أساس الرأي: ملخص الإجراءات والاستنتاج، وإشارة إلى المعايير المطبقة والاستقلالية.",
+      "الاستمرارية: فقرة عند وجود شك جوهري مع إفصاح كافٍ.",
+      "مسؤوليات الإدارة: إعداد القوائم والرقابة الداخلية وتقدير الاستمرارية.",
+      "مسؤوليات المدقق: التأكيد المعقول والاستقلال والشك المهني.",
+      "التوقيع واسم المكتب والمكان وتاريخ التقرير."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الرأي غير المعدَّل"
+    },
+    {
+     "type": "p",
+     "t": "يُصدر عندما تعطي القوائم صورة عادلة وفق الإطار المطبق في كل الجوانب الجوهرية. لا يعني «لا توجد أخطاء» بل «لا توجد تحريفات جوهرية»."
+    },
+    {
+     "type": "h",
+     "t": "جدول الآراء المعدَّلة"
+    },
+    {
+     "type": "table",
+     "title": "اختيار الرأي بحسب نوع المشكلة ومداها",
+     "head": [
+      "طبيعة المشكلة",
+      "جوهري لكن غير منتشر",
+      "جوهري ومنتشر"
+     ],
+     "rows": [
+      [
+       "تحريف في القوائم",
+       "رأي متحفظ (باستثناء)",
+       "رأي معارض"
+      ],
+      [
+       "عدم كفاية الأدلة (قيد على النطاق)",
+       "رأي متحفظ (باستثناء)",
+       "منع إبداء الرأي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "«منتشر» يعني أن الأثر لا يقتصر على بند واحد، بل يمتد إلى القوائم ككل أو إلى جزء جوهري منها، أو أن الإفصاحات الأساسية مضللة كليًا."
+    },
+    {
+     "type": "h",
+     "t": "فقرات لا تغيّر الرأي"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "فقرة توضيحية (emphasis of matter): تُلفت النظر إلى أمر مُفصح عنه في القوائم بشكل صحيح وجوهري (شك في الاستمرارية، تغيير في السياسة، حدث لاحق جوهري).",
+      "فقرة أمر آخر (other matter): تُستخدم لأمر لا يُفصح عنه في القوائم لكنه ملائم لفهم التدقيق (مهمة سابقة، قيد قانوني).",
+      "لا تُستخدم أي منهما لتصحيح إفصاح ناقص: النقص يعني رأيًا معدَّلًا."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التحفظات الإضافية"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الإفصاح غير الكافي: رأي متحفظ أو معارض بحسب المدى.",
+      "عدم وجود سجلات محاسبية كافية: قيد على النطاق.",
+      "قيود يفرضها العميل على الوصول: قيد على النطاق، ويُقيَّم أثره.",
+      "تغيير في الإطار المحاسبي أو عدم اتساق التطبيق: قد يستدعي فقرة توضيحية أو تعديلًا."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "التاريخ وإعادة الإصدار"
+    },
+    {
+     "type": "p",
+     "t": "تاريخ التقرير هو تاريخ اكتمال الأدلة، ولا يكون قبل تاريخ إقرار الإدارة للقوائم. عند حدوث أمر لاحق جوهري بعد التاريخ، يمكن «التاريخ المزدوج»: يبقى تاريخ الأدلة الأصلي مع إضافة تاريخ الأمر الجديد، مع الإفصاح عن الأثر."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "Report elements"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Title: independent auditor’s report.",
+      "Addressee: those for whom the statements are prepared, such as shareholders or the board.",
+      "Opinion: a separate opening paragraph naming the statements, the period and the framework.",
+      "Basis for opinion: summary of procedures and conclusion, referencing the standards applied and independence.",
+      "Going concern: a paragraph where substantial doubt exists and disclosure is adequate.",
+      "Management’s responsibilities: preparing the statements, internal control and the going concern assessment.",
+      "Auditor’s responsibilities: reasonable assurance, independence and professional scepticism.",
+      "Signature, firm name, location and report date."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "The unmodified opinion"
+    },
+    {
+     "type": "p",
+     "t": "Issued when the statements give a true and fair view under the applicable framework in all material respects. It does not mean “no errors” but “no material misstatements”."
+    },
+    {
+     "type": "h",
+     "t": "The modified opinion table"
+    },
+    {
+     "type": "table",
+     "title": "Choosing the opinion by type and extent",
+     "head": [
+      "Nature of the problem",
+      "Material but not pervasive",
+      "Material and pervasive"
+     ],
+     "rows": [
+      [
+       "Misstatement in the statements",
+       "Qualified (“except for”)",
+       "Adverse"
+      ],
+      [
+       "Insufficient evidence (scope limitation)",
+       "Qualified (“except for”)",
+       "Disclaimer"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Pervasive means the effect is not confined to one item but extends to the statements as a whole or to a substantial part of them, or the disclosures are fundamentally misleading."
+    },
+    {
+     "type": "h",
+     "t": "Paragraphs that do not change the opinion"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Emphasis of matter: draws attention to a matter appropriately disclosed in the statements and material to users, such as going concern doubt, a change in policy or a material subsequent event.",
+      "Other matter: used for a matter not disclosed in the statements but relevant to understanding the audit, such as a prior engagement or a legal restriction.",
+      "Neither is used to patch inadequate disclosure: a disclosure gap means a modified opinion."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Additional qualifications"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Inadequate disclosure: qualified or adverse depending on extent.",
+      "Inadequate accounting records: a scope limitation.",
+      "Client-imposed access restrictions: a scope limitation whose effect is assessed.",
+      "A change in framework or inconsistent application: may require an emphasis paragraph or a modification."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Dating and reissuance"
+    },
+    {
+     "type": "p",
+     "t": "The report date is the date sufficient evidence is obtained and is not earlier than management’s approval of the statements. Where a material event occurs after that date, dual dating is possible: the original evidence date is kept and the new event date added, with its effect disclosed."
+    }
+   ]
   },
-  {"h_ar":"٣) التطبيق المهني","h_en":"3) Application",
-   "ar":[{"type":"p","t":"قبل اختيار الرأي، اكتب جملتين: ما المشكلة بالتحديد، وما أثرها على القوائم. من لا يستطيع كتابة الأثر يبقى في منطقة الحكم العام، وغالبًا يختار رأيًا خاطئًا."},
-        {"type":"p","t":"في قيود النطاق، التمييز العملي: هل القيد منعك من الحصول على دليل على بند واحد (تحفظ)، أم على أجزاء واسعة تجعل التأكيد على القوائم ككل مستحيلًا (منع رأي)؟ ومنع الرأي يعني أيضًا عدم إصدار رأي على أي بند آخر."},
-        {"type":"p","t":"في الفقرات التوضيحية، الشرط الحاسم هو الإفصاح الكافي. إذا كان الإفصاح ناقصًا فلا تُستخدم الفقرة التوضيحية كبديل لطيف عن التحفظ؛ النقص تحريف."},
-        {"type":"note","t":"قاعدة عملية: كل رأي معدَّل يحتاج فقرة أساس رأي تشرح المشكلة والأثر. الرأي بلا أساس مكتوب لا يصمد أمام لجنة تفتيش."}],
-   "en":[{"type":"p","t":"Before choosing an opinion, write two sentences: what exactly the problem is and what its effect on the statements is. Anyone who cannot state the effect is still in general judgment territory and usually picks the wrong opinion."},
-        {"type":"p","t":"On scope limitations, the practical distinction: did the restriction block evidence on one item (qualified), or on broad areas making assurance on the statements as a whole impossible (disclaimer)? A disclaimer also means expressing no opinion on any other item."},
-        {"type":"p","t":"With emphasis paragraphs, the decisive condition is adequate disclosure. If disclosure is inadequate, the emphasis paragraph is not a gentle substitute for a qualification; the gap is a misstatement."},
-        {"type":"note","t":"A workable rule: every modified opinion needs a basis paragraph explaining the problem and its effect. An opinion with no written basis does not survive inspection."}]
+  {
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "3) Application",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبل اختيار الرأي، اكتب جملتين: ما المشكلة بالتحديد، وما أثرها على القوائم. من لا يستطيع كتابة الأثر يبقى في منطقة الحكم العام، وغالبًا يختار رأيًا خاطئًا."
+    },
+    {
+     "type": "p",
+     "t": "في قيود النطاق، التمييز العملي: هل القيد منعك من الحصول على دليل على بند واحد (تحفظ)، أم على أجزاء واسعة تجعل التأكيد على القوائم ككل مستحيلًا (منع رأي)؟ ومنع الرأي يعني أيضًا عدم إصدار رأي على أي بند آخر."
+    },
+    {
+     "type": "p",
+     "t": "في الفقرات التوضيحية، الشرط الحاسم هو الإفصاح الكافي. إذا كان الإفصاح ناقصًا فلا تُستخدم الفقرة التوضيحية كبديل لطيف عن التحفظ؛ النقص تحريف."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: كل رأي معدَّل يحتاج فقرة أساس رأي تشرح المشكلة والأثر. الرأي بلا أساس مكتوب لا يصمد أمام لجنة تفتيش."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before choosing an opinion, write two sentences: what exactly the problem is and what its effect on the statements is. Anyone who cannot state the effect is still in general judgment territory and usually picks the wrong opinion."
+    },
+    {
+     "type": "p",
+     "t": "On scope limitations, the practical distinction: did the restriction block evidence on one item (qualified), or on broad areas making assurance on the statements as a whole impossible (disclaimer)? A disclaimer also means expressing no opinion on any other item."
+    },
+    {
+     "type": "p",
+     "t": "With emphasis paragraphs, the decisive condition is adequate disclosure. If disclosure is inadequate, the emphasis paragraph is not a gentle substitute for a qualification; the gap is a misstatement."
+    },
+    {
+     "type": "note",
+     "t": "A workable rule: every modified opinion needs a basis paragraph explaining the problem and its effect. An opinion with no written basis does not survive inspection."
+    }
+   ]
   },
-  {"h_ar":"٤) حالة عملية موسّعة","h_en":"4) Practice case",
-   "ar":[{"type":"p","t":"شركة بإجمالي أصول ٦٠ مليون ريال، والأهمية الكلية ٣٠٠٫٠٠٠ ريال. في الحالة الأولى: عُيّن المدقق بعد تاريخ الجرد فلم يتمكن من حضوره، والمخزون ١٨ مليون ريال (٣٠٪ من الأصول) ولا توجد سجلات بديلة كافية. في الحالة الثانية: نفس القيد لكن المخزون ٥٥ مليون ريال من ٦٠ (٩٢٪)، ولا توجد أي إجراءات بديلة. في الحالة الثالثة: رسملت الشركة مصروفات صيانة بـ ٢ مليون ريال، والمبلغ يؤثر في الربح والتدفقات، والإدارة ترفض التعديل."},
-        {"type":"calc","title":"من الأرقام إلى الرأي","lines":[["الحالة الأولى: المخزون من الأصول","١٨ ÷ ٦٠ = ٣٠٪ ⟹ جوهري لكن غير منتشر"],["نتيجة الحالة الأولى","رأي متحفظ (باستثناء)"],["الحالة الثانية: المخزون من الأصول","٥٥ ÷ ٦٠ = ٩٢٪ ⟹ جوهري ومنتشر"],["نتيجة الحالة الثانية","منع إبداء الرأي"],["الحالة الثالثة: تحريف ٢٫٠٠٠٫٠٠٠","يمثل ٦٫٧ ضعف الأهمية ويؤثر في الربح ⟹ جوهري ومنتشر"],["نتيجة الحالة الثالثة","رأي معارض"]]},
-        {"type":"ol","items":["الحالة الأولى قيد على النطاق محدود: يمنع دليلًا على بند جوهري لكنه لا يمس القوائم ككل، فالرأي متحفظ مع أساس يوضح القيد.","الحالة الثانية قيد يمس ٩٢٪ من الأصول، فيستحيل إبداء تأكيد على القوائم، والنتيجة منع رأي.","الحالة الثالثة تحريف في القوائم لا نقص دليل: رسملة مصروفات تخالف الإطار، والأثر جوهري ومنتشر، فالرأي معارض.","في الحالات الثلاث: فقرة أساس رأي تشرح المشكلة والأثر، ومراسلات الإدارة، وتوثيق الحكم على المدى."]},
-        {"type":"p","t":"الدرس: التصنيف أولًا. نفس الواقعة (تعذر حضور الجرد) تنتج رأيين مختلفين تمامًا بحسب المبلغ المنتشر، وتغيير النوع (من نقص دليل إلى تحريف) يغيّر الرأي حتى مع أرقام متشابهة."}],
-   "en":[{"type":"p","t":"A company with total assets of SAR 60 million and overall materiality of SAR 300,000. Case one: the auditor was appointed after the count date and could not attend; inventory is SAR 18 million, 30% of assets, with no adequate alternative records. Case two: the same limitation but inventory is SAR 55 million of 60 million (92%), with no alternative procedures at all. Case three: the company capitalised SAR 2 million of maintenance costs, affecting profit and cash flows, and management refuses to adjust."},
-        {"type":"calc","title":"From numbers to opinion","lines":[["Case one: inventory share of assets","18 ÷ 60 = 30%, material but not pervasive"],["Case one result","Qualified opinion (“except for”)"],["Case two: inventory share of assets","55 ÷ 60 = 92%, material and pervasive"],["Case two result","Disclaimer of opinion"],["Case three: SAR 2,000,000 misstatement","6.7 times materiality and affects profit, so material and pervasive"],["Case three result","Adverse opinion"]]},
-        {"type":"ol","items":["Case one is a limited scope limitation: it blocks evidence on a material item without affecting the statements as a whole, so the opinion is qualified with a basis paragraph describing the limitation.","Case two affects 92% of assets, making assurance on the statements impossible, so the result is a disclaimer.","Case three is a misstatement, not an evidence gap: capitalising costs departs from the framework, the effect is material and pervasive, so the opinion is adverse.","In all three, a basis paragraph explains the problem and its effect, correspondence with management is kept, and the judgment on extent is documented."]},
-        {"type":"p","t":"The lesson: classify first. The same fact, missing a count, produces two completely different opinions depending on the amount involved, and changing the type from evidence gap to misstatement changes the opinion even with similar numbers."}]
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "4) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة بإجمالي أصول ٦٠ مليون ريال، والأهمية الكلية ٣٠٠٫٠٠٠ ريال. في الحالة الأولى: عُيّن المدقق بعد تاريخ الجرد فلم يتمكن من حضوره، والمخزون ١٨ مليون ريال (٣٠٪ من الأصول) ولا توجد سجلات بديلة كافية. في الحالة الثانية: نفس القيد لكن المخزون ٥٥ مليون ريال من ٦٠ (٩٢٪)، ولا توجد أي إجراءات بديلة. في الحالة الثالثة: رسملت الشركة مصروفات صيانة بـ ٢ مليون ريال، والمبلغ يؤثر في الربح والتدفقات، والإدارة ترفض التعديل."
+    },
+    {
+     "type": "calc",
+     "title": "من الأرقام إلى الرأي",
+     "lines": [
+      [
+       "الحالة الأولى: المخزون من الأصول",
+       "١٨ ÷ ٦٠ = ٣٠٪ ⟹ جوهري لكن غير منتشر"
+      ],
+      [
+       "نتيجة الحالة الأولى",
+       "رأي متحفظ (باستثناء)"
+      ],
+      [
+       "الحالة الثانية: المخزون من الأصول",
+       "٥٥ ÷ ٦٠ = ٩٢٪ ⟹ جوهري ومنتشر"
+      ],
+      [
+       "نتيجة الحالة الثانية",
+       "منع إبداء الرأي"
+      ],
+      [
+       "الحالة الثالثة: تحريف ٢٫٠٠٠٫٠٠٠",
+       "يمثل ٦٫٧ ضعف الأهمية ويؤثر في الربح ⟹ جوهري ومنتشر"
+      ],
+      [
+       "نتيجة الحالة الثالثة",
+       "رأي معارض"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "الحالة الأولى قيد على النطاق محدود: يمنع دليلًا على بند جوهري لكنه لا يمس القوائم ككل، فالرأي متحفظ مع أساس يوضح القيد.",
+      "الحالة الثانية قيد يمس ٩٢٪ من الأصول، فيستحيل إبداء تأكيد على القوائم، والنتيجة منع رأي.",
+      "الحالة الثالثة تحريف في القوائم لا نقص دليل: رسملة مصروفات تخالف الإطار، والأثر جوهري ومنتشر، فالرأي معارض.",
+      "في الحالات الثلاث: فقرة أساس رأي تشرح المشكلة والأثر، ومراسلات الإدارة، وتوثيق الحكم على المدى."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الدرس: التصنيف أولًا. نفس الواقعة (تعذر حضور الجرد) تنتج رأيين مختلفين تمامًا بحسب المبلغ المنتشر، وتغيير النوع (من نقص دليل إلى تحريف) يغيّر الرأي حتى مع أرقام متشابهة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company with total assets of SAR 60 million and overall materiality of SAR 300,000. Case one: the auditor was appointed after the count date and could not attend; inventory is SAR 18 million, 30% of assets, with no adequate alternative records. Case two: the same limitation but inventory is SAR 55 million of 60 million (92%), with no alternative procedures at all. Case three: the company capitalised SAR 2 million of maintenance costs, affecting profit and cash flows, and management refuses to adjust."
+    },
+    {
+     "type": "calc",
+     "title": "From numbers to opinion",
+     "lines": [
+      [
+       "Case one: inventory share of assets",
+       "18 ÷ 60 = 30%, material but not pervasive"
+      ],
+      [
+       "Case one result",
+       "Qualified opinion (“except for”)"
+      ],
+      [
+       "Case two: inventory share of assets",
+       "55 ÷ 60 = 92%, material and pervasive"
+      ],
+      [
+       "Case two result",
+       "Disclaimer of opinion"
+      ],
+      [
+       "Case three: SAR 2,000,000 misstatement",
+       "6.7 times materiality and affects profit, so material and pervasive"
+      ],
+      [
+       "Case three result",
+       "Adverse opinion"
+      ]
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Case one is a limited scope limitation: it blocks evidence on a material item without affecting the statements as a whole, so the opinion is qualified with a basis paragraph describing the limitation.",
+      "Case two affects 92% of assets, making assurance on the statements impossible, so the result is a disclaimer.",
+      "Case three is a misstatement, not an evidence gap: capitalising costs departs from the framework, the effect is material and pervasive, so the opinion is adverse.",
+      "In all three, a basis paragraph explains the problem and its effect, correspondence with management is kept, and the judgment on extent is documented."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson: classify first. The same fact, missing a count, produces two completely different opinions depending on the amount involved, and changing the type from evidence gap to misstatement changes the opinion even with similar numbers."
+    }
+   ]
   },
-  {"h_ar":"٥) نقاط للحفظ وأخطاء شائعة","h_en":"5) Memory and common mistakes",
-   "ar":[{"type":"ul","items":["تحريف + جوهري غير منتشر = متحفظ؛ تحريف + منتشر = معارض.","نقص دليل + جوهري غير منتشر = متحفظ؛ نقص دليل + منتشر = منع رأي.","فقرة توضيحية للاستمرارية عند كفاية الإفصاح، ولا تُستخدم لتصحيح إفصاح ناقص.","تاريخ التقرير = تاريخ كفاية الأدلة، ولا يسبق إقرار الإدارة للقوائم.","منع الرأي يعني عدم إبداء رأي على أي بند آخر.","كل رأي معدَّل يحتاج فقرة أساس رأي تشرح المشكلة والأثر."]},
-        {"type":"ul","items":["خطأ شائع: اختيار رأي معارض لقيد على النطاق. القيد يخص الدليل لا التحريف.","خطأ شائع: استخدام فقرة توضيحية بدل التحفظ عند إفصاح ناقص.","خطأ شائع: اعتبار أي قيد على النطاق «منتشرًا» تلقائيًا.","خطأ شائع: تأريخ التقرير قبل الحصول على الإقرارات أو قبل إقرار الإدارة للقوائم.","خطأ شائع: إصدار رأي على بنود أخرى مع منع الرأي."]},
-        {"type":"note","t":"سؤال متكرر: «تعذر حضور الجرد، والمخزون ٤٠٪ من الأصول» — الجواب غالبًا متحفظ لا منع رأي، لأن الأثر جوهري لكن غير منتشر."}],
-   "en":[{"type":"ul","items":["Misstatement, material but not pervasive, gives qualified; pervasive gives adverse.","Insufficient evidence, material but not pervasive, gives qualified; pervasive gives a disclaimer.","The emphasis paragraph applies to going concern with adequate disclosure and never fixes inadequate disclosure.","The report date is the date sufficient evidence is obtained and is not before management approves the statements.","A disclaimer means expressing no opinion on any other item either.","Every modified opinion needs a basis paragraph explaining the problem and its effect."]},
-        {"type":"ul","items":["Common mistake: choosing adverse for a scope limitation. A limitation concerns evidence, not misstatement.","Common mistake: using an emphasis paragraph instead of a qualification when disclosure is inadequate.","Common mistake: treating any scope limitation as automatically pervasive.","Common mistake: dating the report before representations or before management approves the statements.","Common mistake: expressing an opinion on other items alongside a disclaimer."]},
-        {"type":"note","t":"A recurring question gives a missed count with inventory at 40% of assets. The answer is usually qualified, not a disclaimer, because the effect is material but not pervasive."}]
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Memory and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "تحريف + جوهري غير منتشر = متحفظ؛ تحريف + منتشر = معارض.",
+      "نقص دليل + جوهري غير منتشر = متحفظ؛ نقص دليل + منتشر = منع رأي.",
+      "فقرة توضيحية للاستمرارية عند كفاية الإفصاح، ولا تُستخدم لتصحيح إفصاح ناقص.",
+      "تاريخ التقرير = تاريخ كفاية الأدلة، ولا يسبق إقرار الإدارة للقوائم.",
+      "منع الرأي يعني عدم إبداء رأي على أي بند آخر.",
+      "كل رأي معدَّل يحتاج فقرة أساس رأي تشرح المشكلة والأثر."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطأ شائع: اختيار رأي معارض لقيد على النطاق. القيد يخص الدليل لا التحريف.",
+      "خطأ شائع: استخدام فقرة توضيحية بدل التحفظ عند إفصاح ناقص.",
+      "خطأ شائع: اعتبار أي قيد على النطاق «منتشرًا» تلقائيًا.",
+      "خطأ شائع: تأريخ التقرير قبل الحصول على الإقرارات أو قبل إقرار الإدارة للقوائم.",
+      "خطأ شائع: إصدار رأي على بنود أخرى مع منع الرأي."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: «تعذر حضور الجرد، والمخزون ٤٠٪ من الأصول» — الجواب غالبًا متحفظ لا منع رأي، لأن الأثر جوهري لكن غير منتشر."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Misstatement, material but not pervasive, gives qualified; pervasive gives adverse.",
+      "Insufficient evidence, material but not pervasive, gives qualified; pervasive gives a disclaimer.",
+      "The emphasis paragraph applies to going concern with adequate disclosure and never fixes inadequate disclosure.",
+      "The report date is the date sufficient evidence is obtained and is not before management approves the statements.",
+      "A disclaimer means expressing no opinion on any other item either.",
+      "Every modified opinion needs a basis paragraph explaining the problem and its effect."
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common mistake: choosing adverse for a scope limitation. A limitation concerns evidence, not misstatement.",
+      "Common mistake: using an emphasis paragraph instead of a qualification when disclosure is inadequate.",
+      "Common mistake: treating any scope limitation as automatically pervasive.",
+      "Common mistake: dating the report before representations or before management approves the statements.",
+      "Common mistake: expressing an opinion on other items alongside a disclaimer."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recurring question gives a missed count with inventory at 40% of assets. The answer is usually qualified, not a disclaimer, because the effect is material but not pervasive."
+    }
+   ]
   },
-  {"h_ar":"٦) ملخص الفصل","h_en":"6) Summary",
-   "ar":[{"type":"p","t":"التقرير يتبع بنية ثابتة: الرأي ثم أساسه ثم المسؤوليات ثم التوقيع والتاريخ. الآراء المعدَّلة تُختار بتصنيف نوع المشكلة ومداها: تحريف أو نقص دليل، جوهري غير منتشر أو منتشر. الفقرات التوضيحية وأوامر أخرى لا تغيّر الرأي وتُستخدم فقط عند كفاية الإفصاح. تاريخ التقرير حد للمسؤولية، والتاريخ المزدوج يعالج الأحداث اللاحقة الجوهرية."},
-        {"type":"p","t":"القاعدة الجامعة: لا رأي بلا أساس مكتوب، ولا تحفظ بلا أثر محدد، ولا فقرة توضيحية تعوّض إفصاحًا ناقصًا."}],
-   "en":[{"type":"p","t":"The report follows a fixed structure: opinion, basis, responsibilities, then signature and date. Modified opinions are chosen by classifying the type of problem and its extent: misstatement or insufficient evidence, material but not pervasive or pervasive. Emphasis of matter and other matter paragraphs do not change the opinion and are used only where disclosure is adequate. The report date is a limit of responsibility, and dual dating handles material subsequent events."},
-        {"type":"p","t":"The unifying rule: no opinion without a written basis, no qualification without a defined effect, and no emphasis paragraph standing in for missing disclosure."}]
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقرير يتبع بنية ثابتة: الرأي ثم أساسه ثم المسؤوليات ثم التوقيع والتاريخ. الآراء المعدَّلة تُختار بتصنيف نوع المشكلة ومداها: تحريف أو نقص دليل، جوهري غير منتشر أو منتشر. الفقرات التوضيحية وأوامر أخرى لا تغيّر الرأي وتُستخدم فقط عند كفاية الإفصاح. تاريخ التقرير حد للمسؤولية، والتاريخ المزدوج يعالج الأحداث اللاحقة الجوهرية."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: لا رأي بلا أساس مكتوب، ولا تحفظ بلا أثر محدد، ولا فقرة توضيحية تعوّض إفصاحًا ناقصًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The report follows a fixed structure: opinion, basis, responsibilities, then signature and date. Modified opinions are chosen by classifying the type of problem and its extent: misstatement or insufficient evidence, material but not pervasive or pervasive. Emphasis of matter and other matter paragraphs do not change the opinion and are used only where disclosure is adequate. The report date is a limit of responsibility, and dual dating handles material subsequent events."
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: no opinion without a written basis, no qualification without a defined effect, and no emphasis paragraph standing in for missing disclosure."
+    }
+   ]
   },
-  {"h_ar":"٧) القواعد والمعادلات","h_en":"7) Rules and formulas",
-   "ar":[{"type":"table","title":"جدول الآراء","head":["المشكلة","المدى","الرأي"],"rows":[["لا مشكلة","—","غير معدَّل"],["تحريف","جوهري غير منتشر","متحفظ (باستثناء)"],["تحريف","جوهري ومنتشر","معارض"],["نقص أدلة","جوهري غير منتشر","متحفظ (باستثناء)"],["نقص أدلة","جوهري ومنتشر","منع إبداء الرأي"],["إفصاح ناقص","جوهري","متحفظ أو معارض بحسب المدى"]]},
-        {"type":"table","title":"فقرات لا تغيّر الرأي","head":["الفقرة","الشرط","مثال"],"rows":[["توضيحية","إفصاح كافٍ وأمر جوهري","شك في الاستمرارية"],["أمر آخر","أمر لا يُفصح عنه وملائم للفهم","قيود قانونية على التوزيع"]]}],
-   "en":[{"type":"table","title":"The opinion table","head":["Problem","Extent","Opinion"],"rows":[["No problem","—","Unmodified"],["Misstatement","Material, not pervasive","Qualified (“except for”)"],["Misstatement","Material and pervasive","Adverse"],["Insufficient evidence","Material, not pervasive","Qualified (“except for”)"],["Insufficient evidence","Material and pervasive","Disclaimer"],["Inadequate disclosure","Material","Qualified or adverse by extent"]]},
-        {"type":"table","title":"Paragraphs that do not change the opinion","head":["Paragraph","Condition","Example"],"rows":[["Emphasis of matter","Adequate disclosure of a material matter","Going concern doubt"],["Other matter","Not disclosed but relevant to understanding","Legal restriction on distribution"]]}]
+  {
+   "h_ar": "جدول الآراء: من الحالة إلى التقرير",
+   "h_en": "The opinion matrix: from situation to report",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اختيار الرأي لا يقوم على «مدى سوء الحالة» بل على سؤالين: ما نوع المشكلة (تحريف في القوائم، أم عدم قدرتنا على الحصول على دليل)؟ وما مداها (جوهري فقط، أم جوهري وواسع الانتشار)؟ من هذين السؤالين تخرج أربعة آراء لا خامس لها."
+    },
+    {
+     "type": "table",
+     "title": "مصفوفة القرار",
+     "head": [
+      "طبيعة المشكلة",
+      "جوهري فقط",
+      "جوهري وواسع الانتشار"
+     ],
+     "rows": [
+      [
+       "تحريف في القوائم (مخالفة معيار)",
+       "رأي متحفظ (Qualified)",
+       "رأي معاكس (Adverse)"
+      ],
+      [
+       "عدم القدرة على الحصول على دليل (نطاق)",
+       "رأي متحفظ",
+       "الامتناع عن الرأي (Disclaimer)"
+      ],
+      [
+       "لا مشكلة",
+       "رأي غير معدل (Unmodified)",
+       "—"
+      ],
+      [
+       "شك جوهري في الاستمرارية مع إفصاح كافٍ",
+       "غير معدل + فقرة شك جوهري",
+       "—"
+      ],
+      [
+       "شك جوهري في الاستمرارية مع إفصاح غير كافٍ",
+       "متحفظ أو معاكس بحسب الأثر",
+       "معاكس"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الواسع الانتشار: ما معنى الكلمة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "واسع الانتشار: أثره ليس محصورًا في بند واحد، أو يمثل جزءًا جوهريًا من القوائم، أو يمسّ فهم القوائم ككل.",
+      "تحريف في المخزون وحده: جوهري غالبًا، وغير واسع → متحفظ.",
+      "تحريف في الإيراد يمس كل قطاع والذمم والتكلفة المرتبطة: واسع → معاكس.",
+      "عدم القدرة على حضور جرد يمثل ٤٠٪ من الأصول: واسع → امتناع عن الرأي.",
+      "الامتناع لا يُستخدم عند تحريف معروف: التحريف يُقال رأيًا معاكسًا، لا يُخفى بامتناع."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حالتان، رأيان",
+     "lines": [
+      [
+       "الحالة ١: مخزون مبالغ فيه ٧٠٠ ألف مقابل أهمية ٦٠٠ ألف، والإدارة رفضت التصحيح",
+       "حالة"
+      ],
+      [
+       "المخزون بند واحد، لا يمس بقية القوائم = جوهري غير واسع",
+       "مدى"
+      ],
+      [
+       "الرأي: متحفظ، مع أساس واضح يذكر الرقم والأثر",
+       "نتيجة"
+      ],
+      [
+       "الحالة ٢: الشركة لا تسمح بفحص سجلات فرع يمثل ٤٥٪ من الإيراد والأصول",
+       "حالة"
+      ],
+      [
+       "لا دليل على الجزء الأكبر من القوائم = جوهري وواسع",
+       "مدى"
+      ],
+      [
+       "الرأي: امتناع عن الرأي، مع بيان سبب عدم القدرة",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الترتيب الذي لا يُقلب: نوع المشكلة أولًا، ثم المدى. من يبدأ بالمدى يخلط بين الامتناع والرأي المعاكس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Choosing an opinion is not about how bad the situation feels but about two questions: what is the nature of the problem (a misstatement in the statements, or our inability to obtain evidence)? and how pervasive is it (material only, or material and pervasive)? From those two questions come four opinions and no fifth."
+    },
+    {
+     "type": "table",
+     "title": "Decision matrix",
+     "head": [
+      "Nature of the problem",
+      "Material only",
+      "Material and pervasive"
+     ],
+     "rows": [
+      [
+       "Misstatement (departure from the framework)",
+       "Qualified",
+       "Adverse"
+      ],
+      [
+       "Inability to obtain evidence (scope)",
+       "Qualified",
+       "Disclaimer"
+      ],
+      [
+       "No problem",
+       "Unmodified",
+       "-"
+      ],
+      [
+       "Material going concern doubt, adequate disclosure",
+       "Unmodified plus a material uncertainty paragraph",
+       "-"
+      ],
+      [
+       "Material going concern doubt, inadequate disclosure",
+       "Qualified or adverse by effect",
+       "Adverse"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Pervasive: what the word means"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Pervasive: the effect is not confined to one item, or represents a substantial proportion of the statements, or affects the understanding of the statements as a whole.",
+      "An inventory misstatement alone is usually material but not pervasive, so qualified.",
+      "A revenue misstatement affecting every segment, receivables and the related cost is pervasive, so adverse.",
+      "Inability to attend a count representing 40% of assets is pervasive, so a disclaimer.",
+      "A disclaimer is never used where a misstatement is known: the misstatement is reported as adverse, not hidden behind a disclaimer."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: two situations, two opinions",
+     "lines": [
+      [
+       "Case 1: inventory overstated by 700k against 600k materiality, management refuses correction",
+       "Situation"
+      ],
+      [
+       "Inventory is one item and does not affect the rest = material but not pervasive",
+       "Extent"
+      ],
+      [
+       "Opinion: qualified, with a basis stating the amount and effect",
+       "Result"
+      ],
+      [
+       "Case 2: the company denies access to a branch representing 45% of revenue and assets",
+       "Situation"
+      ],
+      [
+       "No evidence over the larger part of the statements = material and pervasive",
+       "Extent"
+      ],
+      [
+       "Opinion: disclaimer, stating why evidence could not be obtained",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The order is never reversed: nature of the problem first, then extent. Starting with extent confuses a disclaimer with an adverse opinion."
+    }
+   ]
+  },
+  {
+   "h_ar": "بنية التقرير: ترتيب الفقرات وما يدخل وما لا يدخل",
+   "h_en": "Report structure: section order, what goes in and what does not",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقرير يُقرأ من أوله: الرأي أولًا، ثم الأساس، ثم ما يخصّ العمل. والفقرة التي تُغيّر فهم القارئ للرقم تُوضع قريبة من الرأي، لا في ملحق في الآخر."
+    },
+    {
+     "type": "table",
+     "title": "الترتيب والوظيفة",
+     "head": [
+      "القسم",
+      "وظيفته",
+      "هل يغيّر الرأي؟"
+     ],
+     "rows": [
+      [
+       "الرأي",
+       "الحكم في جملة",
+       "هو الرأي"
+      ],
+      [
+       "أساس الرأي",
+       "ما الذي أدى إليه بالأدلة",
+       "لا، لكنه يفسّره"
+      ],
+      [
+       "الشك الجوهري في الاستمرارية",
+       "تنبيه القارئ لحالة قائمة",
+       "لا، يلفت الانتباه"
+      ],
+      [
+       "أمور التدقيق الرئيسية (KAM)",
+       "ما بذلنا فيه جهدًا أكبر وأثره",
+       "لا"
+      ],
+      [
+       "أمور أخرى",
+       "مسؤوليات أو التزامات نظامية",
+       "لا"
+      ],
+      [
+       "مسؤوليات الإدارة والمدقق",
+       "توزيع المسؤولية",
+       "لا"
+      ],
+      [
+       "التوقيع والتاريخ والمكان",
+       "إثبات المسؤولية الزمنية",
+       "لا"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاثة أخطاء في التقرير تُضعف الرأي"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "فقرة «تأكيد» تُستخدم لتليين رأي معاكس: لا يوجد رأي معاكس مع تأكيد.",
+      "ذكر الشك في الاستمرارية داخل فقرة «أمور أخرى» بدل فقرة مخصصة واضحة.",
+      "رأي معدل بلا ذكر الرقم والأثر: «مخالفة في المخزون» ليست أساسًا كافيًا؛ المطلوب الرقم وأثره على القوائم.",
+      "التاريخ يجب أن يكون تاريخ اكتمال الأدلة، لا تاريخ الطباعة.",
+      "التوقيع باسم المكتب والشريك، لا باسم المكتب فقط."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: صياغة أساس الرأي",
+     "lines": [
+      [
+       "الوضع: مخزون مسجل ٤٫٢ مليون، وقيمته القابلة للتحقق ٣٫٥ مليون",
+       "رقم"
+      ],
+      [
+       "الأثر: مبالغة ٧٠٠ ألف في الأصول وحقوق الملكية، والربح قبل الضريبة",
+       "أثر"
+      ],
+      [
+       "الأهمية النسبية ٦٠٠ ألف = التحريف جوهري",
+       "حكم"
+      ],
+      [
+       "الصياغة: نذكر الرقم والأثر والبند، ولا نصف النية",
+       "صياغة"
+      ],
+      [
+       "النتيجة: رأي متحفظ على القوائم ككل بسبب هذا البند",
+       "تقرير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الصياغة: الرقم، البند، الأثر، والمرجع. وإن غاب أحدها صار الأساس رأيًا لا دليلًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A report is read from the top: the opinion first, then the basis, then what relates to the work. Any paragraph that changes the reader's understanding of a number sits near the opinion, not in an appendix at the end."
+    },
+    {
+     "type": "table",
+     "title": "Order and function",
+     "head": [
+      "Section",
+      "Function",
+      "Changes the opinion?"
+     ],
+     "rows": [
+      [
+       "Opinion",
+       "The conclusion in one sentence",
+       "It is the opinion"
+      ],
+      [
+       "Basis for opinion",
+       "The evidence that led there",
+       "No, but it explains it"
+      ],
+      [
+       "Material uncertainty on going concern",
+       "Alerts the reader to an existing condition",
+       "No, it draws attention"
+      ],
+      [
+       "Key audit matters",
+       "Where the most effort went and its effect",
+       "No"
+      ],
+      [
+       "Other matters",
+       "Statutory or other responsibilities",
+       "No"
+      ],
+      [
+       "Responsibilities of management and auditor",
+       "Allocation of responsibility",
+       "No"
+      ],
+      [
+       "Signature, date, place",
+       "Time-bound accountability",
+       "No"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three report errors that weaken the opinion"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Using an 'emphasis' paragraph to soften an adverse opinion: there is no adverse opinion with an emphasis.",
+      "Placing a going concern doubt inside 'other matters' instead of its own clear paragraph.",
+      "A modified opinion without the amount and effect: 'an inventory departure' is not a sufficient basis; the figure and its effect are required.",
+      "The date must be the date evidence was complete, not the printing date.",
+      "Signed in the firm's name and the partner's, not the firm's alone."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: drafting the basis",
+     "lines": [
+      [
+       "Position: inventory recorded at 4.2m, realisable value 3.5m",
+       "Figure"
+      ],
+      [
+       "Effect: 700k overstatement of assets and equity, and of profit before tax",
+       "Effect"
+      ],
+      [
+       "Materiality 600k means the misstatement is material",
+       "Judgement"
+      ],
+      [
+       "Wording: state the figure, the effect and the item; do not describe intent",
+       "Drafting"
+      ],
+      [
+       "Result: a qualified opinion on the statements as a whole because of this item",
+       "Report"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Drafting rule: the figure, the item, the effect, the reference. Miss one and the basis becomes an opinion rather than evidence."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قرار الرأي",
+     "lines": [
+      [
+       "التحريف الجوهري = المبلغ > الأهمية النسبية",
+       "اختبار"
+      ],
+      [
+       "واسع الانتشار = يمس بنودًا متعددة أو جزءًا جوهريًا من القوائم",
+       "اختبار"
+      ],
+      [
+       "تحريف + جوهري = متحفظ | تحريف + واسع = معاكس",
+       "قرار"
+      ],
+      [
+       "نطاق + جوهري = متحفظ | نطاق + واسع = امتناع",
+       "قرار"
+      ],
+      [
+       "تاريخ التقرير = تاريخ اكتمال الأدلة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا رأي معاكس مع فقرة تأكيد",
+       "قاعدة"
+      ],
+      [
+       "الامتناع لا يُستخدم عند تحريف معروف",
+       "قاعدة"
+      ],
+      [
+       "كل رأي معدل يذكر الرقم والأثر",
+       "قاعدة"
+      ],
+      [
+       "الاستمرارية لها فقرة مخصصة عند الشك",
+       "قاعدة"
+      ],
+      [
+       "KAM لا تُستخدم بديلًا عن الرأي المعدل",
+       "قاعدة"
+      ],
+      [
+       "التوقيع باسم الشريك المسؤول",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أربعة آراء وأربع حالات: غير معدل، متحفظ، معاكس، امتناع. ومن أضاف خامسًا خلط بين الرأي والفقرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The opinion decision",
+     "lines": [
+      [
+       "Material misstatement = amount above materiality",
+       "Test"
+      ],
+      [
+       "Pervasive = affects several items or a substantial part of the statements",
+       "Test"
+      ],
+      [
+       "Misstatement + material = qualified | misstatement + pervasive = adverse",
+       "Decision"
+      ],
+      [
+       "Scope + material = qualified | scope + pervasive = disclaimer",
+       "Decision"
+      ],
+      [
+       "Report date = date evidence was complete",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No adverse opinion with an emphasis paragraph",
+       "Rule"
+      ],
+      [
+       "A disclaimer is not used where a misstatement is known",
+       "Rule"
+      ],
+      [
+       "Every modified opinion states the amount and effect",
+       "Rule"
+      ],
+      [
+       "Going concern doubt gets its own paragraph",
+       "Rule"
+      ],
+      [
+       "Key audit matters are not a substitute for a modified opinion",
+       "Rule"
+      ],
+      [
+       "Signed by the responsible partner",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Four opinions for four situations: unmodified, qualified, adverse, disclaimer. Anyone who adds a fifth has confused an opinion with a paragraph."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "7) Rules and formulas",
+   "ar": [
+    {
+     "type": "table",
+     "title": "جدول الآراء",
+     "head": [
+      "المشكلة",
+      "المدى",
+      "الرأي"
+     ],
+     "rows": [
+      [
+       "لا مشكلة",
+       "—",
+       "غير معدَّل"
+      ],
+      [
+       "تحريف",
+       "جوهري غير منتشر",
+       "متحفظ (باستثناء)"
+      ],
+      [
+       "تحريف",
+       "جوهري ومنتشر",
+       "معارض"
+      ],
+      [
+       "نقص أدلة",
+       "جوهري غير منتشر",
+       "متحفظ (باستثناء)"
+      ],
+      [
+       "نقص أدلة",
+       "جوهري ومنتشر",
+       "منع إبداء الرأي"
+      ],
+      [
+       "إفصاح ناقص",
+       "جوهري",
+       "متحفظ أو معارض بحسب المدى"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "فقرات لا تغيّر الرأي",
+     "head": [
+      "الفقرة",
+      "الشرط",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "توضيحية",
+       "إفصاح كافٍ وأمر جوهري",
+       "شك في الاستمرارية"
+      ],
+      [
+       "أمر آخر",
+       "أمر لا يُفصح عنه وملائم للفهم",
+       "قيود قانونية على التوزيع"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "The opinion table",
+     "head": [
+      "Problem",
+      "Extent",
+      "Opinion"
+     ],
+     "rows": [
+      [
+       "No problem",
+       "—",
+       "Unmodified"
+      ],
+      [
+       "Misstatement",
+       "Material, not pervasive",
+       "Qualified (“except for”)"
+      ],
+      [
+       "Misstatement",
+       "Material and pervasive",
+       "Adverse"
+      ],
+      [
+       "Insufficient evidence",
+       "Material, not pervasive",
+       "Qualified (“except for”)"
+      ],
+      [
+       "Insufficient evidence",
+       "Material and pervasive",
+       "Disclaimer"
+      ],
+      [
+       "Inadequate disclosure",
+       "Material",
+       "Qualified or adverse by extent"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Paragraphs that do not change the opinion",
+     "head": [
+      "Paragraph",
+      "Condition",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Emphasis of matter",
+       "Adequate disclosure of a material matter",
+       "Going concern doubt"
+      ],
+      [
+       "Other matter",
+       "Not disclosed but relevant to understanding",
+       "Legal restriction on distribution"
+      ]
+     ]
+    }
+   ]
   }
  ],
- "ar": {"title":"تقارير المدقق والرأي المعدل","sub":"الجزء الأول · القسم د — بنية التقرير، وجدول الآراء، ومتى تُستخدم الفقرات التوضيحية",
-   "tree":[{"t":"بنية التقرير","kids":["الرأي","أساس الرأي","مسؤوليات الإدارة","مسؤوليات المدقق","التوقيع والتاريخ"]},
-           {"t":"الآراء المعدَّلة","kids":["متحفظ","معارض","منع رأي","المدى: منتشر أو لا"]},
-           {"t":"فقرات إضافية","kids":["توضيحية","أمر آخر","الاستمرارية"]},
-           {"t":"التوقيت","kids":["تاريخ التقرير","التاريخ المزدوج","إعادة الإصدار"]}],
-   "mcq":[
-    {"q":"تعذر حضور الجرد، والمخزون ٣٠٪ من الأصول، ولا توجد سجلات بديلة. الرأي الأنسب:","opts":["غير معدَّل","متحفظ","معارض","منع إبداء الرأي"],"a":1,"why":"نقص دليل جوهري لكن غير منتشر يقود إلى رأي متحفظ، لأن الأثر لا يمس القوائم ككل."},
-    {"q":"نفس القيد لكن المخزون ٩٢٪ من الأصول. الرأي:","opts":["متحفظ","معارض","منع إبداء الرأي","غير معدَّل مع فقرة توضيحية"],"a":2,"why":"القيد جوهري ومنتشر فيستحيل التأكيد على القوائم، والنتيجة منع إبداء الرأي."},
-    {"q":"رسملة مصروفات صيانة بمبلغ جوهري ورفض الإدارة التعديل. الرأي:","opts":["متحفظ","معارض","منع رأي","غير معدَّل مع فقرة توضيحية"],"a":1,"why":"تحريف في القوائم يخالف الإطار وأثره جوهري ومنتشر، فالرأي معارض."},
-    {"q":"شك جوهري في الاستمرارية مع إفصاح كافٍ. المعالجة:","opts":["رأي معارض","رأي متحفظ","فقرة توضيحية مع رأي غير معدَّل","منع رأي"],"a":2,"why":"الإفصاح الكافي يستدعي فقرة توضيحية دون تغيير الرأي."},
-    {"q":"إفصاح ناقص عن أمر جوهري. هل تُستخدم فقرة توضيحية؟","opts":["نعم لأنها ألطف","لا، النقص تحريف يستدعي رأيًا معدَّلًا","نعم مع إشارة في أساس الرأي","لا، يُحذف الأمر"],"a":1,"why":"الفقرة التوضيحية لا تعوّض إفصاحًا ناقصًا؛ النقص تحريف يستدعي تحفظًا أو رأيًا معارضًا."},
-    {"q":"تاريخ التقرير يجب ألا يسبق:","opts":["تاريخ الميزانية","تاريخ إقرار الإدارة للقوائم","تاريخ الجرد","تاريخ التعيين"],"a":1,"why":"تاريخ التقرير لا يسبق إقرار الإدارة للقوائم ولا تاريخ كفاية الأدلة."},
-    {"q":"في حالة منع إبداء الرأي، هل يجوز إبداء رأي على بند آخر؟","opts":["نعم لكل بند","لا، لا يُبدى رأي على أي بند","نعم للميزانية فقط","نعم مع إفصاح"],"a":1,"why":"منع الرأي يعني عدم إبداء رأي على القوائم ككل وأي بند منها."},
-    {"q":"ما الغرض من فقرة «أساس الرأي»؟","opts":["تلخيص النتائج المالية","شرح المشكلة وأثرها وأساس الاستنتاج","إعادة القوائم","تقديم توصيات"],"a":1,"why":"فقرة أساس الرأي تشرح المشكلة وأثرها والمعايير المطبقة والاستقلالية."}
-   ]},
- "en": {"title":"Audit reports and modified opinions","sub":"Part 1 · Section D — the report’s structure, the opinion table, and when explanatory paragraphs apply",
-   "tree":[{"t":"Report structure","kids":["Opinion","Basis for opinion","Management responsibilities","Auditor responsibilities","Signature and date"]},
-           {"t":"Modified opinions","kids":["Qualified","Adverse","Disclaimer","Pervasive or not"]},
-           {"t":"Additional paragraphs","kids":["Emphasis of matter","Other matter","Going concern"]},
-           {"t":"Timing","kids":["Report date","Dual dating","Reissuance"]}],
-   "mcq":[
-    {"q":"A count could not be attended, inventory is 30% of assets and no alternative records exist. The opinion:","opts":["Unmodified","Qualified","Adverse","Disclaimer"],"a":1,"why":"A material but not pervasive evidence gap leads to a qualified opinion because the effect does not pervade the statements."},
-    {"q":"The same limitation with inventory at 92% of assets gives:","opts":["Qualified","Adverse","Disclaimer","Unmodified with an emphasis paragraph"],"a":2,"why":"The limitation is material and pervasive, so assurance on the statements is impossible and a disclaimer follows."},
-    {"q":"Capitalising material maintenance costs with management refusing adjustment gives:","opts":["Qualified","Adverse","Disclaimer","Unmodified with emphasis"],"a":1,"why":"This is a misstatement departing from the framework, material and pervasive, so the opinion is adverse."},
-    {"q":"Substantial going concern doubt with adequate disclosure is handled by:","opts":["Adverse opinion","Qualified opinion","An emphasis paragraph with an unmodified opinion","A disclaimer"],"a":2,"why":"Adequate disclosure calls for an emphasis paragraph without changing the opinion."},
-    {"q":"Disclosure of a material matter is inadequate. Is an emphasis paragraph used?","opts":["Yes, as it is gentler","No, the gap is a misstatement requiring a modified opinion","Yes, with a note in the basis","No, the matter is removed"],"a":1,"why":"An emphasis paragraph never substitutes for missing disclosure; the gap is a misstatement requiring qualification or an adverse opinion."},
-    {"q":"The report date must not precede:","opts":["The balance sheet date","Management’s approval of the statements","The count date","The appointment date"],"a":1,"why":"The report is dated no earlier than management’s approval and the date sufficient evidence is obtained."},
-    {"q":"With a disclaimer, may the auditor opine on another item?","opts":["Yes, on every item","No opinion is expressed on any item","Yes, on the balance sheet only","Yes, with disclosure"],"a":1,"why":"A disclaimer means no opinion on the statements as a whole or on any element of them."},
-    {"q":"What is the purpose of the basis for opinion paragraph?","opts":["Summarising financial results","Explaining the problem, its effect and the basis of the conclusion","Restating the statements","Offering recommendations"],"a":1,"why":"The basis paragraph explains the problem, its effect, the standards applied and independence."}
-   ]}
+ "ar": {
+  "title": "تقارير المدقق والرأي المعدل",
+  "sub": "الجزء الأول · القسم د — بنية التقرير، وجدول الآراء، ومتى تُستخدم الفقرات التوضيحية",
+  "tree": [
+   {
+    "t": "بنية التقرير",
+    "kids": [
+     "الرأي",
+     "أساس الرأي",
+     "مسؤوليات الإدارة",
+     "مسؤوليات المدقق",
+     "التوقيع والتاريخ"
+    ]
+   },
+   {
+    "t": "الآراء المعدَّلة",
+    "kids": [
+     "متحفظ",
+     "معارض",
+     "منع رأي",
+     "المدى: منتشر أو لا"
+    ]
+   },
+   {
+    "t": "فقرات إضافية",
+    "kids": [
+     "توضيحية",
+     "أمر آخر",
+     "الاستمرارية"
+    ]
+   },
+   {
+    "t": "التوقيت",
+    "kids": [
+     "تاريخ التقرير",
+     "التاريخ المزدوج",
+     "إعادة الإصدار"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "تعذر حضور الجرد، والمخزون ٣٠٪ من الأصول، ولا توجد سجلات بديلة. الرأي الأنسب:",
+    "opts": [
+     "غير معدَّل",
+     "متحفظ",
+     "معارض",
+     "منع إبداء الرأي"
+    ],
+    "a": 1,
+    "why": "نقص دليل جوهري لكن غير منتشر يقود إلى رأي متحفظ، لأن الأثر لا يمس القوائم ككل."
+   },
+   {
+    "q": "نفس القيد لكن المخزون ٩٢٪ من الأصول. الرأي:",
+    "opts": [
+     "متحفظ",
+     "معارض",
+     "منع إبداء الرأي",
+     "غير معدَّل مع فقرة توضيحية"
+    ],
+    "a": 2,
+    "why": "القيد جوهري ومنتشر فيستحيل التأكيد على القوائم، والنتيجة منع إبداء الرأي."
+   },
+   {
+    "q": "رسملة مصروفات صيانة بمبلغ جوهري ورفض الإدارة التعديل. الرأي:",
+    "opts": [
+     "متحفظ",
+     "معارض",
+     "منع رأي",
+     "غير معدَّل مع فقرة توضيحية"
+    ],
+    "a": 1,
+    "why": "تحريف في القوائم يخالف الإطار وأثره جوهري ومنتشر، فالرأي معارض."
+   },
+   {
+    "q": "شك جوهري في الاستمرارية مع إفصاح كافٍ. المعالجة:",
+    "opts": [
+     "رأي معارض",
+     "رأي متحفظ",
+     "فقرة توضيحية مع رأي غير معدَّل",
+     "منع رأي"
+    ],
+    "a": 2,
+    "why": "الإفصاح الكافي يستدعي فقرة توضيحية دون تغيير الرأي."
+   },
+   {
+    "q": "إفصاح ناقص عن أمر جوهري. هل تُستخدم فقرة توضيحية؟",
+    "opts": [
+     "نعم لأنها ألطف",
+     "لا، النقص تحريف يستدعي رأيًا معدَّلًا",
+     "نعم مع إشارة في أساس الرأي",
+     "لا، يُحذف الأمر"
+    ],
+    "a": 1,
+    "why": "الفقرة التوضيحية لا تعوّض إفصاحًا ناقصًا؛ النقص تحريف يستدعي تحفظًا أو رأيًا معارضًا."
+   },
+   {
+    "q": "تاريخ التقرير يجب ألا يسبق:",
+    "opts": [
+     "تاريخ الميزانية",
+     "تاريخ إقرار الإدارة للقوائم",
+     "تاريخ الجرد",
+     "تاريخ التعيين"
+    ],
+    "a": 1,
+    "why": "تاريخ التقرير لا يسبق إقرار الإدارة للقوائم ولا تاريخ كفاية الأدلة."
+   },
+   {
+    "q": "في حالة منع إبداء الرأي، هل يجوز إبداء رأي على بند آخر؟",
+    "opts": [
+     "نعم لكل بند",
+     "لا، لا يُبدى رأي على أي بند",
+     "نعم للميزانية فقط",
+     "نعم مع إفصاح"
+    ],
+    "a": 1,
+    "why": "منع الرأي يعني عدم إبداء رأي على القوائم ككل وأي بند منها."
+   },
+   {
+    "q": "ما الغرض من فقرة «أساس الرأي»؟",
+    "opts": [
+     "تلخيص النتائج المالية",
+     "شرح المشكلة وأثرها وأساس الاستنتاج",
+     "إعادة القوائم",
+     "تقديم توصيات"
+    ],
+    "a": 1,
+    "why": "فقرة أساس الرأي تشرح المشكلة وأثرها والمعايير المطبقة والاستقلالية."
+   }
+  ]
+ },
+ "en": {
+  "title": "Audit reports and modified opinions",
+  "sub": "Part 1 · Section D — the report’s structure, the opinion table, and when explanatory paragraphs apply",
+  "tree": [
+   {
+    "t": "Report structure",
+    "kids": [
+     "Opinion",
+     "Basis for opinion",
+     "Management responsibilities",
+     "Auditor responsibilities",
+     "Signature and date"
+    ]
+   },
+   {
+    "t": "Modified opinions",
+    "kids": [
+     "Qualified",
+     "Adverse",
+     "Disclaimer",
+     "Pervasive or not"
+    ]
+   },
+   {
+    "t": "Additional paragraphs",
+    "kids": [
+     "Emphasis of matter",
+     "Other matter",
+     "Going concern"
+    ]
+   },
+   {
+    "t": "Timing",
+    "kids": [
+     "Report date",
+     "Dual dating",
+     "Reissuance"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A count could not be attended, inventory is 30% of assets and no alternative records exist. The opinion:",
+    "opts": [
+     "Unmodified",
+     "Qualified",
+     "Adverse",
+     "Disclaimer"
+    ],
+    "a": 1,
+    "why": "A material but not pervasive evidence gap leads to a qualified opinion because the effect does not pervade the statements."
+   },
+   {
+    "q": "The same limitation with inventory at 92% of assets gives:",
+    "opts": [
+     "Qualified",
+     "Adverse",
+     "Disclaimer",
+     "Unmodified with an emphasis paragraph"
+    ],
+    "a": 2,
+    "why": "The limitation is material and pervasive, so assurance on the statements is impossible and a disclaimer follows."
+   },
+   {
+    "q": "Capitalising material maintenance costs with management refusing adjustment gives:",
+    "opts": [
+     "Qualified",
+     "Adverse",
+     "Disclaimer",
+     "Unmodified with emphasis"
+    ],
+    "a": 1,
+    "why": "This is a misstatement departing from the framework, material and pervasive, so the opinion is adverse."
+   },
+   {
+    "q": "Substantial going concern doubt with adequate disclosure is handled by:",
+    "opts": [
+     "Adverse opinion",
+     "Qualified opinion",
+     "An emphasis paragraph with an unmodified opinion",
+     "A disclaimer"
+    ],
+    "a": 2,
+    "why": "Adequate disclosure calls for an emphasis paragraph without changing the opinion."
+   },
+   {
+    "q": "Disclosure of a material matter is inadequate. Is an emphasis paragraph used?",
+    "opts": [
+     "Yes, as it is gentler",
+     "No, the gap is a misstatement requiring a modified opinion",
+     "Yes, with a note in the basis",
+     "No, the matter is removed"
+    ],
+    "a": 1,
+    "why": "An emphasis paragraph never substitutes for missing disclosure; the gap is a misstatement requiring qualification or an adverse opinion."
+   },
+   {
+    "q": "The report date must not precede:",
+    "opts": [
+     "The balance sheet date",
+     "Management’s approval of the statements",
+     "The count date",
+     "The appointment date"
+    ],
+    "a": 1,
+    "why": "The report is dated no earlier than management’s approval and the date sufficient evidence is obtained."
+   },
+   {
+    "q": "With a disclaimer, may the auditor opine on another item?",
+    "opts": [
+     "Yes, on every item",
+     "No opinion is expressed on any item",
+     "Yes, on the balance sheet only",
+     "Yes, with disclosure"
+    ],
+    "a": 1,
+    "why": "A disclaimer means no opinion on the statements as a whole or on any element of them."
+   },
+   {
+    "q": "What is the purpose of the basis for opinion paragraph?",
+    "opts": [
+     "Summarising financial results",
+     "Explaining the problem, its effect and the basis of the conclusion",
+     "Restating the statements",
+     "Offering recommendations"
+    ],
+    "a": 1,
+    "why": "The basis paragraph explains the problem, its effect, the standards applied and independence."
+   }
+  ]
+ }
 }
