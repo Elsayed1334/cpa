@@ -43,7 +43,13 @@ def gen_index():
     for n in DISC:
         p = part_by_n(n)
         body.append(card(p['ar'], p['en'], 'part%d.html' % p['n'], 'قسم تخصصي', 'Discipline section'))
-    body.append('</div><p class="fine"><span class="ar">%s موضوعًا في المخطط · %s منشور حتى الآن، والباقي بيتنزّل على دفعات.</span><span class="en">%d topics in the outline · %d published so far, the rest arriving in batches.</span></p></section>' % (ad(total), ad(pub), total, pub))
+    if pub >= total:
+        count_line = ('<span class="ar">%s موضوعًا في المخطط، وكلها منشورة الآن.</span>'
+                      '<span class="en">%d topics in the outline, all of them published now.</span>' % (ad(total), total))
+    else:
+        count_line = ('<span class="ar">%s موضوعًا في المخطط · %s منشور حتى الآن، والباقي بيتنزّل على دفعات.</span>'
+                      '<span class="en">%d topics in the outline · %d published so far, the rest arriving in batches.</span>' % (ad(total), ad(pub), total, pub))
+    body.append('</div><p class="fine">%s</p></section>' % count_line)
     body.append('<section class="sec"><h2><span class="ar">كل موضوع فيه إيه</span><span class="en">What every topic contains</span></h2><div class="grid">')
     for a, e, d_ar, d_en in [
         ('شجرة الفهم', 'Understanding tree', 'خريطة الموضوع كاملة قبل أي تفصيل', 'The whole topic mapped before the detail'),
@@ -107,6 +113,18 @@ def gen_disc():
         p = part_by_n(n)
         body.append(card(p['ar'], p['en'], 'part%d.html' % p['n'], 'أوزان المخطط الرسمية بالتفصيل', 'Official blueprint weights in detail'))
     body.append('</div></section>')
+    for n in DISC:
+        p = part_by_n(n)
+        body.append('<section class="sec"><h2><span class="ar">%s — موضوعات القسم وملفاتها</span><span class="en">%s — the section topics and their files</span></h2>' % (esc(p['ar']), esc(p['en'])))
+        for s in p['sections']:
+            rows = []
+            for slug, ta, te in s['topics']:
+                if published(slug):
+                    rows.append('<tr><td><a href="%s.html"><span class="ar">%s</span><span class="en">%s</span></a></td><td style="white-space:nowrap"><a class="chip" href="pdfs/%s.pdf" target="_blank" rel="noopener">PDF</a></td></tr>' % (slug, esc(ta), esc(te), slug))
+                else:
+                    rows.append('<tr><td><span class="ar">%s</span><span class="en">%s</span></td><td><span class="muted" style="font-size:13px"><span class="ar">قيد الإعداد</span><span class="en">In progress</span></span></td></tr>' % (esc(ta), esc(te)))
+            body.append('<div class="tw"><table><thead><tr><th><span class="ar">%s. %s — %s%%</span><span class="en">%s. %s — %s%%</span></th><th>PDF</th></tr></thead><tbody>%s</tbody></table></div>' % (s['k'], esc(s['ar']), s['pct'], s['k'], esc(s['en']), s['pct'], ''.join(rows)))
+        body.append('<p><a class="chip" href="pdfs/cpa-part%d.pdf" target="_blank" rel="noopener"><span class="ar">تحميل القسم كاملًا PDF</span><span class="en">Download the whole section as one PDF</span></a></p></section>' % p['n'])
     body.append('<section class="sec"><h2><span class="ar">كيف تختار</span><span class="en">How to choose</span></h2><div class="tw"><table><thead><tr><th><span class="ar">القسم</span><span class="en">Section</span></th><th><span class="ar">يناسب من</span><span class="en">Best fit</span></th><th><span class="ar">أبرز المحتوى</span><span class="en">Core content</span></th></tr></thead><tbody>'
             '<tr><td>BAR</td><td><span class="ar">المحلل المالي والمحاسب في التقارير</span><span class="en">Financial analysts and reporting accountants</span></td><td><span class="ar">تحليل الأعمال والتقييم والمحاسبة المتقدمة والحكومات</span><span class="en">Business analysis, valuation, advanced accounting, government</span></td></tr>'
             '<tr><td>ISC</td><td><span class="ar">مدقق نظم المعلومات والرقابة الداخلية</span><span class="en">IT auditors and internal control specialists</span></td><td><span class="ar">حوكمة التقنية والبيانات والأمن و SOC</span><span class="en">IT governance, data, security and SOC engagements</span></td></tr>'
