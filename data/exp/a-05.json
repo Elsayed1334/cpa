@@ -1,0 +1,490 @@
+{
+ "sections": [
+  {
+   "h_ar": "من الأهمية الكلية إلى أهمية الأداء وحد التفاهة",
+   "h_en": "From overall to performance materiality and the trivial threshold",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأهمية النسبية قرار حكمي مبني على أساس كمي: نسبة من الإيراد، أو إجمالي الأصول، أو الربح قبل الضريبة، أو إجمالي المصروفات. والاختيار نفسه رسالة: الأساس الذي يهتم به مستخدمو القوائم هو ما تُقاس به الأهمية."
+    },
+    {
+     "type": "table",
+     "title": "أساس الاختيار ومتى يُستخدم",
+     "head": [
+      "الأساس",
+      "يُستخدم عندما",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "الربح قبل الضريبة",
+       "منشأة مستقرة ومربحة",
+       "الأكثر شيوعًا، لكنه حساس لتقلب الأرباح"
+      ],
+      [
+       "إجمالي الإيراد",
+       "منشأة متقلبة الربح أو خاسرة",
+       "يستقر حين تتقلب الأرباح"
+      ],
+      [
+       "إجمالي الأصول",
+       "منشأة مالية أو كثيفة الأصول",
+       "مناسب للبنوك والتأمين"
+      ],
+      [
+       "إجمالي المصروفات",
+       "قطاع عام أو منشأة غير هادفة للربح",
+       "يُستخدم حين لا يوجد ربح"
+      ],
+      [
+       "حقوق الملكية",
+       "منشأة تعتمد على صافي الأصول",
+       "أقل شيوعًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ثم تُشتق طبقتان: أهمية الأداء (أقل من الكلية، لتترك هامشًا للأخطاء غير المكتشفة) وحد التفاهة (تحته لا تُجمع التحريفات ولا تُطلب تصحيحات). والفرق بين الطبقتين ليس شكليًا: الأولى تخطيط، والثانية قرار."
+    },
+    {
+     "type": "calc",
+     "title": "مثال متكامل",
+     "lines": [
+      [
+       "الربح قبل الضريبة ١٢ مليون × ٥٪ = أهمية كلية ٦٠٠ ألف",
+       "أساس"
+      ],
+      [
+       "أهمية الأداء = ٦٠٠ × ٧٥٪ = ٤٥٠ ألف (هامش ٢٥٪ لأخطاء غير مكتشفة)",
+       "تخطيط"
+      ],
+      [
+       "حد التفاهة = ٦٠٠ × ٥٪ = ٣٠ ألف (تحته لا تُجمع التحريفات)",
+       "تنفيذ"
+      ],
+      [
+       "تحريف مكتشف ٤٠٠ ألف قريب من أهمية الأداء: يجب تصحيحه أو توسيع العمل",
+       "قرار"
+      ],
+      [
+       "مجموع تحريفات صغيرة ٦٥ ألف > حد التفاهة: تُجمع وتُقيَّم معًا",
+       "تجميع"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "إعادة التقييم أثناء المهمة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إذا ظهر أن الربح الفعلي أقل بكثير من التقدير الأول، تُعاد الأهمية على الرقم الفعلي.",
+      "إذا تغيّر نطاق العمل أو ظهرت مخاطر لم تكن في الخطة، تُعاد الأهمية وتُحدَّث البرامج.",
+      "لا تُخفَّض الأهمية لتبرير عمل زائد، ولا تُرفع لتبرير إغفال تحريف.",
+      "كل تغيير يُوثَّق بسببه، لأن الأهمية قرار يُسأل عنه لاحقًا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الأهمية ليست رقمًا واحدًا بل ثلاثة: كلية، وأداء، وتفاهة. الخلط بينها أشهر خطأ في الامتحان."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Materiality is a judgement built on a quantitative base: a percentage of revenue, total assets, profit before tax, or total expenses. The choice itself is a message: the base that users of the statements care about is the base against which materiality is measured."
+    },
+    {
+     "type": "table",
+     "title": "Choosing a base",
+     "head": [
+      "Base",
+      "Used when",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Profit before tax",
+       "The entity is stable and profitable",
+       "Most common, but sensitive to earnings volatility"
+      ],
+      [
+       "Total revenue",
+       "Volatile or loss-making entity",
+       "Stable when profit swings"
+      ],
+      [
+       "Total assets",
+       "Financial or asset-heavy entity",
+       "Suits banks and insurers"
+      ],
+      [
+       "Total expenses",
+       "Public sector or not-for-profit",
+       "Used when there is no profit"
+      ],
+      [
+       "Equity",
+       "Entity valued on net assets",
+       "Less common"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Two layers are then derived: performance materiality (below overall, leaving room for undetected errors) and the clearly trivial threshold (below which misstatements are neither accumulated nor corrected). The difference between them is not cosmetic: the first is planning, the second is a decision."
+    },
+    {
+     "type": "calc",
+     "title": "A complete example",
+     "lines": [
+      [
+       "Profit before tax 12m x 5% = overall materiality 600k",
+       "Base"
+      ],
+      [
+       "Performance materiality = 600 x 75% = 450k (25% cushion for undetected error)",
+       "Planning"
+      ],
+      [
+       "Trivial threshold = 600 x 5% = 30k (below it misstatements are not accumulated)",
+       "Execution"
+      ],
+      [
+       "A found misstatement of 400k is close to performance materiality: correct it or extend work",
+       "Decision"
+      ],
+      [
+       "Small misstatements totalling 65k exceed the trivial threshold: accumulate and assess together",
+       "Aggregation"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Reassessment during the engagement"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "If actual profit proves much lower than first estimated, materiality is recalculated on the actual figure.",
+      "If scope changes or risks emerge that were not planned for, materiality is recalculated and programmes updated.",
+      "Materiality is not lowered to justify extra work, nor raised to justify ignoring a misstatement.",
+      "Every change is documented with its reason, because materiality is a decision someone will ask about later."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Materiality is not one number but three: overall, performance, trivial. Confusing them is the most common exam error."
+    }
+   ]
+  },
+  {
+   "h_ar": "تقييم التحريفات المجمعة وأثرها على الرأي",
+   "h_en": "Evaluating accumulated misstatements and their effect on the opinion",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التحريفات المكتشفة لا تُقيَّم فرادى فقط، بل تُجمع: كل تحريف تحت حد التفاهة يُستبعد، وما فوقه يُجمع، ويُقارن المجموع بالأهمية الكلية. والسؤال الحقيقي: هل مجموع ما وجدناه، مع ما نتوقع وجوده ولم نجده، يغيّر قرار مستخدم القوائم؟"
+    },
+    {
+     "type": "table",
+     "title": "أنواع التحريفات في سجل التقييم",
+     "head": [
+      "النوع",
+      "المثال",
+      "طريقة المعالجة"
+     ],
+     "rows": [
+      [
+       "تحريف معروف فعلي",
+       "مصروف غير مسجل ٨٠ ألفًا",
+       "يُجمع كما هو ويُطلب تصحيحه"
+      ],
+      [
+       "تحريف تقديري",
+       "فرق في مخصص المخزون ١٢٠ ألفًا",
+       "يُجمع الفرق بين تقديرنا وتقدير الإدارة"
+      ],
+      [
+       "تحريف متوقع (إسقاط)",
+       "متوسط الخطأ في العينة × المجتمع",
+       "يُسقط من العينة إلى المجتمع"
+      ],
+      [
+       "تحريف في التصنيف",
+       "التزام طويل الأجل معروض قصيرًا",
+       "يُجمع ويُقيَّم أثره على النسب والعهود"
+      ],
+      [
+       "تحريف في الإفصاح",
+       "إغفال معاملة مع طرف ذي علاقة",
+       "يُجمع ويُصنَّف جوهريًا بحكم النوع"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "تسلسل القرار"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "اجمع التحريفات المعروفة والمتوقعة بعد استبعاد ما تحت حد التفاهة.",
+      "قارن المجموع بأهمية الأداء: إن تجاوزها، وسّع العمل أو اطلب التصحيح قبل إكمال المهمة.",
+      "قارن المجموع بالأهمية الكلية في نهاية المهمة: إن بقي تحته، فالقوائم معروضة عرضًا عادلًا.",
+      "إن تجاوزها وبقي تحريف غير مصحح، فالمسار: رأي معدل بحسب نوع التحريف وانتشاره.",
+      "أبلغ لجنة المراجعة بكل تحريف غير مصحح، ولو كان تحت الأهمية، إن كان له دلالة على نزاهة الإدارة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: مجموع يقرر الرأي",
+     "lines": [
+      [
+       "تحريفات معروفة: ١٨٠ + ٢٤٠ = ٤٢٠ ألفًا",
+       "معروف"
+      ],
+      [
+       "تحريف متوقع من العينة: ١١٠ ألفًا",
+       "متوقع"
+      ],
+      [
+       "المجموع = ٥٣٠ ألفًا مقابل أهمية كلية ٦٠٠ ألف = ٨٨٪",
+       "نسبة"
+      ],
+      [
+       "٨٨٪ قريب من الحد: يُطلب التصحيح، وإن رُفض يُقيَّم الرأي المعدل",
+       "قرار"
+      ],
+      [
+       "لو كان المجموع ٦٤٠ ألفًا: تجاوز واضح، رأي معدل ما لم تُصحَّح",
+       "حد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التحريف الذي لا يُصحَّح لا يختفي: يُجمع، ويُبلَّغ، ويُؤثر في الرأي إن كان جوهريًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Found misstatements are not judged one by one but accumulated: anything below the trivial threshold is dropped, anything above it is accumulated, and the total is compared with overall materiality. The real question is whether what we found, plus what we expect exists and did not find, would change a user's decision."
+    },
+    {
+     "type": "table",
+     "title": "Types of misstatement in the evaluation log",
+     "head": [
+      "Type",
+      "Example",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Known actual misstatement",
+       "An unrecorded expense of 80,000",
+       "Accumulate as is and request correction"
+      ],
+      [
+       "Judgemental misstatement",
+       "A 120,000 difference in the inventory provision",
+       "Accumulate the difference between our estimate and management's"
+      ],
+      [
+       "Projected misstatement",
+       "Average sample error x population",
+       "Project from the sample to the population"
+      ],
+      [
+       "Classification misstatement",
+       "Long-term debt presented as current",
+       "Accumulate and assess the effect on ratios and covenants"
+      ],
+      [
+       "Disclosure misstatement",
+       "An omitted related party transaction",
+       "Accumulate and treat as material by nature"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "The decision sequence"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Accumulate known and projected misstatements, excluding those below the trivial threshold.",
+      "Compare the total with performance materiality: if exceeded, extend work or request correction before finishing.",
+      "Compare the total with overall materiality at the end: if below, the statements are fairly presented.",
+      "If it exceeds overall materiality and remains uncorrected, the path is a modified opinion, depending on the type and pervasiveness.",
+      "Report every uncorrected misstatement to the audit committee, even below materiality, where it bears on management integrity."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a total that decides the opinion",
+     "lines": [
+      [
+       "Known misstatements: 180 + 240 = 420k",
+       "Known"
+      ],
+      [
+       "Projected misstatement from the sample: 110k",
+       "Projected"
+      ],
+      [
+       "Total 530k against overall materiality of 600k = 88%",
+       "Ratio"
+      ],
+      [
+       "At 88% of the limit: request correction; if refused, assess a modified opinion",
+       "Decision"
+      ],
+      [
+       "At 640k the excess is clear: modified opinion unless corrected",
+       "Limit"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "An uncorrected misstatement does not disappear: it is accumulated, reported, and affects the opinion if material."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الأهمية النسبية",
+     "lines": [
+      [
+       "الأهمية الكلية = الأساس × النسبة المختارة",
+       "تخطيط"
+      ],
+      [
+       "أهمية الأداء = الأهمية الكلية × ٥٠٪–٧٥٪ (حسب المخاطر)",
+       "تنفيذ"
+      ],
+      [
+       "حد التفاهة = الأهمية الكلية × ٣٪–٥٪",
+       "تجميع"
+      ],
+      [
+       "التحريف المتوقع = (خطأ العينة ÷ قيمة العينة) × المجتمع",
+       "إسقاط"
+      ],
+      [
+       "نسبة التحريف = مجموع التحريفات ÷ الأهمية الكلية",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الأساس يُختار بحسب اهتمام المستخدم لا بحسب السهولة",
+       "قاعدة"
+      ],
+      [
+       "أهمية الأداء أقل من الكلية دائمًا",
+       "قاعدة"
+      ],
+      [
+       "ما تحت حد التفاهة لا يُجمع",
+       "قاعدة"
+      ],
+      [
+       "إعادة التقييم عند تغيّر الأرباح أو النطاق",
+       "قاعدة"
+      ],
+      [
+       "كل تحريف غير مصحح يُبلَّغ للجنة",
+       "قاعدة"
+      ],
+      [
+       "الأهمية قرار موثق لا رقم في جدول",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "احفظ الثلاثة معًا: كلية ← أداء ← تفاهة. ومن نسي الطبقة الوسطى حسب كل شيء على حد واحد فأخطأ في كل قرار."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Materiality",
+     "lines": [
+      [
+       "Overall materiality = chosen base x chosen percentage",
+       "Planning"
+      ],
+      [
+       "Performance materiality = overall x 50%-75% (by risk)",
+       "Execution"
+      ],
+      [
+       "Trivial threshold = overall x 3%-5%",
+       "Accumulation"
+      ],
+      [
+       "Projected misstatement = (sample error / sample value) x population",
+       "Projection"
+      ],
+      [
+       "Misstatement ratio = accumulated misstatements / overall materiality",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "The base follows user interest, not convenience",
+       "Rule"
+      ],
+      [
+       "Performance materiality is always below overall",
+       "Rule"
+      ],
+      [
+       "Nothing below the trivial threshold is accumulated",
+       "Rule"
+      ],
+      [
+       "Recalculate when profit or scope changes",
+       "Rule"
+      ],
+      [
+       "Every uncorrected misstatement is reported to the committee",
+       "Rule"
+      ],
+      [
+       "Materiality is a documented judgement, not a number in a table",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Hold the three together: overall, performance, trivial. Whoever forgets the middle layer applies one limit to everything and gets every decision wrong."
+    }
+   ]
+  }
+ ]
+}

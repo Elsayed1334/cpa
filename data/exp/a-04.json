@@ -1,0 +1,444 @@
+{
+ "sections": [
+  {
+   "h_ar": "دورة حياة اختبار الضابط: تصميم ثم تنفيذ ثم فعالية",
+   "h_en": "A control test's life: design, implementation, operating effectiveness",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضابط الذي لم يُختبر ليس ضابطًا، بل وصفًا. والاختبار يمر بثلاث مراحل لا تُختصر: هل الضابط مُصمَّم بحيث يمنع أو يكتشف الخطأ؟ هل نُفِّذ فعلًا؟ وهل يعمل بانتظام عبر الفترة كلها؟ كل مرحلة تجيب على سؤال مختلف وتحتاج دليلًا مختلفًا."
+    },
+    {
+     "type": "table",
+     "title": "المراحل والدليل المطلوب",
+     "head": [
+      "المرحلة",
+      "السؤال",
+      "الدليل النموذجي"
+     ],
+     "rows": [
+      [
+       "التصميم",
+       "هل يمنع الخطأ أو يكتشفه في الوقت المناسب؟",
+       "فهم العملية، المشي خلالها، سياسة موثقة"
+      ],
+      [
+       "التنفيذ",
+       "هل وُجد فعلًا في التاريخ المذكور؟",
+       "سجل واحد يُظهر التنفيذ"
+      ],
+      [
+       "الفعالية التشغيلية",
+       "هل عمل بانتظام خلال الفترة؟",
+       "عينة عبر الفترة + إعادة تنفيذ إن كان آليًا"
+      ],
+      [
+       "الاعتماد",
+       "هل يمكن تقليل العمل الجوهري بناءً عليه؟",
+       "نتيجة الاختبار موثقة + منطق الاعتماد"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "متى لا يعتمد المدقق على ضابط أصلًا"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "ضابط يعتمد على الفصل بين مهام شخصين، وأحدهما غائب معظم الفترة.",
+      "ضابط يدوي عالي الحجم لم يُختبر منه ما يكفي عبر الفترة.",
+      "ضابط يعتمد على تقرير أنشأه شخص آخر دون مراجعة موثقة.",
+      "ضابط في بيئة تغيّرت فيها الأنظمة خلال الفترة، دون إعادة اختبار بعد التغيير.",
+      "في هذه الحالات يُوسَّع العمل الجوهري بدلًا من الاعتماد."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: اختبار فعالية ضابط الاعتماد المسبق",
+     "lines": [
+      [
+       "عدد الحالات في الفترة ٤٠٠٠، والاعتماد المسبق مطلوب لكل حالة فوق ٥٠ ألفًا",
+       "مجتمع"
+      ],
+      [
+       "عدد الحالات فوق الحد ٢٠٠ حالة، عينة ٢٥",
+       "عينة"
+      ],
+      [
+       "اختبار: ٢٥ حالة، منها ٣ بلا اعتماد مسبق = انحراف ١٢٪",
+       "نتيجة"
+      ],
+      [
+       "القرار: الضابط غير فعّال، لا اعتماد، توسيع العمل الجوهري على المصروفات",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: انحراف واحد في ضابط حاسم يُلغي الاعتماد حتى يُفهم سببه. لا تُبرَّر الانحرافات لتُحفظ نتيجة الاختبار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A control that has not been tested is a description, not a control. Testing passes three stages that cannot be skipped: is it designed to prevent or detect the error? was it implemented? did it operate consistently across the whole period? Each stage answers a different question and needs different evidence."
+    },
+    {
+     "type": "table",
+     "title": "Stages and required evidence",
+     "head": [
+      "Stage",
+      "Question",
+      "Typical evidence"
+     ],
+     "rows": [
+      [
+       "Design",
+       "Does it prevent or detect the error in time?",
+       "Process understanding, walkthrough, a written policy"
+      ],
+      [
+       "Implementation",
+       "Did it exist on the stated date?",
+       "One record showing performance"
+      ],
+      [
+       "Operating effectiveness",
+       "Did it work consistently over the period?",
+       "A sample across the period plus reperformance if automated"
+      ],
+      [
+       "Reliance",
+       "Can substantive work be reduced because of it?",
+       "A documented test result plus the reliance rationale"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "When the auditor does not rely on a control at all"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A control resting on segregation between two people, one of whom was absent most of the period.",
+      "A high-volume manual control with too few tests across the period.",
+      "A control resting on a report produced by someone else with no documented review.",
+      "A control in an environment where systems changed during the period, with no retest after the change.",
+      "In these cases substantive work is extended instead of relying."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: testing prior-approval effectiveness",
+     "lines": [
+      [
+       "4,000 cases in the period; prior approval required above 50,000",
+       "Population"
+      ],
+      [
+       "200 cases exceed the threshold; sample of 25",
+       "Sample"
+      ],
+      [
+       "Test: of 25 cases, 3 lacked prior approval = 12% deviation",
+       "Result"
+      ],
+      [
+       "Decision: the control is not effective, no reliance, extended substantive work on expenses",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a single deviation in a key control ends reliance until its cause is understood. Deviations are not explained away to preserve a test result."
+    }
+   ]
+  },
+  {
+   "h_ar": "الرقابة على مستوى الشركة وتقنية المعلومات: الأساس الذي يقف عليه الباقي",
+   "h_en": "Entity-level and IT controls: the base everything else stands on",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الرقابة على مستوى الشركة لا تُختبر لأنها «تُشعر بالاطمئنان»، بل لأنها تحدد إن كان يمكن الاعتماد على أي ضابط آخر. إن كان المجلس لا يراجع الأرقام، والإدارة تتجاوز الضوابط، فلا قيمة لضابط مطابقة حساب بنكي مهما كان تصميمه جيدًا."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص في الرقابة على مستوى الشركة",
+     "head": [
+      "المجال",
+      "السؤال",
+      "أثر الضعف"
+     ],
+     "rows": [
+      [
+       "النزاهة والقيم",
+       "هل تُطبَّق السياسات على الإدارة نفسها؟",
+       "تجاوز الإدارة يصبح الأرجح"
+      ],
+      [
+       "الحوكمة",
+       "هل توجد لجنة مراجعة فعّالة؟",
+       "رقابة الإدارة على نفسها تنكسر"
+      ],
+      [
+       "تخصيص السلطات",
+       "هل الصلاحيات مكتوبة وملتزمة؟",
+       "اعتماد بلا سلطة"
+      ],
+      [
+       "كفاءة المحاسبة",
+       "هل هناك موظفون مؤهلون وموارد كافية؟",
+       "أخطاء غير مقصودة متكررة"
+      ],
+      [
+       "المتابعة",
+       "هل تُغلق الملاحظات؟",
+       "نفس الخطأ يتكرر سنة بعد سنة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الضوابط العامة لتقنية المعلومات: خمسة أبواب"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الوصول: من يستطيع الدخول وماذا يرى، وهل تُراجَع الصلاحيات دوريًا.",
+      "التغيير: كيف يُطوَّر التعديل ويُختبر ويُعتمد قبل الإنتاج.",
+      "التشغيل: المهام المجدولة، المراقبة، ومعالجة الأخطاء.",
+      "النسخ الاحتياطي والاستمرارية: هل جُرِّب الاسترجاع فعلًا؟",
+      "تطوير الأنظمة: فصل بيئة الاختبار عن الإنتاج، ومن يملك النقل.",
+      "ضعف أي باب من هذه الأبواب يعني أن الضوابط الآلية المعتمدة عليه لا يمكن الاعتماد عليها."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: أثر ضعف الوصول على الاعتماد",
+     "lines": [
+      [
+       "ضابط آلي يمنع اعتماد أمر شراء فوق ٥٠ ألفًا بلا موافقة ثانية",
+       "تصميم"
+      ],
+      [
+       "اختبار الوصول: ٧ مستخدمين لديهم صلاحية تعديل حد الموافقة بلا اعتماد",
+       "ضعف عام"
+      ],
+      [
+       "النتيجة: الضابط الآلي قابل للتجاوز، لا اعتماد عليه",
+       "قرار"
+      ],
+      [
+       "البديل: اختبار عينة موسّعة من أوامر الشراء + فحص الموافقات",
+       "إجراء بديل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الضوابط العامة هي أرضية الضوابط الآلية. الأرضية الضعيفة تُسقط كل ما بُني عليها، ولو كان التصميم مثاليًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Entity-level controls are not tested because they feel reassuring, but because they determine whether any other control can be relied on. If the board does not review the numbers and management overrides controls, a bank reconciliation control is worth nothing however well designed."
+    },
+    {
+     "type": "table",
+     "title": "What entity-level testing examines",
+     "head": [
+      "Area",
+      "Question",
+      "Effect of weakness"
+     ],
+     "rows": [
+      [
+       "Integrity and values",
+       "Are policies applied to management itself?",
+       "Override becomes more likely"
+      ],
+      [
+       "Governance",
+       "Is the audit committee effective?",
+       "Management's oversight of itself breaks down"
+      ],
+      [
+       "Authority assignment",
+       "Are authorities written and followed?",
+       "Approval without authority"
+      ],
+      [
+       "Accounting competence",
+       "Are staff qualified and resourced?",
+       "Recurring unintentional errors"
+      ],
+      [
+       "Monitoring",
+       "Are findings closed?",
+       "The same error repeats year after year"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "IT general controls: five doors"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Access: who can enter and what they see, and whether rights are reviewed periodically.",
+      "Change: how a modification is developed, tested and approved before production.",
+      "Operations: scheduled jobs, monitoring and error handling.",
+      "Backup and continuity: has a restore actually been tested?",
+      "System development: separation of test and production, and who can promote code.",
+      "A weakness in any door means automated controls resting on it cannot be relied on."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: how an access weakness affects reliance",
+     "lines": [
+      [
+       "An automated control blocks purchase orders above 50,000 without a second approval",
+       "Design"
+      ],
+      [
+       "Access testing: 7 users can change the approval threshold without approval",
+       "General weakness"
+      ],
+      [
+       "Result: the automated control is overridable, no reliance",
+       "Decision"
+      ],
+      [
+       "Alternative: an extended sample of purchase orders plus approval inspection",
+       "Alternative"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "General controls are the floor under automated controls. A weak floor brings down everything built on it, however perfect the design."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "اختبار الضوابط",
+     "lines": [
+      [
+       "نسبة الانحراف = الحالات المخالفة ÷ حجم العينة",
+       "فعالية"
+      ],
+      [
+       "حد الانحراف المقبول = صفر في الضوابط الحاسمة",
+       "معيار"
+      ],
+      [
+       "تغطية الفترة = العينة موزعة على الفترة كلها لا في شهر واحد",
+       "تصميم"
+      ],
+      [
+       "أثر الاعتماد = تخفيض العمل الجوهري − تكلفة اختبار الضابط",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا اعتماد على ضابط بلا اختبار فعالية عبر الفترة",
+       "قاعدة"
+      ],
+      [
+       "ضعف الضوابط العامة يُسقط الضوابط الآلية",
+       "قاعدة"
+      ],
+      [
+       "الانحراف الحاسم يُفهم لا يُبرَّر",
+       "قاعدة"
+      ],
+      [
+       "تغيّر النظام يستوجب إعادة اختبار",
+       "قاعدة"
+      ],
+      [
+       "كل اعتماد على ضابط يُوثَّق بمنطقه",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة لكل ضابط: مُصمَّم؟ مُنفَّذ؟ يعمل بانتظام؟ وإن سقط أحدها فلا اعتماد."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Control testing",
+     "lines": [
+      [
+       "Deviation rate = exceptions / sample size",
+       "Effectiveness"
+      ],
+      [
+       "Acceptable deviation ceiling = zero for key controls",
+       "Standard"
+      ],
+      [
+       "Period coverage = the sample is spread across the period, not one month",
+       "Design"
+      ],
+      [
+       "Reliance effect = substantive work saved - cost of testing the control",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No reliance without testing effectiveness across the period",
+       "Rule"
+      ],
+      [
+       "A weakness in general controls brings down automated controls",
+       "Rule"
+      ],
+      [
+       "A key deviation is understood, not explained away",
+       "Rule"
+      ],
+      [
+       "A system change requires retesting",
+       "Rule"
+      ],
+      [
+       "Every reliance decision documents its rationale",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three questions per control: designed? implemented? operating consistently? If one fails, there is no reliance."
+    }
+   ]
+  }
+ ]
+}
