@@ -13,6 +13,7 @@ body = ['<h1><span class="ar">تغطية المنهج الرسمي</span><span c
  '<p class="sub"><span class="ar">مخططات امتحان CPA الرسمية الصادرة عن AICPA (نسخة ٢٠٢٦، سارية من ١ يناير ٢٠٢٦): ثلاثة أقسام أساسية AUD و FAR و REG، وثلاثة أقسام تخصصية BAR و ISC و TCP تختار منها واحدًا. لكل قسم مجالات محتوى رسمية بأوزانها، وهذا الجدول يعرض كل مجال رسمي باسمه الرسمي ووزنه، ومقابله الموضوعات المنشورة التي تغطيه. كل مجالات المخطط الرسمي الـ٢٢ لها موضوعات مكتوبة على الموقع.</span>'
  '<span class="en">The official Uniform CPA Examination Blueprints published by AICPA (2026 edition, effective 1 January 2026): three Core sections, AUD, FAR and REG, and three Discipline sections, BAR, ISC and TCP, of which you choose one. Each section has official content areas with weights; the table lists every official area by its official name and weight next to the published topics covering it. All 22 official blueprint areas have written topics on the site.</span></p>']
 total = 0
+gaps = []
 for p in topics.PARTS:
     body.append('<section class="sec"><h2><span class="ar">%s — %s</span><span class="en">%s — %s</span></h2><div class="tw"><table class="covtable"><thead><tr>'
                 '<th><span class="ar">مجال المخطط الرسمي</span><span class="en">Official blueprint area</span></th>'
@@ -23,10 +24,11 @@ for p in topics.PARTS:
         for slug, ta, te in s['topics']:
             if os.path.exists(os.path.join(ROOT, slug + '.html')):
                 lis.append('<li><a href="%s.html">%s<br><span class="en">%s</span></a></li>' % (slug, ta, te)); total += 1
-        cell = '<ul class="cov">%s</ul>' % ''.join(lis) if lis else '<span class="ar">قيد الكتابة</span><span class="en">In progress</span>'
+        if not lis: gaps.append('%s.%s' % (p['n'], s['k']))
+        cell = '<ul class="cov">%s</ul>' % ''.join(lis) if lis else '<span class="ar">لا يوجد موضوع بعد</span><span class="en">No topic yet</span>'
         body.append('<tr><td><b>%s.</b> %s<br><span class="en">%s. %s</span></td><td>%s%%</td><td>%s</td></tr>' % (s['k'], s['ar'], s['k'], s['en'], s['pct'], cell))
     body.append('</tbody></table></div><p class="fine"><span class="ar">صفحة القسم على الموقع: <a href="part%d.html">%s</a>.</span><span class="en">The section page on this site: <a href="part%d.html">%s</a>.</span></p></section>' % (p['n'], p['ar'], p['n'], p['en']))
-body.append('<p class="fine"><span class="ar">إجمالي الموضوعات المنشورة المدرجة: %d.</span><span class="en">Total published topics listed: %d.</span></p>' % (total, total))
+body.append('<p class="fine"><span class="ar">إجمالي الموضوعات المنشورة المدرجة: %d. مجالات المخطط الرسمي بدون موضوع: %d من 22%s.</span><span class="en">Total published topics listed: %d. Official blueprint areas without a topic: %d of 22%s.</span></p>' % (total, len(gaps), (' (' + '، '.join(gaps) + ')') if gaps else '', total, len(gaps), (' (' + ', '.join(gaps) + ')') if gaps else ''))
 body.append('<section class="sec"><h2><span class="ar">المصدر والنسخة</span><span class="en">Source and version</span></h2><p class="fine">'
  '<span class="ar">AICPA — مخططات امتحان CPA ٢٠٢٦ (Uniform CPA Examination Blueprints)، النسخة السارية من ١ يناير ٢٠٢٦: <a href="%s" target="_blank" rel="noopener">تحميل المخططات الرسمية (PDF)</a>. أسماء مجالات المحتوى وأوزانها منقولة كما هي من المخطط، والشرح والأسئلة من تأليفنا.</span>'
  '<span class="en">AICPA — the 2026 Uniform CPA Examination Blueprints, version effective 1 January 2026: <a href="%s" target="_blank" rel="noopener">official blueprints (PDF)</a>. Content-area names and weights are verbatim; the explanations and questions are ours.</span></p></section>' % (PDF, PDF))
