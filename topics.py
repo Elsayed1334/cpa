@@ -75,8 +75,10 @@ PARTS = [
      ('t-01','تخطيط ضريبة الفرد والتخطيط المالي الشخصي','Individual tax planning and personal financial planning')]},
    {'k':'B','ar':'امتثال ضريبة الكيان','en':'Entity Tax Compliance','pct':'30–40','topics':[
      ('t-02','امتثال ضريبة الشركات والشراكات','Entity tax compliance for corporations and partnerships')]},
-   {'k':'C','ar':'تخطيط ضريبة الكيان ومعاملات الملكية','en':'Entity Tax Planning and Property Transactions','pct':'10–20','topics':[
+   {'k':'C','ar':'تخطيط ضريبة الكيان','en':'Entity Tax Planning','pct':'10–20','topics':[
      ('t-03','تخطيط الكيان ومعاملات الملكية','Entity planning and property transaction planning')]},
+   {'k':'D','ar':'معاملات الملكية (التصرف في الأصول)','en':'Property Transactions (disposition of assets)','pct':'10–20','topics':[
+     ('t-04','معاملات الملكية: التصرف في الأصول','Property transactions: disposition of assets')]},
   ]},
 ]
 

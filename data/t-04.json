@@ -1,0 +1,533 @@
+{
+ "slug": "t-04",
+ "crumb_ar": "القسم التخصصي · TCP",
+ "crumb_en": "Discipline · TCP",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأساس والربح",
+   "Basis and gain"
+  ],
+  [
+   "التأجيل والاستثناءات",
+   "Deferral and exceptions"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عند بيع أصل يُحسب أولًا الربح المحقق = الثمن − الأساس المعدل، ثم يُحدد الجزء المعترف به (الخاضع للضريبة) بحسب نوع المعاملة وقواعد القانون."
+    },
+    {
+     "type": "p",
+     "t": "والأساس المعدل يزيد بتكاليف التحسينات ويقل بالإهلاك المسموح به."
+    },
+    {
+     "type": "note",
+     "t": "محقق لا يعني معترف به: بعض المعاملات تؤجل الاعتراف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "On a sale, realized gain is amount realized minus adjusted basis; the recognized part depends on the transaction type and the rules."
+    },
+    {
+     "type": "note",
+     "t": "Realized is not the same as recognized."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأساس والربح",
+   "h_en": "Basis and gain",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الربح المحقق = الثمن − الأساس المعدل",
+       "تعريف"
+      ],
+      [
+       "الأساس المعدل = التكلفة + تحسينات − إهلاك مسموح",
+       "تعريف"
+      ],
+      [
+       "مثال: تكلفة ١٠٠، إهلاك ٣٠، بيع ٩٠ ⇒ ربح ٢٠",
+       "مثال"
+      ],
+      [
+       "الخسارة من بيع لطرف ذي علاقة لا تُعترف غالبًا",
+       "قيد"
+      ],
+      [
+       "استرداد الإهلاك دخل عادي حتى حد معين",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المثال محسوب: ٩٠ − (١٠٠−٣٠) = ٢٠."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Realized gain = amount realized - adjusted basis",
+       "Definition"
+      ],
+      [
+       "Adjusted basis = cost + improvements - allowed depreciation",
+       "Definition"
+      ],
+      [
+       "Example: cost 100, depreciation 30, sale 90 gives a gain of 20",
+       "Example"
+      ],
+      [
+       "A loss on a related-party sale is generally disallowed",
+       "Limit"
+      ],
+      [
+       "Depreciation recapture is ordinary income up to a limit",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "90 - 70 = 20."
+    }
+   ]
+  },
+  {
+   "h_ar": "التأجيل والاستثناءات",
+   "h_en": "Deferral and exceptions",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المعاملة",
+     "head": "",
+     "rows": [
+      [
+       "المعاملة",
+       "المعالجة",
+       "ملاحظة"
+      ],
+      [
+       "تبادل مماثل",
+       "تأجيل الربح",
+       "بعد ٢٠١٧ للعقار فقط"
+      ],
+      [
+       "بيع بالتقسيط",
+       "توزيع الربح على الأقساط",
+       "فائدة تُفصل"
+      ],
+      [
+       "تحويل إلى شركة",
+       "قد يُؤجل",
+       "بشرط السيطرة"
+      ],
+      [
+       "بيع لطرف ذي علاقة",
+       "الخسارة ممنوعة",
+       "الربح معترف به"
+      ],
+      [
+       "أصل شخصي",
+       "قواعد خاصة",
+       "الخسارة قد تُمنع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التبادل المماثل للأصول الشخصية أُلغي بعد ٢٠١٧: بقي للعقار."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Transaction",
+     "head": "",
+     "rows": [
+      [
+       "Transaction",
+       "Treatment",
+       "Note"
+      ],
+      [
+       "Like-kind exchange",
+       "Gain deferred",
+       "Real property only after 2017"
+      ],
+      [
+       "Installment sale",
+       "Gain spread over payments",
+       "Interest separated"
+      ],
+      [
+       "Transfer to a corporation",
+       "May be deferred",
+       "Control required"
+      ],
+      [
+       "Related-party sale",
+       "Loss disallowed",
+       "Gain recognized"
+      ],
+      [
+       "Personal-use asset",
+       "Special rules",
+       "Loss may be disallowed"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Like-kind treatment is limited to real property after 2017."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الربح المحقق = المعترف",
+       "قد يُؤجل"
+      ],
+      [
+       "الأساس = التكلفة",
+       "يُعدل بالإهلاك"
+      ],
+      [
+       "الإهلاك لا يؤثر",
+       "يُخفض الأساس"
+      ],
+      [
+       "الخسارة للطرف ذي العلاقة معترف بها",
+       "ممنوعة"
+      ],
+      [
+       "التبادل المماثل لكل أصل",
+       "للعقار فقط"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Realized equals recognized",
+       "It may be deferred"
+      ],
+      [
+       "Basis equals cost",
+       "Adjusted for depreciation"
+      ],
+      [
+       "Depreciation is irrelevant",
+       "It lowers basis"
+      ],
+      [
+       "Related-party loss is allowed",
+       "Disallowed"
+      ],
+      [
+       "Like-kind covers all assets",
+       "Real property only"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "معاملات الملكية: التصرف في الأصول",
+  "sub": "قسم TCP — الأساس المعدل والربح المحقق مقابل المعترف، واسترداد الإهلاك، والتبادل المماثل للعقار، وبيع التقسيط، وقواعد الأطراف ذات العلاقة.",
+  "tree": [
+   {
+    "t": "الأساس",
+    "kids": [
+     "تكلفة",
+     "تحسينات",
+     "إهلاك"
+    ]
+   },
+   {
+    "t": "الربح",
+    "kids": [
+     "محقق",
+     "معترف",
+     "مؤجل"
+    ]
+   },
+   {
+    "t": "معاملات",
+    "kids": [
+     "تبادل",
+     "تقسيط",
+     "طرف ذو علاقة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الربح المحقق =",
+    "opts": [
+     "الثمن − الأساس المعدل",
+     "الثمن",
+     "الأساس",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "تكلفة ١٠٠ وإهلاك ٣٠ وبيع ٩٠ ⇒",
+    "opts": [
+     "ربح ٢٠",
+     "خسارة ١٠",
+     "ربح ٩٠",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "٩٠−٧٠."
+   },
+   {
+    "q": "الأساس المعدل =",
+    "opts": [
+     "التكلفة + تحسينات − إهلاك",
+     "التكلفة",
+     "الثمن",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "التبادل المماثل بعد ٢٠١٧ لـ:",
+    "opts": [
+     "العقار فقط",
+     "كل الأصول",
+     "المعدات",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "قاعدة."
+   },
+   {
+    "q": "خسارة بيع لطرف ذي علاقة:",
+    "opts": [
+     "ممنوعة عادة",
+     "معترف بها",
+     "مؤجلة",
+     "مضاعفة"
+    ],
+    "a": 0,
+    "why": "قيد."
+   },
+   {
+    "q": "استرداد الإهلاك يُعامل كـ:",
+    "opts": [
+     "دخل عادي حتى حد",
+     "ربح رأسمالي دائمًا",
+     "خسارة",
+     "معفى"
+    ],
+    "a": 0,
+    "why": "قاعدة."
+   },
+   {
+    "q": "بيع بالتقسيط:",
+    "opts": [
+     "يوزع الربح على الأقساط",
+     "يعترف بالربح كاملًا",
+     "لا ربح",
+     "يعفى"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "محقق لا يعني:",
+    "opts": [
+     "معترف به",
+     "مُقاس",
+     "مسجل",
+     "مستحق"
+    ],
+    "a": 0,
+    "why": "تمييز."
+   }
+  ]
+ },
+ "en": {
+  "title": "Property transactions: disposition of assets",
+  "sub": "TCP section - adjusted basis and realized versus recognized gain, depreciation recapture, like-kind exchanges for real property, installment sales and related-party rules.",
+  "tree": [
+   {
+    "t": "Basis",
+    "kids": [
+     "Cost",
+     "Improvements",
+     "Depreciation"
+    ]
+   },
+   {
+    "t": "Gain",
+    "kids": [
+     "Realized",
+     "Recognized",
+     "Deferred"
+    ]
+   },
+   {
+    "t": "Transactions",
+    "kids": [
+     "Exchange",
+     "Installment",
+     "Related party"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Realized gain equals:",
+    "opts": [
+     "amount realized - adjusted basis",
+     "amount realized",
+     "the basis",
+     "depreciation"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Cost 100, depreciation 30, sale 90 gives:",
+    "opts": [
+     "a gain of 20",
+     "a loss of 10",
+     "a gain of 90",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "90-70."
+   },
+   {
+    "q": "Adjusted basis equals:",
+    "opts": [
+     "cost + improvements - depreciation",
+     "cost",
+     "amount realized",
+     "depreciation"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "After 2017 like-kind treatment applies to:",
+    "opts": [
+     "real property only",
+     "all assets",
+     "equipment",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Rule."
+   },
+   {
+    "q": "A loss on a related-party sale is:",
+    "opts": [
+     "generally disallowed",
+     "recognized",
+     "deferred",
+     "doubled"
+    ],
+    "a": 0,
+    "why": "Limit."
+   },
+   {
+    "q": "Depreciation recapture is treated as:",
+    "opts": [
+     "ordinary income up to a limit",
+     "always capital gain",
+     "a loss",
+     "exempt"
+    ],
+    "a": 0,
+    "why": "Rule."
+   },
+   {
+    "q": "An installment sale:",
+    "opts": [
+     "spreads gain over payments",
+     "recognizes all gain at once",
+     "has no gain",
+     "is exempt"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Realized does not mean:",
+    "opts": [
+     "recognized",
+     "measured",
+     "recorded",
+     "due"
+    ],
+    "a": 0,
+    "why": "Distinction."
+   }
+  ]
+ }
+}
