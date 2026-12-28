@@ -32,6 +32,7 @@ def gen_index():
                 '<a class="chip" href="part2.html"><span class="ar">FAR</span><span class="en">FAR</span></a>'
                 '<a class="chip" href="part3.html"><span class="ar">REG</span><span class="en">REG</span></a>'
                 '<a class="chip" href="disc.html"><span class="ar">التخصص</span><span class="en">Discipline</span></a>'
+                '<a class="chip" href="coverage.html"><span class="ar">تغطية المنهج الرسمي</span><span class="en">Official coverage</span></a>'
                 '<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٢ أسبوعًا</span><span class="en">12-week plan</span></a>'
                 '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a></div>')
     body.append('<section class="sec"><h2><span class="ar">الأقسام الأساسية الثلاثة</span><span class="en">The three Core sections</span></h2><div class="grid">')
@@ -217,7 +218,7 @@ def gen_misc():
     open(os.path.join(ROOT, 'assets', 'logo.svg'), 'w', encoding='utf-8').write(logo)
     open(os.path.join(ROOT, 'CNAME'), 'w').write('cpa.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
-    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/disc.html', '/part4.html', '/part5.html', '/part6.html', '/plan.html', '/exams.html', '/mock.html', '/progress.html', '/glossary.html', '/cards.html', '/faq.html']
+    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/disc.html', '/part4.html', '/part5.html', '/part6.html', '/coverage.html', '/plan.html', '/exams.html', '/mock.html', '/progress.html', '/glossary.html', '/cards.html', '/faq.html']
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
