@@ -822,6 +822,136 @@
    ]
   },
   {
+   "h_ar": "التوطين والنسخ المتماثل: التكرار لا يعني الاستمرارية",
+   "h_en": "Mirroring and replication: redundancy is not continuity",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التوطين (mirroring) يُبقي نسخة مطابقة تعمل مع الأصل في نفس اللحظة، والنسخ المتماثل (replication) ينسخ البيانات إلى موقع أو خادم آخر على فترات أو بشكل متتابع. الاثنان يخدمان الإتاحة، لكن كليهما يرث خطأ الأصل: بيان خاطئ يُنسخ كما هو، وتعديل غير مصرّح به ينتقل معه."
+    },
+    {
+     "type": "table",
+     "title": "أي تكرار ومتى",
+     "head": [
+      "الطريقة",
+      "ماذا تحمي",
+      "الثمن"
+     ],
+     "rows": [
+      [
+       "توطين متزامن",
+       "انقطاع الخادم أو الموقع",
+       "زمن استجابة أعلى، وتوقف لو تعطّل الطرفان"
+      ],
+      [
+       "نسخ غير متزامن",
+       "فقد بيانات محدود بفارق التأخير",
+       "فقد آخر المعاملات عند الكارثة"
+      ],
+      [
+       "نسخ احتياطي دوري",
+       "الرجوع لنقطة سابقة",
+       "لا يحمي من الأخطاء بين النسختين"
+      ],
+      [
+       "نسخ للقراءة فقط",
+       "أحمال التقارير",
+       "بيانات قديمة إن تأخر التطبيق"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "اختيار الطريقة بالأرقام",
+     "lines": [
+      [
+       "هدف زمن الاسترداد RTO",
+       "٤ ساعات"
+      ],
+      [
+       "هدف نقطة الاسترداد RPO",
+       "١٥ دقيقة"
+      ],
+      [
+       "فارق النسخ الفعلي",
+       "٤٠ دقيقة ← لا يحقق RPO"
+      ],
+      [
+       "القرار",
+       "توطين متزامن للأساسي ونسخ غير متزامن للاحتياطي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة التدقيق: لا تُقبل «عندنا نسخة» كدليل استمرارية. تُختبر الاستعادة فعليًا، ويُوثّق الفارق بين RTO/RPO المعلن والفعلي، ويُتحقق أن النسخة محمية بصلاحيات مستقلة حتى لا يمسحها نفس الحساب المخترق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Mirroring keeps an identical copy live alongside the primary at the same moment; replication copies data to another server or site on a schedule or continuously. Both serve availability, and both inherit the primary's fault: a bad entry replicates as it is, and an unauthorised change travels with it."
+    },
+    {
+     "type": "table",
+     "title": "Which redundancy, when",
+     "head": [
+      "Method",
+      "What it protects",
+      "The cost"
+     ],
+     "rows": [
+      [
+       "Synchronous mirroring",
+       "Server or site outage",
+       "Higher response time, and a stop if both sides fail"
+      ],
+      [
+       "Asynchronous replication",
+       "Data loss limited to the lag",
+       "The last transactions lost in a disaster"
+      ],
+      [
+       "Periodic backup",
+       "A return to an earlier point",
+       "No protection from errors between copies"
+      ],
+      [
+       "Read replicas",
+       "Reporting load",
+       "Stale data when apply lags"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Choosing with numbers",
+     "lines": [
+      [
+       "Recovery time objective (RTO)",
+       "4 hours"
+      ],
+      [
+       "Recovery point objective (RPO)",
+       "15 minutes"
+      ],
+      [
+       "Actual replication lag",
+       "40 minutes, misses the RPO"
+      ],
+      [
+       "The decision",
+       "Synchronous mirror for the primary, asynchronous for the standby"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Audit rule: “we have a copy” is not evidence of continuity. Restore is tested in practice, the gap between stated and actual RTO/RPO is documented, and the copy is verified to sit under separate credentials so the same compromised account cannot erase it."
+    }
+   ]
+  },
+  {
    "h_ar": "المعادلات والقوانين",
    "h_en": "Formulas and rules",
    "ar": [
