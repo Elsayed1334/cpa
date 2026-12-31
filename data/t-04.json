@@ -4,20 +4,32 @@
  "crumb_en": "Discipline · TCP",
  "chips": [
   [
-   "الفكرة ببساطة",
-   "The idea"
+   "١) الفكرة ببساطة",
+   "١) The idea"
   ],
   [
-   "الأساس والربح",
-   "Basis and gain"
+   "٢) التفاصيل بند بند",
+   "٢) Detail by detail"
   ],
   [
-   "التأجيل والاستثناءات",
-   "Deferral and exceptions"
+   "٣) التطبيق المهني",
+   "٣) Application"
   ],
   [
-   "نقاط للحفظ وأخطاء شائعة",
-   "Memory points and common mistakes"
+   "٤) حالة عملية موسّعة",
+   "٤) Practice case"
+  ],
+  [
+   "٥) نقاط للحفظ وأخطاء شائعة",
+   "٥) Memory points"
+  ],
+  [
+   "٦) ملخص الفصل",
+   "٦) Chapter summary"
+  ],
+  [
+   "٧) القواعد والمعادلات",
+   "٧) Rules and formulas"
   ],
   [
    "أسئلة",
@@ -26,8 +38,8 @@
  ],
  "sections": [
   {
-   "h_ar": "الفكرة ببساطة",
-   "h_en": "The idea",
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "١) The idea",
    "ar": [
     {
      "type": "p",
@@ -40,6 +52,10 @@
     {
      "type": "note",
      "t": "محقق لا يعني معترف به: بعض المعاملات تؤجل الاعتراف."
+    },
+    {
+     "type": "p",
+     "t": "في امتحان TCP كل معاملة بيع بتسأل ثلاثة أسئلة بالترتيب: كام الربح المحقق؟ كام الجزء المعترف به؟ وإيه طبيعة كل جزء (عادي / رأسمالي / ٢٥٪)؟"
     }
    ],
    "en": [
@@ -50,169 +66,417 @@
     {
      "type": "note",
      "t": "Realized is not the same as recognized."
+    },
+    {
+     "type": "p",
+     "t": "In TCP every disposition asks three questions in order: how much gain is realized, how much is recognized, and what is the character of each slice (ordinary, capital, or the ٢٥% rate)?"
     }
    ]
   },
   {
-   "h_ar": "الأساس والربح",
-   "h_en": "Basis and gain",
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "٢) Detail by detail",
    "ar": [
     {
-     "type": "calc",
-     "title": "المعادلات",
-     "lines": [
+     "type": "h",
+     "t": "أ) الثمن المحقق والأساس المعدل"
+    },
+    {
+     "type": "p",
+     "t": "الثمن المحقق هو كل ما تحصل عليه فعليًا: النقد + القيمة العادلة للأصل المستلم + الدين الذي يحمله المشتري عليك − مصاريف البيع (عمولة، رسوم نقل ملكية، مصاريف قانونية). الأساس المعدل = التكلفة + التحسينات الرأسمالية − الإهلاك المسموح به، سواء أخذته أو كان مستحقًا."
+    },
+    {
+     "type": "table",
+     "title": "مكونات الثمن المحقق",
+     "head": [
+      "البند",
+      "يدخل في الثمن؟",
+      "ملاحظة"
+     ],
+     "rows": [
       [
-       "الربح المحقق = الثمن − الأساس المعدل",
-       "تعريف"
+       "نقد أو شيك",
+       "نعم",
+       "بما استلمته في تاريخ البيع"
       ],
       [
-       "الأساس المعدل = التكلفة + تحسينات − إهلاك مسموح",
-       "تعريف"
+       "قيمة عادلة لأصل مستلم",
+       "نعم",
+       "حتى لو لم تبعه"
       ],
       [
-       "مثال: تكلفة ١٠٠، إهلاك ٣٠، بيع ٩٠ ⇒ ربح ٢٠",
-       "مثال"
+       "دين محمول على المشتري",
+       "نعم",
+       "كأنك استلمت نقدًا وسددت الدين"
       ],
       [
-       "الخسارة من بيع لطرف ذي علاقة لا تُعترف غالبًا",
-       "قيد"
+       "مصاريف البيع",
+       "تُخصم",
+       "عمولة الوسيط والرسوم"
       ],
       [
-       "استرداد الإهلاك دخل عادي حتى حد معين",
-       "قاعدة"
+       "إهلاك مستحق ولم تأخذه",
+       "لا يزيد الثمن",
+       "يخصم من الأساس زي ما أخذته"
       ]
      ]
     },
     {
-     "type": "note",
-     "t": "المثال محسوب: ٩٠ − (١٠٠−٣٠) = ٢٠."
+     "type": "h",
+     "t": "ب) المعاملات المؤجلة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "التبادل المماثل ١٠٣١: للعقار فقط بعد قانون ٢٠١٧ (المعدات والأصول الشخصية خرجت). بلا مقابل نقدي ⇒ لا اعتراف.",
+      "لو استلمت boot (نقد أو أصل غير مماثل أو انخفاض صافي الدين) ⇒ تعترف بالربح بحد أقصى قيمة الـboot أو الربح المحقق أيهما أقل.",
+      "أساس الأصل الجديد = الأساس القديم − الـboot المستلم + الربح المعترف به؛ أي أن المؤجل يظل محمولًا في الأساس.",
+      "الاستبدال القهري ١٠٣٣: تعويض عن تلف أو استملاك؛ مدة الاستبدال عادة سنتان (٤ سنوات في الكوارث المعلنة).",
+      "البيع بالتقسيط ٤٥٣: يوزع الربح على الأقساط بنسبة الربح الإجمالي، والفائدة تُفصل وتُعالج كدخل عادي.",
+      "البيع لطرف ذي علاقة ٢٦٧: الخسارة ممنوعة، والمشتري يأخذ أساس البائع، والخسارة المؤجلة تُستخدم فقط عند بيع المشتري بربح."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ج) طبيعة الربح والاسترداد"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "استرداد ١٢٤٥ على الأصول الشخصية (معدات وأجهزة): دخل عادي بحد أقصى الإهلاك المأخوذ.",
+      "استرداد ١٢٥٠ على العقار: الإهلاك المأخوذ يُضريبة بحد أقصى ٢٥٪ (unrecaptured ١٢٥٠ gain)، والباقي مكسب رأسمالي طويل الأجل.",
+      "مادة ١٢٣١: صافي مكاسب أصول الأعمال ⇒ رأسمالي؛ صافي خسارة ⇒ عادي.",
+      "الخسارة على أصل شخصي (سيارة الاستخدام الشخصي، المسكن) غير قابلة للخصم."
+     ]
     }
    ],
    "en": [
     {
-     "type": "calc",
-     "title": "Formulas",
-     "lines": [
+     "type": "h",
+     "t": "A) Amount realized and adjusted basis"
+    },
+    {
+     "type": "p",
+     "t": "Amount realized is everything you actually receive: cash plus the fair value of property received plus debt the buyer assumes, less selling expenses (commission, transfer fees, legal). Adjusted basis = cost + capital improvements - depreciation allowed or allowable."
+    },
+    {
+     "type": "table",
+     "title": "Components of amount realized",
+     "head": [
+      "Item",
+      "In amount realized?",
+      "Note"
+     ],
+     "rows": [
       [
-       "Realized gain = amount realized - adjusted basis",
-       "Definition"
+       "Cash",
+       "Yes",
+       "Received at closing"
       ],
       [
-       "Adjusted basis = cost + improvements - allowed depreciation",
-       "Definition"
+       "FMV of property received",
+       "Yes",
+       "Even if not sold"
       ],
       [
-       "Example: cost 100, depreciation 30, sale 90 gives a gain of 20",
-       "Example"
+       "Debt assumed by buyer",
+       "Yes",
+       "As if cash received and debt paid"
       ],
       [
-       "A loss on a related-party sale is generally disallowed",
-       "Limit"
+       "Selling expenses",
+       "Deducted",
+       "Broker commission and fees"
       ],
       [
-       "Depreciation recapture is ordinary income up to a limit",
-       "Rule"
+       "Depreciation allowable but not taken",
+       "No",
+       "Still reduces basis"
       ]
      ]
     },
     {
-     "type": "note",
-     "t": "90 - 70 = 20."
+     "type": "h",
+     "t": "B) Deferred transactions"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Like-kind exchange ١٠٣١: real property only after the ٢٠١٧ Act (equipment and personal property were removed). No boot means no recognition.",
+      "Boot received (cash, non-like-kind property, or net debt relief) triggers gain up to the lesser of boot or realized gain.",
+      "Basis of the replacement = old basis - boot received + gain recognized, so the deferred gain stays embedded.",
+      "Involuntary conversion ١٠٣٣: the replacement period is generally two years (four for declared disasters).",
+      "Installment sale ٤٥٣: gain is spread by the gross profit ratio; stated interest is separated and taxed as ordinary income.",
+      "Related-party sale ٢٦٧: the loss is disallowed, the buyer takes a carryover basis, and the deferred loss is used only when the buyer later sells at a gain."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "C) Character and recapture"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Section ١٢٤٥ recapture on personal property: ordinary income up to depreciation taken.",
+      "Section ١٢٥٠ on real property: depreciation taken is taxed at a maximum ٢٥% rate (unrecaptured ١٢٥٠ gain); the rest is long-term capital gain.",
+      "Section ١٢٣١: net gain on business assets is capital; net loss is ordinary.",
+      "A loss on a personal-use asset is not deductible."
+     ]
     }
    ]
   },
   {
-   "h_ar": "التأجيل والاستثناءات",
-   "h_en": "Deferral and exceptions",
+   "h_ar": "٣) التطبيق المهني",
+   "h_en": "٣) Professional application",
    "ar": [
     {
-     "type": "table",
-     "title": "المعاملة",
-     "head": "",
-     "rows": [
-      [
-       "المعاملة",
-       "المعالجة",
-       "ملاحظة"
-      ],
-      [
-       "تبادل مماثل",
-       "تأجيل الربح",
-       "بعد ٢٠١٧ للعقار فقط"
-      ],
-      [
-       "بيع بالتقسيط",
-       "توزيع الربح على الأقساط",
-       "فائدة تُفصل"
-      ],
-      [
-       "تحويل إلى شركة",
-       "قد يُؤجل",
-       "بشرط السيطرة"
-      ],
-      [
-       "بيع لطرف ذي علاقة",
-       "الخسارة ممنوعة",
-       "الربح معترف به"
-      ],
-      [
-       "أصل شخصي",
-       "قواعد خاصة",
-       "الخسارة قد تُمنع"
-      ]
-     ]
+     "type": "p",
+     "t": "قبل أي بيع اسأل: ما طبيعة الأصل؟ هل هناك إهلاك مأخوذ؟ هل المشتري طرف ذو علاقة؟ هل توجد خطة استبدال؟ وهل العميل ملزم بضريبة الدخل الصافي الاستثماري ٣٫٨٪؟"
     },
     {
-     "type": "note",
-     "t": "التبادل المماثل للأصول الشخصية أُلغي بعد ٢٠١٧: بقي للعقار."
+     "type": "ul",
+     "items": [
+      "افصل المعاملة إلى شرائح: عادي (استرداد) + ٢٥٪ (إهلاك عقار) + رأسمالي طويل الأجل.",
+      "في التبادل المماثل وثّق الـboot بدقة: نقد، ديون منقولة، وأي أصل غير مماثل — هي التي تحدد الاعتراف.",
+      "لو العميل يريد تأجيلًا كاملًا، رتّب التبادل عبر وسيط مؤهل (QI) ولا يستلم نقدًا في أي مرحلة.",
+      "في التقسيط تأكد أن الأقساط تستحق على أكثر من سنة ضريبية، وأن الفائدة معلنة بسعر سوقي وإلا أُعيد توصيفها.",
+      "في البيع لطرف ذي علاقة نبّه العميل أن الخسارة لا تُخصم الآن، وأن الأساس ينتقل للمشتري.",
+      "وثّق الأساس في ورقة عمل دائمة: التكلفة، التحسينات، الإهلاك بالسنة — هي أساس كل حساب لاحق."
+     ]
     }
    ],
    "en": [
     {
+     "type": "p",
+     "t": "Before any disposition, ask: what is the character of the asset, is there depreciation taken, is the buyer related, is a replacement planned, and is the client exposed to the ٣.٨% net investment income tax?"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Split the transaction into slices: ordinary (recapture), ٢٥% (real property depreciation), and long-term capital.",
+      "In a like-kind exchange document the boot precisely: cash, debt relief, and any non-like-kind property decide recognition.",
+      "For full deferral, route the exchange through a qualified intermediary and keep the client from receiving cash at any point.",
+      "For installment sales confirm payments span more than one tax year and that stated interest is at a market rate, or it will be recharacterized.",
+      "On a related-party sale warn the client the loss is not currently deductible and basis carries over to the buyer.",
+      "Keep a permanent basis workpaper: cost, improvements, depreciation by year. Every later computation depends on it."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) حالة عملية موسّعة",
+   "h_en": "٤) Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عميل باع مبنى تجاريًا اشتراه بـ٤٠٠٠٠٠ وأخذ عليه إهلاكًا ١٢٠٠٠٠، وباعه بـ٥٢٠٠٠٠ ودُفعت عمولة ٢٠٠٠٠."
+    },
+    {
      "type": "table",
-     "title": "Transaction",
-     "head": "",
+     "title": "تصفية الحالة",
+     "head": [
+      "البند",
+      "المبلغ"
+     ],
      "rows": [
       [
-       "Transaction",
-       "Treatment",
-       "Note"
+       "ثمن البيع",
+       "٥٢٠٠٠٠"
       ],
       [
-       "Like-kind exchange",
-       "Gain deferred",
-       "Real property only after 2017"
+       "مصاريف البيع",
+       "(٢٠٠٠٠)"
       ],
       [
-       "Installment sale",
-       "Gain spread over payments",
-       "Interest separated"
+       "الثمن المحقق",
+       "٥٠٠٠٠٠"
       ],
       [
-       "Transfer to a corporation",
-       "May be deferred",
-       "Control required"
+       "التكلفة",
+       "٤٠٠٠٠٠"
       ],
       [
-       "Related-party sale",
-       "Loss disallowed",
-       "Gain recognized"
+       "الإهلاك",
+       "(١٢٠٠٠٠)"
       ],
       [
-       "Personal-use asset",
-       "Special rules",
-       "Loss may be disallowed"
+       "الأساس المعدل",
+       "٢٨٠٠٠٠"
+      ],
+      [
+       "الربح المحقق",
+       "٢٢٠٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "توزيع الربح على الشرائح",
+     "lines": [
+      [
+       "إهلاك عقار بحد أقصى ٢٥٪ = أقل من (الإهلاك، الربح)",
+       "١٢٠٠٠٠"
+      ],
+      [
+       "مكسب رأسمالي طويل الأجل = ٢٢٠٠٠٠ − ١٢٠٠٠٠",
+       "١٠٠٠٠٠"
+      ],
+      [
+       "لو استبدله بعقار مماثل بلا مقابل نقدي: المعترف به",
+       "٠"
+      ],
+      [
+       "أساس العقار الجديد = ٢٨٠٠٠٠ − ٠ + ٠",
+       "٢٨٠٠٠٠"
+      ],
+      [
+       "لو استلم ٣٠٠٠٠ نقدًا: المعترف به = أقل من (٣٠٠٠٠، ٢٢٠٠٠٠)",
+       "٣٠٠٠٠"
+      ],
+      [
+       "أساس الجديد = ٢٨٠٠٠٠ − ٣٠٠٠٠ + ٣٠٠٠٠",
+       "٢٨٠٠٠٠"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "Like-kind treatment is limited to real property after 2017."
+     "t": "لاحظ أن الأساس لا يتغير في الحالتين: الربح المؤجل يظل محمولًا في العقار الجديد ويظهر عند البيع النهائي."
+    },
+    {
+     "type": "table",
+     "title": "حالتان سريعتان",
+     "head": [
+      "الحالة",
+      "الحساب",
+      "النتيجة"
+     ],
+     "rows": [
+      [
+       "بيع المسكن: شراء ٣٠٠٠٠٠ وبيع ٦٢٠٠٠٠ بعد استيفاء شرطي السنتين",
+       "٣٢٠٠٠٠ − ٢٥٠٠٠٠",
+       "خاضع ٧٠٠٠٠"
+      ],
+      [
+       "بيع أرض بالتقسيط: أساس ٦٠٠٠٠ وثمن ٢٠٠٠٠٠ على ٤ أقساط",
+       "نسبة الربح ٧٠% × ٥٠٠٠٠",
+       "ربح ٣٥٠٠٠ سنويًا"
+      ],
+      [
+       "بيع أسهم لشقيق بخسارة ١٠٠٠٠",
+       "الخسارة ممنوعة والأساس ينتقل",
+       "لو باع الشقيق بـ٣٠٠٠٠: ربح ٥٠٠٠ يُطفأ ⇒ صفر"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A client sold a commercial building bought for ٤٠٠,٠٠٠ with ١٢٠,٠٠٠ of depreciation taken, for ٥٢٠,٠٠٠, paying a ٢٠,٠٠٠ commission."
+    },
+    {
+     "type": "table",
+     "title": "Case build-up",
+     "head": [
+      "Item",
+      "Amount"
+     ],
+     "rows": [
+      [
+       "Sale price",
+       "٥٢٠,٠٠٠"
+      ],
+      [
+       "Selling expenses",
+       "(٢٠,٠٠٠)"
+      ],
+      [
+       "Amount realized",
+       "٥٠٠,٠٠٠"
+      ],
+      [
+       "Cost",
+       "٤٠٠,٠٠٠"
+      ],
+      [
+       "Depreciation",
+       "(١٢٠,٠٠٠)"
+      ],
+      [
+       "Adjusted basis",
+       "٢٨٠,٠٠٠"
+      ],
+      [
+       "Realized gain",
+       "٢٢٠,٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Splitting the gain",
+     "lines": [
+      [
+       "Unrecaptured ١٢٥٠ gain at ٢٥% = lesser of depreciation or gain",
+       "١٢٠,٠٠٠"
+      ],
+      [
+       "Long-term capital gain = ٢٢٠,٠٠٠ - ١٢٠,٠٠٠",
+       "١٠٠,٠٠٠"
+      ],
+      [
+       "Like-kind replacement with no boot: recognized",
+       "٠"
+      ],
+      [
+       "New basis = ٢٨٠,٠٠٠ - ٠ + ٠",
+       "٢٨٠,٠٠٠"
+      ],
+      [
+       "With ٣٠,٠٠٠ boot: recognized = lesser of (٣٠,٠٠٠; ٢٢٠,٠٠٠)",
+       "٣٠,٠٠٠"
+      ],
+      [
+       "New basis = ٢٨٠,٠٠٠ - ٣٠,٠٠٠ + ٣٠,٠٠٠",
+       "٢٨٠,٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Basis is unchanged in both cases: the deferred gain stays in the replacement property until a final sale."
+    },
+    {
+     "type": "table",
+     "title": "Two quick cases",
+     "head": [
+      "Case",
+      "Computation",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Home sale: bought ٣٠٠,٠٠٠, sold ٦٢٠,٠٠٠, both tests met",
+       "٣٢٠,٠٠٠ - ٢٥٠,٠٠٠",
+       "٧٠,٠٠٠ taxable"
+      ],
+      [
+       "Land on installment: basis ٦٠,٠٠٠, price ٢٠٠,٠٠٠ over four payments",
+       "٧٠% ratio x ٥٠,٠٠٠",
+       "٣٥,٠٠٠ gain each year"
+      ],
+      [
+       "Stock sold to a sibling at a ١٠,٠٠٠ loss",
+       "Loss disallowed, basis carries over",
+       "Sibling sells at ٣٠,٠٠٠: ٥,٠٠٠ gain absorbed, zero"
+      ]
+     ]
     }
    ]
   },
   {
-   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [
     {
@@ -286,6 +550,138 @@
     {
      "type": "note",
      "t": "Five staples."
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "٦) Chapter summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الثمن المحقق = نقد + قيمة ما استُلم + ديون محمولة − مصاريف البيع.",
+      "الأساس المعدل = التكلفة + تحسينات − إهلاك مسموح، مأخوذًا أو مستحقًا.",
+      "الربح المحقق ≠ المعترف به؛ التأجيل يأتي من ١٠٣١ و١٠٣٣ و٤٥٣.",
+      "الـboot يحدد الاعتراف: أقل من قيمة الـboot أو الربح المحقق.",
+      "استرداد ١٢٤٥ عادي، واسترداد ١٢٥٠ غير المسترد بحد ٢٥٪، والباقي رأسمالي.",
+      "خسارة الطرف ذي العلاقة ممنوعة والأساس ينتقل للمشتري.",
+      "خسارة الأصل الشخصي غير قابلة للخصم."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لو حفظت ترتيب الأسئلة الثلاثة (محقق ← معترف ← طبيعة) حليت معظم أسئلة الفصل."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Amount realized = cash + value received + debt assumed - selling expenses.",
+      "Adjusted basis = cost + improvements - depreciation allowed or allowable.",
+      "Realized is not recognized: deferral comes from ١٠٣١, ١٠٣٣ and ٤٥٣.",
+      "Boot drives recognition: the lesser of boot or realized gain.",
+      "١٢٤٥ recapture is ordinary, unrecaptured ١٢٥٠ is capped at ٢٥%, the rest is capital.",
+      "A related-party loss is disallowed and basis carries over to the buyer.",
+      "A personal-use loss is never deductible."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Keeping the three questions in order (realized, recognized, character) answers most exam items."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) القواعد والمعادلات",
+   "h_en": "٧) Rules and formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات الأساسية",
+     "lines": [
+      [
+       "الثمن المحقق = نقد + قيمة عادلة لما استُلم + ديون محمولة − مصاريف البيع",
+       "تعريف"
+      ],
+      [
+       "الأساس المعدل = التكلفة + تحسينات − إهلاك مسموح",
+       "تعريف"
+      ],
+      [
+       "الربح المحقق = الثمن المحقق − الأساس المعدل",
+       "تعريف"
+      ],
+      [
+       "الربح المعترف به في التبادل = أقل من (الـboot، الربح المحقق)",
+       "قاعدة"
+      ],
+      [
+       "أساس الأصل الجديد = الأساس القديم − الـboot المستلم + الربح المعترف به",
+       "قاعدة"
+      ],
+      [
+       "استرداد ١٢٥٠ = أقل من (الإهلاك، الربح المحقق) ويُضريبة بحد ٢٥٪",
+       "قاعدة"
+      ],
+      [
+       "نسبة الربح الإجمالي للتقسيط = (الثمن − الأساس) ÷ الثمن",
+       "تعريف"
+      ],
+      [
+       "الاستبعاد في بيع المسكن = ٢٥٠٠٠٠ فردي / ٥٠٠٠٠٠ متزوجان",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الشرائح تُجمع دائمًا للربح المحقق: عادي + ٢٥٪ + رأسمالي = الربح المحقق."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Core formulas",
+     "lines": [
+      [
+       "Amount realized = cash + FMV received + debt assumed - selling expenses",
+       "Definition"
+      ],
+      [
+       "Adjusted basis = cost + improvements - depreciation allowed",
+       "Definition"
+      ],
+      [
+       "Realized gain = amount realized - adjusted basis",
+       "Definition"
+      ],
+      [
+       "Recognized gain in an exchange = lesser of (boot, realized gain)",
+       "Rule"
+      ],
+      [
+       "New basis = old basis - boot received + gain recognized",
+       "Rule"
+      ],
+      [
+       "Unrecaptured ١٢٥٠ = lesser of (depreciation, gain), taxed at ٢٥%",
+       "Rule"
+      ],
+      [
+       "Installment gross profit ratio = (price - basis) / price",
+       "Definition"
+      ],
+      [
+       "Home sale exclusion = ٢٥٠,٠٠٠ single / ٥٠٠,٠٠٠ married",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The slices always add back to the realized gain: ordinary + ٢٥% + capital."
     }
    ]
   }
